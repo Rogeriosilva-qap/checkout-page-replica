@@ -76,6 +76,68 @@ GCM Goiânia: 20+ anos sem concurso e comissão formada 🚨 Previsão de 700 va
 📌 Previsão divulgada: 700 vagas (200 imediatas + 500 CR). Ainda sem edital e sem banca: quando sair algo oficial, aviso no grupo. Link na bio 👆
 ```
 
+### ManyChat: palavra-chave `GCM`
+
+**Onde ativar:** comentários no carrossel e no Reels do Ep. 01, e respostas aos stories.
+**Variações da palavra-chave:** `GCM`, `GUARDA`, `GCMGO`, `GOIANIA`, `GOIÂNIA`, em maiúsculas ou minúsculas.
+
+**Resposta pública ao comentário** (cadastre as quatro; o ManyChat sorteia uma, para não parecer robô):
+
+- "Te mandei no direct! 🛡️"
+- "Enviado, confere o direct 📩"
+- "Missão aceita! Olha o direct 🎯"
+- "Link no seu direct, bora estudar 👊"
+
+**Direct 1** (imediato):
+
+```
+Fala, futuro Guarda de Goiânia! 🛡️
+
+Aqui está o link do grupo Missão GCM Goiânia, grupo de estudos gratuito no WhatsApp:
+👉 https://chat.whatsapp.com/EC1LLOC8xpWK6QdRl1Rf6e
+
+Lá tem:
+✅ Questão do Dia + gabarito comentado
+✅ Notícias do concurso só com fonte oficial
+✅ Galera trocando ideia pra mesma missão
+
+⚠️ Ainda não tem edital nem banca. Quando sair algo oficial, eu aviso primeiro no grupo.
+
+Te vejo lá! 👊
+```
+
+**Botão no direct 1** (opcional): "Entrar no grupo", com o mesmo link.
+
+**Direct 2** (24 horas depois, só para quem **não clicou** no link):
+
+```
+Passando pra lembrar 👀 A Questão do Dia de hoje já tá no grupo da GCM Goiânia.
+
+Ainda dá tempo de entrar: 👉 https://chat.whatsapp.com/EC1LLOC8xpWK6QdRl1Rf6e
+```
+
+**Direct 3** (3 dias depois, para quem clicou, apresentando a plataforma):
+
+```
+E aí, já tá no grupo? 🛡️
+
+Se quiser treinar no formato de prova, com correção na hora e nota por matéria, o 1º simulado da plataforma é grátis (sem cartão):
+👉 https://simuladosoperaçãoaprovação.com.br/auth?cadastro=true
+```
+
+**Teste antes de ativar:** mande o direct para você mesmo e toque nos dois links no celular. O endereço da plataforma tem acento. Se o Instagram quebrar o link, use a versão sem acento:
+`https://xn--simuladosoperaoaprovao-q4bh5gi.com.br/auth?cadastro=true`
+
+**Respostas manuais prontas:**
+- "Já saiu o edital?"
+  ```
+  Ainda não! A comissão foi formada e a previsão é de 700 vagas, mas sem edital e sem banca. Entra no grupo que eu aviso lá primeiro 👊
+  ```
+- "Precisa de faculdade?"
+  ```
+  Só o edital vai confirmar os requisitos. Enquanto isso, a base que sempre cai é a mesma: Estatuto das Guardas, Constituição, Administrativo e Português 💪
+  ```
+
 ### Anúncio pago
 
 - **Link:** `https://operacaoaprovacaoebooks.com.br/grupos?g=gcm-goiania&utm_source=tiktok&utm_campaign=gcm_ep01`. No Instagram, use `utm_source=meta`.
