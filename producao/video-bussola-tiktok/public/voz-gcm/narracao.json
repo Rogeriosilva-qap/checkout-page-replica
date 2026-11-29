@@ -2,164 +2,159 @@
  "cenas": {
   "a1": {
    "arquivo": "voz-gcm/a1.mp3",
-   "texto": "Goiânia está há mais de vinte anos sem concurso para a Guarda Civil.",
+   "texto": "Goiânia está há mais de vinte anos sem concurso na Guarda Civil.",
    "velocidade": 1.08,
-   "duracao": 3.709,
-   "fala_fim": 3.669,
+   "duracao": 3.37,
+   "fala_fim": 3.344,
    "palavras": [
     {
      "text": "Goiânia",
      "start": 0.0,
-     "end": 0.43
+     "end": 0.372
     },
     {
      "text": "está",
-     "start": 0.476,
-     "end": 0.673
+     "start": 0.395,
+     "end": 0.592
     },
     {
      "text": "há",
-     "start": 0.697,
-     "end": 0.743
+     "start": 0.615,
+     "end": 0.662
     },
     {
      "text": "mais",
-     "start": 0.813,
-     "end": 1.022
+     "start": 0.72,
+     "end": 0.917
     },
     {
      "text": "de",
-     "start": 1.057,
-     "end": 1.103
+     "start": 0.952,
+     "end": 0.998
     },
     {
      "text": "vinte",
-     "start": 1.149,
-     "end": 1.382
+     "start": 1.045,
+     "end": 1.312
     },
     {
      "text": "anos",
-     "start": 1.405,
-     "end": 1.567
+     "start": 1.347,
+     "end": 1.579
     },
     {
      "text": "sem",
-     "start": 1.591,
-     "end": 1.718
+     "start": 1.614,
+     "end": 1.765
     },
     {
      "text": "concurso",
-     "start": 1.765,
-     "end": 2.136
+     "start": 1.8,
+     "end": 2.183
     },
     {
-     "text": "para",
-     "start": 2.159,
-     "end": 2.299
-    },
-    {
-     "text": "a",
-     "start": 2.438,
-     "end": 2.473
+     "text": "na",
+     "start": 2.206,
+     "end": 2.276
     },
     {
      "text": "Guarda",
-     "start": 2.519,
-     "end": 2.786
+     "start": 2.322,
+     "end": 2.566
     },
     {
      "text": "Civil.",
-     "start": 2.833,
-     "end": 3.669
+     "start": 2.612,
+     "end": 3.344
     }
    ]
   },
   "a2": {
    "arquivo": "voz-gcm/a2.mp3",
-   "texto": "O último foi em 2005. E agora a prefeitura já formou a comissão do novo concurso.",
+   "texto": "O último foi em 2005. E a comissão do novo concurso já foi formada pela prefeitura.",
    "velocidade": 1.08,
-   "duracao": 6.087,
-   "fala_fim": 6.037,
+   "duracao": 5.46,
+   "fala_fim": 5.433,
    "palavras": [
     {
      "text": "O",
      "start": 0.0,
-     "end": 0.104
+     "end": 0.07
     },
     {
      "text": "último",
-     "start": 0.209,
-     "end": 0.522
+     "start": 0.174,
+     "end": 0.464
     },
     {
      "text": "foi",
-     "start": 0.58,
-     "end": 0.731
+     "start": 0.522,
+     "end": 0.65
     },
     {
      "text": "em",
-     "start": 0.755,
-     "end": 0.801
+     "start": 0.673,
+     "end": 0.72
     },
     {
      "text": "2005.",
-     "start": 0.859,
-     "end": 1.8
+     "start": 0.766,
+     "end": 1.718
     },
     {
      "text": "E",
-     "start": 2.101,
-     "end": 2.171
-    },
-    {
-     "text": "agora",
-     "start": 2.218,
-     "end": 2.438
+     "start": 2.02,
+     "end": 2.09
     },
     {
      "text": "a",
-     "start": 3.088,
-     "end": 3.158
-    },
-    {
-     "text": "prefeitura",
-     "start": 3.204,
-     "end": 3.68
-    },
-    {
-     "text": "já",
-     "start": 3.727,
-     "end": 3.82
-    },
-    {
-     "text": "formou",
-     "start": 3.889,
-     "end": 4.203
-    },
-    {
-     "text": "a",
-     "start": 4.238,
-     "end": 4.261
+     "start": 2.136,
+     "end": 2.159
     },
     {
      "text": "comissão",
-     "start": 4.296,
-     "end": 4.69
+     "start": 2.194,
+     "end": 2.566
     },
     {
      "text": "do",
-     "start": 4.737,
-     "end": 4.795
+     "start": 2.601,
+     "end": 2.647
     },
     {
      "text": "novo",
-     "start": 4.853,
-     "end": 5.05
+     "start": 2.705,
+     "end": 2.902
     },
     {
-     "text": "concurso.",
-     "start": 5.085,
-     "end": 6.037
+     "text": "concurso",
+     "start": 2.926,
+     "end": 3.413
+    },
+    {
+     "text": "já",
+     "start": 3.46,
+     "end": 3.529
+    },
+    {
+     "text": "foi",
+     "start": 3.587,
+     "end": 3.715
+    },
+    {
+     "text": "formada",
+     "start": 3.762,
+     "end": 4.133
+    },
+    {
+     "text": "pela",
+     "start": 4.168,
+     "end": 4.319
+    },
+    {
+     "text": "prefeitura.",
+     "start": 4.354,
+     "end": 5.433
     }
    ]
   },

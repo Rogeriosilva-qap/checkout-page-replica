@@ -39,7 +39,8 @@ h1{font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.9
 const page = (inner) => `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head>
 <body><div class="top"></div><div class="c tl"></div><div class="c tr"></div><div class="c br"></div><div class="c bl"></div>${inner}</body></html>`;
 const SERIE = `<div class="w" style="top:104px;display:flex;gap:12px;align-items:center"><span class="mono" style="background:#E3192B;font-size:22px;padding:6px 12px;border-radius:4px">CONCURSO EM 1 MINUTO</span><span class="mono gray" style="font-size:22px">EP. 01</span></div>`;
-const P = (inner, n) => page(`${SERIE}${inner}${n ? `<div class="pg">${n}/07</div>` : ""}`);
+const MARCA = `<div style="position:absolute;left:0;right:0;bottom:46px;text-align:center"><span class="mono" style="font-size:22px;color:rgba(255,255,255,.62);background:rgba(14,14,17,.55);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 16px">@operacaoaprovacaoconcursos</span></div>`;
+const P = (inner, n) => page(`${SERIE}${inner}${MARCA}${n ? `<div class="pg">${n}/07</div>` : ""}`);
 const lbl = (t) => `<div class="w mono red" style="top:104px;font-size:28px">${t}</div>`;
 
 const SLIDES = [

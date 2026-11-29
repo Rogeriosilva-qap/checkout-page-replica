@@ -10,6 +10,15 @@ export type Scene = { id: string; frames: number; voz?: string };
 export type Cap = { words: { text: string; start: number; key: boolean }[]; from: number; to: number };
 
 export const VOICE_DELAY = 3;
+/** @ do Instagram usado como marca d'água em todos os vídeos curtos */
+export const HANDLE = "@operacaoaprovacaoconcursos";
+
+/** marca d'água fixa no meio da tela (difícil de cortar sem estragar o vídeo; dentro do recorte 4:5) */
+export const Marca: React.FC<{ y?: number }> = ({ y = 1236 }) => (
+  <div style={{ position: "absolute", left: 0, right: 0, top: y, display: "flex", justifyContent: "center", pointerEvents: "none", zIndex: 40 }}>
+    <div style={{ fontFamily: "JetBrains Mono, monospace", fontWeight: 700, fontSize: 26, letterSpacing: 1, color: "rgba(255,255,255,.62)", background: "rgba(14,14,17,.45)", border: "1px solid rgba(255,255,255,.14)", borderRadius: 999, padding: "6px 18px" }}>{HANDLE}</div>
+  </div>
+);
 const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9-]/g, "");
 
 export const starts = (scenes: Scene[]) => scenes.reduce<number[]>((a, s, i) => [...a, i ? a[i - 1] + scenes[i - 1].frames : 0], []);
@@ -85,7 +94,9 @@ export const ShortVideo: React.FC<{
   render: (id: string, frames: number) => React.ReactNode;
   accent?: string;
   glow?: string;
-}> = ({ scenes, narr, keys, musica, render, accent, glow }) => {
+  /** marca d'água com o @ do Instagram (padrão: ligada) */
+  marca?: boolean;
+}> = ({ scenes, narr, keys, musica, render, accent, glow, marca = true }) => {
   const f = useCurrentFrame();
   const st = starts(scenes);
   const caps = useMemo(() => buildCaps(scenes, narr, keys), [scenes, narr, keys]);
@@ -124,6 +135,7 @@ export const ShortVideo: React.FC<{
         </AbsoluteFill>
       ) : null}
       <HudFrame accent={accent} />
+      {marca ? <Marca /> : null}
       <Captions caps={caps} accent={accent} />
       {scenes.map((s, i) =>
         s.voz && narr.cenas[s.voz] ? (
