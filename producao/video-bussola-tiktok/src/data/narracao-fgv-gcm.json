@@ -1,0 +1,669 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "f1": {
+   "arquivo": "voz-fgv-gcm/final/f1.wav",
+   "duracao": 4.906,
+   "texto": "Já imaginou se a FGV fosse a banca do concurso da Guarda de Goiânia? Olha o nível.",
+   "palavras": [
+    {
+     "text": "Já",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "imaginou",
+     "start": 0.186,
+     "end": 0.569
+    },
+    {
+     "text": "se",
+     "start": 0.627,
+     "end": 0.731
+    },
+    {
+     "text": "a",
+     "start": 0.789,
+     "end": 0.859
+    },
+    {
+     "text": "FGV",
+     "start": 0.975,
+     "end": 1.649
+    },
+    {
+     "text": "fosse",
+     "start": 2.102,
+     "end": 2.369
+    },
+    {
+     "text": "a",
+     "start": 2.403,
+     "end": 2.427
+    },
+    {
+     "text": "banca",
+     "start": 2.485,
+     "end": 2.74
+    },
+    {
+     "text": "do",
+     "start": 2.775,
+     "end": 2.833
+    },
+    {
+     "text": "concurso",
+     "start": 2.868,
+     "end": 3.205
+    },
+    {
+     "text": "da",
+     "start": 3.228,
+     "end": 3.297
+    },
+    {
+     "text": "Guarda",
+     "start": 3.344,
+     "end": 3.588
+    },
+    {
+     "text": "de",
+     "start": 3.623,
+     "end": 3.669
+    },
+    {
+     "text": "Goiânia?",
+     "start": 3.715,
+     "end": 4.191
+    },
+    {
+     "text": "Olha",
+     "start": 4.327,
+     "end": 4.536
+    },
+    {
+     "text": "o",
+     "start": 4.56,
+     "end": 4.583
+    },
+    {
+     "text": "nível.",
+     "start": 4.629,
+     "end": 4.907
+    }
+   ]
+  },
+  "f2": {
+   "arquivo": "voz-fgv-gcm/final/f2.wav",
+   "duracao": 4.052,
+   "texto": "Segundo o Estatuto Geral das Guardas Municipais, qual dessas afirmativas está correta?",
+   "palavras": [
+    {
+     "text": "Segundo",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "o",
+     "start": 0.418,
+     "end": 0.441
+    },
+    {
+     "text": "Estatuto",
+     "start": 0.488,
+     "end": 0.917
+    },
+    {
+     "text": "Geral",
+     "start": 0.952,
+     "end": 1.184
+    },
+    {
+     "text": "das",
+     "start": 1.231,
+     "end": 1.335
+    },
+    {
+     "text": "Guardas",
+     "start": 1.382,
+     "end": 1.591
+    },
+    {
+     "text": "Municipais,",
+     "start": 1.649,
+     "end": 2.289
+    },
+    {
+     "text": "qual",
+     "start": 2.342,
+     "end": 2.505
+    },
+    {
+     "text": "dessas",
+     "start": 2.551,
+     "end": 2.807
+    },
+    {
+     "text": "afirmativas",
+     "start": 2.865,
+     "end": 3.445
+    },
+    {
+     "text": "está",
+     "start": 3.492,
+     "end": 3.631
+    },
+    {
+     "text": "correta?",
+     "start": 3.689,
+     "end": 4.052
+    }
+   ]
+  },
+  "f3": {
+   "arquivo": "voz-fgv-gcm/final/f3.wav",
+   "duracao": 3.061,
+   "texto": "Pausa o vídeo, lê com calma e responde nos comentários.",
+   "palavras": [
+    {
+     "text": "Pausa",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "o",
+     "start": 0.36,
+     "end": 0.383
+    },
+    {
+     "text": "vídeo,",
+     "start": 0.441,
+     "end": 0.824
+    },
+    {
+     "text": "lê",
+     "start": 0.929,
+     "end": 1.033
+    },
+    {
+     "text": "com",
+     "start": 1.091,
+     "end": 1.219
+    },
+    {
+     "text": "calma",
+     "start": 1.277,
+     "end": 1.637
+    },
+    {
+     "text": "e",
+     "start": 1.707,
+     "end": 1.846
+    },
+    {
+     "text": "responde",
+     "start": 1.869,
+     "end": 2.264
+    },
+    {
+     "text": "nos",
+     "start": 2.31,
+     "end": 2.415
+    },
+    {
+     "text": "comentários.",
+     "start": 2.461,
+     "end": 3.061
+    }
+   ]
+  },
+  "f4": {
+   "arquivo": "voz-fgv-gcm/final/f4.wav",
+   "duracao": 1.245,
+   "texto": "Gabarito: letra E.",
+   "palavras": [
+    {
+     "text": "Gabarito:",
+     "start": 0.0,
+     "end": 0.592
+    },
+    {
+     "text": "letra",
+     "start": 0.743,
+     "end": 1.033
+    },
+    {
+     "text": "E.",
+     "start": 1.102,
+     "end": 1.245
+    }
+   ]
+  },
+  "f5": {
+   "arquivo": "voz-fgv-gcm/final/f5.wav",
+   "duracao": 4.952,
+   "texto": "A corregedoria é obrigatória em toda guarda que usa arma de fogo, não importa o tamanho do efetivo.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "corregedoria",
+     "start": 0.174,
+     "end": 0.906
+    },
+    {
+     "text": "é",
+     "start": 0.975,
+     "end": 1.033
+    },
+    {
+     "text": "obrigatória",
+     "start": 1.08,
+     "end": 1.579
+    },
+    {
+     "text": "em",
+     "start": 1.602,
+     "end": 1.649
+    },
+    {
+     "text": "toda",
+     "start": 1.707,
+     "end": 1.962
+    },
+    {
+     "text": "guarda",
+     "start": 2.009,
+     "end": 2.334
+    },
+    {
+     "text": "que",
+     "start": 2.38,
+     "end": 2.461
+    },
+    {
+     "text": "usa",
+     "start": 2.508,
+     "end": 2.647
+    },
+    {
+     "text": "arma",
+     "start": 2.67,
+     "end": 2.879
+    },
+    {
+     "text": "de",
+     "start": 2.914,
+     "end": 2.984
+    },
+    {
+     "text": "fogo,",
+     "start": 3.042,
+     "end": 3.396
+    },
+    {
+     "text": "não",
+     "start": 3.436,
+     "end": 3.576
+    },
+    {
+     "text": "importa",
+     "start": 3.599,
+     "end": 3.936
+    },
+    {
+     "text": "o",
+     "start": 3.959,
+     "end": 3.982
+    },
+    {
+     "text": "tamanho",
+     "start": 4.029,
+     "end": 4.342
+    },
+    {
+     "text": "do",
+     "start": 4.365,
+     "end": 4.423
+    },
+    {
+     "text": "efetivo.",
+     "start": 4.447,
+     "end": 4.953
+    }
+   ]
+  },
+  "f6": {
+   "arquivo": "voz-fgv-gcm/final/f6.wav",
+   "duracao": 12.018,
+   "texto": "E as pegadinhas: em cidade com mais de quinhentos mil habitantes, o limite é zero vírgula dois por cento. A ouvidoria vale para qualquer guarda. Cargo em comissão é só para quem é da carreira. E o nome Guarda Civil Metropolitana é permitido.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "as",
+     "start": 0.151,
+     "end": 0.209
+    },
+    {
+     "text": "pegadinhas:",
+     "start": 0.267,
+     "end": 0.859
+    },
+    {
+     "text": "em",
+     "start": 0.906,
+     "end": 1.01
+    },
+    {
+     "text": "cidade",
+     "start": 1.057,
+     "end": 1.416
+    },
+    {
+     "text": "com",
+     "start": 1.474,
+     "end": 1.591
+    },
+    {
+     "text": "mais",
+     "start": 1.625,
+     "end": 1.823
+    },
+    {
+     "text": "de",
+     "start": 1.846,
+     "end": 1.904
+    },
+    {
+     "text": "quinhentos",
+     "start": 1.962,
+     "end": 2.276
+    },
+    {
+     "text": "mil",
+     "start": 2.345,
+     "end": 2.45
+    },
+    {
+     "text": "habitantes,",
+     "start": 2.473,
+     "end": 3.08
+    },
+    {
+     "text": "o",
+     "start": 3.283,
+     "end": 3.352
+    },
+    {
+     "text": "limite",
+     "start": 3.399,
+     "end": 3.724
+    },
+    {
+     "text": "é",
+     "start": 3.759,
+     "end": 3.782
+    },
+    {
+     "text": "zero",
+     "start": 3.852,
+     "end": 4.095
+    },
+    {
+     "text": "vírgula",
+     "start": 4.153,
+     "end": 4.513
+    },
+    {
+     "text": "dois",
+     "start": 4.571,
+     "end": 4.769
+    },
+    {
+     "text": "por",
+     "start": 4.815,
+     "end": 4.931
+    },
+    {
+     "text": "cento.",
+     "start": 4.978,
+     "end": 5.337
+    },
+    {
+     "text": "A",
+     "start": 5.397,
+     "end": 5.444
+    },
+    {
+     "text": "ouvidoria",
+     "start": 5.49,
+     "end": 6.001
+    },
+    {
+     "text": "vale",
+     "start": 6.059,
+     "end": 6.256
+    },
+    {
+     "text": "para",
+     "start": 6.291,
+     "end": 6.43
+    },
+    {
+     "text": "qualquer",
+     "start": 6.465,
+     "end": 6.732
+    },
+    {
+     "text": "guarda.",
+     "start": 6.79,
+     "end": 7.197
+    },
+    {
+     "text": "Cargo",
+     "start": 7.278,
+     "end": 7.568
+    },
+    {
+     "text": "em",
+     "start": 7.592,
+     "end": 7.638
+    },
+    {
+     "text": "comissão",
+     "start": 7.673,
+     "end": 8.184
+    },
+    {
+     "text": "é",
+     "start": 8.3,
+     "end": 8.404
+    },
+    {
+     "text": "só",
+     "start": 8.474,
+     "end": 8.602
+    },
+    {
+     "text": "para",
+     "start": 8.671,
+     "end": 8.787
+    },
+    {
+     "text": "quem",
+     "start": 8.834,
+     "end": 8.938
+    },
+    {
+     "text": "é",
+     "start": 8.985,
+     "end": 9.008
+    },
+    {
+     "text": "da",
+     "start": 9.054,
+     "end": 9.136
+    },
+    {
+     "text": "carreira.",
+     "start": 9.171,
+     "end": 9.634
+    },
+    {
+     "text": "E",
+     "start": 9.66,
+     "end": 9.73
+    },
+    {
+     "text": "o",
+     "start": 9.788,
+     "end": 9.811
+    },
+    {
+     "text": "nome",
+     "start": 9.858,
+     "end": 10.067
+    },
+    {
+     "text": "Guarda",
+     "start": 10.136,
+     "end": 10.45
+    },
+    {
+     "text": "Civil",
+     "start": 10.484,
+     "end": 10.786
+    },
+    {
+     "text": "Metropolitana",
+     "start": 10.833,
+     "end": 11.437
+    },
+    {
+     "text": "é",
+     "start": 11.471,
+     "end": 11.506
+    },
+    {
+     "text": "permitido.",
+     "start": 11.553,
+     "end": 12.018
+    }
+   ]
+  },
+  "f7": {
+   "arquivo": "voz-fgv-gcm/final/f7.wav",
+   "duracao": 4.773,
+   "texto": "Quer treinar questão assim todo dia? O grupo de estudos gratuito da Guarda de Goiânia está no link da bio.",
+   "palavras": [
+    {
+     "text": "Quer",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "treinar",
+     "start": 0.244,
+     "end": 0.511
+    },
+    {
+     "text": "questão",
+     "start": 0.557,
+     "end": 0.824
+    },
+    {
+     "text": "assim",
+     "start": 0.859,
+     "end": 1.045
+    },
+    {
+     "text": "todo",
+     "start": 1.091,
+     "end": 1.277
+    },
+    {
+     "text": "dia?",
+     "start": 1.324,
+     "end": 1.614
+    },
+    {
+     "text": "O",
+     "start": 1.693,
+     "end": 1.751
+    },
+    {
+     "text": "grupo",
+     "start": 1.809,
+     "end": 2.007
+    },
+    {
+     "text": "de",
+     "start": 2.03,
+     "end": 2.076
+    },
+    {
+     "text": "estudos",
+     "start": 2.099,
+     "end": 2.401
+    },
+    {
+     "text": "gratuito",
+     "start": 2.448,
+     "end": 2.912
+    },
+    {
+     "text": "da",
+     "start": 2.947,
+     "end": 3.017
+    },
+    {
+     "text": "Guarda",
+     "start": 3.075,
+     "end": 3.33
+    },
+    {
+     "text": "de",
+     "start": 3.365,
+     "end": 3.423
+    },
+    {
+     "text": "Goiânia",
+     "start": 3.469,
+     "end": 3.841
+    },
+    {
+     "text": "está",
+     "start": 3.911,
+     "end": 4.131
+    },
+    {
+     "text": "no",
+     "start": 4.178,
+     "end": 4.247
+    },
+    {
+     "text": "link",
+     "start": 4.282,
+     "end": 4.445
+    },
+    {
+     "text": "da",
+     "start": 4.514,
+     "end": 4.572
+    },
+    {
+     "text": "bio.",
+     "start": 4.619,
+     "end": 4.773
+    }
+   ]
+  }
+ }
+}

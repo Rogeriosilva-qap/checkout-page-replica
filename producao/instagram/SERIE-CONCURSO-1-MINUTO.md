@@ -158,3 +158,48 @@ Se quiser treinar no formato de prova, com correção na hora e nota por matéri
 ### Para ganhar seguidores (Instagram)
 
 Impulsione o **carrossel** com o objetivo **"Visitas ao perfil"**. Quem chega pela série tende a seguir para ver o próximo episódio. Deixe o carrossel **fixado** no lugar do post antigo do "grupo de espera".
+
+---
+
+## Questão estilo FGV: GCM Goiânia ("Já imaginou se a FGV fosse a banca?")
+
+**Arquivos:**
+- `video-bussola-tiktok/out/questao-fgv-gcm-goiania.mp4` (9:16, 45 s)
+- `questao-fgv-gcm-goiania-4x5.mp4` (feed)
+- Capa: `video-bussola-tiktok/out/frames/capa-questao-fgv-gcm.png`
+
+**Questão inédita, elaborada no estilo FGV** (a banca do concurso ainda não foi definida, e o vídeo avisa isso):
+- **Gabarito: E.** A corregedoria é obrigatória em toda guarda que usa arma de fogo, qualquer que seja o efetivo (art. 13, I).
+- **A** está errada: o teto de 0,4% é para municípios de até 50 mil habitantes. Acima de 500 mil, o teto é 0,2% (art. 7º).
+- **B** está errada: a ouvidoria é obrigatória em qualquer guarda (art. 13, II).
+- **C** está errada: cargos em comissão são providos por membros efetivos da carreira (art. 15).
+- **D** está errada: "Guarda Civil Metropolitana" é uma denominação permitida (art. 22, parágrafo único).
+
+**Roteiro:** gancho "Já imaginou se a FGV fosse a banca?" → questão completa → **5 s de cronômetro ("pausa e comenta a letra")** → gabarito E → explicação → pegadinhas → CTA "link na bio".
+
+**Legenda (TikTok):**
+
+```
+Já imaginou se a FGV fosse a banca da GCM Goiânia? 👀 Pausa no cronômetro e comenta a letra. O gabarito tá no vídeo! Questão todo dia no grupo gratuito: link na bio 👆 #GCMGoiania #guardamunicipal #FGV #concursopublico #concurseiro #questoes
+```
+
+**Legenda (Instagram):**
+
+```
+Já imaginou se a FGV fosse a banca da GCM Goiânia? 👀
+
+Pausa no cronômetro, responde nos comentários e depois confere o gabarito no vídeo.
+
+📚 Lei 13.022/2014 (Estatuto Geral das Guardas Municipais)
+💬 Comenta GCM que eu te mando o link do grupo com questão todo dia.
+
+#GCMGoiania #guardamunicipal #concursoGoiania #FGV #questoesdeconcurso #concurseiro #operacaoaprovacao
+```
+
+**Comentário fixado:**
+
+```
+📌 Gabarito: E (art. 13, I da Lei 13.022/2014). Errou? Me conta em qual letra caiu 👇 Questão inédita no estilo FGV.
+```
+
+**Para engajar:** responda quem errou com o artigo da pegadinha em que a pessoa caiu. Quanto mais conversa nos comentários, mais o vídeo é mostrado.
