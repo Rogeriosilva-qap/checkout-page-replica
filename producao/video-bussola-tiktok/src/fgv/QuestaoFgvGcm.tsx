@@ -3,7 +3,7 @@
 // art. 13, I e II (corregedoria: efetivo > 50 ou uso de arma de fogo; ouvidoria: qualquer número de servidores),
 // art. 15 (cargos em comissão providos por membros efetivos da carreira), art. 22, p. único (denominações consagradas).
 import React from "react";
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import narrJson from "../data/narracao-fgv-gcm.json";
 import { C, FONT, MONO } from "../theme";
 import { Mono, Title, useSpring } from "../components/ui";
@@ -13,9 +13,10 @@ import { Narr, Scene, ShortVideo, total, wordAt } from "../kit";
 const NARR = narrJson as Narr;
 const VERDE = "#2FBF71";
 const TIMER = 150; // 5 s para pausar e responder
+const FAAA_EXTRA = 50; // espaço para o "FAAAA" depois da fala do gancho
 const fr = (id: string, extra = 12) => Math.ceil(NARR.cenas[id].duracao * 30) + 3 + extra;
 export const SCENES_FGV_GCM: Scene[] = [
-  { id: "gancho", frames: fr("f1", 10), voz: "f1" },
+  { id: "gancho", frames: fr("f1", 10) + FAAA_EXTRA, voz: "f1" },
   { id: "questao", frames: fr("f2", 8), voz: "f2" },
   { id: "pausa", frames: fr("f3", 0) + TIMER, voz: "f3" },
   { id: "gabarito", frames: fr("f4", 6), voz: "f4" },
@@ -25,6 +26,24 @@ export const SCENES_FGV_GCM: Scene[] = [
 ];
 export const TOTAL_FGV_GCM = total(SCENES_FGV_GCM);
 const KEYS = ["fgv", "guarda", "correta", "comentários", "corregedoria", "fogo", "pegadinhas", "bio"];
+
+/** efeito sonoro original (public/sfx/memes), tocado a partir do frame `at` da cena */
+const Sfx: React.FC<{ nome: string; at: number; vol?: number; dur?: number }> = ({ nome, at, vol = 0.6, dur = 90 }) => (
+  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={dur} layout="none">
+    <Audio src={staticFile(`sfx/memes/${nome}.mp3`)} volume={vol} />
+  </Sequence>
+);
+
+/** emoji que "pula" na tela e flutua */
+const Emoji: React.FC<{ e: string; at: number; x: number; y: number; size?: number; rot?: number }> = ({ e, at, x, y, size = 150, rot = -12 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame: f - at, fps, config: { damping: 9, stiffness: 220, mass: 0.6 } });
+  const flutua = Math.sin((f - at) / 9) * 8;
+  return f < at ? null : (
+    <div style={{ position: "absolute", left: x, top: y + flutua, fontSize: size, lineHeight: 1, transform: `scale(${s}) rotate(${(1 - s) * rot * 3 + rot * 0.3}deg)`, filter: "drop-shadow(0 10px 25px rgba(0,0,0,.5))", zIndex: 30 }}>{e}</div>
+  );
+};
 
 const ENUNCIADO = "Considerando a Lei nº 13.022/2014 (Estatuto Geral das Guardas Municipais) e a Guarda Civil Metropolitana de Goiânia, assinale a afirmativa correta.";
 const ALTS: [string, string][] = [
@@ -66,9 +85,10 @@ const Cartao: React.FC<{ entra?: boolean; estado?: "normal" | "gabarito"; destaq
   );
 };
 
-const Gancho: React.FC = () => {
+const Gancho: React.FC<{ frames: number }> = ({ frames }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const faaaAt = frames - FAAA_EXTRA - 4;
   const s = spring({ frame: f - 2, fps, config: { damping: 12, stiffness: 240, mass: 0.6 } });
   return (
     <AbsoluteFill>
@@ -76,6 +96,9 @@ const Gancho: React.FC = () => {
       <Title size={96} parts={[{ t: "JÁ IMAGINOU", br: true }, { t: "SE A" }]} style={{ position: "absolute", left: 100, right: 120, top: 330 }} />
       <div style={{ position: "absolute", left: 100, top: 540, fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 260, letterSpacing: -10, color: C.red, lineHeight: 1, transform: `scale(${interpolate(s, [0, 1], [1.6, 1])})`, transformOrigin: "left center", opacity: s, textShadow: "0 0 70px rgba(227,25,43,.5)" }}>FGV</div>
       <Title size={84} delay={10} parts={[{ t: "FOSSE A", br: true }, { t: "BANCA?", hit: true }]} style={{ position: "absolute", left: 100, right: 120, top: 830 }} />
+      <Sfx nome="boom" at={wordAt(NARR, "f1", "fgv", 40)} vol={0.55} />
+      <Emoji e="😱" at={faaaAt} x={640} y={560} size={230} />
+      <Sfx nome="faaa" at={faaaAt} vol={0.75} />
     </AbsoluteFill>
   );
 };
@@ -84,6 +107,8 @@ const Questao: React.FC = () => (
   <AbsoluteFill>
     <Etiqueta />
     <Cartao entra />
+    <Sfx nome="whoosh" at={0} vol={0.45} />
+    {[0, 1, 2, 3, 4].map((i) => <Sfx key={i} nome="pop" at={6 + i * 5} vol={0.9} dur={20} />)}
   </AbsoluteFill>
 );
 
@@ -104,6 +129,8 @@ const Pausa: React.FC<{ frames: number }> = ({ frames }) => {
         </div>
       ) : null}
       <div style={{ position: "absolute", left: 0, right: 0, top: 1290, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 50, color: C.white, opacity: show ? 1 : 0 }}>⏸️ PAUSA E <span style={{ color: C.red }}>COMENTA A LETRA</span></div>
+      <Sfx nome="tictac" at={ini} vol={0.5} dur={TIMER} />
+      <Emoji e="🤔" at={ini + 4} x={70} y={1110} size={140} rot={10} />
     </AbsoluteFill>
   );
 };
@@ -115,6 +142,8 @@ const Gabarito: React.FC = () => {
       <Etiqueta />
       <Cartao estado="gabarito" />
       <div style={{ position: "absolute", right: 70, top: 140, background: VERDE, color: "#0b2414", fontFamily: FONT, fontWeight: 900, fontSize: 48, padding: "10px 22px", borderRadius: 10, opacity: s, transform: `scale(${0.7 + s * 0.3})` }}>GABARITO: E</div>
+      <Sfx nome="ding" at={0} vol={0.7} />
+      <Emoji e="✅" at={2} x={820} y={1085} size={130} rot={8} />
     </AbsoluteFill>
   );
 };
@@ -130,6 +159,7 @@ const Explica: React.FC = () => {
         <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 38, lineHeight: 1.4, color: C.white, marginTop: 14 }}>✅ em <b style={{ color: VERDE }}>toda guarda que usa arma de fogo</b><br />✅ e nas que têm <b style={{ color: VERDE }}>mais de 50 servidores</b></div>
       </div>
       <Title size={64} delay={20} parts={[{ t: "NÃO IMPORTA O" }, { t: "TAMANHO", hit: true }]} style={{ position: "absolute", left: 90, right: 130, top: 850 }} />
+      <Emoji e="🧠" at={22} x={780} y={960} size={150} />
     </AbsoluteFill>
   );
 };
@@ -145,6 +175,8 @@ const Pegadinhas: React.FC = () => {
   return (
     <AbsoluteFill>
       <Title size={80} parts={[{ t: "AS" }, { t: "PEGADINHAS", hit: true }]} style={{ position: "absolute", left: 90, top: 230 }} />
+      <Emoji e="🤡" at={4} x={800} y={200} size={140} rot={12} />
+      {PEG.map(([l, , , w], i) => <Sfx key={l} nome="erro" at={wordAt(NARR, "f6", w, 20 + i * 80) - 6} vol={0.28} dur={30} />)}
       <div style={{ position: "absolute", left: 90, right: 130, top: 360 }}>
         {PEG.map(([l, t, art, w], i) => {
           const at = wordAt(NARR, "f6", w, 20 + i * 80) - 6;
@@ -179,6 +211,7 @@ const Cta: React.FC<{ frames: number }> = ({ frames }) => {
       <div style={{ position: "absolute", left: 0, width: 1080, top: 620, display: "flex", justifyContent: "center", opacity: useSpring(0) }}><Selo size={150} /></div>
       <Title size={76} delay={4} parts={[{ t: "QUESTÃO TODO DIA", br: true }, { t: "NO GRUPO GRÁTIS", hit: true }]} style={{ position: "absolute", left: 0, width: 1080, top: 800, textAlign: "center" }} />
       <Mono size={30} color={C.white} style={{ position: "absolute", left: 0, width: 1080, top: 990, textAlign: "center", opacity: useSpring(10) }}>MISSÃO GCM GOIÂNIA · WHATSAPP</Mono>
+      <Sfx nome="whoosh" at={at} vol={0.5} />
       <div style={{ position: "absolute", left: 80, top: 1440, width: 860, textAlign: "center", fontFamily: MONO, fontSize: 19, color: C.gray, lineHeight: 1.45 }}>
         Questão inédita no estilo FGV, elaborada pela Operação Aprovação. A banca do concurso ainda não foi definida.<br />Sem vínculo com a FGV, a Prefeitura de Goiânia ou a GCM.
       </div>
@@ -194,7 +227,7 @@ export const QuestaoFgvGcmVideo: React.FC = () => (
     musica="trilha-fgv-gcm.wav"
     render={(id, frames) => {
       switch (id) {
-        case "gancho": return <Gancho />;
+        case "gancho": return <Gancho frames={frames} />;
         case "questao": return <Questao />;
         case "pausa": return <Pausa frames={frames} />;
         case "gabarito": return <Gabarito />;
