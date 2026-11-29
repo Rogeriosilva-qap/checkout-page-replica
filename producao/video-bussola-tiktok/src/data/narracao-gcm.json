@@ -1,0 +1,601 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "a1": {
+   "arquivo": "voz-gcm/final/a1.wav",
+   "duracao": 3.194,
+   "texto": "Goiânia está há mais de vinte anos sem concurso para a Guarda Civil.",
+   "palavras": [
+    {
+     "text": "Goiânia",
+     "start": 0.0,
+     "end": 0.43
+    },
+    {
+     "text": "está",
+     "start": 0.476,
+     "end": 0.673
+    },
+    {
+     "text": "há",
+     "start": 0.697,
+     "end": 0.743
+    },
+    {
+     "text": "mais",
+     "start": 0.813,
+     "end": 1.022
+    },
+    {
+     "text": "de",
+     "start": 1.057,
+     "end": 1.103
+    },
+    {
+     "text": "vinte",
+     "start": 1.149,
+     "end": 1.382
+    },
+    {
+     "text": "anos",
+     "start": 1.405,
+     "end": 1.567
+    },
+    {
+     "text": "sem",
+     "start": 1.591,
+     "end": 1.718
+    },
+    {
+     "text": "concurso",
+     "start": 1.765,
+     "end": 2.136
+    },
+    {
+     "text": "para",
+     "start": 2.159,
+     "end": 2.299
+    },
+    {
+     "text": "a",
+     "start": 2.438,
+     "end": 2.473
+    },
+    {
+     "text": "Guarda",
+     "start": 2.519,
+     "end": 2.786
+    },
+    {
+     "text": "Civil.",
+     "start": 2.833,
+     "end": 3.194
+    }
+   ]
+  },
+  "a2": {
+   "arquivo": "voz-gcm/final/a2.wav",
+   "duracao": 5.362,
+   "texto": "O último foi em 2005. E agora a prefeitura já formou a comissão do novo concurso.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "último",
+     "start": 0.209,
+     "end": 0.522
+    },
+    {
+     "text": "foi",
+     "start": 0.58,
+     "end": 0.731
+    },
+    {
+     "text": "em",
+     "start": 0.755,
+     "end": 0.801
+    },
+    {
+     "text": "2005.",
+     "start": 0.859,
+     "end": 1.773
+    },
+    {
+     "text": "E",
+     "start": 1.808,
+     "end": 1.878
+    },
+    {
+     "text": "agora",
+     "start": 1.925,
+     "end": 2.145
+    },
+    {
+     "text": "a",
+     "start": 2.61,
+     "end": 2.68
+    },
+    {
+     "text": "prefeitura",
+     "start": 2.726,
+     "end": 3.202
+    },
+    {
+     "text": "já",
+     "start": 3.249,
+     "end": 3.342
+    },
+    {
+     "text": "formou",
+     "start": 3.411,
+     "end": 3.725
+    },
+    {
+     "text": "a",
+     "start": 3.76,
+     "end": 3.783
+    },
+    {
+     "text": "comissão",
+     "start": 3.818,
+     "end": 4.212
+    },
+    {
+     "text": "do",
+     "start": 4.259,
+     "end": 4.317
+    },
+    {
+     "text": "novo",
+     "start": 4.375,
+     "end": 4.572
+    },
+    {
+     "text": "concurso.",
+     "start": 4.607,
+     "end": 5.362
+    }
+   ]
+  },
+  "a3": {
+   "arquivo": "voz-gcm/final/a3.wav",
+   "duracao": 5.13,
+   "texto": "A previsão divulgada é de setecentas vagas: duzentas imediatas e quinhentas de cadastro reserva.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "previsão",
+     "start": 0.151,
+     "end": 0.476
+    },
+    {
+     "text": "divulgada",
+     "start": 0.511,
+     "end": 1.138
+    },
+    {
+     "text": "é",
+     "start": 1.225,
+     "end": 1.33
+    },
+    {
+     "text": "de",
+     "start": 1.388,
+     "end": 1.434
+    },
+    {
+     "text": "setecentas",
+     "start": 1.458,
+     "end": 1.957
+    },
+    {
+     "text": "vagas:",
+     "start": 2.015,
+     "end": 2.398
+    },
+    {
+     "text": "duzentas",
+     "start": 2.468,
+     "end": 2.909
+    },
+    {
+     "text": "imediatas",
+     "start": 2.944,
+     "end": 3.478
+    },
+    {
+     "text": "e",
+     "start": 3.589,
+     "end": 3.693
+    },
+    {
+     "text": "quinhentas",
+     "start": 3.751,
+     "end": 4.111
+    },
+    {
+     "text": "de",
+     "start": 4.146,
+     "end": 4.192
+    },
+    {
+     "text": "cadastro",
+     "start": 4.25,
+     "end": 4.68
+    },
+    {
+     "text": "reserva.",
+     "start": 4.715,
+     "end": 5.13
+    }
+   ]
+  },
+  "a4": {
+   "arquivo": "voz-gcm/final/a4.wav",
+   "duracao": 4.218,
+   "texto": "Ainda não tem edital nem banca. Mas dá para começar pela base que sempre cai:",
+   "palavras": [
+    {
+     "text": "Ainda",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "não",
+     "start": 0.29,
+     "end": 0.406
+    },
+    {
+     "text": "tem",
+     "start": 0.453,
+     "end": 0.592
+    },
+    {
+     "text": "edital",
+     "start": 0.65,
+     "end": 1.068
+    },
+    {
+     "text": "nem",
+     "start": 1.231,
+     "end": 1.405
+    },
+    {
+     "text": "banca.",
+     "start": 1.463,
+     "end": 1.8
+    },
+    {
+     "text": "Mas",
+     "start": 2.129,
+     "end": 2.303
+    },
+    {
+     "text": "dá",
+     "start": 2.349,
+     "end": 2.431
+    },
+    {
+     "text": "para",
+     "start": 2.489,
+     "end": 2.605
+    },
+    {
+     "text": "começar",
+     "start": 2.64,
+     "end": 3.011
+    },
+    {
+     "text": "pela",
+     "start": 3.069,
+     "end": 3.232
+    },
+    {
+     "text": "base",
+     "start": 3.278,
+     "end": 3.522
+    },
+    {
+     "text": "que",
+     "start": 3.557,
+     "end": 3.627
+    },
+    {
+     "text": "sempre",
+     "start": 3.661,
+     "end": 3.963
+    },
+    {
+     "text": "cai:",
+     "start": 3.998,
+     "end": 4.218
+    }
+   ]
+  },
+  "a5": {
+   "arquivo": "voz-gcm/final/a5.wav",
+   "duracao": 4.661,
+   "texto": "Estatuto Geral das Guardas, Constituição, Direito Administrativo e Português.",
+   "palavras": [
+    {
+     "text": "Estatuto",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "Geral",
+     "start": 0.511,
+     "end": 0.731
+    },
+    {
+     "text": "das",
+     "start": 0.755,
+     "end": 0.882
+    },
+    {
+     "text": "Guardas,",
+     "start": 0.94,
+     "end": 1.486
+    },
+    {
+     "text": "Constituição,",
+     "start": 1.556,
+     "end": 2.46
+    },
+    {
+     "text": "Direito",
+     "start": 2.511,
+     "end": 2.871
+    },
+    {
+     "text": "Administrativo",
+     "start": 2.894,
+     "end": 3.788
+    },
+    {
+     "text": "e",
+     "start": 3.882,
+     "end": 3.987
+    },
+    {
+     "text": "Português.",
+     "start": 4.057,
+     "end": 4.661
+    }
+   ]
+  },
+  "a6": {
+   "arquivo": "voz-gcm/final/a6.wav",
+   "duracao": 3.156,
+   "texto": "Comenta GCM que eu te mando o link do grupo de estudos gratuito.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "GCM",
+     "start": 0.488,
+     "end": 0.975
+    },
+    {
+     "text": "que",
+     "start": 1.057,
+     "end": 1.138
+    },
+    {
+     "text": "eu",
+     "start": 1.161,
+     "end": 1.231
+    },
+    {
+     "text": "te",
+     "start": 1.265,
+     "end": 1.324
+    },
+    {
+     "text": "mando",
+     "start": 1.37,
+     "end": 1.556
+    },
+    {
+     "text": "o",
+     "start": 1.579,
+     "end": 1.602
+    },
+    {
+     "text": "link",
+     "start": 1.637,
+     "end": 1.823
+    },
+    {
+     "text": "do",
+     "start": 1.869,
+     "end": 1.927
+    },
+    {
+     "text": "grupo",
+     "start": 1.962,
+     "end": 2.183
+    },
+    {
+     "text": "de",
+     "start": 2.206,
+     "end": 2.252
+    },
+    {
+     "text": "estudos",
+     "start": 2.276,
+     "end": 2.589
+    },
+    {
+     "text": "gratuito.",
+     "start": 2.635,
+     "end": 3.156
+    }
+   ]
+  },
+  "a6b": {
+   "arquivo": "voz-gcm/final/a6b.wav",
+   "duracao": 3.239,
+   "texto": "O grupo de estudos gratuito da Guarda de Goiânia está no link da bio.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "grupo",
+     "start": 0.139,
+     "end": 0.337
+    },
+    {
+     "text": "de",
+     "start": 0.36,
+     "end": 0.406
+    },
+    {
+     "text": "estudos",
+     "start": 0.43,
+     "end": 0.697
+    },
+    {
+     "text": "gratuito",
+     "start": 0.731,
+     "end": 1.184
+    },
+    {
+     "text": "da",
+     "start": 1.231,
+     "end": 1.312
+    },
+    {
+     "text": "Guarda",
+     "start": 1.37,
+     "end": 1.614
+    },
+    {
+     "text": "de",
+     "start": 1.66,
+     "end": 1.707
+    },
+    {
+     "text": "Goiânia",
+     "start": 1.765,
+     "end": 2.206
+    },
+    {
+     "text": "está",
+     "start": 2.252,
+     "end": 2.473
+    },
+    {
+     "text": "no",
+     "start": 2.531,
+     "end": 2.589
+    },
+    {
+     "text": "link",
+     "start": 2.635,
+     "end": 2.798
+    },
+    {
+     "text": "da",
+     "start": 2.856,
+     "end": 2.937
+    },
+    {
+     "text": "bio.",
+     "start": 3.007,
+     "end": 3.239
+    }
+   ]
+  },
+  "a6c": {
+   "arquivo": "voz-gcm/final/a6c.wav",
+   "duracao": 3.381,
+   "texto": "Toque no botão e entre no grupo de estudos gratuito da Guarda de Goiânia.",
+   "palavras": [
+    {
+     "text": "Toque",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "no",
+     "start": 0.279,
+     "end": 0.325
+    },
+    {
+     "text": "botão",
+     "start": 0.36,
+     "end": 0.685
+    },
+    {
+     "text": "e",
+     "start": 0.755,
+     "end": 0.894
+    },
+    {
+     "text": "entre",
+     "start": 0.94,
+     "end": 1.161
+    },
+    {
+     "text": "no",
+     "start": 1.207,
+     "end": 1.277
+    },
+    {
+     "text": "grupo",
+     "start": 1.324,
+     "end": 1.602
+    },
+    {
+     "text": "de",
+     "start": 1.637,
+     "end": 1.707
+    },
+    {
+     "text": "estudos",
+     "start": 1.73,
+     "end": 2.136
+    },
+    {
+     "text": "gratuito",
+     "start": 2.183,
+     "end": 2.612
+    },
+    {
+     "text": "da",
+     "start": 2.635,
+     "end": 2.705
+    },
+    {
+     "text": "Guarda",
+     "start": 2.752,
+     "end": 2.961
+    },
+    {
+     "text": "de",
+     "start": 2.995,
+     "end": 3.042
+    },
+    {
+     "text": "Goiânia.",
+     "start": 3.077,
+     "end": 3.381
+    }
+   ]
+  }
+ }
+}

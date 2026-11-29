@@ -63,8 +63,8 @@ def main():
         for a, b in silences(src):
             if b is None or b >= dur - 0.02:      # silêncio final: corta tudo (deixa 40 ms)
                 cuts.append((a + 0.04, dur)); continue
-            if a < 0.02:                          # silêncio inicial: deixa 20 ms
-                cuts.append((0, max(0, b - 0.02))); continue
+            if a < 0.02:                          # silêncio inicial: deixa 80 ms (consoantes suaves como "G" começam abaixo do limiar)
+                cuts.append((0, max(0, b - 0.08))); continue
             # pausa entre palavras: a palavra anterior termina com ponto?
             prev = [w for w in words if w["end"] <= b + 0.05]
             keep = PAUSA_PONTO if prev and prev[-1]["text"][-1] in ".!?:" else PAUSA_MAX
