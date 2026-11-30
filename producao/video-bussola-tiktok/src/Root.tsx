@@ -16,7 +16,7 @@ import { JornalVideo, TOTAL_JORNAL } from "./jornal/Jornal";
 import { PmgoMilitarVideo, TOTAL_PMGO_MILITAR } from "./pmgo/PmgoMilitar";
 import { CebraspeIg, CebraspeTiktok, totalCebraspe } from "./cebraspe/Cebraspe";
 import { GcmAd, GcmBio, GcmIg, totalGcm } from "./gcm/GcmGoiania";
-import { QuestaoFgvGcmVideo, TOTAL_FGV_GCM } from "./fgv/QuestaoFgvGcm";
+import { QuestaoFgvGcmSemFaaa, QuestaoFgvGcmVideo, TOTAL_FGV_GCM } from "./fgv/QuestaoFgvGcm";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 
 export const RemotionRoot: React.FC = () => (
@@ -41,6 +41,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="GabaritoPort" component={GabaritoPortVideo} durationInFrames={TOTAL_GABARITO_PORT} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="PlataformaBussola" component={PlataformaVideo} durationInFrames={TOTAL_PLATAFORMA} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="QuestaoFgvGcm" component={QuestaoFgvGcmVideo} durationInFrames={TOTAL_FGV_GCM} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="QuestaoFgvGcmSemFaaa" component={QuestaoFgvGcmSemFaaa} durationInFrames={TOTAL_FGV_GCM} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="GcmIg" component={GcmIg} durationInFrames={totalGcm("ig")} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="GcmBio" component={GcmBio} durationInFrames={totalGcm("bio")} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="GcmAd" component={GcmAd} durationInFrames={totalGcm("ad")} fps={FPS} width={WIDTH} height={HEIGHT} />

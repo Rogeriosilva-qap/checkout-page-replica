@@ -85,7 +85,7 @@ const Cartao: React.FC<{ entra?: boolean; estado?: "normal" | "gabarito"; destaq
   );
 };
 
-const Gancho: React.FC<{ frames: number }> = ({ frames }) => {
+const Gancho: React.FC<{ frames: number; semFaaa?: boolean }> = ({ frames, semFaaa }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const faaaAt = frames - FAAA_EXTRA - 4;
@@ -98,7 +98,7 @@ const Gancho: React.FC<{ frames: number }> = ({ frames }) => {
       <Title size={84} delay={10} parts={[{ t: "FOSSE A", br: true }, { t: "BANCA?", hit: true }]} style={{ position: "absolute", left: 100, right: 120, top: 830 }} />
       <Sfx nome="boom" at={wordAt(NARR, "f1", "fgv", 40)} vol={0.55} />
       <Emoji e="😱" at={faaaAt} x={640} y={560} size={230} />
-      <Sfx nome="faaa" at={faaaAt} vol={0.75} />
+      {semFaaa ? null : <Sfx nome="faaa" at={faaaAt} vol={0.75} />}
     </AbsoluteFill>
   );
 };
@@ -219,7 +219,8 @@ const Cta: React.FC<{ frames: number }> = ({ frames }) => {
   );
 };
 
-export const QuestaoFgvGcmVideo: React.FC = () => (
+/** semFaaa: deixa o momento do grito livre para colocar o som do meme pelo próprio app (TikTok/Instagram) */
+export const QuestaoFgvGcmVideo: React.FC<{ semFaaa?: boolean }> = ({ semFaaa }) => (
   <ShortVideo
     scenes={SCENES_FGV_GCM}
     narr={NARR}
@@ -227,7 +228,7 @@ export const QuestaoFgvGcmVideo: React.FC = () => (
     musica="trilha-fgv-gcm.wav"
     render={(id, frames) => {
       switch (id) {
-        case "gancho": return <Gancho frames={frames} />;
+        case "gancho": return <Gancho frames={frames} semFaaa={semFaaa} />;
         case "questao": return <Questao />;
         case "pausa": return <Pausa frames={frames} />;
         case "gabarito": return <Gabarito />;
@@ -238,3 +239,5 @@ export const QuestaoFgvGcmVideo: React.FC = () => (
     }}
   />
 );
+
+export const QuestaoFgvGcmSemFaaa: React.FC = () => <QuestaoFgvGcmVideo semFaaa />;
