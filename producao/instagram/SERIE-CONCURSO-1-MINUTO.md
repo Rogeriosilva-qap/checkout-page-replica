@@ -163,9 +163,10 @@ Impulsione o **carrossel** com o objetivo **"Visitas ao perfil"**. Quem chega pe
 
 ## Questão estilo FGV: GCM Goiânia ("Já imaginou se a FGV fosse a banca?")
 
-**Arquivos:**
-- `video-bussola-tiktok/out/questao-fgv-gcm-goiania.mp4` (9:16, 45 s)
-- `questao-fgv-gcm-goiania-4x5.mp4` (feed)
+**Arquivos (versão final, 48 s, com som do meme e emojis):**
+- `video-bussola-tiktok/out/questao-fgv-gcm-goiania.mp4` (9:16): TikTok, Reels e Stories
+- `video-bussola-tiktok/out/questao-fgv-gcm-goiania-4x5.mp4`: feed do Instagram
+- `video-bussola-tiktok/out/questao-fgv-gcm-goiania-sem-faaa.mp4`: versão sem o som do meme, caso queira usar outro som pelo app
 - Capa: `video-bussola-tiktok/out/frames/capa-questao-fgv-gcm.png`
 
 **Questão inédita, elaborada no estilo FGV** (a banca do concurso ainda não foi definida, e o vídeo avisa isso):
@@ -175,31 +176,58 @@ Impulsione o **carrossel** com o objetivo **"Visitas ao perfil"**. Quem chega pe
 - **C** está errada: cargos em comissão são providos por membros efetivos da carreira (art. 15).
 - **D** está errada: "Guarda Civil Metropolitana" é uma denominação permitida (art. 22, parágrafo único).
 
-**Roteiro:** gancho "Já imaginou se a FGV fosse a banca?" → questão completa → **5 s de cronômetro ("pausa e comenta a letra")** → gabarito E → explicação → pegadinhas → CTA "link na bio".
-
-**Legenda (TikTok):**
+### Legenda: Instagram (Reels e feed)
 
 ```
-Já imaginou se a FGV fosse a banca da GCM Goiânia? 👀 Pausa no cronômetro e comenta a letra. O gabarito tá no vídeo! Questão todo dia no grupo gratuito: link na bio 👆 #GCMGoiania #guardamunicipal #FGV #concursopublico #concurseiro #questoes
-```
+Já imaginou se a FGV fosse a banca da GCM Goiânia? 😱
 
-**Legenda (Instagram):**
-
-```
-Já imaginou se a FGV fosse a banca da GCM Goiânia? 👀
-
-Pausa no cronômetro, responde nos comentários e depois confere o gabarito no vídeo.
+Pausa no cronômetro, escolhe a sua letra e comenta aqui embaixo ANTES de ver o gabarito 👇
 
 📚 Lei 13.022/2014 (Estatuto Geral das Guardas Municipais)
-💬 Comenta GCM que eu te mando o link do grupo com questão todo dia.
+🎯 Questão inédita no estilo FGV, com gabarito e pegadinhas no vídeo
 
-#GCMGoiania #guardamunicipal #concursoGoiania #FGV #questoesdeconcurso #concurseiro #operacaoaprovacao
+💬 Comenta GCM que eu te mando o link do grupo gratuito com questão todo dia.
+🔖 Salva pra revisar e marca quem vai prestar a Guarda de Goiânia.
+
+#GCMGoiania #guardacivilmetropolitana #guardamunicipal #concursoGoiania #goiania #FGV #questoesdeconcurso #estatutodasguardas #concurseiro #concursopublico #operacaoaprovacao
 ```
 
-**Comentário fixado:**
+### Legenda: TikTok
 
 ```
-📌 Gabarito: E (art. 13, I da Lei 13.022/2014). Errou? Me conta em qual letra caiu 👇 Questão inédita no estilo FGV.
+Já imaginou se a FGV fosse a banca da GCM Goiânia? 😱 Pausa no cronômetro e comenta a letra antes do gabarito 👇 Questão todo dia no grupo gratuito: link na bio 👆 #GCMGoiania #guardamunicipal #goiania #FGV #concursopublico #concurseiro #questoesdeconcurso
 ```
 
-**Para engajar:** responda quem errou com o artigo da pegadinha em que a pessoa caiu. Quanto mais conversa nos comentários, mais o vídeo é mostrado.
+### Comentário fixado (Instagram e TikTok)
+
+```
+📌 Gabarito: E (art. 13, I da Lei 13.022/2014). Caiu em qual pegadinha? Comenta a letra que você marcou 👇
+```
+
+Poste o fixado **uma hora depois** do vídeo. Assim, quem chega primeiro comenta antes de ver o gabarito, e o vídeo ganha mais comentários.
+
+### Respostas prontas para os comentários
+
+- **Acertou (E):**
+  ```
+  Mandou bem! 🎯 Essa é exatamente a pegadinha que a FGV adora. Questão assim todo dia no grupo: link na bio 👆
+  ```
+- **Marcou A:**
+  ```
+  Quase! 0,4% é o teto pra cidade de até 50 mil habitantes. Acima de 500 mil, como Goiânia, é 0,2% (art. 7º) 😉
+  ```
+- **Marcou B:**
+  ```
+  Caiu na pegadinha! 🤡 A ouvidoria vale pra QUALQUER guarda. O limite de 50 servidores é da corregedoria (art. 13).
+  ```
+- **Marcou C:**
+  ```
+  Essa pega muita gente! Cargo em comissão da guarda é só pra membro efetivo da carreira (art. 15).
+  ```
+- **Marcou D:**
+  ```
+  O nome "Guarda Civil Metropolitana" é permitido, a lei protege as denominações já consagradas (art. 22) 😉
+  ```
+
+### ManyChat
+Use o mesmo fluxo da palavra-chave **`GCM`** (seção do Ep. 01, acima): o direct manda o link do grupo da GCM Goiânia.
