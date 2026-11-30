@@ -13,7 +13,7 @@ import { Narr, Scene, ShortVideo, total, wordAt } from "../kit";
 const NARR = narrJson as Narr;
 const VERDE = "#2FBF71";
 const TIMER = 150; // 5 s para pausar e responder
-const FAAA_EXTRA = 50; // espaço para o "FAAAA" depois da fala do gancho
+const FAAA_EXTRA = 88; // espaço para o som do meme (≈2,75 s) depois da fala do gancho
 const fr = (id: string, extra = 12) => Math.ceil(NARR.cenas[id].duracao * 30) + 3 + extra;
 export const SCENES_FGV_GCM: Scene[] = [
   { id: "gancho", frames: fr("f1", 10) + FAAA_EXTRA, voz: "f1" },
@@ -96,9 +96,9 @@ const Gancho: React.FC<{ frames: number; semFaaa?: boolean }> = ({ frames, semFa
       <Title size={96} parts={[{ t: "JÁ IMAGINOU", br: true }, { t: "SE A" }]} style={{ position: "absolute", left: 100, right: 120, top: 330 }} />
       <div style={{ position: "absolute", left: 100, top: 540, fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: 260, letterSpacing: -10, color: C.red, lineHeight: 1, transform: `scale(${interpolate(s, [0, 1], [1.6, 1])})`, transformOrigin: "left center", opacity: s, textShadow: "0 0 70px rgba(227,25,43,.5)" }}>FGV</div>
       <Title size={84} delay={10} parts={[{ t: "FOSSE A", br: true }, { t: "BANCA?", hit: true }]} style={{ position: "absolute", left: 100, right: 120, top: 830 }} />
-      <Sfx nome="boom" at={wordAt(NARR, "f1", "fgv", 40)} vol={0.55} />
+      <Sfx nome="boom" at={wordAt(NARR, "f1", "fgv", 40)} vol={0.4} />
       <Emoji e="😱" at={faaaAt} x={640} y={560} size={230} />
-      {semFaaa ? null : <Sfx nome="faaa" at={faaaAt} vol={0.75} />}
+      {semFaaa ? null : <Sfx nome="faaa-meme" at={faaaAt} vol={0.32} dur={FAAA_EXTRA + 4} />}
     </AbsoluteFill>
   );
 };
