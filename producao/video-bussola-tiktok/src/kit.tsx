@@ -96,7 +96,9 @@ export const ShortVideo: React.FC<{
   glow?: string;
   /** marca d'água com o @ do Instagram (padrão: ligada) */
   marca?: boolean;
-}> = ({ scenes, narr, keys, musica, render, accent, glow, marca = true }) => {
+  /** legenda palavra a palavra (desligue quando o texto grande da tela já faz esse papel) */
+  legenda?: boolean;
+}> = ({ scenes, narr, keys, musica, render, accent, glow, marca = true, legenda = true }) => {
   const f = useCurrentFrame();
   const st = starts(scenes);
   const caps = useMemo(() => buildCaps(scenes, narr, keys), [scenes, narr, keys]);
@@ -136,7 +138,7 @@ export const ShortVideo: React.FC<{
       ) : null}
       <HudFrame accent={accent} />
       {marca ? <Marca /> : null}
-      <Captions caps={caps} accent={accent} />
+      {legenda ? <Captions caps={caps} accent={accent} /> : null}
       {scenes.map((s, i) =>
         s.voz && narr.cenas[s.voz] ? (
           <Sequence key={`v${s.id}`} from={st[i] + VOICE_DELAY} durationInFrames={Math.ceil(narr.cenas[s.voz].duracao * 30) + 2}>

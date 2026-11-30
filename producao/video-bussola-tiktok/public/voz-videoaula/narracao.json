@@ -1,0 +1,623 @@
+{
+ "cenas": {
+  "v1": {
+   "arquivo": "voz-videoaula/v1.mp3",
+   "texto": "Assistiu duas horas de aula e errou tudo?",
+   "velocidade": 1.1,
+   "duracao": 2.273,
+   "fala_fim": 2.229,
+   "palavras": [
+    {
+     "text": "Assistiu",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "duas",
+     "start": 0.441,
+     "end": 0.604
+    },
+    {
+     "text": "horas",
+     "start": 0.65,
+     "end": 0.824
+    },
+    {
+     "text": "de",
+     "start": 0.848,
+     "end": 0.894
+    },
+    {
+     "text": "aula",
+     "start": 0.94,
+     "end": 1.103
+    },
+    {
+     "text": "e",
+     "start": 1.126,
+     "end": 1.161
+    },
+    {
+     "text": "errou",
+     "start": 1.184,
+     "end": 1.382
+    },
+    {
+     "text": "tudo?",
+     "start": 1.428,
+     "end": 2.229
+    }
+   ]
+  },
+  "v2": {
+   "arquivo": "voz-videoaula/v2.mp3",
+   "texto": "Um aluno meu, na reta final para a GCM de Caldas Novas, me disse: eu assisto a aula, entendo tudo, e travo na questão.",
+   "velocidade": 1.1,
+   "duracao": 8.594,
+   "fala_fim": 8.545,
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "aluno",
+     "start": 0.163,
+     "end": 0.418
+    },
+    {
+     "text": "meu,",
+     "start": 0.464,
+     "end": 0.882
+    },
+    {
+     "text": "na",
+     "start": 1.173,
+     "end": 1.265
+    },
+    {
+     "text": "reta",
+     "start": 1.312,
+     "end": 1.486
+    },
+    {
+     "text": "final",
+     "start": 1.533,
+     "end": 1.811
+    },
+    {
+     "text": "para",
+     "start": 1.858,
+     "end": 2.043
+    },
+    {
+     "text": "a",
+     "start": 2.067,
+     "end": 2.09
+    },
+    {
+     "text": "GCM",
+     "start": 2.148,
+     "end": 2.949
+    },
+    {
+     "text": "de",
+     "start": 3.053,
+     "end": 3.146
+    },
+    {
+     "text": "Caldas",
+     "start": 3.204,
+     "end": 3.518
+    },
+    {
+     "text": "Novas,",
+     "start": 3.576,
+     "end": 3.924
+    },
+    {
+     "text": "me",
+     "start": 3.959,
+     "end": 4.04
+    },
+    {
+     "text": "disse:",
+     "start": 4.087,
+     "end": 4.551
+    },
+    {
+     "text": "eu",
+     "start": 4.841,
+     "end": 4.934
+    },
+    {
+     "text": "assisto",
+     "start": 4.992,
+     "end": 5.329
+    },
+    {
+     "text": "a",
+     "start": 5.387,
+     "end": 5.41
+    },
+    {
+     "text": "aula,",
+     "start": 5.468,
+     "end": 5.851
+    },
+    {
+     "text": "entendo",
+     "start": 6.107,
+     "end": 6.536
+    },
+    {
+     "text": "tudo,",
+     "start": 6.606,
+     "end": 6.989
+    },
+    {
+     "text": "e",
+     "start": 7.07,
+     "end": 7.175
+    },
+    {
+     "text": "travo",
+     "start": 7.245,
+     "end": 7.5
+    },
+    {
+     "text": "na",
+     "start": 7.535,
+     "end": 7.593
+    },
+    {
+     "text": "questão.",
+     "start": 7.639,
+     "end": 8.545
+    }
+   ]
+  },
+  "v3": {
+   "arquivo": "voz-videoaula/v3.mp3",
+   "texto": "O problema não é falta de capacidade. É o método.",
+   "velocidade": 1.1,
+   "duracao": 2.743,
+   "fala_fim": 2.694,
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "problema",
+     "start": 0.139,
+     "end": 0.453
+    },
+    {
+     "text": "não",
+     "start": 0.488,
+     "end": 0.592
+    },
+    {
+     "text": "é",
+     "start": 0.65,
+     "end": 0.685
+    },
+    {
+     "text": "falta",
+     "start": 0.731,
+     "end": 0.917
+    },
+    {
+     "text": "de",
+     "start": 0.94,
+     "end": 0.987
+    },
+    {
+     "text": "capacidade.",
+     "start": 1.01,
+     "end": 1.66
+    },
+    {
+     "text": "É",
+     "start": 1.823,
+     "end": 1.881
+    },
+    {
+     "text": "o",
+     "start": 1.927,
+     "end": 1.95
+    },
+    {
+     "text": "método.",
+     "start": 1.985,
+     "end": 2.694
+    }
+   ]
+  },
+  "v4": {
+   "arquivo": "voz-videoaula/v4.mp3",
+   "texto": "Videoaula serve para aprender, não para revisar. Assistindo, tudo parece fácil. É a ilusão de que você já sabe.",
+   "velocidade": 1.1,
+   "duracao": 6.687,
+   "fala_fim": 6.641,
+   "palavras": [
+    {
+     "text": "Videoaula",
+     "start": 0.0,
+     "end": 0.476
+    },
+    {
+     "text": "serve",
+     "start": 0.511,
+     "end": 0.743
+    },
+    {
+     "text": "para",
+     "start": 0.778,
+     "end": 0.917
+    },
+    {
+     "text": "aprender,",
+     "start": 0.94,
+     "end": 1.533
+    },
+    {
+     "text": "não",
+     "start": 1.695,
+     "end": 1.834
+    },
+    {
+     "text": "para",
+     "start": 1.869,
+     "end": 1.997
+    },
+    {
+     "text": "revisar.",
+     "start": 2.02,
+     "end": 2.624
+    },
+    {
+     "text": "Assistindo,",
+     "start": 2.844,
+     "end": 3.437
+    },
+    {
+     "text": "tudo",
+     "start": 3.46,
+     "end": 3.657
+    },
+    {
+     "text": "parece",
+     "start": 3.692,
+     "end": 3.971
+    },
+    {
+     "text": "fácil.",
+     "start": 4.029,
+     "end": 4.481
+    },
+    {
+     "text": "É",
+     "start": 4.83,
+     "end": 4.888
+    },
+    {
+     "text": "a",
+     "start": 4.946,
+     "end": 4.969
+    },
+    {
+     "text": "ilusão",
+     "start": 5.016,
+     "end": 5.387
+    },
+    {
+     "text": "de",
+     "start": 5.422,
+     "end": 5.468
+    },
+    {
+     "text": "que",
+     "start": 5.503,
+     "end": 5.573
+    },
+    {
+     "text": "você",
+     "start": 5.619,
+     "end": 5.793
+    },
+    {
+     "text": "já",
+     "start": 5.851,
+     "end": 5.956
+    },
+    {
+     "text": "sabe.",
+     "start": 6.014,
+     "end": 6.641
+    }
+   ]
+  },
+  "v5": {
+   "arquivo": "voz-videoaula/v5.mp3",
+   "texto": "E na prova ninguém assiste. Você resolve.",
+   "velocidade": 1.1,
+   "duracao": 2.116,
+   "fala_fim": 2.09,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "na",
+     "start": 0.128,
+     "end": 0.186
+    },
+    {
+     "text": "prova",
+     "start": 0.232,
+     "end": 0.418
+    },
+    {
+     "text": "ninguém",
+     "start": 0.441,
+     "end": 0.662
+    },
+    {
+     "text": "assiste.",
+     "start": 0.697,
+     "end": 1.068
+    },
+    {
+     "text": "Você",
+     "start": 1.103,
+     "end": 1.289
+    },
+    {
+     "text": "resolve.",
+     "start": 1.347,
+     "end": 2.09
+    }
+   ]
+  },
+  "v6": {
+   "arquivo": "voz-videoaula/v6.mp3",
+   "texto": "Na reta final, faz assim. Um: questões da banca. Dois: lê o comentário e anota só o erro. Três: volta na aula só no tema que errou muito, em uma vírgula cinco.",
+   "velocidade": 1.1,
+   "duracao": 10.893,
+   "fala_fim": 10.867,
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "reta",
+     "start": 0.151,
+     "end": 0.337
+    },
+    {
+     "text": "final,",
+     "start": 0.372,
+     "end": 0.662
+    },
+    {
+     "text": "faz",
+     "start": 0.685,
+     "end": 0.836
+    },
+    {
+     "text": "assim.",
+     "start": 0.894,
+     "end": 1.347
+    },
+    {
+     "text": "Um:",
+     "start": 2.218,
+     "end": 2.577
+    },
+    {
+     "text": "questões",
+     "start": 2.868,
+     "end": 3.274
+    },
+    {
+     "text": "da",
+     "start": 3.297,
+     "end": 3.379
+    },
+    {
+     "text": "banca.",
+     "start": 3.437,
+     "end": 3.796
+    },
+    {
+     "text": "Dois:",
+     "start": 3.936,
+     "end": 4.505
+    },
+    {
+     "text": "lê",
+     "start": 4.76,
+     "end": 4.865
+    },
+    {
+     "text": "o",
+     "start": 4.888,
+     "end": 4.911
+    },
+    {
+     "text": "comentário",
+     "start": 4.957,
+     "end": 5.457
+    },
+    {
+     "text": "e",
+     "start": 5.538,
+     "end": 5.642
+    },
+    {
+     "text": "anota",
+     "start": 5.689,
+     "end": 6.002
+    },
+    {
+     "text": "só",
+     "start": 6.06,
+     "end": 6.223
+    },
+    {
+     "text": "o",
+     "start": 6.281,
+     "end": 6.304
+    },
+    {
+     "text": "erro.",
+     "start": 6.362,
+     "end": 6.699
+    },
+    {
+     "text": "Três:",
+     "start": 6.989,
+     "end": 7.546
+    },
+    {
+     "text": "volta",
+     "start": 7.709,
+     "end": 7.976
+    },
+    {
+     "text": "na",
+     "start": 8.011,
+     "end": 8.069
+    },
+    {
+     "text": "aula",
+     "start": 8.092,
+     "end": 8.278
+    },
+    {
+     "text": "só",
+     "start": 8.324,
+     "end": 8.429
+    },
+    {
+     "text": "no",
+     "start": 8.487,
+     "end": 8.545
+    },
+    {
+     "text": "tema",
+     "start": 8.591,
+     "end": 8.789
+    },
+    {
+     "text": "que",
+     "start": 8.824,
+     "end": 8.905
+    },
+    {
+     "text": "errou",
+     "start": 8.928,
+     "end": 9.102
+    },
+    {
+     "text": "muito,",
+     "start": 9.149,
+     "end": 9.474
+    },
+    {
+     "text": "em",
+     "start": 9.509,
+     "end": 9.613
+    },
+    {
+     "text": "uma",
+     "start": 9.648,
+     "end": 9.764
+    },
+    {
+     "text": "vírgula",
+     "start": 9.81,
+     "end": 10.136
+    },
+    {
+     "text": "cinco.",
+     "start": 10.17,
+     "end": 10.867
+    }
+   ]
+  },
+  "v7": {
+   "arquivo": "voz-videoaula/v7.mp3",
+   "texto": "Salva esse vídeo pra não esquecer, e segue a Operação Aprovação.",
+   "velocidade": 1.1,
+   "duracao": 3.657,
+   "fala_fim": 3.622,
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "esse",
+     "start": 0.36,
+     "end": 0.499
+    },
+    {
+     "text": "vídeo",
+     "start": 0.546,
+     "end": 0.743
+    },
+    {
+     "text": "pra",
+     "start": 0.766,
+     "end": 0.894
+    },
+    {
+     "text": "não",
+     "start": 0.94,
+     "end": 1.057
+    },
+    {
+     "text": "esquecer,",
+     "start": 1.091,
+     "end": 1.649
+    },
+    {
+     "text": "e",
+     "start": 1.718,
+     "end": 1.823
+    },
+    {
+     "text": "segue",
+     "start": 1.881,
+     "end": 2.183
+    },
+    {
+     "text": "a",
+     "start": 2.206,
+     "end": 2.229
+    },
+    {
+     "text": "Operação",
+     "start": 2.276,
+     "end": 2.74
+    },
+    {
+     "text": "Aprovação.",
+     "start": 2.763,
+     "end": 3.622
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
