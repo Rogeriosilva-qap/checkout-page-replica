@@ -48,6 +48,53 @@
     }
    ]
   },
+  "v1b": {
+   "arquivo": "voz-videoaula/final/v1b.wav",
+   "duracao": 1.841,
+   "texto": "Você entende a aula… e trava na questão?",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "entende",
+     "start": 0.267,
+     "end": 0.546
+    },
+    {
+     "text": "a",
+     "start": 0.592,
+     "end": 0.615
+    },
+    {
+     "text": "aula…",
+     "start": 0.697,
+     "end": 1.039
+    },
+    {
+     "text": "e",
+     "start": 1.089,
+     "end": 1.159
+    },
+    {
+     "text": "trava",
+     "start": 1.205,
+     "end": 1.391
+    },
+    {
+     "text": "na",
+     "start": 1.426,
+     "end": 1.472
+    },
+    {
+     "text": "questão?",
+     "start": 1.507,
+     "end": 1.841
+    }
+   ]
+  },
   "v2": {
    "arquivo": "voz-videoaula/final/v2.wav",
    "duracao": 7.632,

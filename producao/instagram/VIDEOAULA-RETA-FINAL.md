@@ -46,6 +46,13 @@
 
 Se quiser testar outro gancho, troco só os 2 primeiros segundos (narração e tela) e o resto do vídeo continua igual.
 
+### Versão com o gancho 1 (pronta)
+- `video-bussola-tiktok/out/videoaula-reta-final-gancho1.mp4` (9:16) e `-4x5.mp4`
+- Capa: `video-bussola-tiktok/out/frames/capa-videoaula-gancho1.png`
+- **Abertura:** 😌 "VOCÊ **ENTENDE** A AULA…" → 😰 "E **TRAVA** NA QUESTÃO?" (com buzina), e depois o mesmo vídeo.
+- **Legenda:** a mesma do post. Se quiser, comece com "Você entende a aula… e trava na questão? 😰".
+- **Como testar:** poste uma versão no TikTok e outra no Reels (ou impulsione as duas com R$ 10 cada). A que segurar mais gente nos 3 primeiros segundos é o seu gancho padrão.
+
 ---
 
 ## Legenda do post

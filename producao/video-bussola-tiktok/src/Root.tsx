@@ -17,7 +17,7 @@ import { PmgoMilitarVideo, TOTAL_PMGO_MILITAR } from "./pmgo/PmgoMilitar";
 import { CebraspeIg, CebraspeTiktok, totalCebraspe } from "./cebraspe/Cebraspe";
 import { GcmAd, GcmBio, GcmIg, totalGcm } from "./gcm/GcmGoiania";
 import { DezembroVideo, TOTAL_DEZEMBRO } from "./dezembro/Dezembro";
-import { VideoaulaVideo, TOTAL_VIDEOAULA } from "./videoaula/Videoaula";
+import { VideoaulaGanchoB, VideoaulaVideo, TOTAL_VIDEOAULA, TOTAL_VIDEOAULA_B } from "./videoaula/Videoaula";
 import { QuestaoFgvGcmSemFaaa, QuestaoFgvGcmVideo, TOTAL_FGV_GCM } from "./fgv/QuestaoFgvGcm";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 
@@ -44,6 +44,7 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="PlataformaBussola" component={PlataformaVideo} durationInFrames={TOTAL_PLATAFORMA} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="QuestaoFgvGcm" component={QuestaoFgvGcmVideo} durationInFrames={TOTAL_FGV_GCM} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="QuestaoFgvGcmSemFaaa" component={QuestaoFgvGcmSemFaaa} durationInFrames={TOTAL_FGV_GCM} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="VideoaulaGanchoB" component={VideoaulaGanchoB} durationInFrames={TOTAL_VIDEOAULA_B} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="Videoaula" component={VideoaulaVideo} durationInFrames={TOTAL_VIDEOAULA} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="Dezembro3Concursos" component={DezembroVideo} durationInFrames={TOTAL_DEZEMBRO} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="GcmIg" component={GcmIg} durationInFrames={totalGcm("ig")} fps={FPS} width={WIDTH} height={HEIGHT} />

@@ -12,8 +12,10 @@ import { Narr, Scene, ShortVideo, total, wordAt } from "../kit";
 const NARR = narrJson as Narr;
 const VERDE = "#2FBF71";
 const fr = (id: string, extra = 10) => Math.ceil(NARR.cenas[id].duracao * 30) + 3 + extra;
-export const SCENES_VIDEOAULA: Scene[] = [
-  { id: "gancho", frames: fr("v1", 12), voz: "v1" },
+/** gancho "a" = "Assistiu 2h de aula e errou tudo?"; gancho "b" = "Você entende a aula… e trava na questão?" */
+export type GanchoVideoaula = "a" | "b";
+export const scenesVideoaula = (g: GanchoVideoaula): Scene[] => [
+  g === "a" ? { id: "gancho", frames: fr("v1", 12), voz: "v1" } : { id: "ganchoB", frames: fr("v1b", 12), voz: "v1b" },
   { id: "aluno", frames: fr("v2", 10), voz: "v2" },
   { id: "metodo", frames: fr("v3", 10), voz: "v3" },
   { id: "ilusao", frames: fr("v4", 10), voz: "v4" },
@@ -21,7 +23,9 @@ export const SCENES_VIDEOAULA: Scene[] = [
   { id: "passos", frames: fr("v6", 24), voz: "v6" },
   { id: "cta", frames: fr("v7", 70), voz: "v7" },
 ];
+export const SCENES_VIDEOAULA = scenesVideoaula("a");
 export const TOTAL_VIDEOAULA = total(SCENES_VIDEOAULA);
+export const TOTAL_VIDEOAULA_B = total(scenesVideoaula("b"));
 
 const Sfx: React.FC<{ nome: string; at: number; vol?: number; dur?: number }> = ({ nome, at, vol = 0.35, dur = 45 }) => (
   <Sequence from={Math.max(0, Math.round(at))} durationInFrames={dur} layout="none"><Audio src={staticFile(`sfx/memes/${nome}.mp3`)} volume={vol} /></Sequence>
@@ -71,6 +75,13 @@ const Player: React.FC = () => {
     </div>
   );
 };
+
+const GanchoB: React.FC = () => (
+  <Beats beats={[
+    { at: 0, emoji: "😌", txt: "Você *entende* a aula…", cor: "#2FBF71" },
+    { at: w("v1b", "trava", 40), emoji: "😰", txt: "e *trava* na questão?", sfx: "erro" },
+  ]} />
+);
 
 const Gancho: React.FC = () => (
   <AbsoluteFill>
@@ -175,16 +186,17 @@ const Cta: React.FC = () => {
   );
 };
 
-export const VideoaulaVideo: React.FC = () => (
+export const VideoaulaVideo: React.FC<{ gancho?: GanchoVideoaula }> = ({ gancho = "a" }) => (
   <ShortVideo
-    scenes={SCENES_VIDEOAULA}
+    scenes={scenesVideoaula(gancho)}
     narr={NARR}
     keys={[]}
     legenda={false}
-    musica="trilha-videoaula.wav"
+    musica={gancho === "a" ? "trilha-videoaula.wav" : "trilha-videoaula-b.wav"}
     render={(id) => {
       switch (id) {
         case "gancho": return <Gancho />;
+        case "ganchoB": return <GanchoB />;
         case "aluno": return <Aluno />;
         case "metodo": return <Metodo />;
         case "ilusao": return <Ilusao />;
@@ -195,3 +207,5 @@ export const VideoaulaVideo: React.FC = () => (
     }}
   />
 );
+
+export const VideoaulaGanchoB: React.FC = () => <VideoaulaVideo gancho="b" />;
