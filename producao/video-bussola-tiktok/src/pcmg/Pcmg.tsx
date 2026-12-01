@@ -17,8 +17,9 @@ const WA = "#25D366";
 export type CtaPcmg = "ig" | "bio";
 const fr = (id: string, extra = 10) => Math.ceil(NARR.cenas[id].duracao * 30) + 3 + extra;
 const FECHA_EXTRA = 75; // música crescendo sobre a formatura
-export const scenesPcmg = (cta: CtaPcmg): Scene[] => [
-  { id: "gancho", frames: fr("p1", 14), voz: "p1" },
+export type GanchoPcmg = "a" | "b";
+export const scenesPcmg = (cta: CtaPcmg, g: GanchoPcmg = "a"): Scene[] => [
+  g === "a" ? { id: "gancho", frames: fr("p1", 14), voz: "p1" } : { id: "ganchoB", frames: fr("p1c", 14), voz: "p1c" },
   { id: "problema", frames: fr("p2", 12), voz: "p2" },
   { id: "metodo", frames: fr("p3", 16), voz: "p3" },
   { id: "grupo", frames: fr("p4", 16), voz: "p4" },
@@ -26,7 +27,7 @@ export const scenesPcmg = (cta: CtaPcmg): Scene[] => [
   { id: "fechamento", frames: fr("p6", FECHA_EXTRA), voz: "p6" },
   { id: "cta", frames: fr(cta === "ig" ? "p7" : "p7b", 70), voz: cta === "ig" ? "p7" : "p7b" },
 ];
-export const totalPcmg = (cta: CtaPcmg) => total(scenesPcmg(cta));
+export const totalPcmg = (cta: CtaPcmg, g: GanchoPcmg = "a") => total(scenesPcmg(cta, g));
 
 const w = (voz: string, p: string, fb: number, d = -3) => Math.max(0, wordAt(NARR, voz, p, fb) + d);
 const Sfx: React.FC<{ nome: string; at: number; vol?: number; dur?: number }> = ({ nome, at, vol = 0.3, dur = 40 }) => (
@@ -45,10 +46,10 @@ const Big: React.FC<{ txt: string; size?: number; cor?: string; top: number; s: 
 );
 
 /* 1. GANCHO: viatura com zoom lento */
-const Gancho: React.FC<{ frames: number }> = ({ frames }) => {
+const Gancho: React.FC<{ frames: number; g?: GanchoPcmg }> = ({ frames, g = "a" }) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, frames], [1, 1.14]);
-  const s1 = useS(0), s2 = useS(w("p1", "para", 30));
+  const s1 = useS(0), s2 = useS(g === "a" ? w("p1", "para", 30) : w("p1c", "pcmg", 30));
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ overflow: "hidden" }}>
@@ -57,8 +58,8 @@ const Gancho: React.FC<{ frames: number }> = ({ frames }) => {
       <div style={{ position: "absolute", left: 40, right: 40, top: 560, height: 560, borderRadius: 22, overflow: "hidden", boxShadow: "0 30px 90px rgba(0,0,0,.7), 0 0 0 3px rgba(255,255,255,.15)" }}>
         <Img src={staticFile("pcmg/viatura.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})` }} />
       </div>
-      <Big txt="Vai prestar *PCMG*?" size={104} top={260} s={s1} />
-      <Big txt="Para de estudar *sozinho*" size={84} top={1170} s={s2} />
+      {g === "a" ? <Big txt="Vai prestar *PCMG*?" size={104} top={260} s={s1} /> : <Big txt="O *erro* de quem estuda" size={92} top={250} s={s1} />}
+      {g === "a" ? <Big txt="Para de estudar *sozinho*" size={84} top={1170} s={s2} /> : <Big txt="pra PCMG *sozinho* 😬" size={92} top={1170} s={s2} />}
       <Sfx nome="boom" at={2} vol={0.35} />
     </AbsoluteFill>
   );
@@ -195,10 +196,10 @@ const QrCard: React.FC = () => {
 };
 const Plataforma: React.FC<{ frames: number }> = ({ frames }) => {
   const f = useCurrentFrame();
-  const tRaio = w("p5", "raio-x", 150, -6), tCad = w("p5", "caderno", 240, -6), tCor = w("p5", "correção", 300, -6), tGra = w("p5", "começa", 360, -6);
+  const tRaio = w("p5", "raio-x", 150, -6), tCad = w("p5", "caderno", 240, -6), tCor = w("p5", "correção", 300, -6), tGra = w("p5", "plano", 360, -6);
   const sL = useS(0);
   const sG = useS(tGra);
-  const fase = f < tRaio ? 0 : f < tCad ? 1 : f < tCor ? 2 : 3;
+  const fase = f < tRaio ? 0 : f < tCad ? 1 : f < tCor ? 2 : f < tGra ? 3 : 4;
   return (
     <AbsoluteFill>
       {fase === 0 ? (
@@ -213,10 +214,15 @@ const Plataforma: React.FC<{ frames: number }> = ({ frames }) => {
       {fase === 1 ? <Sequence from={tRaio} layout="none"><TelaReal src="raio-x" y0={300} y1={700} dur={tCad - tRaio} titulo="Raio-X *Tático*" emoji="📊" /></Sequence> : null}
       {fase === 2 ? <Sequence from={tCad} layout="none"><TelaReal src="red-dominada" y0={1100} y1={1500} dur={tCor - tCad} titulo="Modo *Redenção*" emoji="🎯" /></Sequence> : null}
       {fase === 3 ? <Sequence from={tCor} layout="none"><QrCard /></Sequence> : null}
-      {f >= tGra ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 1230, display: "flex", justifyContent: "center", opacity: sG, transform: `scale(${0.8 + sG * 0.2})` }}>
-          <span style={{ fontFamily: FONT, fontWeight: 900, fontSize: 56, color: "#0b2414", background: VERDE, padding: "14px 30px", borderRadius: 12, boxShadow: "0 0 40px rgba(47,191,113,.5)" }}>COMECE GRÁTIS ✅</span>
-        </div>
+      {fase === 4 ? (
+        <>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 400, textAlign: "center", fontSize: 200, transform: `scale(${0.4 + sG * 0.6})` }}>✅</div>
+          <Big txt="Plano *grátis*:" size={104} top={650} s={sG} cor={VERDE} />
+          <div style={{ position: "absolute", left: 0, right: 0, top: 800, display: "flex", justifyContent: "center", opacity: sG, transform: `scale(${0.8 + sG * 0.2})` }}>
+            <span style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: "#0b2414", background: VERDE, padding: "16px 34px", borderRadius: 14, boxShadow: "0 0 40px rgba(47,191,113,.5)" }}>1 SIMULADO POR MÊS</span>
+          </div>
+          <div style={{ position: "absolute", left: 80, right: 80, top: 960, textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 28, color: C.gray, opacity: sG }}>Recursos completos nos planos Mensal e Anual</div>
+        </>
       ) : null}
       <Sfx nome="whoosh" at={tRaio} vol={0.25} dur={25} />
       <Sfx nome="whoosh" at={tCad} vol={0.25} dur={25} />
@@ -273,8 +279,8 @@ const Cta: React.FC<{ frames: number; cta: CtaPcmg; desde: number }> = ({ frames
   );
 };
 
-const PcmgVideo: React.FC<{ cta: CtaPcmg }> = ({ cta }) => {
-  const sc = scenesPcmg(cta);
+const PcmgVideo: React.FC<{ cta: CtaPcmg; g?: GanchoPcmg }> = ({ cta, g = "a" }) => {
+  const sc = scenesPcmg(cta, g);
   const fechaFrames = sc.find((s) => s.id === "fechamento")!.frames;
   return (
     <ShortVideo
@@ -287,6 +293,7 @@ const PcmgVideo: React.FC<{ cta: CtaPcmg }> = ({ cta }) => {
       render={(id, frames) => {
         switch (id) {
           case "gancho": return <Gancho frames={frames} />;
+          case "ganchoB": return <Gancho frames={frames} g="b" />;
           case "problema": return <Problema />;
           case "metodo": return <Metodo />;
           case "grupo": return <Grupo />;
@@ -300,3 +307,5 @@ const PcmgVideo: React.FC<{ cta: CtaPcmg }> = ({ cta }) => {
 };
 export const PcmgIg: React.FC = () => <PcmgVideo cta="ig" />;
 export const PcmgBio: React.FC = () => <PcmgVideo cta="bio" />;
+export const PcmgIgB: React.FC = () => <PcmgVideo cta="ig" g="b" />;
+export const PcmgBioB: React.FC = () => <PcmgVideo cta="bio" g="b" />;

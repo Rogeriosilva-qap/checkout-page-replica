@@ -408,10 +408,10 @@
   },
   "p5": {
    "arquivo": "voz-pcmg/p5.mp3",
-   "texto": "E nesta quinta, dia três de dezembro, chega a plataforma de simulados da Operação Aprovação. Tem Raio-X Tático por disciplina, Caderno de Erros com Modo Redenção e correção da prova impressa pelo celular. E você começa grátis.",
+   "texto": "E nesta quinta, dia três de dezembro, chega a plataforma de simulados da Operação Aprovação. Tem Raio-X Tático por disciplina, Caderno de Erros com Modo Redenção e correção da prova impressa pelo celular. E tem plano gratuito pra você testar: um simulado por mês.",
    "velocidade": 1.08,
-   "duracao": 14.211,
-   "fala_fim": 14.164,
+   "duracao": 16.3,
+   "fala_fim": 16.254,
    "palavras": [
     {
      "text": "E",
@@ -420,183 +420,218 @@
     },
     {
      "text": "nesta",
-     "start": 0.151,
-     "end": 0.406
+     "start": 0.163,
+     "end": 0.395
     },
     {
      "text": "quinta,",
-     "start": 0.464,
-     "end": 0.789
+     "start": 0.453,
+     "end": 0.952
     },
     {
      "text": "dia",
-     "start": 0.813,
-     "end": 0.929
+     "start": 1.115,
+     "end": 1.289
     },
     {
      "text": "três",
-     "start": 0.987,
-     "end": 1.196
+     "start": 1.358,
+     "end": 1.602
     },
     {
      "text": "de",
-     "start": 1.219,
-     "end": 1.265
+     "start": 1.625,
+     "end": 1.683
     },
     {
      "text": "dezembro,",
-     "start": 1.324,
-     "end": 1.974
+     "start": 1.73,
+     "end": 2.38
     },
     {
      "text": "chega",
-     "start": 2.136,
-     "end": 2.392
+     "start": 2.519,
+     "end": 2.821
     },
     {
      "text": "a",
-     "start": 2.415,
-     "end": 2.438
+     "start": 2.844,
+     "end": 2.868
     },
     {
      "text": "plataforma",
-     "start": 2.485,
-     "end": 3.077
+     "start": 2.914,
+     "end": 3.471
     },
     {
      "text": "de",
-     "start": 3.123,
-     "end": 3.204
+     "start": 3.506,
+     "end": 3.564
     },
     {
      "text": "simulados",
-     "start": 3.251,
-     "end": 3.738
+     "start": 3.611,
+     "end": 4.122
     },
     {
      "text": "da",
-     "start": 3.796,
-     "end": 3.866
+     "start": 4.168,
+     "end": 4.226
     },
     {
      "text": "Operação",
-     "start": 3.889,
-     "end": 4.354
+     "start": 4.261,
+     "end": 4.737
     },
     {
      "text": "Aprovação.",
-     "start": 4.377,
-     "end": 5.097
+     "start": 4.807,
+     "end": 5.538
     },
     {
      "text": "Tem",
-     "start": 5.317,
-     "end": 5.608
+     "start": 5.898,
+     "end": 6.06
     },
     {
      "text": "Raio-X",
-     "start": 5.909,
-     "end": 6.502
+     "start": 6.118,
+     "end": 6.571
     },
     {
      "text": "Tático",
-     "start": 6.606,
-     "end": 6.966
+     "start": 6.676,
+     "end": 7.001
     },
     {
      "text": "por",
-     "start": 7.024,
-     "end": 7.152
+     "start": 7.059,
+     "end": 7.175
     },
     {
      "text": "disciplina,",
-     "start": 7.187,
+     "start": 7.198,
      "end": 7.953
     },
     {
      "text": "Caderno",
      "start": 8.092,
-     "end": 8.58
+     "end": 8.545
     },
     {
      "text": "de",
-     "start": 8.638,
-     "end": 8.731
+     "start": 8.591,
+     "end": 8.696
     },
     {
      "text": "Erros",
-     "start": 8.789,
-     "end": 9.033
+     "start": 8.754,
+     "end": 8.998
     },
     {
      "text": "com",
-     "start": 9.114,
-     "end": 9.288
+     "start": 9.102,
+     "end": 9.242
     },
     {
      "text": "Modo",
-     "start": 9.346,
-     "end": 9.59
+     "start": 9.276,
+     "end": 9.485
     },
     {
      "text": "Redenção",
-     "start": 9.625,
-     "end": 10.182
+     "start": 9.509,
+     "end": 10.077
     },
     {
      "text": "e",
-     "start": 10.321,
-     "end": 10.484
+     "start": 10.333,
+     "end": 10.449
     },
     {
      "text": "correção",
-     "start": 10.553,
-     "end": 10.971
+     "start": 10.507,
+     "end": 10.89
     },
     {
      "text": "da",
-     "start": 11.006,
-     "end": 11.076
+     "start": 10.913,
+     "end": 10.983
     },
     {
      "text": "prova",
-     "start": 11.134,
-     "end": 11.389
+     "start": 11.041,
+     "end": 11.25
     },
     {
      "text": "impressa",
-     "start": 11.412,
-     "end": 11.807
+     "start": 11.273,
+     "end": 11.657
     },
     {
      "text": "pelo",
-     "start": 11.854,
-     "end": 12.016
+     "start": 11.691,
+     "end": 11.866
     },
     {
      "text": "celular.",
-     "start": 12.039,
-     "end": 12.608
+     "start": 11.889,
+     "end": 12.434
     },
     {
      "text": "E",
-     "start": 12.864,
-     "end": 12.933
+     "start": 12.736,
+     "end": 12.806
+    },
+    {
+     "text": "tem",
+     "start": 12.876,
+     "end": 12.992
+    },
+    {
+     "text": "plano",
+     "start": 13.038,
+     "end": 13.247
+    },
+    {
+     "text": "gratuito",
+     "start": 13.282,
+     "end": 13.7
+    },
+    {
+     "text": "pra",
+     "start": 13.735,
+     "end": 13.839
     },
     {
      "text": "você",
-     "start": 12.991,
-     "end": 13.166
+     "start": 13.862,
+     "end": 14.025
     },
     {
-     "text": "começa",
-     "start": 13.235,
-     "end": 13.549
+     "text": "testar:",
+     "start": 14.095,
+     "end": 14.582
     },
     {
-     "text": "grátis.",
-     "start": 13.607,
-     "end": 14.164
+     "text": "um",
+     "start": 14.989,
+     "end": 15.058
+    },
+    {
+     "text": "simulado",
+     "start": 15.105,
+     "end": 15.465
+    },
+    {
+     "text": "por",
+     "start": 15.488,
+     "end": 15.604
+    },
+    {
+     "text": "mês.",
+     "start": 15.674,
+     "end": 16.254
     }
    ]
   },
@@ -739,6 +774,55 @@
      "text": "bio.",
      "start": 1.091,
      "end": 1.672
+    }
+   ]
+  },
+  "p1c": {
+   "arquivo": "voz-pcmg/p1c.mp3",
+   "texto": "O erro de quem estuda pra PCMG sozinho.",
+   "velocidade": 1.08,
+   "duracao": 2.873,
+   "fala_fim": 2.833,
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "erro",
+     "start": 0.163,
+     "end": 0.313
+    },
+    {
+     "text": "de",
+     "start": 0.348,
+     "end": 0.395
+    },
+    {
+     "text": "quem",
+     "start": 0.441,
+     "end": 0.592
+    },
+    {
+     "text": "estuda",
+     "start": 0.627,
+     "end": 0.929
+    },
+    {
+     "text": "pra",
+     "start": 0.975,
+     "end": 1.103
+    },
+    {
+     "text": "PCMG",
+     "start": 1.161,
+     "end": 2.032
+    },
+    {
+     "text": "sozinho.",
+     "start": 2.113,
+     "end": 2.833
     }
    ]
   }

@@ -1,4 +1,17 @@
-# PCMG: "Vai prestar PCMG? Para de estudar sozinho." (Reels e TikTok, 47 s)
+# PCMG: grupo + método + plataforma (Reels e TikTok)
+
+> ✅ **VERSÃO ATUAL, para usar:** gancho 2 + plano gratuito corrigido (48 s)
+> - `video-bussola-tiktok/out/pcmg-gancho2-instagram.mp4` (Reels, "Comente PCMG") e `-4x5.mp4` (feed)
+> - `video-bussola-tiktok/out/pcmg-gancho2-tiktok.mp4` (TikTok, "Link na bio")
+> - Capa: `video-bussola-tiktok/out/frames/capa-pcmg-gancho2.png`
+>
+> **O que mudou:**
+> - **Abertura:** 😬 "O ERRO DE QUEM ESTUDA / PRA PCMG SOZINHO" sobre a viatura.
+> - **Fim da plataforma:** "E tem plano gratuito pra você testar: um simulado por mês." Na tela, ✅ **PLANO GRÁTIS: 1 SIMULADO POR MÊS** e, embaixo, "Recursos completos nos planos Mensal e Anual".
+>
+> ⚠️ As versões antigas (`pcmg-grupo-plataforma-*.mp4`) dizem "Comece grátis" logo depois dos recursos pagos e podem dar a entender que tudo é grátis. **Não use.**
+
+## Versão anterior: "Vai prestar PCMG? Para de estudar sozinho." (47 s)
 
 **Arquivos:**
 - `video-bussola-tiktok/out/pcmg-grupo-plataforma-instagram.mp4`: 9:16, Reels, termina com "Comente PCMG" (ManyChat)
@@ -39,7 +52,7 @@
 | 28,5–31 s | "Tem Raio-X Tático por disciplina," | 📊 **RAIO-X TÁTICO** | **Tela real** da plataforma, com desempenho por disciplina |
 | 31–33,5 s | "Caderno de Erros com Modo Redenção" | 🎯 **MODO REDENÇÃO** | **Tela real**: "questão dominada" |
 | 33,5–36 s | "e correção da prova impressa pelo celular." | 📱 **CORREÇÃO PELO CELULAR** | Cartão-resposta com QR Code e linha verde escaneando |
-| 36–37,7 s | "E você começa grátis." | ✅ **COMECE GRÁTIS** | Selo verde + "ding" |
+| 36–39 s | "E tem plano gratuito pra você testar: um simulado por mês." | ✅ **PLANO GRÁTIS: 1 SIMULADO POR MÊS** | Selo verde + "Recursos completos nos planos Mensal e Anual" |
 | 37,7–41,8 s | "Quem treina junto, se forma junto." | **QUEM TREINA JUNTO, SE FORMA JUNTO** | **Formatura** em tela cheia, trilha no auge com o acorde final |
 | 41,8–46,8 s | "Comenta PCMG que eu te mando o link do grupo." (TikTok: "O link do grupo está na bio.") | **COMENTE "PCMG"** (TikTok: **LINK NA BIO** ↑) | Formatura escurecida, selo + botão pulsando |
 
@@ -68,7 +81,7 @@ Assim como no vídeo da videoaula, posso trocar só os 3 primeiros segundos para
 ## Legenda: Instagram
 
 ```
-Vai prestar PCMG? Para de estudar sozinho. 🚔
+O erro de quem estuda pra PCMG sozinho 😬
 
 O método que dá resultado:
 🎯 Faz questão
@@ -77,7 +90,7 @@ O método que dá resultado:
 ⏱️ Na reta final: simulado no tempo da prova
 
 💬 No grupo de estudos gratuito da PCMG tem questão do dia comentada, dicas de método e os avisos do concurso.
-🚀 E na quinta (03/12) chega a plataforma de simulados Operação Aprovação, e dá pra começar grátis.
+🚀 E na quinta (03/12) chega a plataforma de simulados Operação Aprovação, com plano gratuito pra testar: 1 simulado por mês.
 
 Comenta PCMG que eu te mando o link do grupo 👇
 ```
@@ -85,7 +98,7 @@ Comenta PCMG que eu te mando o link do grupo 👇
 ## Legenda: TikTok
 
 ```
-Vai prestar PCMG? Para de estudar sozinho 🚔 Questão do dia, método e avisos do concurso no grupo gratuito: link na bio 👆 Plataforma de simulados chegando quinta (03/12)!
+O erro de quem estuda pra PCMG sozinho 😬 Questão do dia, método e avisos do concurso no grupo gratuito: link na bio 👆 Plataforma de simulados chegando quinta (03/12), com plano grátis pra testar!
 ```
 
 **Hashtags (8):**
