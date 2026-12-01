@@ -98,7 +98,9 @@ export const ShortVideo: React.FC<{
   marca?: boolean;
   /** legenda palavra a palavra (desligue quando o texto grande da tela já faz esse papel) */
   legenda?: boolean;
-}> = ({ scenes, narr, keys, musica, render, accent, glow, marca = true, legenda = true }) => {
+  /** altura da marca d'água (padrão 1236) */
+  marcaY?: number;
+}> = ({ scenes, narr, keys, musica, render, accent, glow, marca = true, legenda = true, marcaY }) => {
   const f = useCurrentFrame();
   const st = starts(scenes);
   const caps = useMemo(() => buildCaps(scenes, narr, keys), [scenes, narr, keys]);
@@ -137,7 +139,7 @@ export const ShortVideo: React.FC<{
         </AbsoluteFill>
       ) : null}
       <HudFrame accent={accent} />
-      {marca ? <Marca /> : null}
+      {marca ? <Marca y={marcaY} /> : null}
       {legenda ? <Captions caps={caps} accent={accent} /> : null}
       {scenes.map((s, i) =>
         s.voz && narr.cenas[s.voz] ? (

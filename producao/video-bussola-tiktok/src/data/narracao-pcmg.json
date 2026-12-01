@@ -1,0 +1,731 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "p1": {
+   "arquivo": "voz-pcmg/final/p1.wav",
+   "duracao": 2.492,
+   "texto": "Vai prestar PCMG? Para de estudar sozinho.",
+   "palavras": [
+    {
+     "text": "Vai",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "prestar",
+     "start": 0.197,
+     "end": 0.488
+    },
+    {
+     "text": "PCMG?",
+     "start": 0.557,
+     "end": 1.347
+    },
+    {
+     "text": "Para",
+     "start": 1.479,
+     "end": 1.653
+    },
+    {
+     "text": "de",
+     "start": 1.676,
+     "end": 1.722
+    },
+    {
+     "text": "estudar",
+     "start": 1.757,
+     "end": 2.036
+    },
+    {
+     "text": "sozinho.",
+     "start": 2.082,
+     "end": 2.492
+    }
+   ]
+  },
+  "p2": {
+   "arquivo": "voz-pcmg/final/p2.wav",
+   "duracao": 4.559,
+   "texto": "Você estuda sem rumo, assiste aula e trava na questão. E nem sabe se já está no nível da prova.",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "estuda",
+     "start": 0.313,
+     "end": 0.58
+    },
+    {
+     "text": "sem",
+     "start": 0.615,
+     "end": 0.755
+    },
+    {
+     "text": "rumo,",
+     "start": 0.801,
+     "end": 1.091
+    },
+    {
+     "text": "assiste",
+     "start": 1.138,
+     "end": 1.486
+    },
+    {
+     "text": "aula",
+     "start": 1.556,
+     "end": 1.811
+    },
+    {
+     "text": "e",
+     "start": 1.869,
+     "end": 1.927
+    },
+    {
+     "text": "trava",
+     "start": 1.985,
+     "end": 2.229
+    },
+    {
+     "text": "na",
+     "start": 2.264,
+     "end": 2.322
+    },
+    {
+     "text": "questão.",
+     "start": 2.357,
+     "end": 2.771
+    },
+    {
+     "text": "E",
+     "start": 2.794,
+     "end": 2.863
+    },
+    {
+     "text": "nem",
+     "start": 2.922,
+     "end": 3.038
+    },
+    {
+     "text": "sabe",
+     "start": 3.072,
+     "end": 3.281
+    },
+    {
+     "text": "se",
+     "start": 3.316,
+     "end": 3.386
+    },
+    {
+     "text": "já",
+     "start": 3.456,
+     "end": 3.537
+    },
+    {
+     "text": "está",
+     "start": 3.583,
+     "end": 3.769
+    },
+    {
+     "text": "no",
+     "start": 3.827,
+     "end": 3.885
+    },
+    {
+     "text": "nível",
+     "start": 3.92,
+     "end": 4.117
+    },
+    {
+     "text": "da",
+     "start": 4.152,
+     "end": 4.222
+    },
+    {
+     "text": "prova.",
+     "start": 4.268,
+     "end": 4.559
+    }
+   ]
+  },
+  "p3": {
+   "arquivo": "voz-pcmg/final/p3.wav",
+   "duracao": 5.87,
+   "texto": "A virada é simples. Faz questão. Anota só o erro. Revisa o erro. E na reta final, simulado no tempo da prova.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "virada",
+     "start": 0.139,
+     "end": 0.372
+    },
+    {
+     "text": "é",
+     "start": 0.395,
+     "end": 0.418
+    },
+    {
+     "text": "simples.",
+     "start": 0.464,
+     "end": 0.964
+    },
+    {
+     "text": "Faz",
+     "start": 1.06,
+     "end": 1.235
+    },
+    {
+     "text": "questão.",
+     "start": 1.281,
+     "end": 1.732
+    },
+    {
+     "text": "Anota",
+     "start": 1.834,
+     "end": 2.124
+    },
+    {
+     "text": "só",
+     "start": 2.171,
+     "end": 2.287
+    },
+    {
+     "text": "o",
+     "start": 2.357,
+     "end": 2.38
+    },
+    {
+     "text": "erro.",
+     "start": 2.45,
+     "end": 2.728
+    },
+    {
+     "text": "Revisa",
+     "start": 2.833,
+     "end": 3.158
+    },
+    {
+     "text": "o",
+     "start": 3.181,
+     "end": 3.227
+    },
+    {
+     "text": "erro.",
+     "start": 3.297,
+     "end": 3.552
+    },
+    {
+     "text": "E",
+     "start": 3.61,
+     "end": 3.68
+    },
+    {
+     "text": "na",
+     "start": 3.75,
+     "end": 3.819
+    },
+    {
+     "text": "reta",
+     "start": 3.866,
+     "end": 4.04
+    },
+    {
+     "text": "final,",
+     "start": 4.075,
+     "end": 4.472
+    },
+    {
+     "text": "simulado",
+     "start": 4.575,
+     "end": 5.109
+    },
+    {
+     "text": "no",
+     "start": 5.155,
+     "end": 5.236
+    },
+    {
+     "text": "tempo",
+     "start": 5.283,
+     "end": 5.503
+    },
+    {
+     "text": "da",
+     "start": 5.527,
+     "end": 5.596
+    },
+    {
+     "text": "prova.",
+     "start": 5.631,
+     "end": 5.87
+    }
+   ]
+  },
+  "p4": {
+   "arquivo": "voz-pcmg/final/p4.wav",
+   "duracao": 8.625,
+   "texto": "No grupo de estudos gratuito da PCMG, você tem questão do dia com gabarito comentado, dicas de método e aviso de cada novidade do concurso.",
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "grupo",
+     "start": 0.186,
+     "end": 0.395
+    },
+    {
+     "text": "de",
+     "start": 0.418,
+     "end": 0.476
+    },
+    {
+     "text": "estudos",
+     "start": 0.499,
+     "end": 0.836
+    },
+    {
+     "text": "gratuito",
+     "start": 0.882,
+     "end": 1.347
+    },
+    {
+     "text": "da",
+     "start": 1.393,
+     "end": 1.498
+    },
+    {
+     "text": "PCMG,",
+     "start": 1.567,
+     "end": 2.995
+    },
+    {
+     "text": "você",
+     "start": 3.202,
+     "end": 3.376
+    },
+    {
+     "text": "tem",
+     "start": 3.434,
+     "end": 3.539
+    },
+    {
+     "text": "questão",
+     "start": 3.585,
+     "end": 3.934
+    },
+    {
+     "text": "do",
+     "start": 3.968,
+     "end": 4.05
+    },
+    {
+     "text": "dia",
+     "start": 4.108,
+     "end": 4.305
+    },
+    {
+     "text": "com",
+     "start": 4.34,
+     "end": 4.421
+    },
+    {
+     "text": "gabarito",
+     "start": 4.456,
+     "end": 4.839
+    },
+    {
+     "text": "comentado,",
+     "start": 4.874,
+     "end": 5.49
+    },
+    {
+     "text": "dicas",
+     "start": 5.598,
+     "end": 5.923
+    },
+    {
+     "text": "de",
+     "start": 5.946,
+     "end": 5.993
+    },
+    {
+     "text": "método",
+     "start": 6.062,
+     "end": 6.538
+    },
+    {
+     "text": "e",
+     "start": 6.608,
+     "end": 6.724
+    },
+    {
+     "text": "aviso",
+     "start": 6.794,
+     "end": 7.154
+    },
+    {
+     "text": "de",
+     "start": 7.2,
+     "end": 7.27
+    },
+    {
+     "text": "cada",
+     "start": 7.339,
+     "end": 7.572
+    },
+    {
+     "text": "novidade",
+     "start": 7.606,
+     "end": 8.013
+    },
+    {
+     "text": "do",
+     "start": 8.048,
+     "end": 8.094
+    },
+    {
+     "text": "concurso.",
+     "start": 8.141,
+     "end": 8.625
+    }
+   ]
+  },
+  "p5": {
+   "arquivo": "voz-pcmg/final/p5.wav",
+   "duracao": 12.922,
+   "texto": "E nesta quinta, dia três de dezembro, chega a plataforma de simulados da Operação Aprovação. Tem Raio-X Tático por disciplina, Caderno de Erros com Modo Redenção e correção da prova impressa pelo celular. E você começa grátis.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "nesta",
+     "start": 0.151,
+     "end": 0.406
+    },
+    {
+     "text": "quinta,",
+     "start": 0.464,
+     "end": 0.789
+    },
+    {
+     "text": "dia",
+     "start": 0.813,
+     "end": 0.929
+    },
+    {
+     "text": "três",
+     "start": 0.987,
+     "end": 1.196
+    },
+    {
+     "text": "de",
+     "start": 1.219,
+     "end": 1.265
+    },
+    {
+     "text": "dezembro,",
+     "start": 1.324,
+     "end": 1.966
+    },
+    {
+     "text": "chega",
+     "start": 2.128,
+     "end": 2.384
+    },
+    {
+     "text": "a",
+     "start": 2.407,
+     "end": 2.43
+    },
+    {
+     "text": "plataforma",
+     "start": 2.477,
+     "end": 3.069
+    },
+    {
+     "text": "de",
+     "start": 3.115,
+     "end": 3.196
+    },
+    {
+     "text": "simulados",
+     "start": 3.243,
+     "end": 3.73
+    },
+    {
+     "text": "da",
+     "start": 3.788,
+     "end": 3.858
+    },
+    {
+     "text": "Operação",
+     "start": 3.881,
+     "end": 4.346
+    },
+    {
+     "text": "Aprovação.",
+     "start": 4.369,
+     "end": 5.005
+    },
+    {
+     "text": "Tem",
+     "start": 5.064,
+     "end": 5.354
+    },
+    {
+     "text": "Raio-X",
+     "start": 5.501,
+     "end": 6.094
+    },
+    {
+     "text": "Tático",
+     "start": 6.198,
+     "end": 6.558
+    },
+    {
+     "text": "por",
+     "start": 6.616,
+     "end": 6.744
+    },
+    {
+     "text": "disciplina,",
+     "start": 6.779,
+     "end": 7.405
+    },
+    {
+     "text": "Caderno",
+     "start": 7.456,
+     "end": 7.944
+    },
+    {
+     "text": "de",
+     "start": 8.002,
+     "end": 8.095
+    },
+    {
+     "text": "Erros",
+     "start": 8.153,
+     "end": 8.397
+    },
+    {
+     "text": "com",
+     "start": 8.478,
+     "end": 8.652
+    },
+    {
+     "text": "Modo",
+     "start": 8.71,
+     "end": 8.954
+    },
+    {
+     "text": "Redenção",
+     "start": 8.989,
+     "end": 9.546
+    },
+    {
+     "text": "e",
+     "start": 9.549,
+     "end": 9.689
+    },
+    {
+     "text": "correção",
+     "start": 9.758,
+     "end": 10.176
+    },
+    {
+     "text": "da",
+     "start": 10.211,
+     "end": 10.281
+    },
+    {
+     "text": "prova",
+     "start": 10.339,
+     "end": 10.594
+    },
+    {
+     "text": "impressa",
+     "start": 10.617,
+     "end": 11.012
+    },
+    {
+     "text": "pelo",
+     "start": 11.059,
+     "end": 11.221
+    },
+    {
+     "text": "celular.",
+     "start": 11.244,
+     "end": 11.72
+    },
+    {
+     "text": "E",
+     "start": 11.756,
+     "end": 11.825
+    },
+    {
+     "text": "você",
+     "start": 11.883,
+     "end": 12.058
+    },
+    {
+     "text": "começa",
+     "start": 12.127,
+     "end": 12.441
+    },
+    {
+     "text": "grátis.",
+     "start": 12.499,
+     "end": 12.922
+    }
+   ]
+  },
+  "p6": {
+   "arquivo": "voz-pcmg/final/p6.wav",
+   "duracao": 1.525,
+   "texto": "Quem treina junto, se forma junto.",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "treina",
+     "start": 0.232,
+     "end": 0.453
+    },
+    {
+     "text": "junto,",
+     "start": 0.511,
+     "end": 0.731
+    },
+    {
+     "text": "se",
+     "start": 0.778,
+     "end": 0.894
+    },
+    {
+     "text": "forma",
+     "start": 0.964,
+     "end": 1.219
+    },
+    {
+     "text": "junto.",
+     "start": 1.265,
+     "end": 1.525
+    }
+   ]
+  },
+  "p7": {
+   "arquivo": "voz-pcmg/final/p7.wav",
+   "duracao": 2.529,
+   "texto": "Comenta PCMG que eu te mando o link do grupo.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "PCMG",
+     "start": 0.418,
+     "end": 1.045
+    },
+    {
+     "text": "que",
+     "start": 1.289,
+     "end": 1.382
+    },
+    {
+     "text": "eu",
+     "start": 1.405,
+     "end": 1.475
+    },
+    {
+     "text": "te",
+     "start": 1.509,
+     "end": 1.579
+    },
+    {
+     "text": "mando",
+     "start": 1.626,
+     "end": 1.8
+    },
+    {
+     "text": "o",
+     "start": 1.823,
+     "end": 1.846
+    },
+    {
+     "text": "link",
+     "start": 1.881,
+     "end": 2.044
+    },
+    {
+     "text": "do",
+     "start": 2.113,
+     "end": 2.171
+    },
+    {
+     "text": "grupo.",
+     "start": 2.218,
+     "end": 2.529
+    }
+   ]
+  },
+  "p7b": {
+   "arquivo": "voz-pcmg/final/p7b.wav",
+   "duracao": 1.327,
+   "texto": "O link do grupo está na bio.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "link",
+     "start": 0.151,
+     "end": 0.313
+    },
+    {
+     "text": "do",
+     "start": 0.372,
+     "end": 0.43
+    },
+    {
+     "text": "grupo",
+     "start": 0.476,
+     "end": 0.708
+    },
+    {
+     "text": "está",
+     "start": 0.731,
+     "end": 0.917
+    },
+    {
+     "text": "na",
+     "start": 0.975,
+     "end": 1.045
+    },
+    {
+     "text": "bio.",
+     "start": 1.091,
+     "end": 1.327
+    }
+   ]
+  }
+ }
+}
