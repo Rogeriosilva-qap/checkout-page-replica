@@ -1,5 +1,7 @@
 # "Você assiste videoaula e depois não consegue resolver nenhuma questão?"
 
+> ✅ **Versão escolhida pelo público:** a do gancho 1 ("Você entende a aula… e trava na questão?"): `videoaula-reta-final-gancho1.mp4`. A original ("2 horas de aula e errou tudo?") fica como reserva.
+
 **Arquivos:**
 - `video-bussola-tiktok/out/videoaula-reta-final.mp4`: 9:16, **37 s**, para Reels e TikTok
 - `video-bussola-tiktok/out/videoaula-reta-final-4x5.mp4`: feed
@@ -46,7 +48,7 @@
 
 Se quiser testar outro gancho, troco só os 2 primeiros segundos (narração e tela) e o resto do vídeo continua igual.
 
-### Versão com o gancho 1 (pronta)
+### ✅ Versão com o gancho 1: a PREFERIDA (usar esta)
 - `video-bussola-tiktok/out/videoaula-reta-final-gancho1.mp4` (9:16) e `-4x5.mp4`
 - Capa: `video-bussola-tiktok/out/frames/capa-videoaula-gancho1.png`
 - **Abertura:** 😌 "VOCÊ **ENTENDE** A AULA…" → 😰 "E **TRAVA** NA QUESTÃO?" (com buzina), e depois o mesmo vídeo.
