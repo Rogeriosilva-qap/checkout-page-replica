@@ -191,3 +191,54 @@ Marcou C? Caiu na pegadinha. 😬
 
 Responde aqui só com a letra 👇 O gabarito comentado sai às 19h.
 ```
+
+---
+
+## AULA-RELÂMPAGO: VERBO HAVER (roteiro do Rogerio, 46 s)
+
+**Arquivos** (em `video-bussola-tiktok/out/port/`):
+- `haver-aula.mp4` (9:16, Reels e TikTok)
+- `haver-aula-4x5.mp4` (feed)
+- Capa: `capa-haver-aula.png` ("A BANCA JÁ TE PEGOU" + ❌ HAVIAM MUITOS CANDIDATOS + 💀)
+
+**Estrutura:**
+- **Gancho:** "haviam muitos candidatos", com FAAAH 💀.
+- **Regra 1:** havia / houve.
+- **Auxiliar:** "devem haver" (FAAAH 😵) → deve haver / pode haver.
+- **Existir:** existem / devem existir, com os cards 🙈 tímido × 😎 concorda.
+- **Tempo:** há / faz dois anos, e ❌ fazem (FAAAH 🤡).
+- **Bônus:** há × a.
+- **CTA:** comenta HAVIA, salva e segue.
+
+**Ajustes de fala:**
+- **Regra 1:** diz "existir **ou acontecer**", porque "houve problemas" é no sentido de acontecer.
+- **Há × a:** fica "há, **com agá**, é passado; a, **sem agá**, é futuro", porque falado os dois soam iguais.
+- **Tempo:** ganhou a frase "E faz dois anos, no singular também".
+
+**Combina com:** postar logo depois da questão "Havia ou haviam?" da série, ou no lugar dela, para quem errou.
+
+### Legenda: Instagram
+```
+Se você escreve "haviam muitos candidatos"… a banca já te pegou 💀
+
+✅ HAVIA muitos candidatos / HOUVE problemas
+(haver = existir ou acontecer → sempre no singular)
+
+✅ DEVE HAVER vagas (o auxiliar também fica no singular)
+✅ EXISTEM vagas / DEVEM EXISTIR vagas (existir concorda normalmente)
+✅ HÁ dois anos / FAZ dois anos (nunca "fazem")
+⏪ HÁ = passado · ⏩ A = futuro (daqui a 4 dias)
+
+✍️ Comenta HAVIA se você aprendeu
+💾 Salva pra revisar antes da prova
+➕ Segue @operacaoaprovacaoconcursos
+
+#concursopolicial #portugues #verbohaver #concordanciaverbal #concursopublico #concurseiro #policiamilitar #policiacivil
+```
+
+### Legenda: TikTok
+```
+Haviam muitos candidatos? A banca já te pegou 💀 Comenta HAVIA se aprendeu e salva pra revisar 💾 #concursopolicial #portugues #verbohaver #concurseiro #concursopublico
+```
+
+**Comentário fixado:** `📌 Teste rápido: troque por "existir". Se der certo, o haver fica no singular 😉 Comenta HAVIA 👇`

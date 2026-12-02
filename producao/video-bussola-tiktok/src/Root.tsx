@@ -21,6 +21,7 @@ import { PcmgBio, PcmgBioB, PcmgIg, PcmgIgB, totalPcmg } from "./pcmg/Pcmg";
 import { VideoaulaGanchoB, VideoaulaVideo, TOTAL_VIDEOAULA, TOTAL_VIDEOAULA_B } from "./videoaula/Videoaula";
 import { QuestaoFgvGcmSemFaaa, QuestaoFgvGcmVideo, TOTAL_FGV_GCM } from "./fgv/QuestaoFgvGcm";
 import { SERIE_PORT } from "./port/SeriePort";
+import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 
@@ -42,7 +43,8 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="GabaritoDia" component={GabaritoVideo} durationInFrames={TOTAL_GABARITO} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="QuestaoGta" component={QuestaoGtaVideo} durationInFrames={TOTAL_QUESTAO_GTA} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="GabaritoGta" component={GabaritoGtaVideo} durationInFrames={TOTAL_GABARITO_GTA} fps={FPS} width={WIDTH} height={HEIGHT} />
-  {SERIE_PORT.map(({ q, Questao, Gabarito }) => (
+  <Composition id="HaverAula" component={HaverAulaVideo} durationInFrames={TOTAL_HAVER_AULA} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {SERIE_PORT.map(({ q, Questao, Gabarito }) => (
         <React.Fragment key={q.id}>
           <Composition id={`Port-${q.id}-questao`} component={Questao} durationInFrames={totalFrames(scenesQuestao(q))} fps={FPS} width={WIDTH} height={HEIGHT} />
           <Composition id={`Port-${q.id}-gabarito`} component={Gabarito} durationInFrames={totalFrames(scenesGabarito(q))} fps={FPS} width={WIDTH} height={HEIGHT} />
