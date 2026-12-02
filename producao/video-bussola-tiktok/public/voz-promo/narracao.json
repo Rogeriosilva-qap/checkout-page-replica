@@ -2,60 +2,60 @@
  "cenas": {
   "n1": {
    "arquivo": "voz-promo/n1.mp3",
-   "texto": "Você estuda... mas sabe o que a sua banca cobra?",
-   "velocidade": 1.12,
-   "duracao": 2.508,
-   "fala_fim": 2.461,
+   "texto": "Você estuda. Mas sabe o que a sua banca cobra?",
+   "velocidade": 1.0,
+   "duracao": 2.821,
+   "fala_fim": 2.786,
    "palavras": [
     {
      "text": "Você",
      "start": 0.0,
-     "end": 0.221
+     "end": 0.255
     },
     {
-     "text": "estuda...",
-     "start": 0.267,
-     "end": 0.708
+     "text": "estuda.",
+     "start": 0.313,
+     "end": 0.743
     },
     {
-     "text": "mas",
-     "start": 0.848,
-     "end": 0.975
+     "text": "Mas",
+     "start": 1.184,
+     "end": 1.312
     },
     {
      "text": "sabe",
-     "start": 0.998,
-     "end": 1.207
+     "start": 1.335,
+     "end": 1.486
     },
     {
      "text": "o",
-     "start": 1.231,
-     "end": 1.254
+     "start": 1.509,
+     "end": 1.533
     },
     {
      "text": "que",
-     "start": 1.277,
-     "end": 1.347
+     "start": 1.556,
+     "end": 1.625
     },
     {
      "text": "a",
-     "start": 1.382,
-     "end": 1.405
+     "start": 1.66,
+     "end": 1.683
     },
     {
      "text": "sua",
-     "start": 1.451,
-     "end": 1.579
+     "start": 1.718,
+     "end": 1.834
     },
     {
      "text": "banca",
-     "start": 1.625,
-     "end": 1.846
+     "start": 1.869,
+     "end": 2.101
     },
     {
      "text": "cobra?",
-     "start": 1.892,
-     "end": 2.461
+     "start": 2.148,
+     "end": 2.786
     }
    ]
   },
