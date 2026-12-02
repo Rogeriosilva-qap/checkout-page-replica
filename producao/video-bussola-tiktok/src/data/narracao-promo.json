@@ -918,53 +918,53 @@
   },
   "e2": {
    "arquivo": "voz-promo/final/e2.wav",
-   "duracao": 2.966,
-   "texto": "E o Planejamento do TAF, integrado ao seu cronograma.",
+   "duracao": 2.436,
+   "texto": "E o Planejamento do Táfi, integrado ao seu cronograma.",
    "palavras": [
     {
      "text": "E",
      "start": 0.0,
-     "end": 0.116
+     "end": 0.081
     },
     {
      "text": "o",
-     "start": 0.163,
-     "end": 0.186
+     "start": 0.128,
+     "end": 0.151
     },
     {
      "text": "Planejamento",
-     "start": 0.232,
-     "end": 0.778
+     "start": 0.197,
+     "end": 0.72
     },
     {
      "text": "do",
-     "start": 0.813,
-     "end": 0.906
+     "start": 0.766,
+     "end": 0.836
     },
     {
-     "text": "TAF,",
-     "start": 0.975,
-     "end": 1.649
+     "text": "Táfi,",
+     "start": 0.882,
+     "end": 1.207
     },
     {
      "text": "integrado",
-     "start": 1.717,
-     "end": 2.146
+     "start": 1.338,
+     "end": 1.78
     },
     {
      "text": "ao",
-     "start": 2.17,
-     "end": 2.228
+     "start": 1.803,
+     "end": 1.849
     },
     {
      "text": "seu",
-     "start": 2.274,
-     "end": 2.39
+     "start": 1.884,
+     "end": 1.989
     },
     {
      "text": "cronograma.",
-     "start": 2.437,
-     "end": 2.966
+     "start": 2.023,
+     "end": 2.436
     }
    ]
   },
