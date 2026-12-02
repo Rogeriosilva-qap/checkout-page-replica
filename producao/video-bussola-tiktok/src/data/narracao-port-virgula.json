@@ -1,0 +1,803 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "g1": {
+   "arquivo": "voz-port-virgula/final/g1.wav",
+   "duracao": 2.244,
+   "texto": "Quem marcou a letra C caiu na pegadinha.",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "marcou",
+     "start": 0.209,
+     "end": 0.534
+    },
+    {
+     "text": "a",
+     "start": 0.58,
+     "end": 0.604
+    },
+    {
+     "text": "letra",
+     "start": 0.65,
+     "end": 0.917
+    },
+    {
+     "text": "C",
+     "start": 0.975,
+     "end": 1.091
+    },
+    {
+     "text": "caiu",
+     "start": 1.37,
+     "end": 1.614
+    },
+    {
+     "text": "na",
+     "start": 1.649,
+     "end": 1.719
+    },
+    {
+     "text": "pegadinha.",
+     "start": 1.765,
+     "end": 2.244
+    }
+   ]
+  },
+  "g2": {
+   "arquivo": "voz-port-virgula/final/g2.wav",
+   "duracao": 3.062,
+   "texto": "A resposta é a letra B: o delegado, calmo, ouviu a vítima.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "resposta",
+     "start": 0.151,
+     "end": 0.557
+    },
+    {
+     "text": "é",
+     "start": 0.592,
+     "end": 0.615
+    },
+    {
+     "text": "a",
+     "start": 0.673,
+     "end": 0.697
+    },
+    {
+     "text": "letra",
+     "start": 0.743,
+     "end": 0.987
+    },
+    {
+     "text": "B:",
+     "start": 1.022,
+     "end": 1.263
+    },
+    {
+     "text": "o",
+     "start": 1.337,
+     "end": 1.384
+    },
+    {
+     "text": "delegado,",
+     "start": 1.43,
+     "end": 1.825
+    },
+    {
+     "text": "calmo,",
+     "start": 1.848,
+     "end": 2.289
+    },
+    {
+     "text": "ouviu",
+     "start": 2.378,
+     "end": 2.656
+    },
+    {
+     "text": "a",
+     "start": 2.703,
+     "end": 2.726
+    },
+    {
+     "text": "vítima.",
+     "start": 2.773,
+     "end": 3.062
+    }
+   ]
+  },
+  "g3": {
+   "arquivo": "voz-port-virgula/final/g3.wav",
+   "duracao": 4.536,
+   "texto": "Porque calmo é uma informação intercalada. E informação intercalada vem entre duas vírgulas.",
+   "palavras": [
+    {
+     "text": "Porque",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "calmo",
+     "start": 0.348,
+     "end": 0.697
+    },
+    {
+     "text": "é",
+     "start": 0.766,
+     "end": 0.836
+    },
+    {
+     "text": "uma",
+     "start": 0.859,
+     "end": 0.94
+    },
+    {
+     "text": "informação",
+     "start": 0.964,
+     "end": 1.498
+    },
+    {
+     "text": "intercalada.",
+     "start": 1.521,
+     "end": 2.217
+    },
+    {
+     "text": "E",
+     "start": 2.257,
+     "end": 2.326
+    },
+    {
+     "text": "informação",
+     "start": 2.384,
+     "end": 2.872
+    },
+    {
+     "text": "intercalada",
+     "start": 2.895,
+     "end": 3.441
+    },
+    {
+     "text": "vem",
+     "start": 3.476,
+     "end": 3.592
+    },
+    {
+     "text": "entre",
+     "start": 3.627,
+     "end": 3.813
+    },
+    {
+     "text": "duas",
+     "start": 3.847,
+     "end": 4.045
+    },
+    {
+     "text": "vírgulas.",
+     "start": 4.103,
+     "end": 4.537
+    }
+   ]
+  },
+  "g4": {
+   "arquivo": "voz-port-virgula/final/g4.wav",
+   "duracao": 6.353,
+   "texto": "A pegadinha: nunca separe o sujeito do verbo com vírgula, nem quando o sujeito é longo: os policiais de plantão saíram.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "pegadinha:",
+     "start": 0.174,
+     "end": 0.743
+    },
+    {
+     "text": "nunca",
+     "start": 0.882,
+     "end": 1.184
+    },
+    {
+     "text": "separe",
+     "start": 1.231,
+     "end": 1.591
+    },
+    {
+     "text": "o",
+     "start": 1.614,
+     "end": 1.637
+    },
+    {
+     "text": "sujeito",
+     "start": 1.66,
+     "end": 2.02
+    },
+    {
+     "text": "do",
+     "start": 2.055,
+     "end": 2.125
+    },
+    {
+     "text": "verbo",
+     "start": 2.183,
+     "end": 2.461
+    },
+    {
+     "text": "com",
+     "start": 2.496,
+     "end": 2.659
+    },
+    {
+     "text": "vírgula,",
+     "start": 2.728,
+     "end": 3.181
+    },
+    {
+     "text": "nem",
+     "start": 3.272,
+     "end": 3.423
+    },
+    {
+     "text": "quando",
+     "start": 3.469,
+     "end": 3.667
+    },
+    {
+     "text": "o",
+     "start": 3.69,
+     "end": 3.713
+    },
+    {
+     "text": "sujeito",
+     "start": 3.771,
+     "end": 4.108
+    },
+    {
+     "text": "é",
+     "start": 4.131,
+     "end": 4.154
+    },
+    {
+     "text": "longo:",
+     "start": 4.201,
+     "end": 4.584
+    },
+    {
+     "text": "os",
+     "start": 4.658,
+     "end": 4.797
+    },
+    {
+     "text": "policiais",
+     "start": 4.867,
+     "end": 5.331
+    },
+    {
+     "text": "de",
+     "start": 5.354,
+     "end": 5.412
+    },
+    {
+     "text": "plantão",
+     "start": 5.47,
+     "end": 5.842
+    },
+    {
+     "text": "saíram.",
+     "start": 5.888,
+     "end": 6.353
+    }
+   ]
+  },
+  "g5": {
+   "arquivo": "voz-port-virgula/final/g5.wav",
+   "duracao": 6.295,
+   "texto": "E na plataforma de simulados da Operação Aprovação, cada questão vem assim: gabarito, comentário e a pegadinha da banca.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "na",
+     "start": 0.174,
+     "end": 0.232
+    },
+    {
+     "text": "plataforma",
+     "start": 0.267,
+     "end": 0.801
+    },
+    {
+     "text": "de",
+     "start": 0.836,
+     "end": 0.882
+    },
+    {
+     "text": "simulados",
+     "start": 0.917,
+     "end": 1.428
+    },
+    {
+     "text": "da",
+     "start": 1.474,
+     "end": 1.533
+    },
+    {
+     "text": "Operação",
+     "start": 1.556,
+     "end": 1.962
+    },
+    {
+     "text": "Aprovação,",
+     "start": 1.985,
+     "end": 2.638
+    },
+    {
+     "text": "cada",
+     "start": 2.677,
+     "end": 2.898
+    },
+    {
+     "text": "questão",
+     "start": 2.933,
+     "end": 3.223
+    },
+    {
+     "text": "vem",
+     "start": 3.258,
+     "end": 3.374
+    },
+    {
+     "text": "assim:",
+     "start": 3.42,
+     "end": 3.769
+    },
+    {
+     "text": "gabarito,",
+     "start": 3.892,
+     "end": 4.492
+    },
+    {
+     "text": "comentário",
+     "start": 4.542,
+     "end": 5.157
+    },
+    {
+     "text": "e",
+     "start": 5.227,
+     "end": 5.331
+    },
+    {
+     "text": "a",
+     "start": 5.378,
+     "end": 5.401
+    },
+    {
+     "text": "pegadinha",
+     "start": 5.436,
+     "end": 5.854
+    },
+    {
+     "text": "da",
+     "start": 5.9,
+     "end": 5.97
+    },
+    {
+     "text": "banca.",
+     "start": 6.016,
+     "end": 6.295
+    }
+   ]
+  },
+  "g6": {
+   "arquivo": "voz-port-virgula/final/g6.wav",
+   "duracao": 2.936,
+   "texto": "Salva pra revisar antes da prova e segue o perfil pra próxima questão.",
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "pra",
+     "start": 0.325,
+     "end": 0.418
+    },
+    {
+     "text": "revisar",
+     "start": 0.441,
+     "end": 0.731
+    },
+    {
+     "text": "antes",
+     "start": 0.755,
+     "end": 0.906
+    },
+    {
+     "text": "da",
+     "start": 0.929,
+     "end": 0.998
+    },
+    {
+     "text": "prova",
+     "start": 1.045,
+     "end": 1.347
+    },
+    {
+     "text": "e",
+     "start": 1.382,
+     "end": 1.405
+    },
+    {
+     "text": "segue",
+     "start": 1.451,
+     "end": 1.683
+    },
+    {
+     "text": "o",
+     "start": 1.707,
+     "end": 1.73
+    },
+    {
+     "text": "perfil",
+     "start": 1.765,
+     "end": 2.09
+    },
+    {
+     "text": "pra",
+     "start": 2.125,
+     "end": 2.241
+    },
+    {
+     "text": "próxima",
+     "start": 2.276,
+     "end": 2.566
+    },
+    {
+     "text": "questão.",
+     "start": 2.601,
+     "end": 2.936
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-port-virgula/final/q1.wav",
+   "duracao": 4.105,
+   "texto": "Questão de vírgula que derruba muito candidato em prova policial. Você tem dez segundos.",
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "de",
+     "start": 0.395,
+     "end": 0.453
+    },
+    {
+     "text": "vírgula",
+     "start": 0.511,
+     "end": 0.894
+    },
+    {
+     "text": "que",
+     "start": 0.929,
+     "end": 0.998
+    },
+    {
+     "text": "derruba",
+     "start": 1.045,
+     "end": 1.358
+    },
+    {
+     "text": "muito",
+     "start": 1.405,
+     "end": 1.66
+    },
+    {
+     "text": "candidato",
+     "start": 1.683,
+     "end": 2.09
+    },
+    {
+     "text": "em",
+     "start": 2.113,
+     "end": 2.159
+    },
+    {
+     "text": "prova",
+     "start": 2.194,
+     "end": 2.415
+    },
+    {
+     "text": "policial.",
+     "start": 2.45,
+     "end": 2.984
+    },
+    {
+     "text": "Você",
+     "start": 3.069,
+     "end": 3.243
+    },
+    {
+     "text": "tem",
+     "start": 3.313,
+     "end": 3.417
+    },
+    {
+     "text": "dez",
+     "start": 3.464,
+     "end": 3.58
+    },
+    {
+     "text": "segundos.",
+     "start": 3.614,
+     "end": 4.105
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-port-virgula/final/q2.wav",
+   "duracao": 11.665,
+   "texto": "Qual frase está pontuada corretamente? A: Os aprovados, serão convocados. B: O delegado, calmo, ouviu a vítima. C: Os policiais de plantão, saíram. D: A prova de português, foi difícil.",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "frase",
+     "start": 0.267,
+     "end": 0.534
+    },
+    {
+     "text": "está",
+     "start": 0.557,
+     "end": 0.708
+    },
+    {
+     "text": "pontuada",
+     "start": 0.766,
+     "end": 1.161
+    },
+    {
+     "text": "corretamente?",
+     "start": 1.196,
+     "end": 1.927
+    },
+    {
+     "text": "A:",
+     "start": 2.066,
+     "end": 2.332
+    },
+    {
+     "text": "Os",
+     "start": 2.625,
+     "end": 2.776
+    },
+    {
+     "text": "aprovados,",
+     "start": 2.822,
+     "end": 3.507
+    },
+    {
+     "text": "serão",
+     "start": 3.612,
+     "end": 3.879
+    },
+    {
+     "text": "convocados.",
+     "start": 3.914,
+     "end": 4.632
+    },
+    {
+     "text": "B:",
+     "start": 4.771,
+     "end": 5.083
+    },
+    {
+     "text": "O",
+     "start": 5.106,
+     "end": 5.187
+    },
+    {
+     "text": "delegado,",
+     "start": 5.257,
+     "end": 5.796
+    },
+    {
+     "text": "calmo,",
+     "start": 5.842,
+     "end": 6.322
+    },
+    {
+     "text": "ouviu",
+     "start": 6.393,
+     "end": 6.66
+    },
+    {
+     "text": "a",
+     "start": 6.718,
+     "end": 6.741
+    },
+    {
+     "text": "vítima.",
+     "start": 6.788,
+     "end": 7.218
+    },
+    {
+     "text": "C:",
+     "start": 7.357,
+     "end": 7.69
+    },
+    {
+     "text": "Os",
+     "start": 7.712,
+     "end": 7.829
+    },
+    {
+     "text": "policiais",
+     "start": 7.887,
+     "end": 8.293
+    },
+    {
+     "text": "de",
+     "start": 8.316,
+     "end": 8.363
+    },
+    {
+     "text": "plantão,",
+     "start": 8.421,
+     "end": 8.908
+    },
+    {
+     "text": "saíram.",
+     "start": 9.013,
+     "end": 9.515
+    },
+    {
+     "text": "D:",
+     "start": 9.633,
+     "end": 9.923
+    },
+    {
+     "text": "A",
+     "start": 9.981,
+     "end": 10.051
+    },
+    {
+     "text": "prova",
+     "start": 10.121,
+     "end": 10.318
+    },
+    {
+     "text": "de",
+     "start": 10.341,
+     "end": 10.388
+    },
+    {
+     "text": "português,",
+     "start": 10.434,
+     "end": 11.035
+    },
+    {
+     "text": "foi",
+     "start": 11.093,
+     "end": 11.221
+    },
+    {
+     "text": "difícil.",
+     "start": 11.244,
+     "end": 11.665
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-port-virgula/final/q3.wav",
+   "duracao": 4.796,
+   "texto": "Comenta a sua resposta. O gabarito comentado sai às 19 horas. Segue o perfil pra não perder.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "a",
+     "start": 0.418,
+     "end": 0.441
+    },
+    {
+     "text": "sua",
+     "start": 0.464,
+     "end": 0.58
+    },
+    {
+     "text": "resposta.",
+     "start": 0.627,
+     "end": 1.144
+    },
+    {
+     "text": "O",
+     "start": 1.177,
+     "end": 1.235
+    },
+    {
+     "text": "gabarito",
+     "start": 1.304,
+     "end": 1.641
+    },
+    {
+     "text": "comentado",
+     "start": 1.664,
+     "end": 2.082
+    },
+    {
+     "text": "sai",
+     "start": 2.129,
+     "end": 2.279
+    },
+    {
+     "text": "às",
+     "start": 2.303,
+     "end": 2.361
+    },
+    {
+     "text": "19",
+     "start": 2.407,
+     "end": 2.814
+    },
+    {
+     "text": "horas.",
+     "start": 2.837,
+     "end": 3.254
+    },
+    {
+     "text": "Segue",
+     "start": 3.374,
+     "end": 3.618
+    },
+    {
+     "text": "o",
+     "start": 3.641,
+     "end": 3.664
+    },
+    {
+     "text": "perfil",
+     "start": 3.699,
+     "end": 4.082
+    },
+    {
+     "text": "pra",
+     "start": 4.129,
+     "end": 4.245
+    },
+    {
+     "text": "não",
+     "start": 4.291,
+     "end": 4.396
+    },
+    {
+     "text": "perder.",
+     "start": 4.431,
+     "end": 4.796
+    }
+   ]
+  }
+ }
+}

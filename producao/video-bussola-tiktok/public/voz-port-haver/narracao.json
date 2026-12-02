@@ -1,0 +1,826 @@
+{
+ "cenas": {
+  "q1": {
+   "arquivo": "voz-port-haver/q1.mp3",
+   "texto": "Questão de concordância que muita gente erra até falando. Você tem dez segundos.",
+   "velocidade": 1.08,
+   "duracao": 4.258,
+   "fala_fim": 4.226,
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "de",
+     "start": 0.36,
+     "end": 0.406
+    },
+    {
+     "text": "concordância",
+     "start": 0.441,
+     "end": 1.01
+    },
+    {
+     "text": "que",
+     "start": 1.033,
+     "end": 1.103
+    },
+    {
+     "text": "muita",
+     "start": 1.126,
+     "end": 1.335
+    },
+    {
+     "text": "gente",
+     "start": 1.382,
+     "end": 1.579
+    },
+    {
+     "text": "erra",
+     "start": 1.602,
+     "end": 1.753
+    },
+    {
+     "text": "até",
+     "start": 1.776,
+     "end": 1.904
+    },
+    {
+     "text": "falando.",
+     "start": 1.962,
+     "end": 2.357
+    },
+    {
+     "text": "Você",
+     "start": 2.763,
+     "end": 2.961
+    },
+    {
+     "text": "tem",
+     "start": 3.007,
+     "end": 3.123
+    },
+    {
+     "text": "dez",
+     "start": 3.181,
+     "end": 3.297
+    },
+    {
+     "text": "segundos.",
+     "start": 3.32,
+     "end": 4.226
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-port-haver/q2.mp3",
+   "texto": "Qual frase respeita a concordância verbal da norma-padrão? A: Haviam vários candidatos na sala. B: Fazem dois anos que eu estudo. C: Houveram problemas na prova. D: Havia vários candidatos na sala.",
+   "velocidade": 1.08,
+   "duracao": 13.871,
+   "fala_fim": 13.839,
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "frase",
+     "start": 0.255,
+     "end": 0.522
+    },
+    {
+     "text": "respeita",
+     "start": 0.557,
+     "end": 0.964
+    },
+    {
+     "text": "a",
+     "start": 0.987,
+     "end": 1.01
+    },
+    {
+     "text": "concordância",
+     "start": 1.057,
+     "end": 1.544
+    },
+    {
+     "text": "verbal",
+     "start": 1.591,
+     "end": 1.927
+    },
+    {
+     "text": "da",
+     "start": 1.974,
+     "end": 2.055
+    },
+    {
+     "text": "norma-padrão?",
+     "start": 2.113,
+     "end": 2.902
+    },
+    {
+     "text": "A:",
+     "start": 3.785,
+     "end": 4.063
+    },
+    {
+     "text": "Haviam",
+     "start": 4.261,
+     "end": 4.574
+    },
+    {
+     "text": "vários",
+     "start": 4.632,
+     "end": 4.841
+    },
+    {
+     "text": "candidatos",
+     "start": 4.888,
+     "end": 5.317
+    },
+    {
+     "text": "na",
+     "start": 5.364,
+     "end": 5.445
+    },
+    {
+     "text": "sala.",
+     "start": 5.503,
+     "end": 5.921
+    },
+    {
+     "text": "B:",
+     "start": 6.327,
+     "end": 6.653
+    },
+    {
+     "text": "Fazem",
+     "start": 7.059,
+     "end": 7.314
+    },
+    {
+     "text": "dois",
+     "start": 7.349,
+     "end": 7.523
+    },
+    {
+     "text": "anos",
+     "start": 7.581,
+     "end": 7.709
+    },
+    {
+     "text": "que",
+     "start": 7.732,
+     "end": 7.802
+    },
+    {
+     "text": "eu",
+     "start": 7.825,
+     "end": 7.872
+    },
+    {
+     "text": "estudo.",
+     "start": 7.895,
+     "end": 8.348
+    },
+    {
+     "text": "C:",
+     "start": 8.754,
+     "end": 9.172
+    },
+    {
+     "text": "Houveram",
+     "start": 9.474,
+     "end": 9.81
+    },
+    {
+     "text": "problemas",
+     "start": 9.834,
+     "end": 10.205
+    },
+    {
+     "text": "na",
+     "start": 10.24,
+     "end": 10.31
+    },
+    {
+     "text": "prova.",
+     "start": 10.368,
+     "end": 10.762
+    },
+    {
+     "text": "D:",
+     "start": 11.169,
+     "end": 11.471
+    },
+    {
+     "text": "Havia",
+     "start": 11.877,
+     "end": 12.167
+    },
+    {
+     "text": "vários",
+     "start": 12.225,
+     "end": 12.423
+    },
+    {
+     "text": "candidatos",
+     "start": 12.469,
+     "end": 12.864
+    },
+    {
+     "text": "na",
+     "start": 12.91,
+     "end": 12.992
+    },
+    {
+     "text": "sala.",
+     "start": 13.05,
+     "end": 13.839
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-port-haver/q3.mp3",
+   "texto": "Comenta a sua resposta. O gabarito comentado sai às 19 horas. Segue o perfil pra não perder.",
+   "velocidade": 1.08,
+   "duracao": 5.878,
+   "fala_fim": 5.851,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "a",
+     "start": 0.372,
+     "end": 0.395
+    },
+    {
+     "text": "sua",
+     "start": 0.43,
+     "end": 0.557
+    },
+    {
+     "text": "resposta.",
+     "start": 0.592,
+     "end": 1.184
+    },
+    {
+     "text": "O",
+     "start": 1.486,
+     "end": 1.556
+    },
+    {
+     "text": "gabarito",
+     "start": 1.614,
+     "end": 1.974
+    },
+    {
+     "text": "comentado",
+     "start": 1.997,
+     "end": 2.461
+    },
+    {
+     "text": "sai",
+     "start": 2.519,
+     "end": 2.717
+    },
+    {
+     "text": "às",
+     "start": 2.763,
+     "end": 2.844
+    },
+    {
+     "text": "19",
+     "start": 2.914,
+     "end": 3.413
+    },
+    {
+     "text": "horas.",
+     "start": 3.437,
+     "end": 3.843
+    },
+    {
+     "text": "Segue",
+     "start": 4.098,
+     "end": 4.354
+    },
+    {
+     "text": "o",
+     "start": 4.377,
+     "end": 4.4
+    },
+    {
+     "text": "perfil",
+     "start": 4.435,
+     "end": 4.748
+    },
+    {
+     "text": "pra",
+     "start": 4.783,
+     "end": 4.899
+    },
+    {
+     "text": "não",
+     "start": 4.934,
+     "end": 5.027
+    },
+    {
+     "text": "perder.",
+     "start": 5.062,
+     "end": 5.851
+    }
+   ]
+  },
+  "g1": {
+   "arquivo": "voz-port-haver/g1.mp3",
+   "texto": "Quem marcou a letra A caiu na pegadinha.",
+   "velocidade": 1.08,
+   "duracao": 2.116,
+   "fala_fim": 2.09,
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "marcou",
+     "start": 0.244,
+     "end": 0.511
+    },
+    {
+     "text": "a",
+     "start": 0.557,
+     "end": 0.58
+    },
+    {
+     "text": "letra",
+     "start": 0.615,
+     "end": 0.894
+    },
+    {
+     "text": "A",
+     "start": 0.975,
+     "end": 0.998
+    },
+    {
+     "text": "caiu",
+     "start": 1.045,
+     "end": 1.277
+    },
+    {
+     "text": "na",
+     "start": 1.324,
+     "end": 1.382
+    },
+    {
+     "text": "pegadinha.",
+     "start": 1.428,
+     "end": 2.09
+    }
+   ]
+  },
+  "g2": {
+   "arquivo": "voz-port-haver/g2.mp3",
+   "texto": "A resposta é a letra D: havia vários candidatos na sala.",
+   "velocidade": 1.08,
+   "duracao": 3.109,
+   "fala_fim": 3.065,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "resposta",
+     "start": 0.151,
+     "end": 0.534
+    },
+    {
+     "text": "é",
+     "start": 0.557,
+     "end": 0.58
+    },
+    {
+     "text": "a",
+     "start": 0.615,
+     "end": 0.639
+    },
+    {
+     "text": "letra",
+     "start": 0.685,
+     "end": 0.917
+    },
+    {
+     "text": "D:",
+     "start": 0.964,
+     "end": 1.173
+    },
+    {
+     "text": "havia",
+     "start": 1.207,
+     "end": 1.474
+    },
+    {
+     "text": "vários",
+     "start": 1.544,
+     "end": 1.753
+    },
+    {
+     "text": "candidatos",
+     "start": 1.788,
+     "end": 2.194
+    },
+    {
+     "text": "na",
+     "start": 2.229,
+     "end": 2.31
+    },
+    {
+     "text": "sala.",
+     "start": 2.368,
+     "end": 3.065
+    }
+   ]
+  },
+  "g3": {
+   "arquivo": "voz-port-haver/g3.mp3",
+   "texto": "Porque haver, no sentido de existir, não tem sujeito. Fica sempre no singular: havia, houve, há.",
+   "velocidade": 1.08,
+   "duracao": 7.419,
+   "fala_fim": 7.384,
+   "palavras": [
+    {
+     "text": "Porque",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "haver,",
+     "start": 0.337,
+     "end": 0.708
+    },
+    {
+     "text": "no",
+     "start": 0.778,
+     "end": 0.871
+    },
+    {
+     "text": "sentido",
+     "start": 0.917,
+     "end": 1.265
+    },
+    {
+     "text": "de",
+     "start": 1.312,
+     "end": 1.393
+    },
+    {
+     "text": "existir,",
+     "start": 1.416,
+     "end": 2.02
+    },
+    {
+     "text": "não",
+     "start": 2.218,
+     "end": 2.368
+    },
+    {
+     "text": "tem",
+     "start": 2.403,
+     "end": 2.531
+    },
+    {
+     "text": "sujeito.",
+     "start": 2.577,
+     "end": 3.088
+    },
+    {
+     "text": "Fica",
+     "start": 3.564,
+     "end": 3.785
+    },
+    {
+     "text": "sempre",
+     "start": 3.831,
+     "end": 4.098
+    },
+    {
+     "text": "no",
+     "start": 4.122,
+     "end": 4.191
+    },
+    {
+     "text": "singular:",
+     "start": 4.226,
+     "end": 4.853
+    },
+    {
+     "text": "havia,",
+     "start": 5.074,
+     "end": 5.608
+    },
+    {
+     "text": "houve,",
+     "start": 5.677,
+     "end": 6.188
+    },
+    {
+     "text": "há.",
+     "start": 6.293,
+     "end": 7.384
+    }
+   ]
+  },
+  "g4": {
+   "arquivo": "voz-port-haver/g4.mp3",
+   "texto": "A pegadinha: fazer, indicando tempo, também fica no singular: faz dois anos. Mas existir concorda normalmente: existiam muitos candidatos.",
+   "velocidade": 1.08,
+   "duracao": 8.359,
+   "fala_fim": 8.313,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "pegadinha:",
+     "start": 0.174,
+     "end": 0.662
+    },
+    {
+     "text": "fazer,",
+     "start": 0.697,
+     "end": 1.196
+    },
+    {
+     "text": "indicando",
+     "start": 1.231,
+     "end": 1.695
+    },
+    {
+     "text": "tempo,",
+     "start": 1.753,
+     "end": 2.113
+    },
+    {
+     "text": "também",
+     "start": 2.159,
+     "end": 2.461
+    },
+    {
+     "text": "fica",
+     "start": 2.508,
+     "end": 2.694
+    },
+    {
+     "text": "no",
+     "start": 2.728,
+     "end": 2.775
+    },
+    {
+     "text": "singular:",
+     "start": 2.798,
+     "end": 3.367
+    },
+    {
+     "text": "faz",
+     "start": 3.622,
+     "end": 3.796
+    },
+    {
+     "text": "dois",
+     "start": 3.843,
+     "end": 4.052
+    },
+    {
+     "text": "anos.",
+     "start": 4.122,
+     "end": 4.54
+    },
+    {
+     "text": "Mas",
+     "start": 4.946,
+     "end": 5.097
+    },
+    {
+     "text": "existir",
+     "start": 5.155,
+     "end": 5.48
+    },
+    {
+     "text": "concorda",
+     "start": 5.538,
+     "end": 5.898
+    },
+    {
+     "text": "normalmente:",
+     "start": 5.944,
+     "end": 6.536
+    },
+    {
+     "text": "existiam",
+     "start": 6.641,
+     "end": 7.07
+    },
+    {
+     "text": "muitos",
+     "start": 7.105,
+     "end": 7.326
+    },
+    {
+     "text": "candidatos.",
+     "start": 7.349,
+     "end": 8.313
+    }
+   ]
+  },
+  "g5": {
+   "arquivo": "voz-port-haver/g5.mp3",
+   "texto": "E na plataforma de simulados da Operação Aprovação, cada questão vem assim: gabarito, comentário e a pegadinha da banca.",
+   "velocidade": 1.08,
+   "duracao": 7.471,
+   "fala_fim": 7.43,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "na",
+     "start": 0.174,
+     "end": 0.232
+    },
+    {
+     "text": "plataforma",
+     "start": 0.267,
+     "end": 0.801
+    },
+    {
+     "text": "de",
+     "start": 0.836,
+     "end": 0.882
+    },
+    {
+     "text": "simulados",
+     "start": 0.917,
+     "end": 1.428
+    },
+    {
+     "text": "da",
+     "start": 1.474,
+     "end": 1.533
+    },
+    {
+     "text": "Operação",
+     "start": 1.556,
+     "end": 1.962
+    },
+    {
+     "text": "Aprovação,",
+     "start": 1.985,
+     "end": 2.682
+    },
+    {
+     "text": "cada",
+     "start": 2.937,
+     "end": 3.158
+    },
+    {
+     "text": "questão",
+     "start": 3.193,
+     "end": 3.483
+    },
+    {
+     "text": "vem",
+     "start": 3.518,
+     "end": 3.634
+    },
+    {
+     "text": "assim:",
+     "start": 3.68,
+     "end": 4.029
+    },
+    {
+     "text": "gabarito,",
+     "start": 4.389,
+     "end": 4.992
+    },
+    {
+     "text": "comentário",
+     "start": 5.213,
+     "end": 5.828
+    },
+    {
+     "text": "e",
+     "start": 5.898,
+     "end": 6.002
+    },
+    {
+     "text": "a",
+     "start": 6.049,
+     "end": 6.072
+    },
+    {
+     "text": "pegadinha",
+     "start": 6.107,
+     "end": 6.525
+    },
+    {
+     "text": "da",
+     "start": 6.571,
+     "end": 6.641
+    },
+    {
+     "text": "banca.",
+     "start": 6.687,
+     "end": 7.43
+    }
+   ]
+  },
+  "g6": {
+   "arquivo": "voz-port-haver/g6.mp3",
+   "texto": "Salva pra revisar antes da prova e segue o perfil pra próxima questão.",
+   "velocidade": 1.08,
+   "duracao": 3.291,
+   "fala_fim": 3.251,
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "pra",
+     "start": 0.325,
+     "end": 0.418
+    },
+    {
+     "text": "revisar",
+     "start": 0.441,
+     "end": 0.708
+    },
+    {
+     "text": "antes",
+     "start": 0.731,
+     "end": 0.859
+    },
+    {
+     "text": "da",
+     "start": 0.882,
+     "end": 0.964
+    },
+    {
+     "text": "prova",
+     "start": 1.01,
+     "end": 1.335
+    },
+    {
+     "text": "e",
+     "start": 1.37,
+     "end": 1.393
+    },
+    {
+     "text": "segue",
+     "start": 1.44,
+     "end": 1.683
+    },
+    {
+     "text": "o",
+     "start": 1.707,
+     "end": 1.73
+    },
+    {
+     "text": "perfil",
+     "start": 1.776,
+     "end": 2.078
+    },
+    {
+     "text": "pra",
+     "start": 2.125,
+     "end": 2.229
+    },
+    {
+     "text": "próxima",
+     "start": 2.276,
+     "end": 2.577
+    },
+    {
+     "text": "questão.",
+     "start": 2.612,
+     "end": 3.251
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
