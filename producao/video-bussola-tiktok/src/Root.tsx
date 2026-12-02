@@ -21,6 +21,7 @@ import { PcmgBio, PcmgBioB, PcmgIg, PcmgIgB, totalPcmg } from "./pcmg/Pcmg";
 import { VideoaulaGanchoB, VideoaulaVideo, TOTAL_VIDEOAULA, TOTAL_VIDEOAULA_B } from "./videoaula/Videoaula";
 import { QuestaoFgvGcmSemFaaa, QuestaoFgvGcmVideo, TOTAL_FGV_GCM } from "./fgv/QuestaoFgvGcm";
 import { SERIE_PORT } from "./port/SeriePort";
+import { CENAS_15, CENAS_60, Promo15, Promo60, PROMO_DEFAULT, totalCenas } from "./promo/PromoLancamento";
 import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relampago";
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
@@ -44,7 +45,9 @@ export const RemotionRoot: React.FC = () => (
   <Composition id="GabaritoDia" component={GabaritoVideo} durationInFrames={TOTAL_GABARITO} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="QuestaoGta" component={QuestaoGtaVideo} durationInFrames={TOTAL_QUESTAO_GTA} fps={FPS} width={WIDTH} height={HEIGHT} />
   <Composition id="GabaritoGta" component={GabaritoGtaVideo} durationInFrames={TOTAL_GABARITO_GTA} fps={FPS} width={WIDTH} height={HEIGHT} />
-  {RELAMPAGOS.map((r) => (
+  <Composition id="PromoLancamento60" component={Promo60} durationInFrames={totalCenas(CENAS_60)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={PROMO_DEFAULT} />
+      <Composition id="PromoLancamento15" component={Promo15} durationInFrames={totalCenas(CENAS_15)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={PROMO_DEFAULT} />
+      {RELAMPAGOS.map((r) => (
         <Composition key={r.id} id={`Relampago-${r.id}`} component={relampagoVideo(r)} durationInFrames={RELAMPAGO_FRAMES} fps={FPS} width={WIDTH} height={HEIGHT} />
       ))}
       <Composition id="HaverAula" component={HaverAulaVideo} durationInFrames={TOTAL_HAVER_AULA} fps={FPS} width={WIDTH} height={HEIGHT} />

@@ -14,6 +14,9 @@ SONS = {
     "erro": ("Short comedic wrong answer buzzer, game show", 0.9),
     "whoosh": ("Quick swoosh transition whoosh", 0.6),
     "pop": ("Cartoon pop bubble sound, short", 0.5),
+    "radio": ("Short military two-way radio push-to-talk click with a brief burst of static squelch", 0.7),
+    "carimbo": ("Heavy rubber stamp slammed hard on paper on a wooden desk, single loud thud", 0.8),
+    "scan": ("Short futuristic tactical HUD scanning beep sweep, digital", 0.6),
 }
 os.makedirs(OUT, exist_ok=True)
 for nome, (txt, dur) in SONS.items():
