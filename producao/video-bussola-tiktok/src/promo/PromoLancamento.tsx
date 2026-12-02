@@ -85,6 +85,23 @@ export const CENAS_15: Cena[] = [
   { id: "arsenal", frames: soma(R15_Q), itens: RESUMO_15.map((i) => ARSENAL[i]), vozes: R15_V, quadros: R15_Q },
   { id: "cta", frames: F("x7", 23, 90), voz: "x7" },
 ];
+// versões "site": sem cupom de parceiro, encerramento com o domínio
+const ARS_Q2 = ARS_V.map((v) => F(v, 2, 48));
+export const CENAS_SITE_60: Cena[] = [
+  ...CENAS_60.slice(0, 3),
+  { id: "arsenal", frames: soma(ARS_Q2), itens: ARSENAL, vozes: ARS_V, quadros: ARS_Q2 },
+  CENAS_60[4],
+  { id: "planos", frames: F("p1", 6, 145), voz: "p1" },
+  { id: "site", frames: F("c2", 10, 170), voz: "c2" },
+];
+const R15_Q2 = R15_V.map((v) => F(v, 2, 34));
+export const CENAS_SITE_15: Cena[] = [
+  { id: "gancho", frames: F("x1", 6, 50), voz: "x1" },
+  { id: "virada", frames: F("x3", 6, 90), voz: "x3" },
+  { id: "arsenal", frames: soma(R15_Q2), itens: RESUMO_15.map((i) => ARSENAL[i]), vozes: R15_V, quadros: R15_Q2 },
+  { id: "site", frames: F("x8", 2, 110), voz: "x8" },
+];
+export const DOMINIO = "simuladosoperaçãoaprovação.com.br";
 export const totalCenas = (c: Cena[]) => c.reduce((a, s) => a + s.frames, 0);
 const inicio = (c: Cena[]) => c.reduce<number[]>((a, s, i) => [...a, i ? a[i - 1] + c[i - 1].frames : 0], []);
 
@@ -394,6 +411,36 @@ const Cta: React.FC<PromoProps & { frames: number; voz?: string }> = ({ parceiro
   );
 };
 
+const CtaSite: React.FC<{ frames: number; voz?: string }> = ({ frames, voz }) => {
+  const url = useIn(w(voz, "acesse", 20) - 2, { damping: 14, stiffness: 320, mass: 0.6 });
+  const fim = w(voz, "sua", Math.round(frames * 0.62)) - 2;
+  const z = useIn(fim, { damping: 14, stiffness: 300, mass: 0.6 });
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 230, textAlign: "center" }}>
+        <Carimbo t="LANÇAMENTO 03/12" at={0} size={86} rot={-3} cor={K.gold} />
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 430, display: "flex", justifyContent: "center", opacity: url }}>
+        <Img src={staticFile("selo.png")} style={{ width: 170, height: 170 }} />
+      </div>
+      <Mono size={30} color={K.green} style={{ position: "absolute", left: 0, right: 0, top: 650, textAlign: "center", opacity: url }}>ACESSE</Mono>
+      <div style={{ position: "absolute", left: 60, right: 60, top: 705, padding: "30px 24px", border: `5px solid ${K.gold}`, borderRadius: 22, background: K.box, boxShadow: `0 0 ${50 + Math.sin(f / 6) * 16}px rgba(217,168,46,.35)`, textAlign: "center", opacity: url, transform: `scale(${interpolate(url, [0, 1], [0.85, 1])})` }}>
+        <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: 60, letterSpacing: -0.5, color: K.white, whiteSpace: "nowrap" }}>
+          simuladosoperaçãoaprovação<span style={{ color: K.gold }}>.com.br</span>
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: 90, right: 90, top: 1010, textAlign: "center", opacity: z, transform: `scale(${interpolate(z, [0, 1], [1.3, 1])})` }}>
+        <Big size={84}>Sua aprovação é uma <span style={{ color: K.gold }}>operação</span>.</Big>
+        <Big size={110} color={K.green} style={{ marginTop: 10 }}>Comece a sua.</Big>
+      </div>
+      <Sfx nome="carimbo" at={0} vol={0.8} />
+      <Sfx nome="ding" at={w(voz, "acesse", 20)} vol={0.4} />
+      <Sfx nome="radio" at={fim} vol={0.5} />
+    </AbsoluteFill>
+  );
+};
+
 // ---------------- composição ----------------
 const Promo: React.FC<PromoProps & { cenas: Cena[]; musica: string }> = ({ parceiro, cupom, cenas, musica }) => {
   const st = inicio(cenas);
@@ -405,7 +452,7 @@ const Promo: React.FC<PromoProps & { cenas: Cena[]; musica: string }> = ({ parce
       <Fundo total={tot} />
       {cenas.map((c, i) => (
         <Sequence key={c.id + i} from={st[i]} durationInFrames={c.frames} name={c.id}>
-          {c.id === "gancho" ? <Gancho voz={c.voz} /> : c.id === "problema" ? <Problema voz={c.voz} /> : c.id === "virada" ? <Virada /> : c.id === "arsenal" ? <Arsenal itens={c.itens!} vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "embreve" ? <EmBreve vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "planos" ? <Planos /> : <Cta parceiro={parceiro} cupom={cupom} frames={c.frames} voz={c.voz} />}
+          {c.id === "gancho" ? <Gancho voz={c.voz} /> : c.id === "problema" ? <Problema voz={c.voz} /> : c.id === "virada" ? <Virada /> : c.id === "arsenal" ? <Arsenal itens={c.itens!} vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "embreve" ? <EmBreve vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "planos" ? <Planos /> : c.id === "site" ? <CtaSite frames={c.frames} voz={c.voz} /> : <Cta parceiro={parceiro} cupom={cupom} frames={c.frames} voz={c.voz} />}
           {c.id !== "arsenal" ? <Scan at={0} /> : null}
           <Voz voz={c.voz} />
           {i > 0 && c.id !== "arsenal" ? <Sfx nome="radio" vol={0.35} dur={20} /> : null}
@@ -418,3 +465,5 @@ const Promo: React.FC<PromoProps & { cenas: Cena[]; musica: string }> = ({ parce
 
 export const Promo60: React.FC<PromoProps> = (p) => <Promo {...p} cenas={CENAS_60} musica="trilha-promo-60.wav" />;
 export const Promo15: React.FC<PromoProps> = (p) => <Promo {...p} cenas={CENAS_15} musica="trilha-promo-15.wav" />;
+export const PromoSite60: React.FC<PromoProps> = (p) => <Promo {...p} cenas={CENAS_SITE_60} musica="trilha-promo-site-60.wav" />;
+export const PromoSite15: React.FC<PromoProps> = (p) => <Promo {...p} cenas={CENAS_SITE_15} musica="trilha-promo-site-15.wav" />;

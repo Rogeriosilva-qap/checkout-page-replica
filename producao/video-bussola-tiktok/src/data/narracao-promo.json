@@ -747,6 +747,118 @@
     }
    ]
   },
+  "c2": {
+   "arquivo": "voz-promo/final/c2.wav",
+   "duracao": 7.247,
+   "texto": "Lançamento dia três de dezembro. Acesse: simulados operação aprovação, ponto com, ponto br. Sua aprovação é uma operação. Comece a sua.",
+   "palavras": [
+    {
+     "text": "Lançamento",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "dia",
+     "start": 0.534,
+     "end": 0.662
+    },
+    {
+     "text": "três",
+     "start": 0.708,
+     "end": 0.906
+    },
+    {
+     "text": "de",
+     "start": 0.929,
+     "end": 0.987
+    },
+    {
+     "text": "dezembro.",
+     "start": 1.033,
+     "end": 1.498
+    },
+    {
+     "text": "Acesse:",
+     "start": 1.604,
+     "end": 2.069
+    },
+    {
+     "text": "simulados",
+     "start": 2.092,
+     "end": 2.556
+    },
+    {
+     "text": "operação",
+     "start": 2.603,
+     "end": 2.986
+    },
+    {
+     "text": "aprovação,",
+     "start": 3.009,
+     "end": 3.582
+    },
+    {
+     "text": "ponto",
+     "start": 3.622,
+     "end": 3.912
+    },
+    {
+     "text": "com,",
+     "start": 3.97,
+     "end": 4.283
+    },
+    {
+     "text": "ponto",
+     "start": 4.361,
+     "end": 4.617
+    },
+    {
+     "text": "br.",
+     "start": 4.663,
+     "end": 5.104
+    },
+    {
+     "text": "Sua",
+     "start": 5.237,
+     "end": 5.388
+    },
+    {
+     "text": "aprovação",
+     "start": 5.411,
+     "end": 5.852
+    },
+    {
+     "text": "é",
+     "start": 5.875,
+     "end": 5.899
+    },
+    {
+     "text": "uma",
+     "start": 5.922,
+     "end": 6.015
+    },
+    {
+     "text": "operação.",
+     "start": 6.038,
+     "end": 6.56
+    },
+    {
+     "text": "Comece",
+     "start": 6.645,
+     "end": 6.936
+    },
+    {
+     "text": "a",
+     "start": 6.959,
+     "end": 6.982
+    },
+    {
+     "text": "sua.",
+     "start": 7.029,
+     "end": 7.247
+    }
+   ]
+  },
   "e1": {
    "arquivo": "voz-promo/final/e1.wav",
    "duracao": 3.367,
@@ -1232,6 +1344,53 @@
      "text": "parceiro!",
      "start": 2.132,
      "end": 2.507
+    }
+   ]
+  },
+  "x8": {
+   "arquivo": "voz-promo/final/x8.wav",
+   "duracao": 3.938,
+   "texto": "Acesse: simulados operação aprovação, ponto com, ponto br.",
+   "palavras": [
+    {
+     "text": "Acesse:",
+     "start": 0.0,
+     "end": 0.65
+    },
+    {
+     "text": "simulados",
+     "start": 0.801,
+     "end": 1.254
+    },
+    {
+     "text": "operação",
+     "start": 1.277,
+     "end": 1.683
+    },
+    {
+     "text": "aprovação,",
+     "start": 1.707,
+     "end": 2.385
+    },
+    {
+     "text": "ponto",
+     "start": 2.422,
+     "end": 2.723
+    },
+    {
+     "text": "com,",
+     "start": 2.77,
+     "end": 3.105
+    },
+    {
+     "text": "ponto",
+     "start": 3.156,
+     "end": 3.47
+    },
+    {
+     "text": "br.",
+     "start": 3.516,
+     "end": 3.938
     }
    ]
   }

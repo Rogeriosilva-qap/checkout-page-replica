@@ -70,3 +70,46 @@ Sua aprovação é uma operação. Comece a sua. 🪖
 ```
 Cupom [CUPOM DO PARCEIRO] 🎟️ Lançamento 03/12. Me chama que eu te mando o link 👊
 ```
+
+---
+
+## Versão "site" (sem cupom de parceiro, encerramento com o domínio)
+
+**Arquivos:**
+- `promo-lancamento-60s-site.mp4` (60 s)
+- `promo-lancamento-15s-site.mp4` (15 s)
+
+**O que muda:** todo o vídeo é igual, só o final é outro. Não fala nem mostra cupom ou parceiro. A tela final tem:
+- carimbo **LANÇAMENTO 03/12**;
+- selo;
+- "ACESSE" e, em destaque, **simuladosoperaçãoaprovação.com.br**;
+- "SUA APROVAÇÃO É UMA OPERAÇÃO. COMECE A SUA."
+
+**Narração final:**
+- **60 s:** "Lançamento dia 3 de dezembro. Acesse: simulados operação aprovação, ponto com, ponto br. Sua aprovação é uma operação. Comece a sua."
+- **15 s:** "Acesse: simulados operação aprovação, ponto com, ponto br."
+
+### Legenda (versão site)
+```
+🚨 OPERAÇÃO APROVAÇÃO: lançamento 03/12
+
+Você estuda… mas sabe o que a SUA banca cobra? 🎯
+
+A plataforma de simulados táticos para concurso policial chegou:
+✅ Simulados no estilo da banca do seu edital (Cebraspe, FGV, AOCP, IDECAN, IBFC, FCC, Vunesp…)
+✅ +44 mil questões revisadas uma a uma
+✅ Gabarito comentado: a lei, o porquê e a pegadinha
+✅ Prova impressa com cartão-resposta e correção pela câmera do celular
+✅ Caderno de Erros + Modo Redenção, Flashcards, Raio-X Tático e Bússola Tática
+✅ Correção de redação por foto e Ranking Nacional
+
+📅 Em breve: Cronograma Tático e Planejamento do TAF
+
+👉 Acesse: simuladosoperaçãoaprovação.com.br (link na bio)
+
+Sua aprovação é uma operação. Comece a sua. 🪖
+
+#concursopolicial #pm #pc #simulado #operacaoaprovacao #pf #prf #gcm #policiapenal #concurseiro
+```
+
+> Dica: em alguns celulares, o endereço com "ç" e "ã" não vira link clicável na legenda. Coloque também o link na bio ou nos stories (figurinha de link).
