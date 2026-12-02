@@ -5,6 +5,20 @@ import { AbsoluteFill, Audio, Img, interpolate, OffthreadVideo, random, Sequence
 import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
 import { BarChart3, BookOpenCheck, CalendarClock, Camera, Compass, Crosshair, Database, Dumbbell, FileUp, Layers, LayoutDashboard, PenLine, Printer, RotateCcw, Trophy, type LucideIcon } from "lucide-react";
 import { MONO } from "../theme";
+import narrJson from "../data/narracao-promo.json";
+import type { Narr } from "../kit";
+
+const N = narrJson as Narr;
+const VD = 3; // atraso da voz (frames)
+const normz = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+/** frame (relativo à cena) em que a palavra começa */
+const w = (voz: string | undefined, needle: string, fb: number) => {
+  const p = voz ? N.cenas[voz]?.palavras.find((x) => normz(x.text).startsWith(normz(needle))) : undefined;
+  return p ? Math.round(p.start * 30) + VD : fb;
+};
+/** duração da cena pela fala */
+const F = (voz: string, pad: number, min: number) => Math.max(min, Math.ceil(N.cenas[voz].duracao * 30) + VD + pad);
+const Voz: React.FC<{ voz?: string }> = ({ voz }) => (voz && N.cenas[voz] ? <Sequence from={VD} durationInFrames={Math.ceil(N.cenas[voz].duracao * 30) + 2} layout="none"><Audio src={staticFile(N.cenas[voz].arquivo)} /></Sequence> : null);
 
 const osw = loadOswald("normal", { weights: ["500", "700"], subsets: ["latin"] });
 const OSW = osw.fontFamily;
@@ -48,22 +62,28 @@ const EM_BREVE: Item[] = [
 const RESUMO_15 = [0, 1, 2, 5]; // banca, +44 mil, gabarito comentado, câmera
 
 // ---------------- cenas ----------------
-type Cena = { id: string; frames: number; itens?: Item[]; porItem?: number };
-const POR_ITEM_60 = 64;
+type Cena = { id: string; frames: number; voz?: string; itens?: Item[]; vozes?: string[]; quadros?: number[] };
+const ARS_V = ARSENAL.map((_, i) => `a${i + 1}`);
+const ARS_Q = ARS_V.map((v) => F(v, 3, 50));
+const EB_V = ["e1", "e2"];
+const EB_Q = EB_V.map((v) => F(v, 6, 80));
+const soma = (a: number[]) => a.reduce((x, y) => x + y, 0);
 export const CENAS_60: Cena[] = [
-  { id: "gancho", frames: 90 },
-  { id: "problema", frames: 150 },
-  { id: "virada", frames: 120 },
-  { id: "arsenal", frames: ARSENAL.length * POR_ITEM_60, itens: ARSENAL, porItem: POR_ITEM_60 },
-  { id: "embreve", frames: 228 },
-  { id: "planos", frames: 210 },
-  { id: "cta", frames: 170 },
+  { id: "gancho", frames: F("n1", 16, 75), voz: "n1" },
+  { id: "problema", frames: F("n2", 14, 110), voz: "n2" },
+  { id: "virada", frames: F("n3", 24, 110), voz: "n3" },
+  { id: "arsenal", frames: soma(ARS_Q), itens: ARSENAL, vozes: ARS_V, quadros: ARS_Q },
+  { id: "embreve", frames: soma(EB_Q), vozes: EB_V, quadros: EB_Q },
+  { id: "planos", frames: F("p1", 12, 150), voz: "p1" },
+  { id: "cta", frames: F("c1", 8, 170), voz: "c1" },
 ];
+const R15_V = ["b1", "b2", "b3", "b4"];
+const R15_Q = R15_V.map((v) => F(v, 4, 36));
 export const CENAS_15: Cena[] = [
-  { id: "gancho", frames: 66 },
-  { id: "virada", frames: 90 },
-  { id: "arsenal", frames: 4 * 46, itens: RESUMO_15.map((i) => ARSENAL[i]), porItem: 46 },
-  { id: "cta", frames: 110 },
+  { id: "gancho", frames: F("x1", 10, 50), voz: "x1" },
+  { id: "virada", frames: F("x3", 12, 90), voz: "x3" },
+  { id: "arsenal", frames: soma(R15_Q), itens: RESUMO_15.map((i) => ARSENAL[i]), vozes: R15_V, quadros: R15_Q },
+  { id: "cta", frames: F("x7", 23, 90), voz: "x7" },
 ];
 export const totalCenas = (c: Cena[]) => c.reduce((a, s) => a + s.frames, 0);
 const inicio = (c: Cena[]) => c.reduce<number[]>((a, s, i) => [...a, i ? a[i - 1] + c[i - 1].frames : 0], []);
@@ -148,11 +168,11 @@ const Scan: React.FC<{ at: number }> = ({ at }) => {
 };
 
 // ---------------- cenas ----------------
-const Gancho: React.FC = () => {
+const Gancho: React.FC<{ voz?: string }> = ({ voz }) => {
   const f = useCurrentFrame();
-  const l = [4, 26, 40, 54];
+  const l = [4, w(voz, "mas", 26) - 2, w(voz, "sua", 40) - 2, w(voz, "cobra", 54) - 2];
   const s = l.map((x) => useIn(x, { damping: 13, stiffness: 380, mass: 0.6 }));
-  const shake = f >= 40 && f < 52 ? Math.sin(f * 2.4) * 9 : 0;
+  const shake = f >= l[2] && f < l[2] + 12 ? Math.sin(f * 2.4) * 9 : 0;
   return (
     <AbsoluteFill style={{ background: "#000", transform: `translateX(${shake}px)` }}>
       <div style={{ position: "absolute", left: 90, right: 90, top: 520 }}>
@@ -162,16 +182,19 @@ const Gancho: React.FC = () => {
         <Big size={150} style={{ opacity: s[3] }}>cobra?</Big>
       </div>
       <Sfx nome="radio" at={2} vol={0.5} />
-      <Sfx nome="boom" at={40} vol={0.55} dur={40} />
+      <Sfx nome="boom" at={l[2]} vol={0.55} dur={40} />
     </AbsoluteFill>
   );
 };
 
-const Problema: React.FC = () => {
+const Problema: React.FC<{ voz?: string }> = ({ voz }) => {
+  const tb = w(voz, "nao", 28) - 1;
+  const tc = w(voz, "pegadinha", 72) - 2;
+  const td = w(voz, "derruba", 98) - 1;
   const a = useIn(2);
-  const b = useIn(28, { damping: 12, stiffness: 400, mass: 0.6 });
-  const c = useIn(72);
-  const d = useIn(98, { damping: 12, stiffness: 400, mass: 0.6 });
+  const b = useIn(tb, { damping: 12, stiffness: 400, mass: 0.6 });
+  const c = useIn(tc);
+  const d = useIn(td, { damping: 12, stiffness: 400, mass: 0.6 });
   return (
     <AbsoluteFill>
       <Mono size={30} color={K.red} style={{ position: "absolute", left: 90, top: 330, opacity: a }}>⚠ ALERTA DE INTELIGÊNCIA</Mono>
@@ -181,8 +204,8 @@ const Problema: React.FC = () => {
         <Big size={104} style={{ marginTop: 70, opacity: c }}>Pegadinha sem explicação</Big>
         <Big size={130} color={K.red} style={{ opacity: d, transform: `scale(${interpolate(d, [0, 1], [1.6, 1])})`, transformOrigin: "left" }}>derruba.</Big>
       </div>
-      <Sfx nome="erro" at={28} vol={0.35} />
-      <Sfx nome="erro" at={98} vol={0.35} />
+      <Sfx nome="erro" at={tb} vol={0.25} />
+      <Sfx nome="erro" at={td} vol={0.25} />
     </AbsoluteFill>
   );
 };
@@ -284,10 +307,11 @@ const ItemTela: React.FC<{ it: Item; idx: number; n: number; selo?: string }> = 
   );
 };
 
-const Arsenal: React.FC<{ itens: Item[]; por: number }> = ({ itens, por }) => (
+const Arsenal: React.FC<{ itens: Item[]; vozes: string[]; quadros: number[] }> = ({ itens, vozes, quadros }) => (
   <AbsoluteFill>
     {itens.map((it, i) => (
-      <Sequence key={it.t} from={i * por} durationInFrames={por}>
+      <Sequence key={it.t} from={soma(quadros.slice(0, i))} durationInFrames={quadros[i]}>
+        <Voz voz={vozes[i]} />
         <ItemTela it={it} idx={i} n={itens.length} />
         <Scan at={0} />
         <Sfx nome="scan" vol={0.35} dur={20} />
@@ -296,12 +320,12 @@ const Arsenal: React.FC<{ itens: Item[]; por: number }> = ({ itens, por }) => (
   </AbsoluteFill>
 );
 
-const EmBreve: React.FC = () => {
-  const por = 114;
+const EmBreve: React.FC<{ vozes: string[]; quadros: number[] }> = ({ vozes, quadros }) => {
   return (
     <AbsoluteFill>
       {EM_BREVE.map((it, i) => (
-        <Sequence key={it.t} from={i * por} durationInFrames={por}>
+        <Sequence key={it.t} from={soma(quadros.slice(0, i))} durationInFrames={quadros[i]}>
+          <Voz voz={vozes[i]} />
           <ItemTela it={{ ...it, sub: undefined }} idx={i} n={2} selo="// PRÓXIMA MISSÃO" />
           <Mono size={32} color={K.white} style={{ position: "absolute", left: 90, right: 90, top: 1280, textAlign: "center", lineHeight: 1.4 }}>{it.sub}</Mono>
           <div style={{ position: "absolute", right: 90, top: 700 }}><Carimbo t="EM BREVE" at={6} size={60} rot={10} cor={K.green} /></div>
@@ -339,10 +363,10 @@ const Planos: React.FC = () => (
   </AbsoluteFill>
 );
 
-const Cta: React.FC<PromoProps & { frames: number }> = ({ parceiro, cupom, frames }) => {
+const Cta: React.FC<PromoProps & { frames: number; voz?: string }> = ({ parceiro, cupom, frames, voz }) => {
   const a = useIn(4);
   const box = useIn(16);
-  const fim = Math.round(frames * 0.5);
+  const fim = w(voz, "sua", Math.round(frames * 0.5)) - 2;
   const z = useIn(fim, { damping: 14, stiffness: 300, mass: 0.6 });
   const vazio = !parceiro.trim() && !cupom.trim();
   return (
@@ -375,14 +399,15 @@ const Promo: React.FC<PromoProps & { cenas: Cena[]; musica: string }> = ({ parce
   const st = inicio(cenas);
   const tot = totalCenas(cenas);
   const f = useCurrentFrame();
-  const vol = interpolate(f, [tot - 20, tot], [0.55, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const vol = interpolate(f, [tot - 20, tot], [0.3, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ background: K.bg }}>
       <Fundo total={tot} />
       {cenas.map((c, i) => (
         <Sequence key={c.id + i} from={st[i]} durationInFrames={c.frames} name={c.id}>
-          {c.id === "gancho" ? <Gancho /> : c.id === "problema" ? <Problema /> : c.id === "virada" ? <Virada /> : c.id === "arsenal" ? <Arsenal itens={c.itens!} por={c.porItem!} /> : c.id === "embreve" ? <EmBreve /> : c.id === "planos" ? <Planos /> : <Cta parceiro={parceiro} cupom={cupom} frames={c.frames} />}
+          {c.id === "gancho" ? <Gancho voz={c.voz} /> : c.id === "problema" ? <Problema voz={c.voz} /> : c.id === "virada" ? <Virada /> : c.id === "arsenal" ? <Arsenal itens={c.itens!} vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "embreve" ? <EmBreve vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "planos" ? <Planos /> : <Cta parceiro={parceiro} cupom={cupom} frames={c.frames} voz={c.voz} />}
           {c.id !== "arsenal" ? <Scan at={0} /> : null}
+          <Voz voz={c.voz} />
           {i > 0 && c.id !== "arsenal" ? <Sfx nome="radio" vol={0.35} dur={20} /> : null}
         </Sequence>
       ))}

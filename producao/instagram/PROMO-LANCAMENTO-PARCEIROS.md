@@ -15,7 +15,11 @@ scripts/render-parceiro.sh "@professorfulano" "FULANO10"
 ```
 Me passa a lista de parceiros e cupons que eu gero todos.
 
-**O vídeo é feito para assistir sem som**, com texto grande o tempo todo. A trilha é original (tática, com batida) e tem efeitos de rádio, carimbo e scan.
+**Narração do Eduardo** em todas as cenas, e o tempo de cada cena acompanha a fala. O texto continua grande o tempo todo, para quem assiste sem som. A trilha é original (tática, com batida, em volume baixo sob a voz) e tem efeitos de rádio, carimbo e scan.
+
+**Narração (60 s):** "Você estuda… mas sabe o que a sua banca cobra? Questão genérica não aprova. Pegadinha sem explicação derruba. Chegou a Operação Aprovação: simulados táticos para concurso policial. Simulados no estilo da banca do seu edital. Mais de 44 mil questões, revisadas uma a uma. Gabarito comentado: a lei, o porquê e a pegadinha. Cadastre o seu edital em PDF. Prova impressa, com cartão-resposta e QR Code. Correção pela câmera do celular. Caderno de Erros e Modo Redenção. Flashcards com missão do dia. Raio-X Tático por matéria. Bússola Tática: o que a sua banca mais cobra. Correção de redação por foto. Ranking Nacional. E o QG, a Área do Combatente. Em breve: Cronograma Tático, montado pela data da sua prova. E o Planejamento do TAF, integrado ao seu cronograma. Planos mensal, semestral, anual por 95 centavos por dia, e simulado avulso. Lançamento dia 3 de dezembro. Use o cupom do seu parceiro e garanta condição especial. Sua aprovação é uma operação. Comece a sua."
+
+**Narração (15 s):** "Você sabe o que a sua banca cobra? Operação Aprovação: simulados táticos para concurso policial. No estilo da sua banca. Mais de 44 mil questões. Gabarito comentado. Correção pela câmera. Lançamento 3 de dezembro. Use o cupom do seu parceiro!"
 
 ## Roteiro na tela (60 s)
 
