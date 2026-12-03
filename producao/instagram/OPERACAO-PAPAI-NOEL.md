@@ -4,7 +4,7 @@
 
 | Vídeo | Duração | Uso | Som |
 |---|---|---|---|
-| `operacao-papai-noel-A-whatsapp.mp4` | 41 s | **Só no grupo** | Música "Operação Papai Noel" + efeitos + narração. ⏳ **Falta o mp3 da música** |
+| `operacao-papai-noel-A-whatsapp.mp4` | 48 s | **Só no grupo** | Música "Operação Papai Noel" + efeitos + narração |
 | `operacao-papai-noel-B-anuncio.mp4` | 41 s | Instagram / TikTok | Efeitos originais + narração, **sem música** (escolha o som no app) |
 | `central-chamando.mp4` | 23 s | Anúncio | Narração + trilha original |
 | `erro-que-reprova.mp4` | 27 s | Anúncio | Narração + trilha original |
@@ -24,6 +24,7 @@
 
 | Tempo | Tela |
 |---|---|
+| **Só na A: 0–6,7 s** | **Música solo.** "25 de dezembro, quando o galo deu sinal…": relógio 23:59 correndo até **00:00:00** → no "Operação Papai Noel, teve ceia de Natal" entra o título com clarão, giroflex e carimbo **DEFLAGRADA**. Depois tudo segue como na B (some 6,7 s aos tempos abaixo) |
 | 0–5 s | Chiado de TV, "📻 CANAL 03 · 146.520 MHz", texto digitando "CENTRAL → TODAS AS EQUIPES", **OPERAÇÃO PAPAI NOEL** + carimbo **AUTORIZADA** |
 | 5–9 s | Dossiê de papel pardo: **ALVO: A SUA PROVA** · **MISSÃO: NEUTRALIZAR CADA PONTO FRACO** + carimbo CONFIDENCIAL + som de recarga |
 | 9–26 s | **4 alvos de tiro:** a mira entra, trava ("ALVO TRAVADO"), tiro, clarão, tremida, o alvo tomba e cai o carimbo **NEUTRALIZADO**. Embaixo aparece a arma da plataforma, com gravação real em visão noturna. Contador "NEUTRALIZADOS 1/4 … 4/4" |
@@ -122,13 +123,14 @@ O erro que reprova em concurso policial: errar de novo o que você já errou no 
 
 ---
 
-## Para quando a música chegar
+## Mixagem da versão A
 
-1. Salve o mp3 em `video-bussola-tiktok/public/operacao/musica-natal.mp3`.
-2. Rode o comando abaixo, de dentro de `video-bussola-tiktok`:
+- **Abertura (0–6,7 s):** a música toca alta e sozinha.
+- **Quando o Eduardo fala:** a música desce sozinha para 16% e volta a 42% nas pausas. Conferi pela transcrição que a narração fica clara por cima da letra.
+- **Final:** a música some nos últimos 1,5 s.
+- **Arquivo da música:** fica em `video-bussola-tiktok/public/operacao/musica-natal.mp3`, fora do git, porque é de terceiros. Para renderizar a A de novo, coloque o mp3 nesse caminho e rode o comando abaixo, de dentro de `video-bussola-tiktok`:
 ```
 npx remotion render src/index.ts OperacaoPapaiNoel-A-WhatsApp out/operacao/operacao-papai-noel-A-whatsapp.mp4 --codec=h264 --crf=18
 ```
-A música toca a 42% por baixo da narração e some no final. O resto é igual à versão B.
 
 **Se regravar as falas da Central:** rode `scripts/radio.sh` nos `.wav` de o1, o2, o9, k1 e k7 depois do `processa_voz.py`, porque ele regrava os arquivos sem o filtro de rádio.

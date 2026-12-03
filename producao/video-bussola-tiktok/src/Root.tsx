@@ -25,7 +25,7 @@ import { CENAS_15, CENAS_60, CENAS_SITE_15, CENAS_SITE_60, Promo15, Promo60, Pro
 import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relampago";
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
-import { CentralChamando, OperacaoNatalA, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL } from "./operacao/Operacao";
+import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL } from "./operacao/Operacao";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 
@@ -54,7 +54,7 @@ export const RemotionRoot: React.FC = () => (
       {RELAMPAGOS.map((r) => (
         <Composition key={r.id} id={`Relampago-${r.id}`} component={relampagoVideo(r)} durationInFrames={RELAMPAGO_FRAMES} fps={FPS} width={WIDTH} height={HEIGHT} />
       ))}
-      <Composition id="OperacaoPapaiNoel-A-WhatsApp" component={OperacaoNatalA} durationInFrames={TOTAL_NATAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="OperacaoPapaiNoel-A-WhatsApp" component={OperacaoNatalA} durationInFrames={TOTAL_NATAL + INTRO_A} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="OperacaoPapaiNoel-B-Anuncio" component={OperacaoNatalB} durationInFrames={TOTAL_NATAL} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CentralChamando" component={CentralChamando} durationInFrames={TOTAL_CENTRAL} fps={FPS} width={WIDTH} height={HEIGHT} />
       {DICAS.map((d) => <Composition key={d.id} id={`Dica-${d.id}`} component={dicaVideo(d)} durationInFrames={totalDica(d)} fps={FPS} width={WIDTH} height={HEIGHT} />)}

@@ -344,28 +344,83 @@ const Fim: React.FC<{ c: Cena }> = ({ c }) => {
   );
 };
 
-export const OperacaoNatal: React.FC<{ musica?: string }> = ({ musica }) => {
-  const st = inicios(CENAS_NATAL);
-  let ai = 0;
+/** Versão A: abre com a música solo ("25 de dezembro… / Operação Papai Noel, teve ceia de Natal"), ~150 BPM. */
+export const INTRO_A = 201; // 6,7 s
+const OPERACAO_NA_LETRA = 104; // "Operação Papai Noel" começa em ~3,45 s
+const IntroMusica: React.FC = () => {
+  const f = useCurrentFrame();
+  const seg = Math.min(59, Math.floor((f / OPERACAO_NA_LETRA) * 60));
+  const antes = f < OPERACAO_NA_LETRA;
+  const t = useIn(OPERACAO_NA_LETRA, { damping: 12, stiffness: 240, mass: 0.6 });
+  const pulso = 1 + (f % 24 < 3 ? 0.04 : 0);
   return (
-    <AbsoluteFill style={{ background: K.bg }}>
-      <Fundo total={TOTAL_NATAL} rodape="OPERAÇÃO PAPAI NOEL" topo="CENTRAL // CANAL 03 ● REC" contagem={false} />
-      {CENAS_NATAL.map((c, i) => {
-        const idx = c.id === "alvo" ? ai++ : -1;
-        return (
-          <Sequence key={c.voz} from={st[i]} durationInFrames={c.frames} name={`${c.id}-${c.voz}`}>
-            {c.id === "abertura" ? <Abertura c={c} /> : c.id === "briefing" ? <Briefing c={c} /> : c.id === "alvo" ? <AlvoTela c={c} i={idx} /> : c.id === "lancamento" ? <Lancamento c={c} /> : c.id === "presente" ? <Cupom c={c} /> : <Fim c={c} />}
-            {i > 0 && c.id !== "fim" ? <Scan at={0} /> : null}
-            <P.Voz c={c} />
-            {i > 0 && c.id !== "alvo" ? <Sfx nome="radio" vol={0.35} dur={20} /> : null}
-          </Sequence>
-        );
-      })}
-      {musica ? <Audio src={staticFile(musica)} volume={(fr) => 0.42 * interpolate(fr, [TOTAL_NATAL - 40, TOTAL_NATAL], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} /> : null}
+    <AbsoluteFill>
+      {antes ? (
+        <AbsoluteFill>
+          <Mono size={34} color={K.green} style={{ position: "absolute", left: 0, right: 0, top: 520, textAlign: "center", letterSpacing: 6 }}>25 DE DEZEMBRO</Mono>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 600, textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 170, color: K.gold, transform: `scale(${pulso})` }}>23:59:{String(seg).padStart(2, "0")}</div>
+          <Digita t="QUANDO O GALO DEU SINAL…" at={30} vel={1.1} size={40} color={K.white} style={{ position: "absolute", left: 0, right: 0, top: 860, textAlign: "center" }} />
+        </AbsoluteFill>
+      ) : (
+        <AbsoluteFill>
+          <Giroflex at={OPERACAO_NA_LETRA} />
+          <div style={{ position: "absolute", left: 0, right: 0, top: 470, textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 120, color: K.red }}>00:00:00</div>
+          <div style={{ position: "absolute", left: 60, right: 60, top: 660, textAlign: "center", opacity: t, transform: `scale(${0.7 + t * 0.3})` }}>
+            <Big size={160}>Operação</Big>
+            <Big size={160} color={K.red}>Papai Noel</Big>
+          </div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 1080, textAlign: "center" }}><Carimbo t="DEFLAGRADA" at={OPERACAO_NA_LETRA + 48} cor={K.gold} size={96} /></div>
+        </AbsoluteFill>
+      )}
+      <Clarão at={OPERACAO_NA_LETRA} />
+      <Sfx nome="boom" at={OPERACAO_NA_LETRA} vol={0.55} dur={40} />
+      <Sfx nome="carimbo" at={OPERACAO_NA_LETRA + 48} vol={0.6} dur={25} />
+      <Sfx nome="sirene" at={OPERACAO_NA_LETRA + 2} vol={0.25} dur={45} />
     </AbsoluteFill>
   );
 };
-export const OperacaoNatalA: React.FC = () => <OperacaoNatal musica="operacao/musica-natal.mp3" />;
+
+/** trechos (em frames) em que o Eduardo está falando, para abaixar a música */
+const falas = (desloc: number) => {
+  const st = inicios(CENAS_NATAL);
+  return CENAS_NATAL.map((c, i) => [desloc + st[i] + c.atraso, desloc + st[i] + c.atraso + Math.ceil(NN.cenas[c.voz].duracao * 30)] as const);
+};
+
+export const OperacaoNatal: React.FC<{ musica?: string; intro?: number }> = ({ musica, intro = 0 }) => {
+  const st = inicios(CENAS_NATAL);
+  const total = TOTAL_NATAL + intro;
+  const fl = falas(intro);
+  const volMusica = (fr: number) => {
+    if (fr < intro) return 0.85;
+    let d = 99;
+    for (const [a, b] of fl) d = Math.min(d, fr >= a && fr <= b ? 0 : Math.min(Math.abs(fr - a), Math.abs(fr - b)));
+    const base = interpolate(d, [0, 10], [0.16, 0.42], { extrapolateRight: "clamp" });
+    const entrada = interpolate(fr, [intro, intro + 12], [0.85 / base, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    return base * Math.max(1, entrada) * interpolate(fr, [total - 45, total], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  };
+  let ai = 0;
+  return (
+    <AbsoluteFill style={{ background: K.bg }}>
+      <Fundo total={total} rodape="OPERAÇÃO PAPAI NOEL" topo="CENTRAL // CANAL 03 ● REC" contagem={false} />
+      {intro ? <Sequence durationInFrames={intro} name="intro-musica"><IntroMusica /></Sequence> : null}
+      <Sequence from={intro} layout="none">
+        {CENAS_NATAL.map((c, i) => {
+          const idx = c.id === "alvo" ? ai++ : -1;
+          return (
+            <Sequence key={c.voz} from={st[i]} durationInFrames={c.frames} name={`${c.id}-${c.voz}`}>
+              {c.id === "abertura" ? <Abertura c={c} /> : c.id === "briefing" ? <Briefing c={c} /> : c.id === "alvo" ? <AlvoTela c={c} i={idx} /> : c.id === "lancamento" ? <Lancamento c={c} /> : c.id === "presente" ? <Cupom c={c} /> : <Fim c={c} />}
+              {i > 0 && c.id !== "fim" ? <Scan at={0} /> : null}
+              <P.Voz c={c} />
+              {i > 0 && c.id !== "alvo" ? <Sfx nome="radio" vol={0.35} dur={20} /> : null}
+            </Sequence>
+          );
+        })}
+      </Sequence>
+      {musica ? <Audio src={staticFile(musica)} volume={volMusica} /> : null}
+    </AbsoluteFill>
+  );
+};
+export const OperacaoNatalA: React.FC = () => <OperacaoNatal musica="operacao/musica-natal.mp3" intro={INTRO_A} />;
 export const OperacaoNatalB: React.FC = () => <OperacaoNatal />;
 
 // ================= CENTRAL CHAMANDO =================
