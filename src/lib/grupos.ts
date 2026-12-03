@@ -23,7 +23,7 @@ export function linkDeGrupo(url: string): string {
 }
 
 /**
- * Grupos de estudo da página /grupos, na ordem de exibição.
+ * Grupos de estudo da página /comece, na ordem de exibição.
  * Grupos sem convite válido ficam ocultos. `destaque` (ex.: ?g=pmsp vindo de um anúncio) sobe o grupo para o topo.
  */
 export function getGrupos(destaque?: string, settings: Settings = CONFIG): Grupo[] {
@@ -36,5 +36,29 @@ export function getGrupos(destaque?: string, settings: Settings = CONFIG): Grupo
   ];
   const ativos = grupos.filter((g) => g.href.length > 0);
   const i = ativos.findIndex((g) => g.id === destaque);
-  return i > 0 ? [ativos[i], ...ativos.slice(0, i), ...ativos.slice(i + 1)] : ativos;
+  return i > 0 ? [ativos[i]!, ...ativos.slice(0, i), ...ativos.slice(i + 1)] : ativos;
+}
+
+export type OfertaPlataforma = {
+  /** link da plataforma; com cupom ativo, leva ?cupom= para ele ser aplicado sozinho */
+  href: string;
+  cupom: { codigo: string; desconto: string; ate: string } | null;
+};
+
+type SettingsOferta = Pick<typeof CONFIG, "simuladosUrl" | "cupomLancamento">;
+
+/** Data de hoje em UTC (AAAA-MM-DD): a plataforma valida o cupom com current_date do banco, que é UTC (vira às 21h de Brasília). */
+export function hojeCupom(agora: Date = new Date()): string {
+  return agora.toISOString().slice(0, 10);
+}
+
+/** Card da plataforma no topo da /comece. null sem plataforma configurada; cupom some depois de validoAte. */
+export function getOfertaPlataforma(hoje: string = hojeCupom(), settings: SettingsOferta = CONFIG): OfertaPlataforma | null {
+  const base = settings.simuladosUrl.trim().replace(/\/+$/, "");
+  if (!/^https:\/\//.test(base)) return null;
+  const c = settings.cupomLancamento;
+  const codigo = c.codigo.trim().toUpperCase();
+  if (!/^[A-Z0-9]{3,30}$/.test(codigo) || hoje > c.validoAte) return { href: base, cupom: null };
+  const [, m, d] = c.validoAte.split("-");
+  return { href: `${base}/?cupom=${codigo}`, cupom: { codigo, desconto: c.desconto, ate: `${d}/${m}` } };
 }

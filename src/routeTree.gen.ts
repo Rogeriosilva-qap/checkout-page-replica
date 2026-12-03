@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ComeceRouteImport } from './routes/comece'
 import { Route as ConcurseiroCiberneticoRouteImport } from './routes/concurseiro-cibernetico'
 import { Route as ExplicarQuestaoRouteImport } from './routes/explicar-questao'
 import { Route as GruposRouteImport } from './routes/grupos'
@@ -23,6 +24,11 @@ import { Route as TermosDeUsoRouteImport } from './routes/termos-de-uso'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ComeceRoute = ComeceRouteImport.update({
+  id: '/comece',
+  path: '/comece',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ConcurseiroCiberneticoRoute = ConcurseiroCiberneticoRouteImport.update({
@@ -73,6 +79,7 @@ const TermosDeUsoRoute = TermosDeUsoRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/comece': typeof ComeceRoute
   '/concurseiro-cibernetico': typeof ConcurseiroCiberneticoRoute
   '/explicar-questao': typeof ExplicarQuestaoRoute
   '/grupos': typeof GruposRoute
@@ -85,6 +92,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/comece': typeof ComeceRoute
   '/concurseiro-cibernetico': typeof ConcurseiroCiberneticoRoute
   '/explicar-questao': typeof ExplicarQuestaoRoute
   '/grupos': typeof GruposRoute
@@ -98,6 +106,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/comece': typeof ComeceRoute
   '/concurseiro-cibernetico': typeof ConcurseiroCiberneticoRoute
   '/explicar-questao': typeof ExplicarQuestaoRoute
   '/grupos': typeof GruposRoute
@@ -112,6 +121,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/comece'
     | '/concurseiro-cibernetico'
     | '/explicar-questao'
     | '/grupos'
@@ -124,6 +134,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/comece'
     | '/concurseiro-cibernetico'
     | '/explicar-questao'
     | '/grupos'
@@ -136,6 +147,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/comece'
     | '/concurseiro-cibernetico'
     | '/explicar-questao'
     | '/grupos'
@@ -149,6 +161,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ComeceRoute: typeof ComeceRoute
   ConcurseiroCiberneticoRoute: typeof ConcurseiroCiberneticoRoute
   ExplicarQuestaoRoute: typeof ExplicarQuestaoRoute
   GruposRoute: typeof GruposRoute
@@ -167,6 +180,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/comece': {
+      id: '/comece'
+      path: '/comece'
+      fullPath: '/comece'
+      preLoaderRoute: typeof ComeceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/concurseiro-cibernetico': {
@@ -237,6 +257,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ComeceRoute: ComeceRoute,
   ConcurseiroCiberneticoRoute: ConcurseiroCiberneticoRoute,
   ExplicarQuestaoRoute: ExplicarQuestaoRoute,
   GruposRoute: GruposRoute,

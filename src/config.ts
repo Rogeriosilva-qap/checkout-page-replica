@@ -9,7 +9,9 @@ export const CONFIG = {
   kitSeparatePriceText: "R$ 94,00", // Soma dos dois e-books comprados separadamente (âncora real).
   cyberWaitlistUrl: "https://chat.whatsapp.com/JjnVbBHGjnT2OlG8TznUPo", // Grupo de espera da plataforma de simulados. Vazio = botão do grupo fica oculto.
   missaoGoiasUrl: "https://chat.whatsapp.com/Cho0lxWH2BGLVDJr1qsLYY", // Grupo gratuito de estudos PMGO e PCGO. Vazio = item oculto.
-  // Grupos de estudo (página /grupos). Link de convite do WhatsApp; vazio = grupo oculto. PMGO usa missaoGoiasUrl.
+  // Cupom de lançamento da plataforma, mostrado no topo da página /comece. Igual ao valido_ate do cupom na plataforma (vale até 21h de Brasília desse dia); depois o selo some sozinho. codigo vazio = sem selo.
+  cupomLancamento: { codigo: "LANCAMENTO15", desconto: "15%", validoAte: "2026-12-10" },
+  // Grupos de estudo (página /comece; /grupos redireciona). Link de convite do WhatsApp; vazio = grupo oculto. PMGO usa missaoGoiasUrl.
   grupoPcmgUrl: "https://chat.whatsapp.com/GHbygdEIv3WAGCUY60MeuJ",
   grupoPmspUrl: "https://chat.whatsapp.com/FTRARmph5ah8aGKD2JkaZV",
   grupoPctoUrl: "https://chat.whatsapp.com/JCtAe84xBa4HhP9ZLBDA3c",
