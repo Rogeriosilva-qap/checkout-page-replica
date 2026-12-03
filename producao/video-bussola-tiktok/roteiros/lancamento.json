@@ -25,7 +25,11 @@
  ],
  [
   "l7",
-  "Você cadastra o seu edital, e o simulado vem no estilo da sua banca."
+  "Escolhe o seu concurso, e o simulado vem no estilo da sua banca."
+ ],
+ [
+  "l7b",
+  "Não encontrou o seu concurso? Cadastra o seu edital."
  ],
  [
   "l8",

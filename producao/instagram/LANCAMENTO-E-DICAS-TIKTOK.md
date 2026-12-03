@@ -4,7 +4,7 @@
 
 | Vídeo | Duração | Quando postar |
 |---|---|---|
-| `lancamento.mp4` | 51 s | **Amanhã (04/12)**, Instagram (Reels) e TikTok |
+| `lancamento.mp4` | 54 s | **Amanhã (04/12)**, Instagram (Reels) e TikTok |
 | `dica-erro.mp4` | 29 s | 05/12 |
 | `dica-cebraspe.mp4` | 26 s | 07/12 |
 | `dica-correcao.mp4` | 26 s | 09/12 |
@@ -51,16 +51,16 @@ O vídeo "trava na questão" foi impulsionado porque as pessoas o **acharam pela
 **Estratégia:** começa pela **dor de quem compra simulado**, nesta ordem: questão genérica que ilude, gabarito seco sem a pegadinha, o mesmo erro se repetindo sem saber a matéria. Cada dor tem a sua solução na plataforma, mostrada com gravação real. Fecha com o **plano gratuito**, porque tira a objeção do preço sem citar o desconto do grupo, e pede para **comentar a banca**, o que gera comentário e sinaliza utilidade.
 
 **Narração (Eduardo):**
-> "Você vai bem no simulado… e mal na prova? Se você estuda pra concurso policial, o problema pode ser o simulado que você faz. Questão genérica, sem a cara da sua banca. Você acerta… e se ilude. Gabarito seco: só a letra. Ninguém te mostra a pegadinha. E você erra a mesma coisa de novo, sem saber qual matéria está te derrubando. Foi por isso que a gente criou a Operação Aprovação. E ela já está no ar. Você cadastra o seu edital, e o simulado vem no estilo da sua banca. São mais de quarenta e quatro mil questões, com gabarito comentado: a lei, o porquê e a pegadinha. Dá pra imprimir a prova e corrigir com a câmera do celular. Cada erro vai pro Caderno de Erros, e o Raio-X mostra a matéria que está te derrubando. E tem plano gratuito: um simulado por mês, pra você testar. Acesse: simulados operação aprovação, ponto com, ponto br. E comenta aqui qual é a sua banca."
+> "Você vai bem no simulado… e mal na prova? Se você estuda pra concurso policial, o problema pode ser o simulado que você faz. Questão genérica, sem a cara da sua banca. Você acerta… e se ilude. Gabarito seco: só a letra. Ninguém te mostra a pegadinha. E você erra a mesma coisa de novo, sem saber qual matéria está te derrubando. Foi por isso que a gente criou a Operação Aprovação. E ela já está no ar. Escolhe o seu concurso, e o simulado vem no estilo da sua banca. Não encontrou o seu concurso? Cadastra o seu edital. São mais de quarenta e quatro mil questões, com gabarito comentado: a lei, o porquê e a pegadinha. Dá pra imprimir a prova e corrigir com a câmera do celular. Cada erro vai pro Caderno de Erros, e o Raio-X mostra a matéria que está te derrubando. E tem plano gratuito: um simulado por mês, pra você testar. Acesse: simulados operação aprovação, ponto com, ponto br. E comenta aqui qual é a sua banca."
 
 | Tempo | Tela |
 |---|---|
 | 0–8 s | 📈 VAI BEM NO SIMULADO… → 📉 E MAL NA PROVA? → 🚔 CONCURSO POLICIAL? → 🤔 O PROBLEMA PODE SER O SIMULADO |
 | 8–21 s | As 3 dores: questão genérica / sem a cara da sua banca / acerta… e se ilude · gabarito seco / cadê a pegadinha? · erra a mesma coisa / qual matéria te derruba? |
 | 21–25 s | Selo + OPERAÇÃO APROVAÇÃO → 🟢 JÁ ESTÁ NO AR |
-| 25–41 s | Soluções: edital + chips das bancas · +44 mil questões · gabarito comentado (gravação) · imprime / corrige pela câmera (gravação) · Caderno de Erros (gravação) · Raio-X (tela) |
-| 41–44 s | 🆓 PLANO GRATUITO · 1 SIMULADO POR MÊS |
-| 44–51 s | Domínio + selo do plano gratuito → 💬 COMENTA A SUA BANCA 👇 |
+| 25–44 s | Soluções: escolhe o seu concurso + chips das bancas · não encontrou? cadastra o seu edital · +44 mil questões · gabarito comentado (gravação) · imprime / corrige pela câmera (gravação) · Caderno de Erros (gravação) · Raio-X (tela) |
+| 44–47 s | 🆓 PLANO GRATUITO · 1 SIMULADO POR MÊS |
+| 47–54 s | Domínio + selo do plano gratuito → 💬 COMENTA A SUA BANCA 👇 |
 
 ### Legenda: Instagram
 ```
@@ -70,7 +70,8 @@ Você vai bem no simulado… e mal na prova?
 Quase sempre o problema é o simulado: questão genérica, gabarito seco e o mesmo erro se repetindo.
 
 A Operação Aprovação já está no ar:
-✅ Você cadastra o seu edital e o simulado vem no estilo da sua banca (Cebraspe, FGV, AOCP, IDECAN, IBFC, FCC, Vunesp…)
+✅ Escolhe o seu concurso e o simulado vem no estilo da sua banca (Cebraspe, FGV, AOCP, IDECAN, IBFC, FCC, Vunesp…)
+✅ Não encontrou o seu concurso? Cadastra o seu edital
 ✅ +44 mil questões revisadas, com gabarito comentado: a lei, o porquê e a pegadinha
 ✅ Prova impressa com cartão-resposta e correção pela câmera do celular
 ✅ Caderno de Erros + Modo Redenção e Raio-X Tático por matéria
@@ -85,7 +86,7 @@ A Operação Aprovação já está no ar:
 
 ### Legenda: TikTok
 ```
-Simulado para concurso policial no estilo da sua banca 🎯 Vai bem no simulado e mal na prova? O problema pode ser o simulado. Na Operação Aprovação você cadastra o seu edital e faz questões no estilo da banca (Cebraspe, FGV, AOCP, Vunesp…), com gabarito comentado, correção pela câmera e caderno de erros. Tem plano gratuito: 1 simulado por mês. Link na bio. Comenta a sua banca 👇 #concursopolicial #simulado #concursopm #operacaoaprovacao #pm
+Simulado para concurso policial no estilo da sua banca 🎯 Vai bem no simulado e mal na prova? O problema pode ser o simulado. Na Operação Aprovação você escolhe o seu concurso e faz questões no estilo da banca (Cebraspe, FGV, AOCP, Vunesp…); não achou o seu, cadastra o edital, com gabarito comentado, correção pela câmera e caderno de erros. Tem plano gratuito: 1 simulado por mês. Link na bio. Comenta a sua banca 👇 #concursopolicial #simulado #concursopm #operacaoaprovacao #pm
 ```
 
 **Dicas para o lançamento:**
