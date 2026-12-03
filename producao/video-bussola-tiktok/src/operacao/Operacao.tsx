@@ -261,7 +261,6 @@ const AlvoTela: React.FC<{ c: Cena; i: number }> = ({ c, i }) => {
         {a.cam ? <Camera src={a.cam.src} img={a.cam.img} pos={a.cam.pos} at={tiro + 10} top={1070} /> : <Chips at={tiro + 10} top={1110} />}
       </Treme>
       <Clarão at={tiro} />
-      <Sfx nome="mira" at={trava - 10} vol={0.45} dur={30} />
       <Sfx nome="tiro" at={tiro} vol={0.8} dur={25} />
       <Sfx nome="impacto" at={tiro + 2} vol={0.55} dur={22} />
       <Sfx nome="carimbo" at={tiro + 4} vol={0.45} dur={25} />
@@ -338,6 +337,7 @@ const Fim: React.FC<{ c: Cena }> = ({ c }) => {
         <Digita t="CÂMBIO, DESLIGO." at={c.atraso} vel={1.2} size={46} color={K.gold} />
       </div>
       <Onda top={1680} ativo={f > c.atraso && f < c.atraso + 30} />
+      <Sfx nome="estatica" vol={0.4} dur={9} />
       <Sfx nome="bipe" at={c.atraso + Math.ceil(NN.cenas[c.voz].duracao * 30)} vol={0.6} dur={20} />
       <Sfx nome="estatica" at={c.frames - 12} vol={0.4} dur={12} />
     </Apaga>
