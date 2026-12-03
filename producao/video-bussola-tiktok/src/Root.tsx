@@ -25,7 +25,7 @@ import { CENAS_15, CENAS_60, CENAS_SITE_15, CENAS_SITE_60, Promo15, Promo60, Pro
 import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relampago";
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
-import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, totalNacional } from "./anuncio/Anuncio";
+import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
 import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL } from "./operacao/Operacao";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
@@ -62,6 +62,12 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="AnuncioNacional-h2" component={AnuncioNacionalH2} durationInFrames={totalNacional("h2")} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="AnuncioNacional-h3" component={AnuncioNacionalH3} durationInFrames={totalNacional("h3")} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaNacional" component={CapaNacional} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {EDITAIS.map(([e, gs]) => (
+        <React.Fragment key={e.id}>
+          {gs.map((g) => <Composition key={g} id={`Anuncio-${e.id}-${g}`} component={editalVideo(e, g)} durationInFrames={totalEdital(e, g)} fps={FPS} width={WIDTH} height={HEIGHT} />)}
+          <Composition id={`Capa-${e.id}`} component={editalCapa(e)} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+        </React.Fragment>
+      ))}
       {DICAS.map((d) => <Composition key={d.id} id={`Dica-${d.id}`} component={dicaVideo(d)} durationInFrames={totalDica(d)} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="HaverAula" component={HaverAulaVideo} durationInFrames={TOTAL_HAVER_AULA} fps={FPS} width={WIDTH} height={HEIGHT} />
       {SERIE_PORT.map(({ q, Questao, Gabarito }) => (

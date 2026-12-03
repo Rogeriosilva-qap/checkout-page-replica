@@ -318,110 +318,135 @@
   },
   "n3": {
    "arquivo": "voz-anuncio-nacional/n3.mp3",
-   "texto": "Simulados no padrão da sua banca: Cebraspe, Vunesp, FGV, AOCP, Instituto Avalia. São mais de quarenta e cinco mil questões.",
+   "texto": "Simulados no padrão da sua banca: Cebraspe, Vunesp, éfe gê vê, á ó cê pê, Instituto Avalia. São mais de quarenta e cinco mil questões.",
    "velocidade": 1.15,
-   "duracao": 9.848,
-   "fala_fim": 9.799,
+   "duracao": 9.43,
+   "fala_fim": 9.381,
    "palavras": [
     {
      "text": "Simulados",
      "start": 0.0,
-     "end": 0.488
+     "end": 0.499
     },
     {
      "text": "no",
-     "start": 0.522,
-     "end": 0.58
+     "start": 0.534,
+     "end": 0.604
     },
     {
      "text": "padrão",
-     "start": 0.615,
-     "end": 0.871
+     "start": 0.65,
+     "end": 0.917
     },
     {
      "text": "da",
-     "start": 0.906,
-     "end": 0.964
+     "start": 0.952,
+     "end": 1.022
     },
     {
      "text": "sua",
-     "start": 0.998,
-     "end": 1.091
+     "start": 1.057,
+     "end": 1.196
     },
     {
      "text": "banca:",
-     "start": 1.126,
-     "end": 1.509
+     "start": 1.242,
+     "end": 1.672
     },
     {
      "text": "Cebraspe,",
-     "start": 1.66,
-     "end": 2.194
+     "start": 1.881,
+     "end": 2.589
     },
     {
      "text": "Vunesp,",
-     "start": 2.252,
-     "end": 2.81
+     "start": 2.659,
+     "end": 3.286
     },
     {
-     "text": "FGV,",
-     "start": 2.961,
-     "end": 4.122
+     "text": "éfe",
+     "start": 3.471,
+     "end": 3.704
     },
     {
-     "text": "AOCP,",
+     "text": "gê",
+     "start": 3.738,
+     "end": 3.831
+    },
+    {
+     "text": "vê,",
+     "start": 3.878,
+     "end": 4.191
+    },
+    {
+     "text": "á",
      "start": 4.4,
-     "end": 5.573
+     "end": 4.47
+    },
+    {
+     "text": "ó",
+     "start": 4.586,
+     "end": 4.714
+    },
+    {
+     "text": "cê",
+     "start": 4.818,
+     "end": 4.911
+    },
+    {
+     "text": "pê,",
+     "start": 4.981,
+     "end": 5.375
     },
     {
      "text": "Instituto",
-     "start": 5.956,
-     "end": 6.571
+     "start": 5.759,
+     "end": 6.293
     },
     {
      "text": "Avalia.",
-     "start": 6.687,
-     "end": 7.279
+     "start": 6.316,
+     "end": 6.815
     },
     {
      "text": "São",
-     "start": 7.616,
-     "end": 7.755
+     "start": 7.198,
+     "end": 7.384
     },
     {
      "text": "mais",
-     "start": 7.79,
-     "end": 7.93
+     "start": 7.419,
+     "end": 7.57
     },
     {
      "text": "de",
-     "start": 7.953,
-     "end": 8.011
+     "start": 7.593,
+     "end": 7.651
     },
     {
      "text": "quarenta",
-     "start": 8.057,
-     "end": 8.324
+     "start": 7.686,
+     "end": 7.941
     },
     {
      "text": "e",
-     "start": 8.348,
-     "end": 8.371
+     "start": 7.964,
+     "end": 7.988
     },
     {
      "text": "cinco",
-     "start": 8.406,
-     "end": 8.626
+     "start": 8.022,
+     "end": 8.243
     },
     {
      "text": "mil",
-     "start": 8.673,
-     "end": 8.8
+     "start": 8.278,
+     "end": 8.394
     },
     {
      "text": "questões.",
-     "start": 8.835,
-     "end": 9.799
+     "start": 8.429,
+     "end": 9.381
     }
    ]
   },

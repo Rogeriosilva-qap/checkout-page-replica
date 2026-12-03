@@ -8,10 +8,12 @@ import { AbsoluteFill, Audio, Img, interpolate, Loop, OffthreadVideo, Sequence, 
 import { loadFont as loadBC } from "@remotion/google-fonts/BarlowCondensed";
 import { loadFont as loadB } from "@remotion/google-fonts/Barlow";
 import { loadFont as loadJB } from "@remotion/google-fonts/JetBrainsMono";
-import { Layers, Skull, Trophy } from "lucide-react";
+import { Skull, Trophy } from "lucide-react";
 import { Selo } from "../components/assets";
 import type { Narr } from "../kit";
 import nNac from "../data/narracao-anuncio-nacional.json";
+import nPmsp from "../data/narracao-anuncio-pmsp.json";
+import nPmal from "../data/narracao-anuncio-pmal.json";
 
 const BC = loadBC("normal", { weights: ["600", "700"], subsets: ["latin"] }).fontFamily;
 const BA = loadB("normal", { weights: ["500", "600", "700"], subsets: ["latin"] }).fontFamily;
@@ -33,14 +35,15 @@ const VD = 3; // atraso da voz
 
 // ---------------- tempo ----------------
 const nz = (x: string) => x.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-export type Cena = { id: string; voz: string; frames: number };
-const cena = (narr: Narr, id: string, voz: string, pad = 6): Cena => ({ id, voz, frames: Math.ceil(narr.cenas[voz].duracao * 30) + VD + pad });
+export type Cena = { id: string; voz: string; frames: number; n: Narr };
+const cena = (narr: Narr, id: string, voz: string, pad = 6): Cena => ({ id, voz, n: narr, frames: Math.ceil(narr.cenas[voz].duracao * 30) + VD + pad });
 const inicios = (c: Cena[]) => c.reduce<number[]>((a, _, i) => [...a, i ? a[i - 1] + c[i - 1].frames : 0], []);
 export const soma = (c: Cena[]) => c.reduce((a, x) => a + x.frames, 0);
 /** frame (na cena) em que a palavra começa; "palavra#2" = 2ª ocorrência */
 const wf = (narr: Narr, voz: string, needle: string) => {
   const [p, nth] = needle.split("#");
-  const hits = narr.cenas[voz].palavras.filter((x) => nz(x.text).startsWith(nz(p)));
+  const ex = p.startsWith("=");
+  const hits = narr.cenas[voz].palavras.filter((x) => (ex ? nz(x.text) === nz(p.slice(1)) : nz(x.text).startsWith(nz(p))));
   const h = hits[(Number(nth) || 1) - 1];
   if (!h) throw new Error(`"${needle}" não está em ${voz}`);
   return Math.round(h.start * 30) + VD;
@@ -110,7 +113,7 @@ const Chip: React.FC<{ t: string; at: number; cor?: string }> = ({ t, at, cor = 
 };
 
 /** fundo: grafite, grade em perspectiva no chão, linhas finas, cantoneiras, faixas técnicas */
-const Fundo: React.FC = () => {
+const Fundo: React.FC<{ topo?: string }> = ({ topo = "Operação Aprovação // Simulados policiais" }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: T.bg }}>
@@ -120,7 +123,7 @@ const Fundo: React.FC = () => {
       {[[40, 40, 0], [1040, 40, 90], [1040, 1880, 180], [40, 1880, 270]].map(([x, y, r]) => (
         <div key={`${x}${y}`} style={{ position: "absolute", left: x - 2, top: y - 2, width: 56, height: 56, borderTop: `3px solid ${T.gold}`, borderLeft: `3px solid ${T.gold}`, transform: `rotate(${r}deg)`, transformOrigin: "2px 2px", opacity: 0.8 }} />
       ))}
-      <Mono size={20} color="rgba(212,167,44,.75)" style={{ position: "absolute", left: 90, top: 100 }}>Operação Aprovação // Simulados policiais</Mono>
+      <Mono size={20} color="rgba(212,167,44,.75)" style={{ position: "absolute", left: 90, top: 100 }}>{topo}</Mono>
       <Mono size={20} color="rgba(139,143,152,.8)" style={{ position: "absolute", right: 90, top: 100 }}>● REC</Mono>
       <Mono size={20} color="rgba(139,143,152,.75)" style={{ position: "absolute", left: 0, right: 0, bottom: 92, textAlign: "center" }}>Constância vence intensidade</Mono>
     </AbsoluteFill>
@@ -177,12 +180,12 @@ const Boneco: React.FC<{ gestos: Gesto[]; x?: number; y?: number; h?: number }> 
 type Tok = { t: string; a: number; b: number; key: boolean; fim: boolean };
 /** troca de grafia só na legenda (ex.: "quarenta e cinco mil" → "45 MIL") */
 export type Troca = [string, string];
-const montaLegenda = (narr: Narr, cenas: Cena[], trocas: Troca[], chaves: string[]): Tok[] => {
+const montaLegenda = (cenas: Cena[], trocas: Troca[], chaves: string[]): Tok[] => {
   const st = inicios(cenas);
   const kset = new Set(chaves.map(nz));
   const out: Tok[] = [];
   cenas.forEach((c, i) => {
-    const ws = narr.cenas[c.voz].palavras;
+    const ws = c.n.cenas[c.voz].palavras;
     let j = 0;
     while (j < ws.length) {
       let feito = false;
@@ -239,7 +242,7 @@ export const cenasNacional = (g: Gancho): Cena[] => [
   cena(NN, "cta", "n7", 62),
 ];
 export const totalNacional = (g: Gancho) => soma(cenasNacional(g));
-const TROCAS_NAC: Troca[] = [["quarenta e cinco mil", "45 mil"], ["um simulado", "1 simulado"], ["um real", "R$ 1"], ["lançamento quinze", "LANCAMENTO15"], ["quinze por cento", "15%"]];
+const TROCAS_NAC: Troca[] = [["éfe gê vê", "FGV"], ["á ó cê pê", "AOCP"], ["quarenta e cinco mil", "45 mil"], ["um simulado", "1 simulado"], ["um real", "R$ 1"], ["lançamento quinze", "LANCAMENTO15"], ["quinze por cento", "15%"]];
 const CHAVES_NAC = ["erra", "erro", "errou", "prova", "banca", "volta", "caderno", "erros", "domina", "cebraspe", "vunesp", "fgv", "aocp", "avalia", "caveira", "difícil", "gabarito", "flashcards", "raio-x", "ranking", "câmera", "grátis", "grátis:", "anual", "desconto", "farda", "esqueceu", "deixa"];
 
 const GANCHOS: Record<Gancho, { titulo: string; quando: string }> = {
@@ -267,7 +270,7 @@ const CartaoErro: React.FC<{ rotulo: string; at: number; x: number }> = ({ rotul
 
 const GanchoCena: React.FC<{ c: Cena }> = ({ c }) => {
   const g = GANCHOS[c.voz as Gancho];
-  const dois = wf(NN, c.voz, g.quando) - 2;
+  const dois = wf(c.n, c.voz, g.quando) - 2;
   return (
     <AbsoluteFill>
       <Titulo t={g.titulo} at={dois} top={250} size={120} />
@@ -298,8 +301,8 @@ const LinhaRedencao: React.FC<{ at: number }> = ({ at }) => {
 };
 
 const Virada: React.FC<{ c: Cena }> = ({ c }) => {
-  const cad = wf(NN, c.voz, "caderno") - 3;
-  const dom = wf(NN, c.voz, "domina") - 2;
+  const cad = wf(c.n, c.voz, "caderno") - 3;
+  const dom = wf(c.n, c.voz, "domina") - 2;
   return (
     <AbsoluteFill>
       <Titulo t="Aqui, o erro *volta*" top={250} at={0} size={116} />
@@ -314,14 +317,14 @@ const Virada: React.FC<{ c: Cena }> = ({ c }) => {
 
 const Banca: React.FC<{ c: Cena }> = ({ c }) => {
   const f = useCurrentFrame();
-  const nomes: [string, string][] = [["cebraspe", "CEBRASPE"], ["vunesp", "VUNESP"], ["fgv", "FGV"], ["aocp", "AOCP"], ["instituto", "INST. AVALIA"]];
-  const num = wf(NN, c.voz, "são") - 2;
+  const nomes: [string, string][] = [["cebraspe", "CEBRASPE"], ["vunesp", "VUNESP"], ["efe", "FGV"], ["=á", "AOCP"], ["instituto", "INST. AVALIA"]];
+  const num = wf(c.n, c.voz, "são") - 2;
   return (
     <AbsoluteFill>
       <Titulo t="No padrão da *sua banca*" top={250} size={112} />
       {f < num ? (
         <div style={{ position: "absolute", left: 80, right: 80, top: 560, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 22 }}>
-          {nomes.map(([n, t]) => <Chip key={t} t={t} at={wf(NN, c.voz, n) - 2} />)}
+          {nomes.map(([n, t]) => <Chip key={t} t={t} at={wf(c.n, c.voz, n) - 2} />)}
         </div>
       ) : (
         <div style={{ position: "absolute", left: 0, right: 0, top: 520, textAlign: "center" }}>
@@ -329,7 +332,7 @@ const Banca: React.FC<{ c: Cena }> = ({ c }) => {
           <Mono size={40} color={T.white} style={{ marginTop: 18 }}>questões ativas · 15 bancas</Mono>
         </div>
       )}
-      {nomes.map(([n]) => <Sfx key={n} nome="pop" at={wf(NN, c.voz, n) - 2} vol={0.35} dur={15} />)}
+      {nomes.map(([n]) => <Sfx key={n} nome="pop" at={wf(c.n, c.voz, n) - 2} vol={0.35} dur={15} />)}
       <Sfx nome="boom" at={num} vol={0.4} dur={30} />
     </AbsoluteFill>
   );
@@ -344,53 +347,47 @@ const Caveira: React.FC<{ c: Cena }> = ({ c }) => {
         <div style={{ fontFamily: BC, fontWeight: 700, fontSize: 124, color: T.white }}>NÍVEL <span style={{ color: T.gold }}>CAVEIRA</span></div>
       </div>
       <Tela src="anuncio/caveira.jpg" at={6} top={440} h={500} foco="center center" zoom={0.05} />
-      <Titulo t="O mais difícil que a banca *realmente cobra*" at={wf(NN, c.voz, "difícil") - 2} top={1000} size={70} />
+      <Titulo t="O mais difícil que a banca *realmente cobra*" at={wf(c.n, c.voz, "difícil") - 2} top={1000} size={70} />
       <Sfx nome="boom" at={0} vol={0.35} dur={30} />
     </AbsoluteFill>
   );
 };
 
-const FlashcardsGrafico: React.FC = () => {
+const FlashcardsPrint: React.FC = () => {
   const f = useCurrentFrame();
-  const linhas: [string, string, string][] = [["ERROU", "VOLTA HOJE", T.red], ["ACERTOU", "AMANHÃ", T.green], ["DE NOVO", "3 DIAS", T.green]];
+  const linhas: [string, string, string][] = [["ERREI", "10 MIN", T.red], ["BOM", "AMANHÃ", T.white], ["FÁCIL", "4 DIAS", T.green]];
   return (
-    <div style={{ position: "absolute", left: 90, right: 90, top: 470, height: 640, borderRadius: 14, background: T.bg2, border: `2px solid ${T.line}`, padding: "40px 46px" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 18 }}><Layers size={56} color={T.gold} /><Mono size={34} color={T.white}>Repetição espaçada</Mono></div>
-      {linhas.map(([a, b, cor], i) => {
-        const s = spring({ frame: f - 4 - i * 6, fps: 30, config: { damping: 14, stiffness: 280 } });
-        return (
-          <div key={a} style={{ display: "flex", alignItems: "center", gap: 20, marginTop: 44, opacity: s, transform: `translateX(${(1 - s) * -40}px)` }}>
-            <div style={{ width: 230, fontFamily: BC, fontWeight: 700, fontSize: 58, color: cor }}>{a}</div>
-            <div style={{ fontFamily: BC, fontWeight: 700, fontSize: 58, color: T.gray }}>→</div>
-            <div style={{ fontFamily: BC, fontWeight: 700, fontSize: 58, color: T.white }}>{b}</div>
-          </div>
-        );
-      })}
-      <Mono size={24} color={T.gray} style={{ marginTop: 44, letterSpacing: 1 }}>e o intervalo vai aumentando</Mono>
-    </div>
+    <>
+      <Tela src="anuncio/flashcard-resposta.jpg" top={470} h={600} foco="center 85%" zoom={0.04} />
+      <div style={{ position: "absolute", left: 60, right: 60, top: 1095, display: "flex", justifyContent: "center", gap: 14 }}>
+        {linhas.map(([a, b, cor], i) => {
+          const s = spring({ frame: f - 6 - i * 5, fps: 30, config: { damping: 14, stiffness: 280 } });
+          return <div key={a} style={{ opacity: s, transform: `scale(${0.7 + s * 0.3})`, fontFamily: BC, fontWeight: 700, fontSize: 44, color: T.white, border: `3px solid ${cor}`, borderRadius: 8, padding: "4px 14px", background: T.bg2 }}><span style={{ color: cor }}>{a}</span> → {b}</div>;
+        })}
+      </div>
+    </>
   );
 };
 const RankingGrafico: React.FC = () => {
   const s = useIn(0, { damping: 12, stiffness: 220, mass: 0.6 });
   return (
-    <div style={{ position: "absolute", left: 90, right: 90, top: 470, height: 640, borderRadius: 14, background: T.bg2, border: `2px solid ${T.line}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 30 }}>
-      <div style={{ transform: `scale(${s}) rotate(${(1 - s) * -20}deg)` }}><Trophy size={200} color={T.gold} strokeWidth={1.6} /></div>
-      <div style={{ display: "flex", alignItems: "flex-end", gap: 16 }}>
-        {[[2, 170], [1, 230], [3, 130]].map(([p, hh]) => <div key={p} style={{ width: 150, height: hh * s, background: p === 1 ? T.gold : "rgba(212,167,44,.35)", borderRadius: "8px 8px 0 0", display: "flex", justifyContent: "center", paddingTop: 10, fontFamily: BC, fontWeight: 700, fontSize: 56, color: p === 1 ? T.bg : T.white }}>{p}º</div>)}
-      </div>
+    <div style={{ position: "absolute", left: 90, right: 90, top: 470, height: 600, borderRadius: 14, background: T.bg2, border: `2px solid ${T.line}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 34 }}>
+      <div style={{ transform: `scale(${s}) rotate(${(1 - s) * -20}deg)` }}><Trophy size={190} color={T.gold} strokeWidth={1.6} /></div>
+      <div style={{ fontFamily: BC, fontWeight: 700, fontSize: 52, color: T.white, letterSpacing: 2 }}>HISTÓRICO DE COMBATE</div>
+      <Mono size={30} style={{ textAlign: "center", lineHeight: 1.5, letterSpacing: 1, opacity: s }}>Sua melhor nota<br />e sua posição entre os<br />alunos ranqueados</Mono>
     </div>
   );
 };
 const RECURSOS: { needle: string; t: string; render: () => React.ReactNode }[] = [
   { needle: "gabarito", t: "Gabarito *comentado*", render: () => <Tela src="anuncio/gabarito-comentado.jpg" top={470} h={640} foco="center top" /> },
-  { needle: "flashcards", t: "*Flashcards*", render: () => <FlashcardsGrafico /> },
+  { needle: "flashcards", t: "*Flashcards*", render: () => <FlashcardsPrint /> },
   { needle: "raio", t: "*Raio-X* por matéria", render: () => <Tela src="anuncio/raio-x.jpg" top={470} h={640} foco="center top" /> },
   { needle: "ranking", t: "Ranking *nacional*", render: () => <RankingGrafico /> },
   { needle: "prova", t: "Corrigida pela *câmera*", render: () => <Tela src="footage/correcao-camera.mp4" video top={470} h={640} foco="center 40%" /> },
 ];
 const Recursos: React.FC<{ c: Cena }> = ({ c }) => {
   const f = useCurrentFrame();
-  const ats = RECURSOS.map((r) => Math.max(0, wf(NN, c.voz, r.needle) - 3));
+  const ats = RECURSOS.map((r) => Math.max(0, wf(c.n, c.voz, r.needle) - 3));
   let k = 0;
   ats.forEach((a, i) => { if (f >= a) k = i; });
   const r = RECURSOS[k];
@@ -408,8 +405,8 @@ const Recursos: React.FC<{ c: Cena }> = ({ c }) => {
 
 const Oferta: React.FC<{ c: Cena }> = ({ c }) => {
   const f = useCurrentFrame();
-  const anual = wf(NN, c.voz, "anual") - 6;
-  const cupom = wf(NN, c.voz, "cupom") - 3;
+  const anual = wf(c.n, c.voz, "anual") - 6;
+  const cupom = wf(c.n, c.voz, "cupom") - 3;
   const sc = useIn(cupom);
   return (
     <AbsoluteFill>
@@ -437,7 +434,7 @@ const Oferta: React.FC<{ c: Cena }> = ({ c }) => {
             <div style={{ fontFamily: JB, fontWeight: 700, fontSize: 82, color: T.gold, letterSpacing: 4 }}>LANCAMENTO15</div>
           </div>
           <div style={{ position: "absolute", left: 0, right: 0, top: 590, textAlign: "center" }}>
-            <Conta ate={15} at={wf(NN, c.voz, "quinze#2") - 2} fmt={(n) => `-${Math.round(n)}%`} size={230} />
+            <Conta ate={15} at={wf(c.n, c.voz, "quinze#2") - 2} fmt={(n) => `-${Math.round(n)}%`} size={230} />
           </div>
         </AbsoluteFill>
       )}
@@ -448,10 +445,10 @@ const Oferta: React.FC<{ c: Cena }> = ({ c }) => {
   );
 };
 
-const Cta: React.FC<{ c: Cena }> = ({ c }) => {
+const Cta: React.FC<{ c: Cena; linha?: [string, string]; selo?: [string, string] }> = ({ c, linha = ["A sua farda *começa aqui*", "a#2"], selo }) => {
   const f = useCurrentFrame();
-  const farda = wf(NN, c.voz, "a#2") - 2;
-  const fim = Math.ceil(NN.cenas[c.voz].duracao * 30) + VD + 4;
+  const farda = wf(c.n, c.voz, linha[1]) - 2;
+  const fim = Math.ceil(c.n.cenas[c.voz].duracao * 30) + VD + 4;
   const sb = useIn(2);
   const pulse = 1 + Math.sin(f / 5) * 0.025;
   const sl = useIn(fim);
@@ -460,7 +457,8 @@ const Cta: React.FC<{ c: Cena }> = ({ c }) => {
       {f < fim ? (
         <AbsoluteFill>
           <div style={{ position: "absolute", left: 110, right: 110, top: 380, height: 150, background: T.gold, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: BC, fontWeight: 700, fontSize: 70, color: T.bg, transform: `scale(${(0.8 + sb * 0.2) * pulse})`, boxShadow: `0 0 60px ${T.goldSoft}` }}>CRIE SUA CONTA GRÁTIS</div>
-          <Titulo t="A sua farda *começa aqui*" at={farda} top={640} size={130} />
+          <Titulo t={linha[0]} at={farda} top={640} size={selo ? 116 : 130} />
+          {selo ? <div style={{ position: "absolute", left: 0, right: 0, top: 960, textAlign: "center" }}><Selo2 t={selo[0]} at={wf(c.n, c.voz, selo[1]) - 2} size={64} /></div> : null}
         </AbsoluteFill>
       ) : (
         <AbsoluteFill>
@@ -471,6 +469,7 @@ const Cta: React.FC<{ c: Cena }> = ({ c }) => {
         </AbsoluteFill>
       )}
       <Sfx nome="pop" at={2} vol={0.5} dur={20} />
+      {selo ? <Sfx nome="carimbo" at={wf(c.n, c.voz, selo[1]) - 2} vol={0.5} dur={20} /> : null}
       <Sfx nome="boom" at={fim} vol={0.4} dur={30} />
     </AbsoluteFill>
   );
@@ -495,7 +494,7 @@ export const AnuncioNacional: React.FC<{ gancho?: Gancho }> = ({ gancho = "h1" }
   const cenas = cenasNacional(gancho);
   const st = inicios(cenas);
   const tot = soma(cenas);
-  const toks = montaLegenda(NN, cenas, TROCAS_NAC, CHAVES_NAC);
+  const toks = montaLegenda(cenas, TROCAS_NAC, CHAVES_NAC);
   const f = useCurrentFrame();
   const fimFala = st[st.length - 1] + Math.ceil(NN.cenas["n7"].duracao * 30) + VD + 4;
   return (
@@ -504,7 +503,7 @@ export const AnuncioNacional: React.FC<{ gancho?: Gancho }> = ({ gancho = "h1" }
       {cenas.map((c, i) => (
         <Sequence key={c.id} from={st[i]} durationInFrames={c.frames} name={c.id}>
           {c.id === "gancho" ? <GanchoCena c={c} /> : c.id === "virada" ? <Virada c={c} /> : c.id === "banca" ? <Banca c={c} /> : c.id === "caveira" ? <Caveira c={c} /> : c.id === "recursos" ? <Recursos c={c} /> : c.id === "oferta" ? <Oferta c={c} /> : <Cta c={c} />}
-          <Sequence from={VD} durationInFrames={Math.ceil(NN.cenas[c.voz].duracao * 30) + 2} layout="none"><Audio src={staticFile(NN.cenas[c.voz].arquivo)} /></Sequence>
+          <Sequence from={VD} durationInFrames={Math.ceil(c.n.cenas[c.voz].duracao * 30) + 2} layout="none"><Audio src={staticFile(c.n.cenas[c.voz].arquivo)} /></Sequence>
         </Sequence>
       ))}
       {f < fimFala ? <Boneco gestos={gestosNacional(cenas)} x={790} y={1200} h={330} /> : null}
@@ -530,3 +529,220 @@ export const CapaNacional: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+// ================= MOLDE POR EDITAL =================
+// Cenas: gancho (vagas/salário/prazo) → datas e local → questão no padrão da banca + matérias → Caderno + Caveira → oferta → CTA.
+type Bloco =
+  | { tipo: "num"; at: string; ate: number; fmt: (n: number) => string; rotulo: string; cor?: string }
+  | { tipo: "selo"; at: string; t: string; cor?: string }
+  | { tipo: "txt"; at: string; t: string };
+type Data = { rotulo: string; dia: string; at: string; cor?: string };
+type Prt = { src: string; at: string; foco?: string };
+export type EditalDef = {
+  id: string; narr: Narr; topo: string; banca: string;
+  ganchos: Record<string, Bloco[]>;
+  datas: Data[]; datasExtra: Bloco[];
+  questaoTitulo: string; materias: [string, string][]; materiasNota: string; prints: Prt[];
+  ctaLinha: [string, string]; ctaSelo: [string, string];
+  trocas: Troca[]; chaves: string[];
+  capa: { titulo: string; sub: string; selo: string };
+  vozes: string[]; // [urgência, questão, caderno, oferta, cta]
+};
+const Pilha: React.FC<{ c: Cena; blocos: Bloco[]; top?: number }> = ({ c, blocos, top = 300 }) => (
+  <div style={{ position: "absolute", left: 60, right: 60, top, display: "flex", flexDirection: "column", alignItems: "center", gap: 34 }}>
+    {blocos.map((b, i) => {
+      const at = Math.max(0, wf(c.n, c.voz, b.at) - 3);
+      if (b.tipo === "num") return (
+        <div key={i} style={{ textAlign: "center", minHeight: 260 }}>
+          <Conta ate={b.ate} at={at} fmt={b.fmt} size={210} cor={b.cor} />
+          <Mono size={38} color={T.white} style={{ marginTop: 10 }}>{useCurrentFrame() >= at ? b.rotulo : ""}</Mono>
+        </div>
+      );
+      if (b.tipo === "selo") return <div key={i} style={{ minHeight: 90 }}><Selo2 t={b.t} at={at} cor={b.cor} size={62} /></div>;
+      return <div key={i} style={{ minHeight: 90, position: "relative", width: "100%" }}><Titulo t={b.t} at={at} top={0} size={96} /></div>;
+    })}
+  </div>
+);
+const somPilha = (c: Cena, blocos: Bloco[]) => blocos.map((b, i) => <Sfx key={i} nome={b.tipo === "selo" ? "carimbo" : "boom"} at={Math.max(0, wf(c.n, c.voz, b.at) - 3)} vol={0.4} dur={25} />);
+
+const Calendario: React.FC<{ d: Data; at: number }> = ({ d, at }) => {
+  const s = useIn(at, { damping: 12, stiffness: 260, mass: 0.6 });
+  if (useCurrentFrame() < at) return null;
+  const cor = d.cor ?? T.gold;
+  return (
+    <div style={{ width: 420, borderRadius: 14, overflow: "hidden", border: `3px solid ${cor}`, background: T.bg2, transform: `scale(${0.6 + s * 0.4}) rotate(${(1 - s) * -8}deg)`, opacity: s, boxShadow: "0 24px 50px rgba(0,0,0,.55)" }}>
+      <div style={{ background: cor, color: T.bg, fontFamily: BC, fontWeight: 700, fontSize: 40, textAlign: "center", padding: "8px 0" }}>{d.rotulo}</div>
+      <div style={{ fontFamily: BC, fontWeight: 700, fontSize: d.dia.length > 6 ? 88 : 120, color: T.white, textAlign: "center", padding: "18px 0 22px" }}>{d.dia}</div>
+    </div>
+  );
+};
+const Urgencia: React.FC<{ c: Cena; e: EditalDef }> = ({ c, e }) => (
+  <AbsoluteFill>
+    <Titulo t={`Prova *${e.banca}*`} top={250} size={104} />
+    <div style={{ position: "absolute", left: 60, right: 60, top: 430, display: "flex", justifyContent: "center", gap: 40 }}>
+      {e.datas.map((d) => <Calendario key={d.rotulo} d={d} at={Math.max(0, wf(c.n, c.voz, d.at) - 3)} />)}
+    </div>
+    <Pilha c={c} blocos={e.datasExtra} top={780} />
+    {e.datas.map((d) => <Sfx key={d.rotulo} nome="carimbo" at={Math.max(0, wf(c.n, c.voz, d.at) - 3)} vol={0.4} dur={20} />)}
+    {somPilha(c, e.datasExtra)}
+  </AbsoluteFill>
+);
+const QuestaoBanca: React.FC<{ c: Cena; e: EditalDef }> = ({ c, e }) => {
+  const f = useCurrentFrame();
+  const atsM = e.materias.map(([n]) => Math.max(0, wf(c.n, c.voz, n) - 3));
+  const atsP = e.prints.map((x) => Math.max(0, wf(c.n, c.voz, x.at) - 3));
+  const iniM = atsM[0];
+  // mostra o bloco que começou por último (matérias ou prints)
+  let pk = -1;
+  atsP.forEach((a, i) => { if (f >= a) pk = i; });
+  const modoPrint = pk >= 0 && (f < iniM || atsP[pk] > iniM);
+  return (
+    <AbsoluteFill>
+      <Titulo t={e.questaoTitulo} top={250} size={104} />
+      {modoPrint ? (
+        <Sequence key={pk} from={atsP[pk]} layout="none"><Tela src={e.prints[pk].src} top={440} h={680} foco={e.prints[pk].foco ?? "center top"} /></Sequence>
+      ) : f >= iniM ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 460, display: "flex", flexDirection: "column", alignItems: "center", gap: 20 }}>
+          {e.materias.map(([, t], i) => <Chip key={t} t={t} at={atsM[i]} />)}
+          <Mono size={30} color={T.gray} style={{ marginTop: 14, opacity: f >= atsM[atsM.length - 1] ? 1 : 0 }}>{e.materiasNota}</Mono>
+        </div>
+      ) : null}
+      {atsM.map((a, i) => <Sfx key={"m" + i} nome="pop" at={a} vol={0.35} dur={15} />)}
+      {atsP.map((a, i) => <Sfx key={"p" + i} nome="whoosh" at={a} vol={0.3} dur={15} />)}
+    </AbsoluteFill>
+  );
+};
+const CadernoCaveira: React.FC<{ c: Cena }> = ({ c }) => {
+  const f = useCurrentFrame();
+  const cad = Math.max(0, wf(c.n, c.voz, "caderno") - 3);
+  const dom = wf(c.n, c.voz, "domina") - 2;
+  const cav = wf(c.n, c.voz, "caveira") - 6;
+  const s = useIn(cav, { damping: 11, stiffness: 220, mass: 0.6 });
+  return (
+    <AbsoluteFill>
+      {f < cav ? (
+        <AbsoluteFill>
+          <Titulo t="O erro *só sai* quando você domina" top={230} size={92} />
+          <Tela src="anuncio/dominada.jpg" at={cad} top={460} h={520} foco="center top" />
+          <LinhaRedencao at={cad + 8} />
+          <div style={{ position: "absolute", left: 0, right: 0, top: 1115, textAlign: "center" }}><Selo2 t="DOMINADA" at={dom} size={58} cor={T.green} /></div>
+        </AbsoluteFill>
+      ) : (
+        <AbsoluteFill>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 230, display: "flex", justifyContent: "center", alignItems: "center", gap: 24, transform: `scale(${0.8 + s * 0.2})`, opacity: s }}>
+            <Skull size={110} color={T.gold} strokeWidth={2.2} />
+            <div style={{ fontFamily: BC, fontWeight: 700, fontSize: 124, color: T.white }}>NÍVEL <span style={{ color: T.gold }}>CAVEIRA</span></div>
+          </div>
+          <Tela src="anuncio/caveira.jpg" at={cav} top={440} h={500} foco="center center" zoom={0.05} />
+        </AbsoluteFill>
+      )}
+      <Sfx nome="whoosh" at={cad} vol={0.3} />
+      <Sfx nome="carimbo" at={dom} vol={0.5} />
+      <Sfx nome="boom" at={cav} vol={0.35} dur={30} />
+    </AbsoluteFill>
+  );
+};
+
+export const cenasEdital = (e: EditalDef, g: string): Cena[] => {
+  const [u, q, cd, of, ct] = e.vozes;
+  return [cena(e.narr, "gancho", g, 6), cena(e.narr, "urgencia", u, 8), cena(e.narr, "questao", q, 8), cena(e.narr, "caderno", cd, 6), cena(e.narr, "oferta", of, 10), cena(e.narr, "cta", ct, 62)];
+};
+const gestosEdital = (cenas: Cena[]): Gesto[] => {
+  const st = inicios(cenas);
+  const g = (id: string) => cenas.findIndex((c) => c.id === id);
+  const w = (id: string, needle: string) => st[g(id)] + wf(cenas[g(id)].n, cenas[g(id)].voz, needle);
+  return [
+    [0, "aponta"], [st[1], "pensa"], [st[2], "aponta"],
+    [st[3], "aponta"], [w("caderno", "domina"), "comemora"], [w("caderno", "caveira"), "pensa"],
+    [st[4], "comemora"], [w("oferta", "anual"), "aponta"], [w("oferta", "cupom"), "comemora"],
+    [st[5], "aponta"], [w("cta", "esse"), "comemora"],
+  ];
+};
+export const AnuncioEdital: React.FC<{ e: EditalDef; gancho: string }> = ({ e, gancho }) => {
+  const cenas = cenasEdital(e, gancho);
+  const st = inicios(cenas);
+  const tot = soma(cenas);
+  const toks = montaLegenda(cenas, [...e.trocas, ...TROCAS_NAC], [...e.chaves, ...CHAVES_NAC]);
+  const f = useCurrentFrame();
+  const ul = cenas[cenas.length - 1];
+  const fimFala = st[st.length - 1] + Math.ceil(ul.n.cenas[ul.voz].duracao * 30) + VD + 4;
+  return (
+    <AbsoluteFill>
+      <Fundo topo={e.topo} />
+      {cenas.map((c, i) => (
+        <Sequence key={c.id} from={st[i]} durationInFrames={c.frames} name={c.id}>
+          {c.id === "gancho" ? <AbsoluteFill><Pilha c={c} blocos={e.ganchos[gancho]} top={260} />{somPilha(c, e.ganchos[gancho])}</AbsoluteFill>
+            : c.id === "urgencia" ? <Urgencia c={c} e={e} />
+            : c.id === "questao" ? <QuestaoBanca c={c} e={e} />
+            : c.id === "caderno" ? <CadernoCaveira c={c} />
+            : c.id === "oferta" ? <Oferta c={c} />
+            : <Cta c={c} linha={e.ctaLinha} selo={e.ctaSelo} />}
+          <Sequence from={VD} durationInFrames={Math.ceil(c.n.cenas[c.voz].duracao * 30) + 2} layout="none"><Audio src={staticFile(c.n.cenas[c.voz].arquivo)} /></Sequence>
+        </Sequence>
+      ))}
+      {f < fimFala ? <Boneco gestos={gestosEdital(cenas)} x={790} y={1200} h={330} /> : null}
+      <Legenda toks={toks} />
+      <Audio src={staticFile(`trilha-anuncio-${e.id}-${gancho}.wav`)} volume={(fr) => 0.2 * interpolate(fr, [tot - 30, tot], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+    </AbsoluteFill>
+  );
+};
+const CapaEdital: React.FC<{ e: EditalDef }> = ({ e }) => (
+  <AbsoluteFill>
+    <Fundo topo={e.topo} />
+    <div style={{ position: "absolute", left: 70, right: 70, top: 250, textAlign: "center", fontFamily: BC, fontWeight: 700, fontSize: 150, lineHeight: 0.95, color: T.white, textTransform: "uppercase" }}>{e.capa.titulo.split("*").map((p, i) => <span key={i} style={i % 2 ? { color: T.gold } : undefined}>{p}</span>)}</div>
+    <div style={{ position: "absolute", left: 70, right: 70, top: 720, textAlign: "center", fontFamily: BC, fontWeight: 700, fontSize: 70, color: T.white }}>{e.capa.sub}</div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 880, textAlign: "center" }}><Selo2 t={e.capa.selo} at={0} size={56} /></div>
+    <Boneco gestos={[[0, "aponta"]]} x={420} y={1040} h={440} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1560, display: "flex", justifyContent: "center", alignItems: "center", gap: 20 }}>
+      <Selo size={110} />
+      <div style={{ fontFamily: BC, fontWeight: 700, fontSize: 60, color: T.white }}>OPERAÇÃO <span style={{ color: T.gold }}>APROVAÇÃO</span></div>
+    </div>
+  </AbsoluteFill>
+);
+
+const mil = (n: number) => Math.round(n).toLocaleString("pt-BR");
+const reais = (n: number) => `R$ ${n.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const COMUM_TROCAS: Troca[] = [["Caderno de Erros", "Caderno de Erros"]];
+
+export const PMSP: EditalDef = {
+  id: "pmsp", narr: nPmsp as Narr, topo: "PM-SP // Aluno-Soldado // Vunesp", banca: "Vunesp",
+  ganchos: {
+    s1: [{ tipo: "num", at: "duas", ate: 2000, fmt: mil, rotulo: "vagas na PM-SP" }, { tipo: "num", at: "salário", ate: 5482.51, fmt: reais, rotulo: "salário inicial", cor: T.white }],
+    s2: [{ tipo: "num", at: "duas", ate: 2000, fmt: mil, rotulo: "vagas na PM-SP" }, { tipo: "selo", at: "prova", t: "PROVA EM 14 CAPITAIS" }],
+    s3: [{ tipo: "selo", at: "edital", t: "EDITAL PUBLICADO" }, { tipo: "num", at: "duas", ate: 2000, fmt: mil, rotulo: "vagas · Aluno-Soldado" }],
+  },
+  datas: [{ rotulo: "INSCRIÇÕES ATÉ", dia: "22/12", at: "inscrições", cor: T.red }, { rotulo: "PROVA", dia: "28/02", at: "prova" }],
+  datasExtra: [{ tipo: "txt", at: "são", t: "SP + *14 capitais*" }],
+  questaoTitulo: "Padrão *Vunesp*",
+  materias: [["português", "PORTUGUÊS · 20"], ["matemática", "MATEMÁTICA · 15"], ["conhecimentos", "CONHEC. GERAIS · 15"], ["informática", "INFORMÁTICA · 5"], ["administração", "ADM. PÚBLICA · 5"]],
+  materiasNota: "60 questões · 5 alternativas",
+  prints: [{ src: "anuncio/prova-pmsp.jpg", at: "aqui" }, { src: "anuncio/gabarito-comentado.jpg", at: "gabarito" }],
+  ctaLinha: ["Treine para a *PM-SP*", "treine"], ctaSelo: ["ESSE CONCURSO É NOSSO", "esse"],
+  trocas: [["duas mil", "2.000"], ["cinco mil e quatrocentos reais", "R$ 5.400"], ["quatorze", "14"], ["vinte e dois de dezembro", "22/12"], ["vinte e oito de fevereiro", "28/02"], ["sessenta", "60"], ["PM de São Paulo", "PM-SP"], ...COMUM_TROCAS],
+  chaves: ["vagas", "vunesp", "edital", "capitais", "inscrições", "salário", "nosso"],
+  capa: { titulo: "PM-SP: *2.000* vagas", sub: "Prova 28/02 · Vunesp · SP + 14 capitais", selo: "TREINE NO PADRÃO VUNESP" },
+  vozes: ["p2", "p3", "p4", "p5", "p6"],
+};
+export const PMAL: EditalDef = {
+  id: "pmal", narr: nPmal as Narr, topo: "PM-AL // Soldado // Cebraspe", banca: "Cebraspe",
+  ganchos: {
+    a1: [{ tipo: "num", at: "quarenta", ate: 45, fmt: (n) => `${Math.round(n)} DIAS`, rotulo: "para a prova da PM-AL" }, { tipo: "selo", at: "certo", t: "CERTO OU ERRADO" }],
+    a2: [{ tipo: "txt", at: "pm", t: "PM-AL · *Cebraspe*" }, { tipo: "selo", at: "errado", t: "1 ERRADO ANULA 1 CERTO", cor: T.red }],
+    a3: [{ tipo: "txt", at: "inscrito", t: "Inscrito na *PM-AL*?" }, { tipo: "num", at: "cento", ate: 120, fmt: (n) => `${Math.round(n)}`, rotulo: "itens de Certo ou Errado" }],
+  },
+  datas: [{ rotulo: "PROVA", dia: "17/01", at: "prova" }],
+  datasExtra: [{ tipo: "txt", at: "maceió", t: "Maceió · *Arapiraca*" }, { tipo: "selo", at: "errado", t: "1 ERRADO ANULA 1 CERTO", cor: T.red }],
+  questaoTitulo: "Padrão *Cebraspe*",
+  materias: [["português", "PORTUGUÊS"], ["constitucional", "CONSTITUCIONAL"], ["direitos", "DIREITOS HUMANOS"], ["penal", "PENAL MILITAR"], ["legislação", "LEGISLAÇÃO PM-AL"]],
+  materiasNota: "120 itens · P1 50 + P2 70",
+  prints: [{ src: "anuncio/gabarito-pmal.jpg", at: "aqui", foco: "center 20%" }, { src: "anuncio/gabarito-pmal.jpg", at: "pegadinha", foco: "center 85%" }],
+  ctaLinha: ["Treine para a *PM-AL*", "treine"], ctaSelo: ["ESSE CONCURSO É NOSSO", "esse"],
+  trocas: [["quarenta e cinco", "45"], ["cento e vinte", "120"], ["dezessete de janeiro", "17/01"], ["PM de Alagoas", "PM-AL"], ["Certo ou Errado", "CERTO OU ERRADO"], ...COMUM_TROCAS],
+  chaves: ["cebraspe", "errado", "certo", "anula", "dias", "itens", "pegadinha", "nosso", "maceió", "arapiraca"],
+  capa: { titulo: "PM-AL: prova *17/01*", sub: "120 itens de Certo ou Errado · Cebraspe", selo: "1 ERRADO ANULA 1 CERTO" },
+  vozes: ["l2", "l3", "l4", "l5", "l6"],
+};
+export const EDITAIS: [EditalDef, string[]][] = [[PMSP, ["s1", "s2", "s3"]], [PMAL, ["a1", "a2", "a3"]]];
+export const editalVideo = (e: EditalDef, g: string): React.FC => () => <AnuncioEdital e={e} gancho={g} />;
+export const editalCapa = (e: EditalDef): React.FC => () => <CapaEdital e={e} />;
+export const totalEdital = (e: EditalDef, g: string) => soma(cenasEdital(e, g));

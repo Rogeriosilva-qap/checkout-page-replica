@@ -1,0 +1,901 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "a1": {
+   "arquivo": "voz-anuncio-pmal/final/a1.wav",
+   "duracao": 4.801,
+   "texto": "Faltam quarenta e cinco dias para a prova da PM de Alagoas. Você já treinou no Certo ou Errado da Cebraspe?",
+   "palavras": [
+    {
+     "text": "Faltam",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "quarenta",
+     "start": 0.302,
+     "end": 0.557
+    },
+    {
+     "text": "e",
+     "start": 0.58,
+     "end": 0.604
+    },
+    {
+     "text": "cinco",
+     "start": 0.627,
+     "end": 0.824
+    },
+    {
+     "text": "dias",
+     "start": 0.859,
+     "end": 1.022
+    },
+    {
+     "text": "para",
+     "start": 1.068,
+     "end": 1.184
+    },
+    {
+     "text": "a",
+     "start": 1.207,
+     "end": 1.231
+    },
+    {
+     "text": "prova",
+     "start": 1.265,
+     "end": 1.486
+    },
+    {
+     "text": "da",
+     "start": 1.521,
+     "end": 1.602
+    },
+    {
+     "text": "PM",
+     "start": 1.66,
+     "end": 1.985
+    },
+    {
+     "text": "de",
+     "start": 2.067,
+     "end": 2.125
+    },
+    {
+     "text": "Alagoas.",
+     "start": 2.148,
+     "end": 2.714
+    },
+    {
+     "text": "Você",
+     "start": 2.758,
+     "end": 2.955
+    },
+    {
+     "text": "já",
+     "start": 3.002,
+     "end": 3.06
+    },
+    {
+     "text": "treinou",
+     "start": 3.095,
+     "end": 3.338
+    },
+    {
+     "text": "no",
+     "start": 3.362,
+     "end": 3.42
+    },
+    {
+     "text": "Certo",
+     "start": 3.466,
+     "end": 3.803
+    },
+    {
+     "text": "ou",
+     "start": 3.826,
+     "end": 3.931
+    },
+    {
+     "text": "Errado",
+     "start": 3.977,
+     "end": 4.198
+    },
+    {
+     "text": "da",
+     "start": 4.232,
+     "end": 4.302
+    },
+    {
+     "text": "Cebraspe?",
+     "start": 4.337,
+     "end": 4.801
+    }
+   ]
+  },
+  "a2": {
+   "arquivo": "voz-anuncio-pmal/final/a2.wav",
+   "duracao": 3.409,
+   "texto": "PM de Alagoas: na prova da Cebraspe, um item errado anula um certo.",
+   "palavras": [
+    {
+     "text": "PM",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "de",
+     "start": 0.476,
+     "end": 0.534
+    },
+    {
+     "text": "Alagoas:",
+     "start": 0.569,
+     "end": 1.149
+    },
+    {
+     "text": "na",
+     "start": 1.231,
+     "end": 1.324
+    },
+    {
+     "text": "prova",
+     "start": 1.358,
+     "end": 1.544
+    },
+    {
+     "text": "da",
+     "start": 1.579,
+     "end": 1.637
+    },
+    {
+     "text": "Cebraspe,",
+     "start": 1.672,
+     "end": 2.101
+    },
+    {
+     "text": "um",
+     "start": 2.125,
+     "end": 2.171
+    },
+    {
+     "text": "item",
+     "start": 2.218,
+     "end": 2.357
+    },
+    {
+     "text": "errado",
+     "start": 2.403,
+     "end": 2.67
+    },
+    {
+     "text": "anula",
+     "start": 2.694,
+     "end": 2.949
+    },
+    {
+     "text": "um",
+     "start": 2.984,
+     "end": 3.042
+    },
+    {
+     "text": "certo.",
+     "start": 3.1,
+     "end": 3.41
+    }
+   ]
+  },
+  "a3": {
+   "arquivo": "voz-anuncio-pmal/final/a3.wav",
+   "duracao": 4.077,
+   "texto": "Inscrito na PM de Alagoas? A sua prova tem cento e vinte itens de Certo ou Errado.",
+   "palavras": [
+    {
+     "text": "Inscrito",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "na",
+     "start": 0.395,
+     "end": 0.464
+    },
+    {
+     "text": "PM",
+     "start": 0.522,
+     "end": 0.987
+    },
+    {
+     "text": "de",
+     "start": 1.057,
+     "end": 1.115
+    },
+    {
+     "text": "Alagoas?",
+     "start": 1.149,
+     "end": 1.741
+    },
+    {
+     "text": "A",
+     "start": 1.807,
+     "end": 1.854
+    },
+    {
+     "text": "sua",
+     "start": 1.912,
+     "end": 2.005
+    },
+    {
+     "text": "prova",
+     "start": 2.039,
+     "end": 2.214
+    },
+    {
+     "text": "tem",
+     "start": 2.248,
+     "end": 2.353
+    },
+    {
+     "text": "cento",
+     "start": 2.388,
+     "end": 2.574
+    },
+    {
+     "text": "e",
+     "start": 2.597,
+     "end": 2.62
+    },
+    {
+     "text": "vinte",
+     "start": 2.655,
+     "end": 2.852
+    },
+    {
+     "text": "itens",
+     "start": 2.887,
+     "end": 3.096
+    },
+    {
+     "text": "de",
+     "start": 3.131,
+     "end": 3.189
+    },
+    {
+     "text": "Certo",
+     "start": 3.235,
+     "end": 3.549
+    },
+    {
+     "text": "ou",
+     "start": 3.653,
+     "end": 3.758
+    },
+    {
+     "text": "Errado.",
+     "start": 3.804,
+     "end": 4.077
+    }
+   ]
+  },
+  "l2": {
+   "arquivo": "voz-anuncio-pmal/final/l2.wav",
+   "duracao": 6.405,
+   "texto": "A prova é dia dezessete de janeiro, em Maceió e Arapiraca. São cento e vinte itens, e na Cebraspe, um errado anula um certo.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "prova",
+     "start": 0.197,
+     "end": 0.464
+    },
+    {
+     "text": "é",
+     "start": 0.499,
+     "end": 0.522
+    },
+    {
+     "text": "dia",
+     "start": 0.569,
+     "end": 0.697
+    },
+    {
+     "text": "dezessete",
+     "start": 0.731,
+     "end": 1.126
+    },
+    {
+     "text": "de",
+     "start": 1.161,
+     "end": 1.207
+    },
+    {
+     "text": "janeiro,",
+     "start": 1.254,
+     "end": 1.614
+    },
+    {
+     "text": "em",
+     "start": 1.637,
+     "end": 1.765
+    },
+    {
+     "text": "Maceió",
+     "start": 1.8,
+     "end": 2.276
+    },
+    {
+     "text": "e",
+     "start": 2.392,
+     "end": 2.426
+    },
+    {
+     "text": "Arapiraca.",
+     "start": 2.45,
+     "end": 3.015
+    },
+    {
+     "text": "São",
+     "start": 3.111,
+     "end": 3.296
+    },
+    {
+     "text": "cento",
+     "start": 3.32,
+     "end": 3.529
+    },
+    {
+     "text": "e",
+     "start": 3.551,
+     "end": 3.575
+    },
+    {
+     "text": "vinte",
+     "start": 3.622,
+     "end": 3.865
+    },
+    {
+     "text": "itens,",
+     "start": 3.899,
+     "end": 4.341
+    },
+    {
+     "text": "e",
+     "start": 4.375,
+     "end": 4.434
+    },
+    {
+     "text": "na",
+     "start": 4.468,
+     "end": 4.551
+    },
+    {
+     "text": "Cebraspe,",
+     "start": 4.585,
+     "end": 5.165
+    },
+    {
+     "text": "um",
+     "start": 5.292,
+     "end": 5.385
+    },
+    {
+     "text": "errado",
+     "start": 5.431,
+     "end": 5.675
+    },
+    {
+     "text": "anula",
+     "start": 5.698,
+     "end": 5.942
+    },
+    {
+     "text": "um",
+     "start": 5.977,
+     "end": 6.035
+    },
+    {
+     "text": "certo.",
+     "start": 6.081,
+     "end": 6.406
+    }
+   ]
+  },
+  "l3": {
+   "arquivo": "voz-anuncio-pmal/final/l3.wav",
+   "duracao": 8.323,
+   "texto": "Aqui você treina no padrão Cebraspe, com gabarito comentado e a pegadinha da banca. Português, Constitucional, Direitos Humanos, Penal Militar e Legislação da PM de Alagoas.",
+   "palavras": [
+    {
+     "text": "Aqui",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "você",
+     "start": 0.244,
+     "end": 0.395
+    },
+    {
+     "text": "treina",
+     "start": 0.453,
+     "end": 0.662
+    },
+    {
+     "text": "no",
+     "start": 0.697,
+     "end": 0.766
+    },
+    {
+     "text": "padrão",
+     "start": 0.801,
+     "end": 1.045
+    },
+    {
+     "text": "Cebraspe,",
+     "start": 1.08,
+     "end": 1.602
+    },
+    {
+     "text": "com",
+     "start": 1.625,
+     "end": 1.73
+    },
+    {
+     "text": "gabarito",
+     "start": 1.765,
+     "end": 2.055
+    },
+    {
+     "text": "comentado",
+     "start": 2.078,
+     "end": 2.554
+    },
+    {
+     "text": "e",
+     "start": 2.577,
+     "end": 2.601
+    },
+    {
+     "text": "a",
+     "start": 2.635,
+     "end": 2.659
+    },
+    {
+     "text": "pegadinha",
+     "start": 2.694,
+     "end": 3.019
+    },
+    {
+     "text": "da",
+     "start": 3.053,
+     "end": 3.123
+    },
+    {
+     "text": "banca.",
+     "start": 3.17,
+     "end": 3.488
+    },
+    {
+     "text": "Português,",
+     "start": 3.54,
+     "end": 4.097
+    },
+    {
+     "text": "Constitucional,",
+     "start": 4.132,
+     "end": 4.91
+    },
+    {
+     "text": "Direitos",
+     "start": 5.037,
+     "end": 5.351
+    },
+    {
+     "text": "Humanos,",
+     "start": 5.386,
+     "end": 5.891
+    },
+    {
+     "text": "Penal",
+     "start": 5.917,
+     "end": 6.126
+    },
+    {
+     "text": "Militar",
+     "start": 6.161,
+     "end": 6.579
+    },
+    {
+     "text": "e",
+     "start": 6.649,
+     "end": 6.73
+    },
+    {
+     "text": "Legislação",
+     "start": 6.765,
+     "end": 7.322
+    },
+    {
+     "text": "da",
+     "start": 7.345,
+     "end": 7.415
+    },
+    {
+     "text": "PM",
+     "start": 7.461,
+     "end": 7.717
+    },
+    {
+     "text": "de",
+     "start": 7.798,
+     "end": 7.845
+    },
+    {
+     "text": "Alagoas.",
+     "start": 7.868,
+     "end": 8.323
+    }
+   ]
+  },
+  "l4": {
+   "arquivo": "voz-anuncio-pmal/final/l4.wav",
+   "duracao": 4.738,
+   "texto": "Cada erro vai pro Caderno de Erros, e só sai quando você domina. E quando quiser apertar, tem o nível Caveira.",
+   "palavras": [
+    {
+     "text": "Cada",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "erro",
+     "start": 0.313,
+     "end": 0.464
+    },
+    {
+     "text": "vai",
+     "start": 0.499,
+     "end": 0.592
+    },
+    {
+     "text": "pro",
+     "start": 0.627,
+     "end": 0.731
+    },
+    {
+     "text": "Caderno",
+     "start": 0.755,
+     "end": 1.057
+    },
+    {
+     "text": "de",
+     "start": 1.091,
+     "end": 1.173
+    },
+    {
+     "text": "Erros,",
+     "start": 1.219,
+     "end": 1.486
+    },
+    {
+     "text": "e",
+     "start": 1.509,
+     "end": 1.579
+    },
+    {
+     "text": "só",
+     "start": 1.637,
+     "end": 1.765
+    },
+    {
+     "text": "sai",
+     "start": 1.823,
+     "end": 1.997
+    },
+    {
+     "text": "quando",
+     "start": 2.032,
+     "end": 2.194
+    },
+    {
+     "text": "você",
+     "start": 2.229,
+     "end": 2.368
+    },
+    {
+     "text": "domina.",
+     "start": 2.426,
+     "end": 2.779
+    },
+    {
+     "text": "E",
+     "start": 2.813,
+     "end": 2.883
+    },
+    {
+     "text": "quando",
+     "start": 2.952,
+     "end": 3.115
+    },
+    {
+     "text": "quiser",
+     "start": 3.138,
+     "end": 3.324
+    },
+    {
+     "text": "apertar,",
+     "start": 3.359,
+     "end": 3.835
+    },
+    {
+     "text": "tem",
+     "start": 3.902,
+     "end": 4.042
+    },
+    {
+     "text": "o",
+     "start": 4.076,
+     "end": 4.1
+    },
+    {
+     "text": "nível",
+     "start": 4.134,
+     "end": 4.32
+    },
+    {
+     "text": "Caveira.",
+     "start": 4.355,
+     "end": 4.738
+    }
+   ]
+  },
+  "l5": {
+   "arquivo": "voz-anuncio-pmal/final/l5.wav",
+   "duracao": 7.258,
+   "texto": "Comece grátis: um simulado por mês. O plano anual sai por menos de um real por dia. E com o cupom lançamento quinze, você ganha quinze por cento de desconto.",
+   "palavras": [
+    {
+     "text": "Comece",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "grátis:",
+     "start": 0.36,
+     "end": 0.751
+    },
+    {
+     "text": "um",
+     "start": 0.819,
+     "end": 0.889
+    },
+    {
+     "text": "simulado",
+     "start": 0.924,
+     "end": 1.249
+    },
+    {
+     "text": "por",
+     "start": 1.283,
+     "end": 1.4
+    },
+    {
+     "text": "mês.",
+     "start": 1.446,
+     "end": 1.768
+    },
+    {
+     "text": "O",
+     "start": 1.797,
+     "end": 1.855
+    },
+    {
+     "text": "plano",
+     "start": 1.913,
+     "end": 2.111
+    },
+    {
+     "text": "anual",
+     "start": 2.134,
+     "end": 2.482
+    },
+    {
+     "text": "sai",
+     "start": 2.54,
+     "end": 2.668
+    },
+    {
+     "text": "por",
+     "start": 2.703,
+     "end": 2.807
+    },
+    {
+     "text": "menos",
+     "start": 2.854,
+     "end": 3.04
+    },
+    {
+     "text": "de",
+     "start": 3.074,
+     "end": 3.133
+    },
+    {
+     "text": "um",
+     "start": 3.167,
+     "end": 3.225
+    },
+    {
+     "text": "real",
+     "start": 3.272,
+     "end": 3.481
+    },
+    {
+     "text": "por",
+     "start": 3.527,
+     "end": 3.643
+    },
+    {
+     "text": "dia.",
+     "start": 3.713,
+     "end": 3.993
+    },
+    {
+     "text": "E",
+     "start": 4.02,
+     "end": 4.101
+    },
+    {
+     "text": "com",
+     "start": 4.171,
+     "end": 4.275
+    },
+    {
+     "text": "o",
+     "start": 4.299,
+     "end": 4.322
+    },
+    {
+     "text": "cupom",
+     "start": 4.357,
+     "end": 4.635
+    },
+    {
+     "text": "lançamento",
+     "start": 4.659,
+     "end": 5.065
+    },
+    {
+     "text": "quinze,",
+     "start": 5.111,
+     "end": 5.471
+    },
+    {
+     "text": "você",
+     "start": 5.613,
+     "end": 5.776
+    },
+    {
+     "text": "ganha",
+     "start": 5.845,
+     "end": 6.008
+    },
+    {
+     "text": "quinze",
+     "start": 6.077,
+     "end": 6.321
+    },
+    {
+     "text": "por",
+     "start": 6.356,
+     "end": 6.461
+    },
+    {
+     "text": "cento",
+     "start": 6.495,
+     "end": 6.693
+    },
+    {
+     "text": "de",
+     "start": 6.728,
+     "end": 6.786
+    },
+    {
+     "text": "desconto.",
+     "start": 6.82,
+     "end": 7.258
+    }
+   ]
+  },
+  "l6": {
+   "arquivo": "voz-anuncio-pmal/final/l6.wav",
+   "duracao": 3.657,
+   "texto": "Crie sua conta grátis e treine pra prova da PM de Alagoas. Esse concurso é nosso.",
+   "palavras": [
+    {
+     "text": "Crie",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "sua",
+     "start": 0.244,
+     "end": 0.348
+    },
+    {
+     "text": "conta",
+     "start": 0.383,
+     "end": 0.569
+    },
+    {
+     "text": "grátis",
+     "start": 0.604,
+     "end": 0.871
+    },
+    {
+     "text": "e",
+     "start": 0.917,
+     "end": 0.94
+    },
+    {
+     "text": "treine",
+     "start": 0.987,
+     "end": 1.219
+    },
+    {
+     "text": "pra",
+     "start": 1.254,
+     "end": 1.358
+    },
+    {
+     "text": "prova",
+     "start": 1.405,
+     "end": 1.602
+    },
+    {
+     "text": "da",
+     "start": 1.637,
+     "end": 1.695
+    },
+    {
+     "text": "PM",
+     "start": 1.753,
+     "end": 1.974
+    },
+    {
+     "text": "de",
+     "start": 2.032,
+     "end": 2.078
+    },
+    {
+     "text": "Alagoas.",
+     "start": 2.113,
+     "end": 2.676
+    },
+    {
+     "text": "Esse",
+     "start": 2.752,
+     "end": 2.949
+    },
+    {
+     "text": "concurso",
+     "start": 2.972,
+     "end": 3.263
+    },
+    {
+     "text": "é",
+     "start": 3.286,
+     "end": 3.309
+    },
+    {
+     "text": "nosso.",
+     "start": 3.355,
+     "end": 3.657
+    }
+   ]
+  }
+ }
+}
