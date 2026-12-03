@@ -1,0 +1,952 @@
+{
+ "cenas": {
+  "l1": {
+   "arquivo": "voz-lancamento/l1.mp3",
+   "texto": "Você vai bem no simulado… e mal na prova?",
+   "velocidade": 1.0,
+   "duracao": 2.351,
+   "fala_fim": 2.322,
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "vai",
+     "start": 0.302,
+     "end": 0.383
+    },
+    {
+     "text": "bem",
+     "start": 0.418,
+     "end": 0.557
+    },
+    {
+     "text": "no",
+     "start": 0.58,
+     "end": 0.639
+    },
+    {
+     "text": "simulado…",
+     "start": 0.673,
+     "end": 1.184
+    },
+    {
+     "text": "e",
+     "start": 1.428,
+     "end": 1.509
+    },
+    {
+     "text": "mal",
+     "start": 1.567,
+     "end": 1.683
+    },
+    {
+     "text": "na",
+     "start": 1.707,
+     "end": 1.776
+    },
+    {
+     "text": "prova?",
+     "start": 1.823,
+     "end": 2.322
+    }
+   ]
+  },
+  "l2": {
+   "arquivo": "voz-lancamento/l2.mp3",
+   "texto": "Se você estuda pra concurso policial, o problema pode ser o simulado que você faz.",
+   "velocidade": 1.08,
+   "duracao": 4.127,
+   "fala_fim": 4.087,
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "você",
+     "start": 0.139,
+     "end": 0.313
+    },
+    {
+     "text": "estuda",
+     "start": 0.36,
+     "end": 0.65
+    },
+    {
+     "text": "pra",
+     "start": 0.685,
+     "end": 0.789
+    },
+    {
+     "text": "concurso",
+     "start": 0.824,
+     "end": 1.173
+    },
+    {
+     "text": "policial,",
+     "start": 1.196,
+     "end": 1.869
+    },
+    {
+     "text": "o",
+     "start": 2.067,
+     "end": 2.113
+    },
+    {
+     "text": "problema",
+     "start": 2.171,
+     "end": 2.485
+    },
+    {
+     "text": "pode",
+     "start": 2.519,
+     "end": 2.67
+    },
+    {
+     "text": "ser",
+     "start": 2.694,
+     "end": 2.821
+    },
+    {
+     "text": "o",
+     "start": 2.856,
+     "end": 2.879
+    },
+    {
+     "text": "simulado",
+     "start": 2.902,
+     "end": 3.274
+    },
+    {
+     "text": "que",
+     "start": 3.297,
+     "end": 3.367
+    },
+    {
+     "text": "você",
+     "start": 3.39,
+     "end": 3.564
+    },
+    {
+     "text": "faz.",
+     "start": 3.646,
+     "end": 4.087
+    }
+   ]
+  },
+  "l3": {
+   "arquivo": "voz-lancamento/l3.mp3",
+   "texto": "Questão genérica, sem a cara da sua banca. Você acerta… e se ilude.",
+   "velocidade": 1.08,
+   "duracao": 4.362,
+   "fala_fim": 4.319,
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "genérica,",
+     "start": 0.372,
+     "end": 0.94
+    },
+    {
+     "text": "sem",
+     "start": 0.975,
+     "end": 1.126
+    },
+    {
+     "text": "a",
+     "start": 1.184,
+     "end": 1.207
+    },
+    {
+     "text": "cara",
+     "start": 1.265,
+     "end": 1.451
+    },
+    {
+     "text": "da",
+     "start": 1.498,
+     "end": 1.556
+    },
+    {
+     "text": "sua",
+     "start": 1.591,
+     "end": 1.753
+    },
+    {
+     "text": "banca.",
+     "start": 1.8,
+     "end": 2.159
+    },
+    {
+     "text": "Você",
+     "start": 2.299,
+     "end": 2.519
+    },
+    {
+     "text": "acerta…",
+     "start": 2.589,
+     "end": 3.17
+    },
+    {
+     "text": "e",
+     "start": 3.425,
+     "end": 3.529
+    },
+    {
+     "text": "se",
+     "start": 3.587,
+     "end": 3.68
+    },
+    {
+     "text": "ilude.",
+     "start": 3.704,
+     "end": 4.319
+    }
+   ]
+  },
+  "l4": {
+   "arquivo": "voz-lancamento/l4.mp3",
+   "texto": "Gabarito seco: só a letra. Ninguém te mostra a pegadinha.",
+   "velocidade": 1.08,
+   "duracao": 3.709,
+   "fala_fim": 3.669,
+   "palavras": [
+    {
+     "text": "Gabarito",
+     "start": 0.0,
+     "end": 0.464
+    },
+    {
+     "text": "seco:",
+     "start": 0.522,
+     "end": 0.906
+    },
+    {
+     "text": "só",
+     "start": 1.207,
+     "end": 1.393
+    },
+    {
+     "text": "a",
+     "start": 1.44,
+     "end": 1.463
+    },
+    {
+     "text": "letra.",
+     "start": 1.509,
+     "end": 1.869
+    },
+    {
+     "text": "Ninguém",
+     "start": 2.032,
+     "end": 2.322
+    },
+    {
+     "text": "te",
+     "start": 2.357,
+     "end": 2.426
+    },
+    {
+     "text": "mostra",
+     "start": 2.473,
+     "end": 2.752
+    },
+    {
+     "text": "a",
+     "start": 2.775,
+     "end": 2.798
+    },
+    {
+     "text": "pegadinha.",
+     "start": 2.844,
+     "end": 3.669
+    }
+   ]
+  },
+  "l5": {
+   "arquivo": "voz-lancamento/l5.mp3",
+   "texto": "E você erra a mesma coisa de novo, sem saber qual matéria está te derrubando.",
+   "velocidade": 1.08,
+   "duracao": 4.18,
+   "fala_fim": 4.133,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "você",
+     "start": 0.163,
+     "end": 0.348
+    },
+    {
+     "text": "erra",
+     "start": 0.383,
+     "end": 0.522
+    },
+    {
+     "text": "a",
+     "start": 0.546,
+     "end": 0.569
+    },
+    {
+     "text": "mesma",
+     "start": 0.627,
+     "end": 0.94
+    },
+    {
+     "text": "coisa",
+     "start": 0.975,
+     "end": 1.149
+    },
+    {
+     "text": "de",
+     "start": 1.184,
+     "end": 1.242
+    },
+    {
+     "text": "novo,",
+     "start": 1.3,
+     "end": 1.741
+    },
+    {
+     "text": "sem",
+     "start": 1.939,
+     "end": 2.101
+    },
+    {
+     "text": "saber",
+     "start": 2.136,
+     "end": 2.415
+    },
+    {
+     "text": "qual",
+     "start": 2.473,
+     "end": 2.589
+    },
+    {
+     "text": "matéria",
+     "start": 2.624,
+     "end": 2.972
+    },
+    {
+     "text": "está",
+     "start": 2.995,
+     "end": 3.17
+    },
+    {
+     "text": "te",
+     "start": 3.216,
+     "end": 3.286
+    },
+    {
+     "text": "derrubando.",
+     "start": 3.32,
+     "end": 4.133
+    }
+   ]
+  },
+  "l6": {
+   "arquivo": "voz-lancamento/l6.mp3",
+   "texto": "Foi por isso que a gente criou a Operação Aprovação. E ela já está no ar.",
+   "velocidade": 1.08,
+   "duracao": 4.441,
+   "fala_fim": 4.412,
+   "palavras": [
+    {
+     "text": "Foi",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "por",
+     "start": 0.197,
+     "end": 0.302
+    },
+    {
+     "text": "isso",
+     "start": 0.337,
+     "end": 0.441
+    },
+    {
+     "text": "que",
+     "start": 0.464,
+     "end": 0.534
+    },
+    {
+     "text": "a",
+     "start": 0.557,
+     "end": 0.58
+    },
+    {
+     "text": "gente",
+     "start": 0.604,
+     "end": 0.824
+    },
+    {
+     "text": "criou",
+     "start": 0.859,
+     "end": 1.161
+    },
+    {
+     "text": "a",
+     "start": 1.242,
+     "end": 1.289
+    },
+    {
+     "text": "Operação",
+     "start": 1.393,
+     "end": 1.962
+    },
+    {
+     "text": "Aprovação.",
+     "start": 2.032,
+     "end": 2.694
+    },
+    {
+     "text": "E",
+     "start": 2.995,
+     "end": 3.077
+    },
+    {
+     "text": "ela",
+     "start": 3.111,
+     "end": 3.228
+    },
+    {
+     "text": "já",
+     "start": 3.262,
+     "end": 3.344
+    },
+    {
+     "text": "está",
+     "start": 3.39,
+     "end": 3.564
+    },
+    {
+     "text": "no",
+     "start": 3.622,
+     "end": 3.692
+    },
+    {
+     "text": "ar.",
+     "start": 3.727,
+     "end": 4.412
+    }
+   ]
+  },
+  "l7": {
+   "arquivo": "voz-lancamento/l7.mp3",
+   "texto": "Você cadastra o seu edital, e o simulado vem no estilo da sua banca.",
+   "velocidade": 1.08,
+   "duracao": 3.788,
+   "fala_fim": 3.762,
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "cadastra",
+     "start": 0.29,
+     "end": 0.65
+    },
+    {
+     "text": "o",
+     "start": 0.673,
+     "end": 0.697
+    },
+    {
+     "text": "seu",
+     "start": 0.731,
+     "end": 0.848
+    },
+    {
+     "text": "edital,",
+     "start": 0.882,
+     "end": 1.347
+    },
+    {
+     "text": "e",
+     "start": 1.37,
+     "end": 1.428
+    },
+    {
+     "text": "o",
+     "start": 1.463,
+     "end": 1.486
+    },
+    {
+     "text": "simulado",
+     "start": 1.521,
+     "end": 1.985
+    },
+    {
+     "text": "vem",
+     "start": 2.02,
+     "end": 2.171
+    },
+    {
+     "text": "no",
+     "start": 2.194,
+     "end": 2.264
+    },
+    {
+     "text": "estilo",
+     "start": 2.31,
+     "end": 2.612
+    },
+    {
+     "text": "da",
+     "start": 2.647,
+     "end": 2.717
+    },
+    {
+     "text": "sua",
+     "start": 2.763,
+     "end": 2.902
+    },
+    {
+     "text": "banca.",
+     "start": 2.949,
+     "end": 3.762
+    }
+   ]
+  },
+  "l8": {
+   "arquivo": "voz-lancamento/l8.mp3",
+   "texto": "São mais de quarenta e quatro mil questões, com gabarito comentado: a lei, o porquê e a pegadinha.",
+   "velocidade": 1.08,
+   "duracao": 6.635,
+   "fala_fim": 6.594,
+   "palavras": [
+    {
+     "text": "São",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "mais",
+     "start": 0.244,
+     "end": 0.418
+    },
+    {
+     "text": "de",
+     "start": 0.441,
+     "end": 0.499
+    },
+    {
+     "text": "quarenta",
+     "start": 0.546,
+     "end": 0.871
+    },
+    {
+     "text": "e",
+     "start": 0.894,
+     "end": 0.917
+    },
+    {
+     "text": "quatro",
+     "start": 0.975,
+     "end": 1.277
+    },
+    {
+     "text": "mil",
+     "start": 1.335,
+     "end": 1.463
+    },
+    {
+     "text": "questões,",
+     "start": 1.509,
+     "end": 2.032
+    },
+    {
+     "text": "com",
+     "start": 2.067,
+     "end": 2.183
+    },
+    {
+     "text": "gabarito",
+     "start": 2.229,
+     "end": 2.601
+    },
+    {
+     "text": "comentado:",
+     "start": 2.635,
+     "end": 3.297
+    },
+    {
+     "text": "a",
+     "start": 3.704,
+     "end": 3.773
+    },
+    {
+     "text": "lei,",
+     "start": 3.855,
+     "end": 4.319
+    },
+    {
+     "text": "o",
+     "start": 4.54,
+     "end": 4.621
+    },
+    {
+     "text": "porquê",
+     "start": 4.69,
+     "end": 5.108
+    },
+    {
+     "text": "e",
+     "start": 5.329,
+     "end": 5.526
+    },
+    {
+     "text": "a",
+     "start": 5.573,
+     "end": 5.596
+    },
+    {
+     "text": "pegadinha.",
+     "start": 5.642,
+     "end": 6.594
+    }
+   ]
+  },
+  "l9": {
+   "arquivo": "voz-lancamento/l9.mp3",
+   "texto": "Dá pra imprimir a prova, e corrigir com a câmera do celular.",
+   "velocidade": 1.08,
+   "duracao": 3.37,
+   "fala_fim": 3.344,
+   "palavras": [
+    {
+     "text": "Dá",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "pra",
+     "start": 0.209,
+     "end": 0.302
+    },
+    {
+     "text": "imprimir",
+     "start": 0.325,
+     "end": 0.697
+    },
+    {
+     "text": "a",
+     "start": 0.755,
+     "end": 0.778
+    },
+    {
+     "text": "prova,",
+     "start": 0.824,
+     "end": 1.161
+    },
+    {
+     "text": "e",
+     "start": 1.184,
+     "end": 1.219
+    },
+    {
+     "text": "corrigir",
+     "start": 1.265,
+     "end": 1.672
+    },
+    {
+     "text": "com",
+     "start": 1.73,
+     "end": 1.823
+    },
+    {
+     "text": "a",
+     "start": 1.892,
+     "end": 1.916
+    },
+    {
+     "text": "câmera",
+     "start": 1.985,
+     "end": 2.241
+    },
+    {
+     "text": "do",
+     "start": 2.276,
+     "end": 2.322
+    },
+    {
+     "text": "celular.",
+     "start": 2.357,
+     "end": 3.344
+    }
+   ]
+  },
+  "l10": {
+   "arquivo": "voz-lancamento/l10.mp3",
+   "texto": "Cada erro vai pro Caderno de Erros, e o Raio-X mostra a matéria que está te derrubando.",
+   "velocidade": 1.08,
+   "duracao": 4.441,
+   "fala_fim": 4.412,
+   "palavras": [
+    {
+     "text": "Cada",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "erro",
+     "start": 0.313,
+     "end": 0.476
+    },
+    {
+     "text": "vai",
+     "start": 0.511,
+     "end": 0.615
+    },
+    {
+     "text": "pro",
+     "start": 0.65,
+     "end": 0.743
+    },
+    {
+     "text": "Caderno",
+     "start": 0.778,
+     "end": 1.103
+    },
+    {
+     "text": "de",
+     "start": 1.138,
+     "end": 1.219
+    },
+    {
+     "text": "Erros,",
+     "start": 1.277,
+     "end": 1.567
+    },
+    {
+     "text": "e",
+     "start": 1.614,
+     "end": 1.695
+    },
+    {
+     "text": "o",
+     "start": 1.73,
+     "end": 1.753
+    },
+    {
+     "text": "Raio-X",
+     "start": 1.8,
+     "end": 2.229
+    },
+    {
+     "text": "mostra",
+     "start": 2.31,
+     "end": 2.601
+    },
+    {
+     "text": "a",
+     "start": 2.624,
+     "end": 2.647
+    },
+    {
+     "text": "matéria",
+     "start": 2.694,
+     "end": 3.053
+    },
+    {
+     "text": "que",
+     "start": 3.088,
+     "end": 3.158
+    },
+    {
+     "text": "está",
+     "start": 3.181,
+     "end": 3.32
+    },
+    {
+     "text": "te",
+     "start": 3.367,
+     "end": 3.437
+    },
+    {
+     "text": "derrubando.",
+     "start": 3.471,
+     "end": 4.412
+    }
+   ]
+  },
+  "l11": {
+   "arquivo": "voz-lancamento/l11.mp3",
+   "texto": "E tem plano gratuito: um simulado por mês, pra você testar.",
+   "velocidade": 1.08,
+   "duracao": 3.239,
+   "fala_fim": 3.204,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "tem",
+     "start": 0.163,
+     "end": 0.279
+    },
+    {
+     "text": "plano",
+     "start": 0.325,
+     "end": 0.534
+    },
+    {
+     "text": "gratuito:",
+     "start": 0.557,
+     "end": 1.149
+    },
+    {
+     "text": "um",
+     "start": 1.451,
+     "end": 1.521
+    },
+    {
+     "text": "simulado",
+     "start": 1.544,
+     "end": 1.881
+    },
+    {
+     "text": "por",
+     "start": 1.904,
+     "end": 2.009
+    },
+    {
+     "text": "mês,",
+     "start": 2.067,
+     "end": 2.264
+    },
+    {
+     "text": "pra",
+     "start": 2.299,
+     "end": 2.403
+    },
+    {
+     "text": "você",
+     "start": 2.438,
+     "end": 2.601
+    },
+    {
+     "text": "testar.",
+     "start": 2.659,
+     "end": 3.204
+    }
+   ]
+  },
+  "l12": {
+   "arquivo": "voz-lancamento/l12.mp3",
+   "texto": "Acesse: simulados operação aprovação, ponto com, ponto br.",
+   "velocidade": 1.08,
+   "duracao": 4.963,
+   "fala_fim": 4.923,
+   "palavras": [
+    {
+     "text": "Acesse:",
+     "start": 0.0,
+     "end": 0.72
+    },
+    {
+     "text": "simulados",
+     "start": 0.94,
+     "end": 1.428
+    },
+    {
+     "text": "operação",
+     "start": 1.463,
+     "end": 1.834
+    },
+    {
+     "text": "aprovação,",
+     "start": 1.858,
+     "end": 2.461
+    },
+    {
+     "text": "ponto",
+     "start": 2.531,
+     "end": 2.798
+    },
+    {
+     "text": "com,",
+     "start": 2.844,
+     "end": 3.181
+    },
+    {
+     "text": "ponto",
+     "start": 3.541,
+     "end": 3.855
+    },
+    {
+     "text": "br.",
+     "start": 3.901,
+     "end": 4.923
+    }
+   ]
+  },
+  "l13": {
+   "arquivo": "voz-lancamento/l13.mp3",
+   "texto": "E comenta aqui qual é a sua banca.",
+   "velocidade": 1.08,
+   "duracao": 1.855,
+   "fala_fim": 1.811,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "comenta",
+     "start": 0.186,
+     "end": 0.511
+    },
+    {
+     "text": "aqui",
+     "start": 0.534,
+     "end": 0.708
+    },
+    {
+     "text": "qual",
+     "start": 0.766,
+     "end": 0.917
+    },
+    {
+     "text": "é",
+     "start": 0.952,
+     "end": 0.987
+    },
+    {
+     "text": "a",
+     "start": 1.022,
+     "end": 1.045
+    },
+    {
+     "text": "sua",
+     "start": 1.091,
+     "end": 1.242
+    },
+    {
+     "text": "banca.",
+     "start": 1.289,
+     "end": 1.811
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

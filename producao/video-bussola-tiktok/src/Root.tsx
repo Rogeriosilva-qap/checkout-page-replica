@@ -24,6 +24,7 @@ import { SERIE_PORT } from "./port/SeriePort";
 import { CENAS_15, CENAS_60, CENAS_SITE_15, CENAS_SITE_60, Promo15, Promo60, PromoSite15, PromoSite60, PROMO_DEFAULT, totalCenas } from "./promo/PromoLancamento";
 import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relampago";
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
+import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 
@@ -52,6 +53,7 @@ export const RemotionRoot: React.FC = () => (
       {RELAMPAGOS.map((r) => (
         <Composition key={r.id} id={`Relampago-${r.id}`} component={relampagoVideo(r)} durationInFrames={RELAMPAGO_FRAMES} fps={FPS} width={WIDTH} height={HEIGHT} />
       ))}
+      {DICAS.map((d) => <Composition key={d.id} id={`Dica-${d.id}`} component={dicaVideo(d)} durationInFrames={totalDica(d)} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="HaverAula" component={HaverAulaVideo} durationInFrames={TOTAL_HAVER_AULA} fps={FPS} width={WIDTH} height={HEIGHT} />
       {SERIE_PORT.map(({ q, Questao, Gabarito }) => (
         <React.Fragment key={q.id}>
