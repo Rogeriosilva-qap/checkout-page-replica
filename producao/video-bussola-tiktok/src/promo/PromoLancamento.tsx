@@ -64,17 +64,17 @@ const RESUMO_15 = [0, 1, 2, 5]; // banca, +44 mil, gabarito comentado, câmera
 // ---------------- cenas ----------------
 type Cena = { id: string; frames: number; voz?: string; itens?: Item[]; vozes?: string[]; quadros?: number[] };
 const ARS_V = ARSENAL.map((_, i) => `a${i + 1}`);
-const ARS_Q = ARS_V.map((v) => F(v, 3, 50));
+const ARS_Q = ARS_V.map((v) => F(v, 1, 46));
 const EB_V = ["e1", "e2"];
-const EB_Q = EB_V.map((v) => F(v, 6, 80));
+const EB_Q = EB_V.map((v) => F(v, 3, 76));
 const soma = (a: number[]) => a.reduce((x, y) => x + y, 0);
 export const CENAS_60: Cena[] = [
-  { id: "gancho", frames: F("n1", 16, 75), voz: "n1" },
-  { id: "problema", frames: F("n2", 14, 110), voz: "n2" },
-  { id: "virada", frames: F("n3", 24, 110), voz: "n3" },
+  { id: "gancho", frames: F("n1", 10, 72), voz: "n1" },
+  { id: "problema", frames: F("n2", 8, 108), voz: "n2" },
+  { id: "virada", frames: F("n3", 14, 110), voz: "n3" },
   { id: "arsenal", frames: soma(ARS_Q), itens: ARSENAL, vozes: ARS_V, quadros: ARS_Q },
   { id: "embreve", frames: soma(EB_Q), vozes: EB_V, quadros: EB_Q },
-  { id: "planos", frames: F("p1", 12, 150), voz: "p1" },
+  { id: "planos", frames: F("p1", 10, 150), voz: "p1" },
   { id: "cta", frames: F("c1", 8, 170), voz: "c1" },
 ];
 const R15_V = ["b1", "b2", "b3", "b4"];
@@ -86,13 +86,13 @@ export const CENAS_15: Cena[] = [
   { id: "cta", frames: F("x7", 23, 90), voz: "x7" },
 ];
 // versões "site": sem cupom de parceiro, encerramento com o domínio
-const ARS_Q2 = ARS_V.map((v) => F(v, 2, 48));
+const ARS_Q2 = ARS_V.map((v) => F(v, 0, 46));
 export const CENAS_SITE_60: Cena[] = [
   ...CENAS_60.slice(0, 3),
   { id: "arsenal", frames: soma(ARS_Q2), itens: ARSENAL, vozes: ARS_V, quadros: ARS_Q2 },
   CENAS_60[4],
-  { id: "planos", frames: F("p1", 6, 145), voz: "p1" },
-  { id: "site", frames: F("c2", 10, 170), voz: "c2" },
+  { id: "planos", frames: F("p1", 4, 145), voz: "p1" },
+  { id: "site", frames: F("c2", 4, 160), voz: "c2" },
 ];
 const R15_Q2 = R15_V.map((v) => F(v, 2, 34));
 export const CENAS_SITE_15: Cena[] = [
@@ -354,10 +354,10 @@ const EmBreve: React.FC<{ vozes: string[]; quadros: number[] }> = ({ vozes, quad
   );
 };
 
-const Plano: React.FC<{ nome: string; preco: React.ReactNode; det?: string; at: number; top: number; destaque?: boolean }> = ({ nome, preco, det, at, top, destaque }) => {
+const Plano: React.FC<{ nome: string; preco: React.ReactNode; det?: string; at: number; top: number; destaque?: boolean; gratis?: boolean }> = ({ nome, preco, det, at, top, destaque, gratis }) => {
   const s = useIn(at, { damping: 14, stiffness: 320, mass: 0.6 });
   return (
-    <div style={{ position: "absolute", left: destaque ? 70 : 100, right: destaque ? 70 : 100, top, padding: destaque ? "26px 34px" : "20px 30px", background: destaque ? "rgba(217,168,46,.12)" : K.box, border: `${destaque ? 6 : 3}px solid ${destaque ? K.gold : "rgba(141,181,60,.5)"}`, borderRadius: 16, opacity: s, transform: `translateX(${(1 - s) * 80}px)` }}>
+    <div style={{ position: "absolute", left: destaque ? 70 : 100, right: destaque ? 70 : 100, top, padding: destaque ? "26px 34px" : "20px 30px", background: destaque ? "rgba(217,168,46,.12)" : K.box, border: `${destaque ? 6 : 3}px ${gratis ? "dashed" : "solid"} ${destaque ? K.gold : gratis ? K.green : "rgba(141,181,60,.5)"}`, borderRadius: 16, opacity: s, transform: `translateX(${(1 - s) * 80}px)` }}>
       {destaque ? <div style={{ position: "absolute", right: 24, top: -26, background: K.gold, color: K.bg, fontFamily: OSW, fontWeight: 700, fontSize: 32, padding: "4px 16px", borderRadius: 8, letterSpacing: 2 }}>★ MAIS ESCOLHIDO</div> : null}
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
         <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: destaque ? 56 : 46, color: destaque ? K.gold : K.white, textTransform: "uppercase" }}>{nome}</div>
@@ -368,17 +368,21 @@ const Plano: React.FC<{ nome: string; preco: React.ReactNode; det?: string; at: 
   );
 };
 
-const Planos: React.FC = () => (
-  <AbsoluteFill>
-    <Mono size={30} color={K.green} style={{ position: "absolute", left: 90, top: 210 }}>// ESCOLHA SEU PLANO</Mono>
-    <Big size={100} style={{ position: "absolute", left: 90, top: 260 }}>Planos</Big>
-    <Plano nome="Mensal" preco="R$ 77/mês" at={6} top={460} />
-    <Plano nome="Semestral" preco="R$ 197" det="ou 6x R$ 32,83" at={18} top={620} />
-    <Plano nome="Anual" preco={<>R$ 0,95<span style={{ fontSize: 40 }}>/dia</span></>} det="R$ 347 à vista ou 12x R$ 28,92" at={30} top={820} destaque />
-    <Plano nome="Simulado avulso" preco="R$ 19" det="ou 3 por R$ 45" at={42} top={1080} />
-    {[6, 18, 30, 42].map((a) => <Sfx key={a} nome="pop" at={a} vol={0.6} dur={20} />)}
-  </AbsoluteFill>
-);
+const Planos: React.FC<{ voz?: string }> = ({ voz }) => {
+  const at = [w(voz, "gratuito", 6), w(voz, "mensal", 60), w(voz, "semestral", 80), w(voz, "anual", 100), w(voz, "avulso", 150)].map((x) => x - 3);
+  return (
+    <AbsoluteFill>
+      <Mono size={30} color={K.green} style={{ position: "absolute", left: 90, top: 200 }}>// ESCOLHA SEU PLANO</Mono>
+      <Big size={96} style={{ position: "absolute", left: 90, top: 245 }}>Planos</Big>
+      <Plano nome="Gratuito" preco={<span style={{ color: K.green }}>R$ 0</span>} det="1 simulado por mês" at={at[0]} top={400} gratis />
+      <Plano nome="Mensal" preco="R$ 77/mês" at={at[1]} top={592} />
+      <Plano nome="Semestral" preco="R$ 197" det="ou 6x R$ 32,83" at={at[2]} top={740} />
+      <Plano nome="Anual" preco={<>R$ 0,95<span style={{ fontSize: 40 }}>/dia</span></>} det="R$ 347 à vista ou 12x R$ 28,92" at={at[3]} top={930} destaque />
+      <Plano nome="Simulado avulso" preco="R$ 19" det="ou 3 por R$ 45" at={at[4]} top={1160} />
+      {at.map((a) => <Sfx key={a} nome="pop" at={a} vol={0.6} dur={20} />)}
+    </AbsoluteFill>
+  );
+};
 
 const Cta: React.FC<PromoProps & { frames: number; voz?: string }> = ({ parceiro, cupom, frames, voz }) => {
   const a = useIn(4);
@@ -430,6 +434,9 @@ const CtaSite: React.FC<{ frames: number; voz?: string }> = ({ frames, voz }) =>
           simuladosoperaçãoaprovação<span style={{ color: K.gold }}>.com.br</span>
         </div>
       </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 880, display: "flex", justifyContent: "center", opacity: url }}>
+        <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: 40, letterSpacing: 1, color: K.bg, background: K.green, padding: "8px 26px", borderRadius: 10 }}>✓ PLANO GRATUITO: 1 SIMULADO/MÊS</div>
+      </div>
       <div style={{ position: "absolute", left: 90, right: 90, top: 1010, textAlign: "center", opacity: z, transform: `scale(${interpolate(z, [0, 1], [1.3, 1])})` }}>
         <Big size={84}>Sua aprovação é uma <span style={{ color: K.gold }}>operação</span>.</Big>
         <Big size={110} color={K.green} style={{ marginTop: 10 }}>Comece a sua.</Big>
@@ -452,7 +459,7 @@ const Promo: React.FC<PromoProps & { cenas: Cena[]; musica: string }> = ({ parce
       <Fundo total={tot} />
       {cenas.map((c, i) => (
         <Sequence key={c.id + i} from={st[i]} durationInFrames={c.frames} name={c.id}>
-          {c.id === "gancho" ? <Gancho voz={c.voz} /> : c.id === "problema" ? <Problema voz={c.voz} /> : c.id === "virada" ? <Virada /> : c.id === "arsenal" ? <Arsenal itens={c.itens!} vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "embreve" ? <EmBreve vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "planos" ? <Planos /> : c.id === "site" ? <CtaSite frames={c.frames} voz={c.voz} /> : <Cta parceiro={parceiro} cupom={cupom} frames={c.frames} voz={c.voz} />}
+          {c.id === "gancho" ? <Gancho voz={c.voz} /> : c.id === "problema" ? <Problema voz={c.voz} /> : c.id === "virada" ? <Virada /> : c.id === "arsenal" ? <Arsenal itens={c.itens!} vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "embreve" ? <EmBreve vozes={c.vozes!} quadros={c.quadros!} /> : c.id === "planos" ? <Planos voz={c.voz} /> : c.id === "site" ? <CtaSite frames={c.frames} voz={c.voz} /> : <Cta parceiro={parceiro} cupom={cupom} frames={c.frames} voz={c.voz} />}
           {c.id !== "arsenal" ? <Scan at={0} /> : null}
           <Voz voz={c.voz} />
           {i > 0 && c.id !== "arsenal" ? <Sfx nome="radio" vol={0.35} dur={20} /> : null}

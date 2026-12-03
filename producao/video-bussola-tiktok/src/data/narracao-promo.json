@@ -1126,78 +1126,128 @@
   },
   "p1": {
    "arquivo": "voz-promo/final/p1.wav",
-   "duracao": 4.855,
-   "texto": "Planos mensal, semestral, anual por noventa e cinco centavos por dia, e simulado avulso.",
+   "duracao": 7.353,
+   "texto": "Tem plano gratuito, com um simulado por mês. E os planos mensal, semestral, anual por noventa e cinco centavos por dia, e simulado avulso.",
    "palavras": [
     {
-     "text": "Planos",
+     "text": "Tem",
      "start": 0.0,
-     "end": 0.279
+     "end": 0.139
     },
     {
-     "text": "mensal,",
-     "start": 0.325,
-     "end": 0.836
+     "text": "plano",
+     "start": 0.186,
+     "end": 0.372
     },
     {
-     "text": "semestral,",
-     "start": 0.925,
-     "end": 1.567
+     "text": "gratuito,",
+     "start": 0.406,
+     "end": 0.871
     },
     {
-     "text": "anual",
-     "start": 1.626,
-     "end": 1.986
+     "text": "com",
+     "start": 0.917,
+     "end": 1.057
     },
     {
-     "text": "por",
-     "start": 2.032,
-     "end": 2.16
-    },
-    {
-     "text": "noventa",
-     "start": 2.206,
-     "end": 2.578
-    },
-    {
-     "text": "e",
-     "start": 2.601,
-     "end": 2.636
-    },
-    {
-     "text": "cinco",
-     "start": 2.671,
-     "end": 2.926
-    },
-    {
-     "text": "centavos",
-     "start": 2.949,
-     "end": 3.286
-    },
-    {
-     "text": "por",
-     "start": 3.333,
-     "end": 3.449
-    },
-    {
-     "text": "dia,",
-     "start": 3.495,
-     "end": 3.828
-    },
-    {
-     "text": "e",
-     "start": 3.865,
-     "end": 3.97
+     "text": "um",
+     "start": 1.08,
+     "end": 1.126
     },
     {
      "text": "simulado",
-     "start": 4.016,
-     "end": 4.423
+     "start": 1.173,
+     "end": 1.579
+    },
+    {
+     "text": "por",
+     "start": 1.614,
+     "end": 1.707
+    },
+    {
+     "text": "mês.",
+     "start": 1.753,
+     "end": 2.136
+    },
+    {
+     "text": "E",
+     "start": 2.423,
+     "end": 2.493
+    },
+    {
+     "text": "os",
+     "start": 2.539,
+     "end": 2.597
+    },
+    {
+     "text": "planos",
+     "start": 2.644,
+     "end": 2.876
+    },
+    {
+     "text": "mensal,",
+     "start": 2.922,
+     "end": 3.352
+    },
+    {
+     "text": "semestral,",
+     "start": 3.398,
+     "end": 4.056
+    },
+    {
+     "text": "anual",
+     "start": 4.114,
+     "end": 4.497
+    },
+    {
+     "text": "por",
+     "start": 4.543,
+     "end": 4.683
+    },
+    {
+     "text": "noventa",
+     "start": 4.741,
+     "end": 5.066
+    },
+    {
+     "text": "e",
+     "start": 5.089,
+     "end": 5.112
+    },
+    {
+     "text": "cinco",
+     "start": 5.147,
+     "end": 5.403
+    },
+    {
+     "text": "centavos",
+     "start": 5.426,
+     "end": 5.844
+    },
+    {
+     "text": "por",
+     "start": 5.89,
+     "end": 6.03
+    },
+    {
+     "text": "dia,",
+     "start": 6.088,
+     "end": 6.426
+    },
+    {
+     "text": "e",
+     "start": 6.462,
+     "end": 6.567
+    },
+    {
+     "text": "simulado",
+     "start": 6.613,
+     "end": 6.962
     },
     {
      "text": "avulso.",
-     "start": 4.457,
-     "end": 4.855
+     "start": 6.985,
+     "end": 7.353
     }
    ]
   },

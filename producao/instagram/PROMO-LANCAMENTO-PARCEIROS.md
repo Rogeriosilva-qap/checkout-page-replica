@@ -17,7 +17,7 @@ Me passa a lista de parceiros e cupons que eu gero todos.
 
 **Narração do Eduardo** em todas as cenas, e o tempo de cada cena acompanha a fala. O texto continua grande o tempo todo, para quem assiste sem som. A trilha é original (tática, com batida, em volume baixo sob a voz) e tem efeitos de rádio, carimbo e scan.
 
-**Narração (60 s):** "Você estuda… mas sabe o que a sua banca cobra? Questão genérica não aprova. Pegadinha sem explicação derruba. Chegou a Operação Aprovação: simulados táticos para concurso policial. Simulados no estilo da banca do seu edital. Mais de 44 mil questões, revisadas uma a uma. Gabarito comentado: a lei, o porquê e a pegadinha. Cadastre o seu edital em PDF. Prova impressa, com cartão-resposta e QR Code. Correção pela câmera do celular. Caderno de Erros e Modo Redenção. Flashcards com missão do dia. Raio-X Tático por matéria. Bússola Tática: o que a sua banca mais cobra. Correção de redação por foto. Ranking Nacional. E o QG, a Área do Combatente. Em breve: Cronograma Tático, montado pela data da sua prova. E o Planejamento do TAF, integrado ao seu cronograma. Planos mensal, semestral, anual por 95 centavos por dia, e simulado avulso. Lançamento dia 3 de dezembro. Use o cupom do seu parceiro e garanta condição especial. Sua aprovação é uma operação. Comece a sua."
+**Narração (60 s):** "Você estuda… mas sabe o que a sua banca cobra? Questão genérica não aprova. Pegadinha sem explicação derruba. Chegou a Operação Aprovação: simulados táticos para concurso policial. Simulados no estilo da banca do seu edital. Mais de 44 mil questões, revisadas uma a uma. Gabarito comentado: a lei, o porquê e a pegadinha. Cadastre o seu edital em PDF. Prova impressa, com cartão-resposta e QR Code. Correção pela câmera do celular. Caderno de Erros e Modo Redenção. Flashcards com missão do dia. Raio-X Tático por matéria. Bússola Tática: o que a sua banca mais cobra. Correção de redação por foto. Ranking Nacional. E o QG, a Área do Combatente. Em breve: Cronograma Tático, montado pela data da sua prova. E o Planejamento do TAF, integrado ao seu cronograma. Tem plano gratuito, com um simulado por mês. E os planos mensal, semestral, anual por 95 centavos por dia, e simulado avulso. Lançamento dia 3 de dezembro. Use o cupom do seu parceiro e garanta condição especial. Sua aprovação é uma operação. Comece a sua."
 
 **Narração (15 s):** "Você sabe o que a sua banca cobra? Operação Aprovação: simulados táticos para concurso policial. No estilo da sua banca. Mais de 44 mil questões. Gabarito comentado. Correção pela câmera. Lançamento 3 de dezembro. Use o cupom do seu parceiro!"
 
@@ -30,7 +30,7 @@ Me passa a lista de parceiros e cupons que eu gero todos.
 | 8–12 s | Virada | Selo + carimbo **OPERAÇÃO APROVAÇÃO** + "Simulados táticos para concurso policial" + carimbo CONFIDENCIAL |
 | 12–40 s | Arsenal (13 itens, ~2 s cada) | banca do seu edital (com os chips das bancas) · +44 mil questões · gabarito comentado · seu edital em PDF · prova impressa* · correção pela câmera* · Caderno de Erros + Modo Redenção* · flashcards · Raio-X Tático* · Bússola Tática* · redação por foto · Ranking Nacional · QG |
 | 40–48 s | Próxima missão | carimbo **EM BREVE**: Cronograma Tático · Planejamento do TAF |
-| 48–55 s | Planos | Mensal R$ 77/mês · Semestral R$ 197 (6x R$ 32,83) · **Anual R$ 0,95/dia, MAIS ESCOLHIDO** (R$ 347 ou 12x R$ 28,92) · Avulso R$ 19 (3 por R$ 45) |
+| 45–53 s | Planos | **Gratuito R$ 0 (1 simulado por mês)** · Mensal R$ 77/mês · Semestral R$ 197 (6x R$ 32,83) · **Anual R$ 0,95/dia, MAIS ESCOLHIDO** (R$ 347 ou 12x R$ 28,92) · Avulso R$ 19 (3 por R$ 45) |
 | 55–60 s | Chamada final | **LANÇAMENTO 03/12** · cupom do parceiro · "SUA APROVAÇÃO É UMA OPERAÇÃO. COMECE A SUA." |
 
 \* Itens com **imagem real** da plataforma.
@@ -56,6 +56,7 @@ A plataforma de simulados táticos para concurso policial chegou:
 ✅ Caderno de Erros + Modo Redenção, Flashcards, Raio-X Tático e Bússola Tática
 ✅ Correção de redação por foto e Ranking Nacional
 
+🆓 Tem plano gratuito: 1 simulado por mês, pra você testar
 📅 Em breve: Cronograma Tático e Planejamento do TAF
 
 🎟️ Use o meu cupom [CUPOM DO PARCEIRO] e garanta condição especial no lançamento.
@@ -103,6 +104,7 @@ A plataforma de simulados táticos para concurso policial chegou:
 ✅ Caderno de Erros + Modo Redenção, Flashcards, Raio-X Tático e Bússola Tática
 ✅ Correção de redação por foto e Ranking Nacional
 
+🆓 Tem plano gratuito: 1 simulado por mês, pra você testar
 📅 Em breve: Cronograma Tático e Planejamento do TAF
 
 👉 Acesse: simuladosoperaçãoaprovação.com.br (link na bio)
