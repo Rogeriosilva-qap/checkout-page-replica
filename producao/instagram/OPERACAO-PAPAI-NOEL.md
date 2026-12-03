@@ -147,3 +147,31 @@ Igual à B até 27,6 s. Daí em diante:
 **Nova fala:** "Operação Aprovação: lançamento oficial. Com o cupom lançamento quinze, você ganha quinze por cento de desconto. E tem plano grátis: um simulado por mês."
 
 Composição: `OperacaoPapaiNoel-Anuncio-Lancamento15`.
+
+### Legenda: Instagram / Facebook
+```
+📻 Central para todas as equipes: Operação Papai Noel autorizada. 🎅🪖
+
+A Operação Aprovação está oficialmente no ar, com simulados para concurso policial no padrão da sua banca.
+
+🎯 Questão genérica? Simulado no estilo da sua banca
+⚠️ Pegadinha da banca? Gabarito comentado
+🔁 Erro repetido? Caderno de Erros + Modo Redenção
+📊 Matéria fraca? Raio-X por matéria
+
+🎁 Cupom de lançamento LANCAMENTO15: 15% de desconto
+🆓 Plano grátis: 1 simulado por mês
+
+👉 simuladosoperaçãoaprovação.com.br (link na bio)
+Câmbio, desligo. 📻
+
+#concursopolicial #simulado #concursopm #operacaoaprovacao #concurseiro #policiamilitar #cadernodeerros
+```
+### Legenda: TikTok
+```
+Simulado para concurso policial no padrão da sua banca 📻 Operação Papai Noel: gabarito comentado, caderno de erros e Raio-X por matéria. Cupom LANCAMENTO15: 15% de desconto. Plano grátis: 1 simulado por mês. Link na bio. #concursopolicial #simulado #concursopm #operacaoaprovacao #concurseiro
+```
+### Texto do anúncio pago
+- **Título:** Cupom LANCAMENTO15: 15% OFF
+- **Descrição:** Simulados no padrão da sua banca · Plano grátis
+- **Botão:** Cadastre-se
