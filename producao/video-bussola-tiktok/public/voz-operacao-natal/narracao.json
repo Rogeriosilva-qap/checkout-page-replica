@@ -460,6 +460,135 @@
      "end": 1.44
     }
    ]
+  },
+  "o10": {
+   "arquivo": "voz-operacao-natal/o10.mp3",
+   "texto": "Operação Aprovação: lançamento oficial. Com o cupom lançamento quinze, você ganha quinze por cento de desconto. E tem plano grátis: um simulado por mês.",
+   "velocidade": 1.0,
+   "duracao": 9.561,
+   "fala_fim": 9.52,
+   "palavras": [
+    {
+     "text": "Operação",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "Aprovação:",
+     "start": 0.546,
+     "end": 1.289
+    },
+    {
+     "text": "lançamento",
+     "start": 1.463,
+     "end": 1.974
+    },
+    {
+     "text": "oficial.",
+     "start": 1.997,
+     "end": 2.519
+    },
+    {
+     "text": "Com",
+     "start": 3.03,
+     "end": 3.204
+    },
+    {
+     "text": "o",
+     "start": 3.228,
+     "end": 3.262
+    },
+    {
+     "text": "cupom",
+     "start": 3.297,
+     "end": 3.634
+    },
+    {
+     "text": "lançamento",
+     "start": 3.657,
+     "end": 4.122
+    },
+    {
+     "text": "quinze,",
+     "start": 4.18,
+     "end": 4.772
+    },
+    {
+     "text": "você",
+     "start": 5.016,
+     "end": 5.201
+    },
+    {
+     "text": "ganha",
+     "start": 5.271,
+     "end": 5.445
+    },
+    {
+     "text": "quinze",
+     "start": 5.515,
+     "end": 5.817
+    },
+    {
+     "text": "por",
+     "start": 5.863,
+     "end": 5.968
+    },
+    {
+     "text": "cento",
+     "start": 6.014,
+     "end": 6.258
+    },
+    {
+     "text": "de",
+     "start": 6.281,
+     "end": 6.327
+    },
+    {
+     "text": "desconto.",
+     "start": 6.385,
+     "end": 6.966
+    },
+    {
+     "text": "E",
+     "start": 7.21,
+     "end": 7.291
+    },
+    {
+     "text": "tem",
+     "start": 7.349,
+     "end": 7.465
+    },
+    {
+     "text": "plano",
+     "start": 7.512,
+     "end": 7.721
+    },
+    {
+     "text": "grátis:",
+     "start": 7.755,
+     "end": 8.162
+    },
+    {
+     "text": "um",
+     "start": 8.243,
+     "end": 8.348
+    },
+    {
+     "text": "simulado",
+     "start": 8.406,
+     "end": 8.812
+    },
+    {
+     "text": "por",
+     "start": 8.835,
+     "end": 8.94
+    },
+    {
+     "text": "mês.",
+     "start": 8.998,
+     "end": 9.52
+    }
+   ]
   }
  },
  "voz": "4J31DrhygVjvFsoj7BsM"

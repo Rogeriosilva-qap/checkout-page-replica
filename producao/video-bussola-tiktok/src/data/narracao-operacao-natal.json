@@ -53,6 +53,133 @@
     }
    ]
   },
+  "o10": {
+   "arquivo": "voz-operacao-natal/final/o10.wav",
+   "duracao": 8.399,
+   "texto": "Operação Aprovação: lançamento oficial. Com o cupom lançamento quinze, você ganha quinze por cento de desconto. E tem plano grátis: um simulado por mês.",
+   "palavras": [
+    {
+     "text": "Operação",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "Aprovação:",
+     "start": 0.546,
+     "end": 1.289
+    },
+    {
+     "text": "lançamento",
+     "start": 1.397,
+     "end": 1.908
+    },
+    {
+     "text": "oficial.",
+     "start": 1.931,
+     "end": 2.415
+    },
+    {
+     "text": "Com",
+     "start": 2.711,
+     "end": 2.885
+    },
+    {
+     "text": "o",
+     "start": 2.909,
+     "end": 2.943
+    },
+    {
+     "text": "cupom",
+     "start": 2.978,
+     "end": 3.315
+    },
+    {
+     "text": "lançamento",
+     "start": 3.338,
+     "end": 3.803
+    },
+    {
+     "text": "quinze,",
+     "start": 3.861,
+     "end": 4.315
+    },
+    {
+     "text": "você",
+     "start": 4.36,
+     "end": 4.545
+    },
+    {
+     "text": "ganha",
+     "start": 4.615,
+     "end": 4.789
+    },
+    {
+     "text": "quinze",
+     "start": 4.859,
+     "end": 5.161
+    },
+    {
+     "text": "por",
+     "start": 5.207,
+     "end": 5.312
+    },
+    {
+     "text": "cento",
+     "start": 5.358,
+     "end": 5.602
+    },
+    {
+     "text": "de",
+     "start": 5.625,
+     "end": 5.671
+    },
+    {
+     "text": "desconto.",
+     "start": 5.729,
+     "end": 6.278
+    },
+    {
+     "text": "E",
+     "start": 6.3,
+     "end": 6.381
+    },
+    {
+     "text": "tem",
+     "start": 6.439,
+     "end": 6.555
+    },
+    {
+     "text": "plano",
+     "start": 6.602,
+     "end": 6.811
+    },
+    {
+     "text": "grátis:",
+     "start": 6.845,
+     "end": 7.252
+    },
+    {
+     "text": "um",
+     "start": 7.333,
+     "end": 7.438
+    },
+    {
+     "text": "simulado",
+     "start": 7.496,
+     "end": 7.902
+    },
+    {
+     "text": "por",
+     "start": 7.925,
+     "end": 8.03
+    },
+    {
+     "text": "mês.",
+     "start": 8.088,
+     "end": 8.399
+    }
+   ]
+  },
   "o2": {
    "arquivo": "voz-operacao-natal/final/o2.wav",
    "duracao": 4.479,

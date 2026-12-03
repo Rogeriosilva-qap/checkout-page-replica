@@ -26,7 +26,7 @@ import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relamp
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
-import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL } from "./operacao/Operacao";
+import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalAnuncio, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL, TOTAL_NATAL_AD } from "./operacao/Operacao";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 
@@ -57,6 +57,7 @@ export const RemotionRoot: React.FC = () => (
       ))}
       <Composition id="OperacaoPapaiNoel-A-WhatsApp" component={OperacaoNatalA} durationInFrames={TOTAL_NATAL + INTRO_A} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="OperacaoPapaiNoel-B-Anuncio" component={OperacaoNatalB} durationInFrames={TOTAL_NATAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="OperacaoPapaiNoel-Anuncio-Lancamento15" component={OperacaoNatalAnuncio} durationInFrames={TOTAL_NATAL_AD} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CentralChamando" component={CentralChamando} durationInFrames={TOTAL_CENTRAL} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="AnuncioNacional-h1" component={AnuncioNacionalH1} durationInFrames={totalNacional("h1")} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="AnuncioNacional-h2" component={AnuncioNacionalH2} durationInFrames={totalNacional("h2")} fps={FPS} width={WIDTH} height={HEIGHT} />

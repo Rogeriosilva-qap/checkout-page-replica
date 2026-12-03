@@ -134,3 +134,16 @@ npx remotion render src/index.ts OperacaoPapaiNoel-A-WhatsApp out/operacao/opera
 ```
 
 **Se regravar as falas da Central:** rode `scripts/radio.sh` nos `.wav` de o1, o2, o9, k1 e k7 depois do `processa_voz.py`, porque ele regrava os arquivos sem o filtro de rádio.
+
+---
+
+## Versão anúncio público: `operacao-papai-noel-anuncio-LANCAMENTO15.mp4` (39 s)
+
+Igual à B até 27,6 s. Daí em diante:
+- **Sai:** a contagem 3-2-1, a sirene e o cupom do grupo (PAPAINOEL25).
+- **Entra:** o selo de **Lançamento oficial** (sem contagem e sem sirene) e o presente abrindo com o cupom **LANCAMENTO15**, "15% de desconto + plano grátis: 1 simulado por mês" e o domínio.
+- **Fim:** "Câmbio, desligo." em voz de rádio, igual antes.
+
+**Nova fala:** "Operação Aprovação: lançamento oficial. Com o cupom lançamento quinze, você ganha quinze por cento de desconto. E tem plano grátis: um simulado por mês."
+
+Composição: `OperacaoPapaiNoel-Anuncio-Lancamento15`.

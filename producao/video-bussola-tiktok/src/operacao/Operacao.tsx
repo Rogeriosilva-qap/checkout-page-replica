@@ -196,6 +196,13 @@ export const CENAS_NATAL: Cena[] = [
   P.cena("fim", "o9", 26, 6),
 ];
 export const TOTAL_NATAL = soma(CENAS_NATAL);
+/** versão anúncio público: sem contagem 3-2-1 nem sirene; vai direto ao cupom de lançamento (o do grupo é exclusivo) */
+export const CENAS_NATAL_AD: Cena[] = [...CENAS_NATAL.slice(0, 6), P.cena("cupomPublico", "o10", 26, 8), P.cena("fim", "o9", 26, 6)];
+export const TOTAL_NATAL_AD = soma(CENAS_NATAL_AD);
+export const CUPOM_LANCAMENTO = "LANCAMENTO15";
+type InfoCupom = { codigo: string; topo: string; rotulo: string; linha: React.ReactNode; tamanho?: number; validade?: string };
+const CUPOM_G: InfoCupom = { codigo: CUPOM_GRUPO, topo: "🎁 PRESENTE DA CENTRAL · SÓ PARA O GRUPO", rotulo: "CUPOM EXCLUSIVO DO GRUPO", linha: <>Válido até <span style={{ color: K.red }}>{VALIDADE_GRUPO}</span></>, validade: "vale" };
+const CUPOM_L: InfoCupom = { codigo: CUPOM_LANCAMENTO, topo: "🎁 OPERAÇÃO APROVAÇÃO · LANÇAMENTO OFICIAL", rotulo: "CUPOM DE LANÇAMENTO", linha: <><span style={{ color: K.gold, fontSize: 96 }}>15% DE DESCONTO</span><br /><span style={{ fontSize: 50 }}>+ plano grátis: 1 simulado por mês</span></>, tamanho: 112, validade: "ganha" };
 
 const Abertura: React.FC<{ c: Cena }> = ({ c }) => {
   const f = useCurrentFrame();
@@ -296,15 +303,43 @@ const Lancamento: React.FC<{ c: Cena }> = ({ c }) => {
   );
 };
 
-/** presente com fita zebrada "EVIDÊNCIA" que abre e revela o cupom */
-const Cupom: React.FC<{ c?: Cena; parado?: boolean }> = ({ c, parado }) => {
+/** anúncio público: selo de lançamento oficial (sem contagem nem sirene) → presente abre com o cupom LANCAMENTO15 */
+const CupomPublico: React.FC<{ c: Cena }> = ({ c }) => {
   const f = useCurrentFrame();
-  const abre = parado ? 1 : spring({ frame: f - 14, fps: 30, config: { damping: 16, stiffness: 140 } });
-  const cup = parado ? 1 : spring({ frame: f - (c ? P.w(c, "cupom") : 30), fps: 30, config: { damping: 12, stiffness: 220 } });
-  const val = parado ? 1 : spring({ frame: f - (c ? P.w(c, "vale") : 60), fps: 30, config: { damping: 14 } });
+  const troca = P.w(c, "com") - 6;
+  const s = useIn(2, { damping: 11, stiffness: 200, mass: 0.7 });
   return (
     <AbsoluteFill>
-      <Mono size={30} color={K.gold} style={{ position: "absolute", left: 0, right: 0, top: 220, textAlign: "center" }}>🎁 PRESENTE DA CENTRAL · SÓ PARA O GRUPO</Mono>
+      {f < troca ? (
+        <AbsoluteFill>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 380, display: "flex", justifyContent: "center", transform: `scale(${s})` }}>
+            <div style={{ position: "relative" }}><Selo size={330} /><Gorro size={260} /></div>
+          </div>
+          <div style={{ position: "absolute", left: 60, right: 60, top: 840, textAlign: "center", opacity: s }}>
+            <Big size={120}>Operação <span style={{ color: K.gold }}>Aprovação</span></Big>
+          </div>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 1110, textAlign: "center" }}><Carimbo t="LANÇAMENTO OFICIAL" at={P.w(c, "lançamento")} cor={K.red} size={88} /></div>
+          <Clarão at={2} />
+        </AbsoluteFill>
+      ) : (
+        <Cupom c={c} info={CUPOM_L} abreEm={troca + 2} />
+      )}
+      <Sfx nome="boom" at={2} vol={0.5} dur={40} />
+      <Sfx nome="carimbo" at={P.w(c, "lançamento")} vol={0.6} dur={25} />
+      <Sfx nome="whoosh" at={troca} vol={0.4} dur={20} />
+    </AbsoluteFill>
+  );
+};
+
+/** presente com fita zebrada "EVIDÊNCIA" que abre e revela o cupom */
+const Cupom: React.FC<{ c?: Cena; parado?: boolean; info?: InfoCupom; abreEm?: number }> = ({ c, parado, info = CUPOM_G, abreEm = 14 }) => {
+  const f = useCurrentFrame();
+  const abre = parado ? 1 : spring({ frame: f - abreEm, fps: 30, config: { damping: 16, stiffness: 140 } });
+  const cup = parado ? 1 : spring({ frame: f - (c ? P.w(c, "cupom") : 30), fps: 30, config: { damping: 12, stiffness: 220 } });
+  const val = parado ? 1 : spring({ frame: f - (c ? P.w(c, info.validade ?? "vale") : 60), fps: 30, config: { damping: 14 } });
+  return (
+    <AbsoluteFill>
+      <Mono size={30} color={K.gold} style={{ position: "absolute", left: 0, right: 0, top: 220, textAlign: "center" }}>{info.topo}</Mono>
       {/* caixa */}
       <div style={{ position: "absolute", left: 290, top: 1250, width: 500, height: 330, background: "#2F3A22", border: `4px solid ${K.green}`, opacity: 1 - cup * 0.15 }}>
         <div style={{ position: "absolute", left: 0, right: 0, top: 130, height: 64, background: "repeating-linear-gradient(-45deg, #F2C230 0 30px, #111 30px 60px)", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -314,25 +349,25 @@ const Cupom: React.FC<{ c?: Cena; parado?: boolean }> = ({ c, parado }) => {
       <div style={{ position: "absolute", left: 270, top: 1200 - abre * 110, width: 540, height: 70, background: "#3A4729", border: `4px solid ${K.green}`, transform: `rotate(${-abre * 18}deg)`, transformOrigin: "0% 100%" }} />
       {/* cupom */}
       <div style={{ position: "absolute", left: 90, right: 90, top: 330, textAlign: "center", opacity: cup, transform: `translateY(${(1 - cup) * 260}px) scale(${0.7 + cup * 0.3})` }}>
-        <Mono size={34} color={K.green}>CUPOM EXCLUSIVO DO GRUPO</Mono>
+        <Mono size={34} color={K.green}>{info.rotulo}</Mono>
         <div style={{ marginTop: 18, border: `6px dashed ${K.gold}`, borderRadius: 18, padding: "26px 10px", background: "rgba(0,0,0,.55)" }}>
-          <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: 132, letterSpacing: 4, color: K.gold, lineHeight: 1 }}>{CUPOM_GRUPO}</div>
+          <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: info.tamanho ?? 132, letterSpacing: 4, color: K.gold, lineHeight: 1 }}>{info.codigo}</div>
         </div>
-        <div style={{ marginTop: 24, opacity: val }}><Big size={70}>Válido até <span style={{ color: K.red }}>{VALIDADE_GRUPO}</span></Big></div>
+        <div style={{ marginTop: 24, opacity: val }}><Big size={info === CUPOM_G ? 70 : 54}>{info.linha}</Big></div>
       </div>
       <Dominio top={860} s={val} />
-      {parado ? null : <Sfx nome="pop" at={14} vol={0.7} dur={20} />}
+      {parado ? null : <Sfx nome="pop" at={abreEm} vol={0.7} dur={20} />}
       {parado || !c ? null : <Sfx nome="ding" at={P.w(c, "cupom")} vol={0.5} dur={30} />}
     </AbsoluteFill>
   );
 };
 
-const Fim: React.FC<{ c: Cena }> = ({ c }) => {
+const Fim: React.FC<{ c: Cena; info?: InfoCupom }> = ({ c, info }) => {
   const f = useCurrentFrame();
   return (
     <Apaga total={c.frames}>
       <Fundo total={TOTAL_NATAL} rodape="OPERAÇÃO PAPAI NOEL" topo="CENTRAL // CANAL 03 ● REC" contagem={false} />
-      <Cupom parado />
+      <Cupom parado info={info} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 1600, textAlign: "center" }}>
         <Digita t="CÂMBIO, DESLIGO." at={c.atraso} vel={1.2} size={46} color={K.gold} />
       </div>
@@ -386,9 +421,10 @@ const falas = (desloc: number) => {
   return CENAS_NATAL.map((c, i) => [desloc + st[i] + c.atraso, desloc + st[i] + c.atraso + Math.ceil(NN.cenas[c.voz].duracao * 30)] as const);
 };
 
-export const OperacaoNatal: React.FC<{ musica?: string; intro?: number }> = ({ musica, intro = 0 }) => {
-  const st = inicios(CENAS_NATAL);
-  const total = TOTAL_NATAL + intro;
+export const OperacaoNatal: React.FC<{ musica?: string; intro?: number; publico?: boolean }> = ({ musica, intro = 0, publico }) => {
+  const CENAS = publico ? CENAS_NATAL_AD : CENAS_NATAL;
+  const st = inicios(CENAS);
+  const total = (publico ? TOTAL_NATAL_AD : TOTAL_NATAL) + intro;
   const fl = falas(intro);
   const volMusica = (fr: number) => {
     if (fr < intro) return 0.85;
@@ -404,11 +440,11 @@ export const OperacaoNatal: React.FC<{ musica?: string; intro?: number }> = ({ m
       <Fundo total={total} rodape="OPERAÇÃO PAPAI NOEL" topo="CENTRAL // CANAL 03 ● REC" contagem={false} />
       {intro ? <Sequence durationInFrames={intro} name="intro-musica"><IntroMusica /></Sequence> : null}
       <Sequence from={intro} layout="none">
-        {CENAS_NATAL.map((c, i) => {
+        {CENAS.map((c, i) => {
           const idx = c.id === "alvo" ? ai++ : -1;
           return (
             <Sequence key={c.voz} from={st[i]} durationInFrames={c.frames} name={`${c.id}-${c.voz}`}>
-              {c.id === "abertura" ? <Abertura c={c} /> : c.id === "briefing" ? <Briefing c={c} /> : c.id === "alvo" ? <AlvoTela c={c} i={idx} /> : c.id === "lancamento" ? <Lancamento c={c} /> : c.id === "presente" ? <Cupom c={c} /> : <Fim c={c} />}
+              {c.id === "abertura" ? <Abertura c={c} /> : c.id === "briefing" ? <Briefing c={c} /> : c.id === "alvo" ? <AlvoTela c={c} i={idx} /> : c.id === "lancamento" ? <Lancamento c={c} /> : c.id === "presente" ? <Cupom c={c} /> : c.id === "cupomPublico" ? <CupomPublico c={c} /> : <Fim c={c} info={publico ? CUPOM_L : CUPOM_G} />}
               {i > 0 && c.id !== "fim" ? <Scan at={0} /> : null}
               <P.Voz c={c} />
               {i > 0 && c.id !== "alvo" ? <Sfx nome="radio" vol={0.35} dur={20} /> : null}
@@ -422,6 +458,7 @@ export const OperacaoNatal: React.FC<{ musica?: string; intro?: number }> = ({ m
 };
 export const OperacaoNatalA: React.FC = () => <OperacaoNatal musica="operacao/musica-natal.mp3" intro={INTRO_A} />;
 export const OperacaoNatalB: React.FC = () => <OperacaoNatal />;
+export const OperacaoNatalAnuncio: React.FC = () => <OperacaoNatal publico />;
 
 // ================= CENTRAL CHAMANDO =================
 const NC = nCentral as Narr;
