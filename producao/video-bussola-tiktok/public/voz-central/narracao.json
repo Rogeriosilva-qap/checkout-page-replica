@@ -1,0 +1,358 @@
+{
+ "cenas": {
+  "k1": {
+   "arquivo": "voz-central/k1.mp3",
+   "texto": "Central chamando todos os concurseiros da área policial. Está na escuta?",
+   "velocidade": 1.08,
+   "duracao": 3.84,
+   "fala_fim": 3.808,
+   "palavras": [
+    {
+     "text": "Central",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "chamando",
+     "start": 0.418,
+     "end": 0.766
+    },
+    {
+     "text": "todos",
+     "start": 0.836,
+     "end": 1.068
+    },
+    {
+     "text": "os",
+     "start": 1.115,
+     "end": 1.184
+    },
+    {
+     "text": "concurseiros",
+     "start": 1.231,
+     "end": 1.765
+    },
+    {
+     "text": "da",
+     "start": 1.811,
+     "end": 1.869
+    },
+    {
+     "text": "área",
+     "start": 1.904,
+     "end": 2.043
+    },
+    {
+     "text": "policial.",
+     "start": 2.078,
+     "end": 2.635
+    },
+    {
+     "text": "Está",
+     "start": 2.891,
+     "end": 3.123
+    },
+    {
+     "text": "na",
+     "start": 3.17,
+     "end": 3.216
+    },
+    {
+     "text": "escuta?",
+     "start": 3.239,
+     "end": 3.808
+    }
+   ]
+  },
+  "k2": {
+   "arquivo": "voz-central/k2.mp3",
+   "texto": "Sua prova está chegando, e a banca já está posicionada.",
+   "velocidade": 1.08,
+   "duracao": 3.004,
+   "fala_fim": 2.972,
+   "palavras": [
+    {
+     "text": "Sua",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "prova",
+     "start": 0.232,
+     "end": 0.418
+    },
+    {
+     "text": "está",
+     "start": 0.441,
+     "end": 0.58
+    },
+    {
+     "text": "chegando,",
+     "start": 0.627,
+     "end": 1.068
+    },
+    {
+     "text": "e",
+     "start": 1.103,
+     "end": 1.242
+    },
+    {
+     "text": "a",
+     "start": 1.289,
+     "end": 1.312
+    },
+    {
+     "text": "banca",
+     "start": 1.37,
+     "end": 1.602
+    },
+    {
+     "text": "já",
+     "start": 1.66,
+     "end": 1.718
+    },
+    {
+     "text": "está",
+     "start": 1.741,
+     "end": 1.927
+    },
+    {
+     "text": "posicionada.",
+     "start": 1.974,
+     "end": 2.972
+    }
+   ]
+  },
+  "k3": {
+   "arquivo": "voz-central/k3.mp3",
+   "texto": "Missão: treinar com simulado no estilo da sua banca.",
+   "velocidade": 1.08,
+   "duracao": 3.579,
+   "fala_fim": 3.529,
+   "palavras": [
+    {
+     "text": "Missão:",
+     "start": 0.0,
+     "end": 0.615
+    },
+    {
+     "text": "treinar",
+     "start": 0.975,
+     "end": 1.324
+    },
+    {
+     "text": "com",
+     "start": 1.382,
+     "end": 1.509
+    },
+    {
+     "text": "simulado",
+     "start": 1.567,
+     "end": 2.055
+    },
+    {
+     "text": "no",
+     "start": 2.101,
+     "end": 2.148
+    },
+    {
+     "text": "estilo",
+     "start": 2.183,
+     "end": 2.473
+    },
+    {
+     "text": "da",
+     "start": 2.519,
+     "end": 2.589
+    },
+    {
+     "text": "sua",
+     "start": 2.635,
+     "end": 2.763
+    },
+    {
+     "text": "banca.",
+     "start": 2.81,
+     "end": 3.529
+    }
+   ]
+  },
+  "k4": {
+   "arquivo": "voz-central/k4.mp3",
+   "texto": "Gabarito comentado, correção pela câmera do celular, e Caderno de Erros.",
+   "velocidade": 1.08,
+   "duracao": 4.598,
+   "fala_fim": 4.551,
+   "palavras": [
+    {
+     "text": "Gabarito",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "comentado,",
+     "start": 0.406,
+     "end": 0.998
+    },
+    {
+     "text": "correção",
+     "start": 1.08,
+     "end": 1.509
+    },
+    {
+     "text": "pela",
+     "start": 1.533,
+     "end": 1.695
+    },
+    {
+     "text": "câmera",
+     "start": 1.741,
+     "end": 1.997
+    },
+    {
+     "text": "do",
+     "start": 2.043,
+     "end": 2.101
+    },
+    {
+     "text": "celular,",
+     "start": 2.136,
+     "end": 2.717
+    },
+    {
+     "text": "e",
+     "start": 3.019,
+     "end": 3.123
+    },
+    {
+     "text": "Caderno",
+     "start": 3.17,
+     "end": 3.518
+    },
+    {
+     "text": "de",
+     "start": 3.564,
+     "end": 3.657
+    },
+    {
+     "text": "Erros.",
+     "start": 3.704,
+     "end": 4.551
+    }
+   ]
+  },
+  "k5": {
+   "arquivo": "voz-central/k5.mp3",
+   "texto": "Tem plano gratuito: um simulado por mês.",
+   "velocidade": 1.08,
+   "duracao": 2.508,
+   "fala_fim": 2.461,
+   "palavras": [
+    {
+     "text": "Tem",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "plano",
+     "start": 0.209,
+     "end": 0.418
+    },
+    {
+     "text": "gratuito:",
+     "start": 0.441,
+     "end": 1.057
+    },
+    {
+     "text": "um",
+     "start": 1.138,
+     "end": 1.207
+    },
+    {
+     "text": "simulado",
+     "start": 1.242,
+     "end": 1.637
+    },
+    {
+     "text": "por",
+     "start": 1.672,
+     "end": 1.788
+    },
+    {
+     "text": "mês.",
+     "start": 1.834,
+     "end": 2.461
+    }
+   ]
+  },
+  "k6": {
+   "arquivo": "voz-central/k6.mp3",
+   "texto": "Acesse: simulados operação aprovação, ponto com, ponto br.",
+   "velocidade": 1.08,
+   "duracao": 5.016,
+   "fala_fim": 4.969,
+   "palavras": [
+    {
+     "text": "Acesse:",
+     "start": 0.0,
+     "end": 0.639
+    },
+    {
+     "text": "simulados",
+     "start": 1.045,
+     "end": 1.556
+    },
+    {
+     "text": "operação",
+     "start": 1.672,
+     "end": 2.125
+    },
+    {
+     "text": "aprovação,",
+     "start": 2.148,
+     "end": 2.705
+    },
+    {
+     "text": "ponto",
+     "start": 2.786,
+     "end": 3.1
+    },
+    {
+     "text": "com,",
+     "start": 3.158,
+     "end": 3.483
+    },
+    {
+     "text": "ponto",
+     "start": 3.785,
+     "end": 4.087
+    },
+    {
+     "text": "br.",
+     "start": 4.145,
+     "end": 4.969
+    }
+   ]
+  },
+  "k7": {
+   "arquivo": "voz-central/k7.mp3",
+   "texto": "Câmbio, desligo.",
+   "velocidade": 1.08,
+   "duracao": 1.254,
+   "fala_fim": 1.207,
+   "palavras": [
+    {
+     "text": "Câmbio,",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "desligo.",
+     "start": 0.43,
+     "end": 1.207
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

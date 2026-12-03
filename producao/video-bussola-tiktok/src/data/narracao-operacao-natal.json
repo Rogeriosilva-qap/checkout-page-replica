@@ -1,0 +1,448 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "o1": {
+   "arquivo": "voz-operacao-natal/final/o1.wav",
+   "duracao": 3.241,
+   "texto": "Central para todas as equipes. Operação Papai Noel autorizada.",
+   "palavras": [
+    {
+     "text": "Central",
+     "start": 0.0,
+     "end": 0.43
+    },
+    {
+     "text": "para",
+     "start": 0.464,
+     "end": 0.615
+    },
+    {
+     "text": "todas",
+     "start": 0.673,
+     "end": 0.929
+    },
+    {
+     "text": "as",
+     "start": 0.975,
+     "end": 1.033
+    },
+    {
+     "text": "equipes.",
+     "start": 1.091,
+     "end": 1.602
+    },
+    {
+     "text": "Operação",
+     "start": 1.672,
+     "end": 2.148
+    },
+    {
+     "text": "Papai",
+     "start": 2.171,
+     "end": 2.403
+    },
+    {
+     "text": "Noel",
+     "start": 2.426,
+     "end": 2.647
+    },
+    {
+     "text": "autorizada.",
+     "start": 2.694,
+     "end": 3.241
+    }
+   ]
+  },
+  "o2": {
+   "arquivo": "voz-operacao-natal/final/o2.wav",
+   "duracao": 4.479,
+   "texto": "Alvo: a sua prova. Missão: neutralizar cada ponto fraco antes dela.",
+   "palavras": [
+    {
+     "text": "Alvo:",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "a",
+     "start": 0.592,
+     "end": 0.65
+    },
+    {
+     "text": "sua",
+     "start": 0.708,
+     "end": 0.871
+    },
+    {
+     "text": "prova.",
+     "start": 0.917,
+     "end": 1.442
+    },
+    {
+     "text": "Missão:",
+     "start": 1.54,
+     "end": 2.155
+    },
+    {
+     "text": "neutralizar",
+     "start": 2.276,
+     "end": 2.914
+    },
+    {
+     "text": "cada",
+     "start": 2.972,
+     "end": 3.228
+    },
+    {
+     "text": "ponto",
+     "start": 3.286,
+     "end": 3.53
+    },
+    {
+     "text": "fraco",
+     "start": 3.599,
+     "end": 3.959
+    },
+    {
+     "text": "antes",
+     "start": 3.982,
+     "end": 4.145
+    },
+    {
+     "text": "dela.",
+     "start": 4.215,
+     "end": 4.479
+    }
+   ]
+  },
+  "o3": {
+   "arquivo": "voz-operacao-natal/final/o3.wav",
+   "duracao": 3.572,
+   "texto": "Questão genérica. Neutralizada: simulado no estilo da sua banca.",
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "genérica.",
+     "start": 0.395,
+     "end": 0.957
+    },
+    {
+     "text": "Neutralizada:",
+     "start": 1.059,
+     "end": 1.892
+    },
+    {
+     "text": "simulado",
+     "start": 2.008,
+     "end": 2.542
+    },
+    {
+     "text": "no",
+     "start": 2.588,
+     "end": 2.635
+    },
+    {
+     "text": "estilo",
+     "start": 2.658,
+     "end": 2.925
+    },
+    {
+     "text": "da",
+     "start": 2.972,
+     "end": 3.041
+    },
+    {
+     "text": "sua",
+     "start": 3.088,
+     "end": 3.227
+    },
+    {
+     "text": "banca.",
+     "start": 3.273,
+     "end": 3.572
+    }
+   ]
+  },
+  "o4": {
+   "arquivo": "voz-operacao-natal/final/o4.wav",
+   "duracao": 2.821,
+   "texto": "Pegadinha da banca. Neutralizada: gabarito comentado.",
+   "palavras": [
+    {
+     "text": "Pegadinha",
+     "start": 0.0,
+     "end": 0.499
+    },
+    {
+     "text": "da",
+     "start": 0.546,
+     "end": 0.615
+    },
+    {
+     "text": "banca.",
+     "start": 0.662,
+     "end": 0.989
+    },
+    {
+     "text": "Neutralizada:",
+     "start": 1.088,
+     "end": 1.854
+    },
+    {
+     "text": "gabarito",
+     "start": 1.935,
+     "end": 2.318
+    },
+    {
+     "text": "comentado.",
+     "start": 2.342,
+     "end": 2.821
+    }
+   ]
+  },
+  "o5": {
+   "arquivo": "voz-operacao-natal/final/o5.wav",
+   "duracao": 3.665,
+   "texto": "Erro repetido. Neutralizado: Caderno de Erros e Modo Redenção.",
+   "palavras": [
+    {
+     "text": "Erro",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "repetido.",
+     "start": 0.337,
+     "end": 0.871
+    },
+    {
+     "text": "Neutralizado:",
+     "start": 0.929,
+     "end": 1.672
+    },
+    {
+     "text": "Caderno",
+     "start": 1.741,
+     "end": 2.182
+    },
+    {
+     "text": "de",
+     "start": 2.217,
+     "end": 2.322
+    },
+    {
+     "text": "Erros",
+     "start": 2.403,
+     "end": 2.705
+    },
+    {
+     "text": "e",
+     "start": 2.809,
+     "end": 2.879
+    },
+    {
+     "text": "Modo",
+     "start": 2.937,
+     "end": 3.158
+    },
+    {
+     "text": "Redenção.",
+     "start": 3.193,
+     "end": 3.665
+    }
+   ]
+  },
+  "o6": {
+   "arquivo": "voz-operacao-natal/final/o6.wav",
+   "duracao": 3.223,
+   "texto": "Matéria fraca. Neutralizada: Raio-X por matéria.",
+   "palavras": [
+    {
+     "text": "Matéria",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "fraca.",
+     "start": 0.43,
+     "end": 0.871
+    },
+    {
+     "text": "Neutralizada:",
+     "start": 1.032,
+     "end": 1.88
+    },
+    {
+     "text": "Raio-X",
+     "start": 2.029,
+     "end": 2.563
+    },
+    {
+     "text": "por",
+     "start": 2.667,
+     "end": 2.783
+    },
+    {
+     "text": "matéria.",
+     "start": 2.841,
+     "end": 3.223
+    }
+   ]
+  },
+  "o7": {
+   "arquivo": "voz-operacao-natal/final/o7.wav",
+   "duracao": 2.155,
+   "texto": "Operação Aprovação: lançamento oficial.",
+   "palavras": [
+    {
+     "text": "Operação",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "Aprovação:",
+     "start": 0.476,
+     "end": 1.08
+    },
+    {
+     "text": "lançamento",
+     "start": 1.184,
+     "end": 1.602
+    },
+    {
+     "text": "oficial.",
+     "start": 1.625,
+     "end": 2.155
+    }
+   ]
+  },
+  "o8": {
+   "arquivo": "voz-operacao-natal/final/o8.wav",
+   "duracao": 4.907,
+   "texto": "Presente da central pra quem está no grupo: o cupom Papai Noel vinte e cinco. Vale até dez de dezembro.",
+   "palavras": [
+    {
+     "text": "Presente",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "da",
+     "start": 0.488,
+     "end": 0.546
+    },
+    {
+     "text": "central",
+     "start": 0.58,
+     "end": 0.906
+    },
+    {
+     "text": "pra",
+     "start": 0.94,
+     "end": 1.045
+    },
+    {
+     "text": "quem",
+     "start": 1.08,
+     "end": 1.196
+    },
+    {
+     "text": "está",
+     "start": 1.231,
+     "end": 1.37
+    },
+    {
+     "text": "no",
+     "start": 1.416,
+     "end": 1.474
+    },
+    {
+     "text": "grupo:",
+     "start": 1.521,
+     "end": 1.91
+    },
+    {
+     "text": "o",
+     "start": 1.987,
+     "end": 2.045
+    },
+    {
+     "text": "cupom",
+     "start": 2.091,
+     "end": 2.393
+    },
+    {
+     "text": "Papai",
+     "start": 2.451,
+     "end": 2.683
+    },
+    {
+     "text": "Noel",
+     "start": 2.707,
+     "end": 2.904
+    },
+    {
+     "text": "vinte",
+     "start": 2.95,
+     "end": 3.183
+    },
+    {
+     "text": "e",
+     "start": 3.206,
+     "end": 3.229
+    },
+    {
+     "text": "cinco.",
+     "start": 3.252,
+     "end": 3.623
+    },
+    {
+     "text": "Vale",
+     "start": 3.713,
+     "end": 3.91
+    },
+    {
+     "text": "até",
+     "start": 3.933,
+     "end": 4.073
+    },
+    {
+     "text": "dez",
+     "start": 4.142,
+     "end": 4.305
+    },
+    {
+     "text": "de",
+     "start": 4.34,
+     "end": 4.386
+    },
+    {
+     "text": "dezembro.",
+     "start": 4.444,
+     "end": 4.907
+    }
+   ]
+  },
+  "o9": {
+   "arquivo": "voz-operacao-natal/final/o9.wav",
+   "duracao": 1.115,
+   "texto": "Câmbio, desligo.",
+   "palavras": [
+    {
+     "text": "Câmbio,",
+     "start": 0.0,
+     "end": 0.499
+    },
+    {
+     "text": "desligo.",
+     "start": 0.63,
+     "end": 1.115
+    }
+   ]
+  }
+ }
+}

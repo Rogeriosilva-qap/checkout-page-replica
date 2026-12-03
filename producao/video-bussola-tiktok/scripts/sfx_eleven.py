@@ -17,6 +17,13 @@ SONS = {
     "radio": ("Short military two-way radio push-to-talk click with a brief burst of static squelch", 0.7),
     "carimbo": ("Heavy rubber stamp slammed hard on paper on a wooden desk, single loud thud", 0.8),
     "scan": ("Short futuristic tactical HUD scanning beep sweep, digital", 0.6),
+    "tiro": ("Single suppressed rifle shot, tactical video game style, punchy, short tail", 0.8),
+    "impacto": ("Bullet hitting a steel shooting target, sharp metallic ping", 0.7),
+    "mira": ("Electronic scope target lock-on beeps, rising, ending in a confirm tone", 1.0),
+    "recarga": ("Rifle reload, magazine inserted and charging handle racked, crisp", 1.2),
+    "sirene": ("Short police siren whoop, two quick wails", 1.5),
+    "estatica": ("Radio static noise burst with squelch, military radio", 1.2),
+    "bipe": ("Radio roger beep, short two-tone end of transmission", 0.5),
 }
 os.makedirs(OUT, exist_ok=True)
 for nome, (txt, dur) in SONS.items():

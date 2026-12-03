@@ -1,0 +1,344 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "k1": {
+   "arquivo": "voz-central/final/k1.wav",
+   "duracao": 3.457,
+   "texto": "Central chamando todos os concurseiros da área policial. Está na escuta?",
+   "palavras": [
+    {
+     "text": "Central",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "chamando",
+     "start": 0.418,
+     "end": 0.766
+    },
+    {
+     "text": "todos",
+     "start": 0.836,
+     "end": 1.068
+    },
+    {
+     "text": "os",
+     "start": 1.115,
+     "end": 1.184
+    },
+    {
+     "text": "concurseiros",
+     "start": 1.231,
+     "end": 1.765
+    },
+    {
+     "text": "da",
+     "start": 1.811,
+     "end": 1.869
+    },
+    {
+     "text": "área",
+     "start": 1.904,
+     "end": 2.043
+    },
+    {
+     "text": "policial.",
+     "start": 2.078,
+     "end": 2.635
+    },
+    {
+     "text": "Está",
+     "start": 2.673,
+     "end": 2.905
+    },
+    {
+     "text": "na",
+     "start": 2.952,
+     "end": 2.998
+    },
+    {
+     "text": "escuta?",
+     "start": 3.021,
+     "end": 3.457
+    }
+   ]
+  },
+  "k2": {
+   "arquivo": "voz-central/final/k2.wav",
+   "duracao": 2.671,
+   "texto": "Sua prova está chegando, e a banca já está posicionada.",
+   "palavras": [
+    {
+     "text": "Sua",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "prova",
+     "start": 0.232,
+     "end": 0.418
+    },
+    {
+     "text": "está",
+     "start": 0.441,
+     "end": 0.58
+    },
+    {
+     "text": "chegando,",
+     "start": 0.627,
+     "end": 1.047
+    },
+    {
+     "text": "e",
+     "start": 1.07,
+     "end": 1.209
+    },
+    {
+     "text": "a",
+     "start": 1.256,
+     "end": 1.279
+    },
+    {
+     "text": "banca",
+     "start": 1.337,
+     "end": 1.569
+    },
+    {
+     "text": "já",
+     "start": 1.627,
+     "end": 1.685
+    },
+    {
+     "text": "está",
+     "start": 1.708,
+     "end": 1.894
+    },
+    {
+     "text": "posicionada.",
+     "start": 1.941,
+     "end": 2.671
+    }
+   ]
+  },
+  "k3": {
+   "arquivo": "voz-central/final/k3.wav",
+   "duracao": 2.684,
+   "texto": "Missão: treinar com simulado no estilo da sua banca.",
+   "palavras": [
+    {
+     "text": "Missão:",
+     "start": 0.0,
+     "end": 0.53
+    },
+    {
+     "text": "treinar",
+     "start": 0.598,
+     "end": 0.947
+    },
+    {
+     "text": "com",
+     "start": 1.005,
+     "end": 1.132
+    },
+    {
+     "text": "simulado",
+     "start": 1.19,
+     "end": 1.678
+    },
+    {
+     "text": "no",
+     "start": 1.724,
+     "end": 1.771
+    },
+    {
+     "text": "estilo",
+     "start": 1.806,
+     "end": 2.096
+    },
+    {
+     "text": "da",
+     "start": 2.142,
+     "end": 2.212
+    },
+    {
+     "text": "sua",
+     "start": 2.258,
+     "end": 2.386
+    },
+    {
+     "text": "banca.",
+     "start": 2.433,
+     "end": 2.684
+    }
+   ]
+  },
+  "k4": {
+   "arquivo": "voz-central/final/k4.wav",
+   "duracao": 3.691,
+   "texto": "Gabarito comentado, correção pela câmera do celular, e Caderno de Erros.",
+   "palavras": [
+    {
+     "text": "Gabarito",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "comentado,",
+     "start": 0.406,
+     "end": 0.998
+    },
+    {
+     "text": "correção",
+     "start": 1.08,
+     "end": 1.509
+    },
+    {
+     "text": "pela",
+     "start": 1.533,
+     "end": 1.695
+    },
+    {
+     "text": "câmera",
+     "start": 1.741,
+     "end": 1.997
+    },
+    {
+     "text": "do",
+     "start": 2.043,
+     "end": 2.101
+    },
+    {
+     "text": "celular,",
+     "start": 2.136,
+     "end": 2.67
+    },
+    {
+     "text": "e",
+     "start": 2.681,
+     "end": 2.785
+    },
+    {
+     "text": "Caderno",
+     "start": 2.832,
+     "end": 3.18
+    },
+    {
+     "text": "de",
+     "start": 3.226,
+     "end": 3.319
+    },
+    {
+     "text": "Erros.",
+     "start": 3.366,
+     "end": 3.691
+    }
+   ]
+  },
+  "k5": {
+   "arquivo": "voz-central/final/k5.wav",
+   "duracao": 2.176,
+   "texto": "Tem plano gratuito: um simulado por mês.",
+   "palavras": [
+    {
+     "text": "Tem",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "plano",
+     "start": 0.209,
+     "end": 0.418
+    },
+    {
+     "text": "gratuito:",
+     "start": 0.441,
+     "end": 1.057
+    },
+    {
+     "text": "um",
+     "start": 1.138,
+     "end": 1.207
+    },
+    {
+     "text": "simulado",
+     "start": 1.242,
+     "end": 1.637
+    },
+    {
+     "text": "por",
+     "start": 1.672,
+     "end": 1.788
+    },
+    {
+     "text": "mês.",
+     "start": 1.834,
+     "end": 2.176
+    }
+   ]
+  },
+  "k6": {
+   "arquivo": "voz-central/final/k6.wav",
+   "duracao": 4.016,
+   "texto": "Acesse: simulados operação aprovação, ponto com, ponto br.",
+   "palavras": [
+    {
+     "text": "Acesse:",
+     "start": 0.0,
+     "end": 0.639
+    },
+    {
+     "text": "simulados",
+     "start": 0.803,
+     "end": 1.314
+    },
+    {
+     "text": "operação",
+     "start": 1.43,
+     "end": 1.883
+    },
+    {
+     "text": "aprovação,",
+     "start": 1.906,
+     "end": 2.463
+    },
+    {
+     "text": "ponto",
+     "start": 2.525,
+     "end": 2.839
+    },
+    {
+     "text": "com,",
+     "start": 2.897,
+     "end": 3.222
+    },
+    {
+     "text": "ponto",
+     "start": 3.251,
+     "end": 3.553
+    },
+    {
+     "text": "br.",
+     "start": 3.611,
+     "end": 4.016
+    }
+   ]
+  },
+  "k7": {
+   "arquivo": "voz-central/final/k7.wav",
+   "duracao": 0.883,
+   "texto": "Câmbio, desligo.",
+   "palavras": [
+    {
+     "text": "Câmbio,",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "desligo.",
+     "start": 0.43,
+     "end": 0.883
+    }
+   ]
+  }
+ }
+}

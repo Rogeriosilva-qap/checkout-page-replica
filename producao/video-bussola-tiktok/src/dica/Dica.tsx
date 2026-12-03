@@ -12,6 +12,7 @@ import nLanc from "../data/narracao-lancamento.json";
 import nErro from "../data/narracao-dica-erro.json";
 import nCeb from "../data/narracao-dica-cebraspe.json";
 import nCorr from "../data/narracao-dica-correcao.json";
+import nErroR from "../data/narracao-erro-reprova.json";
 
 const VERDE = "#2FBF71";
 const AMARELO = "#F2C230";
@@ -220,6 +221,19 @@ export const DICAS: Def[] = [
       { voz: "r5", beats: [{ at: 0, emoji: "2️⃣", txt: "1 erro = *1 linha*" }, { at: "caderno", emoji: "📒", txt: "Seu *caderno de erros*", cor: VERDE }] },
       { voz: "r6", pad: 12, beats: [{ at: 0, emoji: "3️⃣", txt: "Refaz as erradas" }, { at: "semana", emoji: "⏳", txt: "*7 dias* depois", cor: VERDE, sfx: "ding" }] },
       { voz: "r7", tipo: "cta", pad: 60 },
+    ],
+  },
+  {
+    id: "erro-reprova", narr: nErroR as Narr, rotulo: "CONCURSO POLICIAL · CADERNO DE ERROS", musica: "trilha-erro-reprova.wav",
+    blocos: [
+      { voz: "x1", pad: 6, beats: [{ at: 0, emoji: "😬", txt: "O erro que *reprova*" }, { at: "policial", emoji: "🚔", txt: "em concurso *policial*", cor: AMARELO }] },
+      { voz: "x2", beats: [{ at: 0, emoji: "🔁", txt: "Errar *de novo*" }, { at: "simulado", emoji: "📝", txt: "o que já errou *no simulado*" }] },
+      { voz: "x3", pad: 6, beats: [{ at: 0, emoji: "👀", txt: "Vê o gabarito, *entende*", cor: VERDE }, { at: "prova", emoji: "📄", txt: "Na prova *cai igual*" }, { at: "erra", emoji: "💀", txt: "E *erra de novo*", sfx: "erro" }] },
+      { voz: "x4", beats: [{ at: 0, txt: "Cada erro → *Caderno de Erros*", cor: VERDE, midia: { src: "footage/falhas.mp4" } }] },
+      { voz: "x5", beats: [{ at: 0, txt: "Modo Redenção: *até dominar*", cor: VERDE, midia: { src: "footage/redencao.mp4" } }] },
+      { voz: "x6", beats: [{ at: 0, txt: "*Raio-X* por matéria", cor: VERDE, midia: { src: "site/raio-x.jpg", img: true, pos: "top" } }] },
+      { voz: "x7", pad: 6, beats: [{ at: 0, emoji: "🆓", txt: "Plano *gratuito*", cor: VERDE, pill: "1 SIMULADO POR MÊS", sfx: "ding" }] },
+      { voz: "x8", tipo: "site", pad: 40 },
     ],
   },
 ];

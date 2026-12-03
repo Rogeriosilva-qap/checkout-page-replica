@@ -21,9 +21,9 @@ const F = (voz: string, pad: number, min: number) => Math.max(min, Math.ceil(N.c
 const Voz: React.FC<{ voz?: string }> = ({ voz }) => (voz && N.cenas[voz] ? <Sequence from={VD} durationInFrames={Math.ceil(N.cenas[voz].duracao * 30) + 2} layout="none"><Audio src={staticFile(N.cenas[voz].arquivo)} /></Sequence> : null);
 
 const osw = loadOswald("normal", { weights: ["500", "700"], subsets: ["latin"] });
-const OSW = osw.fontFamily;
+export const OSW = osw.fontFamily;
 
-const K = {
+export const K = {
   bg: "#0A0C08",
   olive: "#1B2415",
   oliveLine: "rgba(141,181,60,.12)",
@@ -106,29 +106,29 @@ export const totalCenas = (c: Cena[]) => c.reduce((a, s) => a + s.frames, 0);
 const inicio = (c: Cena[]) => c.reduce<number[]>((a, s, i) => [...a, i ? a[i - 1] + c[i - 1].frames : 0], []);
 
 // ---------------- utilitários ----------------
-const useIn = (at = 0, cfg = { damping: 200, stiffness: 280, mass: 0.6 }) => {
+export const useIn = (at = 0, cfg = { damping: 200, stiffness: 280, mass: 0.6 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   return f < at ? 0 : spring({ frame: f - at, fps, config: cfg });
 };
-const Sfx: React.FC<{ nome: string; at?: number; vol?: number; dur?: number }> = ({ nome, at = 0, vol = 0.5, dur = 30 }) => (
+export const Sfx: React.FC<{ nome: string; at?: number; vol?: number; dur?: number }> = ({ nome, at = 0, vol = 0.5, dur = 30 }) => (
   <Sequence from={Math.max(0, Math.round(at))} durationInFrames={dur} layout="none">
     <Audio src={staticFile(`sfx/memes/${nome}.mp3`)} volume={vol} />
   </Sequence>
 );
 /** *destaque* em verde (ou dourado) */
-const Rich: React.FC<{ t: string; cor?: string }> = ({ t, cor = K.green }) => (
+export const Rich: React.FC<{ t: string; cor?: string }> = ({ t, cor = K.green }) => (
   <>{t.split("*").map((p, i) => (i % 2 ? <span key={i} style={{ color: cor }}>{p}</span> : <span key={i}>{p}</span>))}</>
 );
-const Mono: React.FC<{ children: React.ReactNode; size?: number; color?: string; style?: React.CSSProperties }> = ({ children, size = 26, color = K.gray, style }) => (
+export const Mono: React.FC<{ children: React.ReactNode; size?: number; color?: string; style?: React.CSSProperties }> = ({ children, size = 26, color = K.gray, style }) => (
   <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: size, color, letterSpacing: 1, ...style }}>{children}</div>
 );
-const Big: React.FC<{ children: React.ReactNode; size?: number; color?: string; style?: React.CSSProperties }> = ({ children, size = 110, color = K.white, style }) => (
+export const Big: React.FC<{ children: React.ReactNode; size?: number; color?: string; style?: React.CSSProperties }> = ({ children, size = 110, color = K.white, style }) => (
   <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: size, lineHeight: 1.02, letterSpacing: -1, textTransform: "uppercase", color, textShadow: "0 6px 30px rgba(0,0,0,.6)", ...style }}>{children}</div>
 );
 
 /** carimbo: entra grande e "bate" com tremida */
-const Carimbo: React.FC<{ t: string; at?: number; cor?: string; rot?: number; size?: number; style?: React.CSSProperties }> = ({ t, at = 0, cor = K.gold, rot = -6, size = 64, style }) => {
+export const Carimbo: React.FC<{ t: string; at?: number; cor?: string; rot?: number; size?: number; style?: React.CSSProperties }> = ({ t, at = 0, cor = K.gold, rot = -6, size = 64, style }) => {
   const f = useCurrentFrame();
   const s = useIn(at, { damping: 14, stiffness: 420, mass: 0.7 });
   if (f < at) return null;
@@ -140,7 +140,7 @@ const Carimbo: React.FC<{ t: string; at?: number; cor?: string; rot?: number; si
 };
 
 // ---------------- fundo HUD ----------------
-const Fundo: React.FC<{ total: number; quente?: boolean }> = ({ total }) => {
+export const Fundo: React.FC<{ total: number; quente?: boolean; rodape?: string; topo?: string; contagem?: boolean }> = ({ total, rodape = "LANÇAMENTO 03/12", topo = "OPERAÇÃO APROVAÇÃO // CANAL SEGURO ● REC", contagem = true }) => {
   const f = useCurrentFrame();
   const restam = Math.max(0, Math.ceil((total - f) / 30));
   const ang = (f * 2.2) % 360;
@@ -163,16 +163,16 @@ const Fundo: React.FC<{ total: number; quente?: boolean }> = ({ total }) => {
         </div>
       ))}
       {/* faixas HUD */}
-      <Mono size={20} color="rgba(217,168,46,.75)" style={{ position: "absolute", left: 110, top: 96 }}>OPERAÇÃO APROVAÇÃO // CANAL SEGURO ● REC</Mono>
+      <Mono size={20} color="rgba(217,168,46,.75)" style={{ position: "absolute", left: 110, top: 96 }}>{topo}</Mono>
       <Mono size={20} color="rgba(141,181,60,.7)" style={{ position: "absolute", right: 110, top: 96, textAlign: "right" }}>LAT -15.79 · LON -47.88</Mono>
-      <Mono size={22} color="rgba(217,168,46,.8)" style={{ position: "absolute", left: 110, bottom: 96 }}>LANÇAMENTO 03/12</Mono>
-      <Mono size={22} color="rgba(141,181,60,.8)" style={{ position: "absolute", right: 110, bottom: 96 }}>T-00:{String(restam).padStart(2, "0")}</Mono>
+      <Mono size={22} color="rgba(217,168,46,.8)" style={{ position: "absolute", left: 110, bottom: 96 }}>{rodape}</Mono>
+      {contagem ? <Mono size={22} color="rgba(141,181,60,.8)" style={{ position: "absolute", right: 110, bottom: 96 }}>T-00:{String(restam).padStart(2, "0")}</Mono> : null}
     </AbsoluteFill>
   );
 };
 
 /** barra de "scan" + separação RGB nos 8 primeiros frames de cada corte */
-const Scan: React.FC<{ at: number }> = ({ at }) => {
+export const Scan: React.FC<{ at: number }> = ({ at }) => {
   const f = useCurrentFrame() - at;
   if (f < 0 || f > 9) return null;
   const y = interpolate(f, [0, 9], [-100, 1960]);
