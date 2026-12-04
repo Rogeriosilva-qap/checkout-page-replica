@@ -26,6 +26,7 @@ import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relamp
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
+import { capaCidade, totalCidade, videoCidade, VIDEOS_CIDADES } from "./cidades/Cidades";
 import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalAnuncio, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL, TOTAL_NATAL_AD } from "./operacao/Operacao";
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
@@ -63,6 +64,12 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="AnuncioNacional-h2" component={AnuncioNacionalH2} durationInFrames={totalNacional("h2")} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="AnuncioNacional-h3" component={AnuncioNacionalH3} durationInFrames={totalNacional("h3")} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaNacional" component={CapaNacional} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {VIDEOS_CIDADES.map((d) => (
+        <React.Fragment key={d.id}>
+          <Composition id={`Cidade-${d.id}`} component={videoCidade(d)} durationInFrames={totalCidade(d)} fps={FPS} width={WIDTH} height={HEIGHT} />
+          <Composition id={`CapaCidade-${d.id}`} component={capaCidade(d)} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+        </React.Fragment>
+      ))}
       {EDITAIS.map(([e, gs]) => (
         <React.Fragment key={e.id}>
           {gs.map((g) => <Composition key={g} id={`Anuncio-${e.id}-${g}`} component={editalVideo(e, g)} durationInFrames={totalEdital(e, g)} fps={FPS} width={WIDTH} height={HEIGHT} />)}

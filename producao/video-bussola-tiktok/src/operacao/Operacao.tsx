@@ -579,3 +579,5 @@ const CentralChamando: React.FC = () => {
   );
 };
 export { CentralChamando };
+
+export { Digita, Onda, Clarão, Treme, Giroflex };
