@@ -8,40 +8,37 @@ Regra: nenhuma imagem nova; só textos, legenda e informações por cima. Duraç
 
 Números atualizados em 04/12/2026 (anúncio do prefeito): 500 vagas = 200 imediatas + 300 CR; edital previsto para janeiro/2027; salário e requisitos ainda não divulgados. Fontes: Portal 6, Jornal Opção, Estratégia, O Hoje.
 
-## 1. Roteiro de telas (cortes reais do clipe)
+## 1. Roteiro (v3 — conquista + concurso + produto)
 
-| Tempo | Plano do clipe | Texto na tela (grande, centro) | Elemento |
+Faixa fixa no topo o vídeo todo: logo + "PLATAFORMA DE SIMULADOS · CONCURSOS POLICIAIS".
+
+| Tempo | Plano | Texto na tela | Elemento |
 |---|---|---|---|
-| 0,0–1,5 | Fila de viaturas novas | **🚨 A POLÍCIA DE GOIÂNIA TÁ NA RUA** | giroflex na borda + estática de rádio |
-| 1,5–3,0 | Capô "POLÍCIA" | **A GCM VIROU POLÍCIA** | carimbo "OFICIAL" |
-| 3,0–4,5 | Porta "Polícia de Goiânia" | **Câmara aprovou a mudança** | data pequena: 03/12/2026 |
-| 4,5–5,8 | Giroflex | **E o concurso?** | bipe |
-| 5,8–7,1 | Traseira | **500 vagas anunciadas** | contador 0→500 |
-| 7,1–8,5 | Agente com fuzil | **200 imediatas + 300 CR** | — |
-| 8,5–10,0 | Tropa em formação | **Edital previsto: janeiro** | carimbo "SALÁRIO A DEFINIR" |
-| 10,0–11,4 | Agente braços cruzados | **Quem começa agora…** | — |
-| 11,4–12,9 | Braço com bandeira | **…chega pronto na prova** | — |
-| 12,9–15,4 | Coldre | **Simulados no padrão da prova** | "Radar de Editais: GCM Goiânia" |
-| 15,4–18,0 | Equipe posada | **Comenta EU VOU 👇** + segue @operacaoaprovacaoconcursos | logo pequeno no canto (sem cena extra) |
+| 0,0–1,5 | Fila de viaturas | 🚨 GCM VIROU POLÍCIA DE GOIÂNIA | giroflex + tag "CONCURSO ANUNCIADO · 500 VAGAS" |
+| 1,5–3,0 | Capô "POLÍCIA" | Conquista histórica 🏆 | carimbo OFICIAL |
+| 3,0–4,5 | Porta | E vem concurso! | bipe |
+| 4,5–5,8 | Giroflex | 500 vagas anunciadas | contador 0→500 |
+| 5,8–8,5 | Traseira / agente | 200 imediatas + 300 CR | — |
+| 8,5–10,0 | Tropa | Edital previsto: janeiro | tag "PREVISÃO DO PREFEITO · SALÁRIO A DEFINIR" |
+| 10,0–11,4 | Braços cruzados | Vai ser puxado 😤 | carimbo PROVA PRÁTICA |
+| 11,4–12,9 | Bandeira | Na Operação Aprovação… | — |
+| 12,9–15,4 | Coldre | …você treina com simulados | tag "SIMULADOS NO PADRÃO DA PROVA" |
+| 15,4–16,6 | Equipe | Manda pra quem vai fazer 📲 | botão ENVIAR sendo tocado |
+| 16,6–18,0 | Equipe | Comenta EU VOU 👇 | logo + @ + "SIMULADOS NO LINK DA BIO" |
 
-Crédito fixo, discreto, rodapé: "Imagens: Prefeitura de Goiânia / divulgação".
-Legenda karaokê (se houver narração) na faixa inferior; textos-título na faixa superior, longe da UI do TikTok/Reels.
+## 2. SEO do VÍDEO
+Palavras faladas e escritas: **Polícia de Goiânia**, **concurso**, **500 vagas**, **simulados**.
+Capa: "GCM VIROU POLÍCIA DE GOIÂNIA: CONCURSO COM 500 VAGAS".
 
-## 2. SEO do VÍDEO (o que a plataforma lê no próprio vídeo)
-Palavra-chave principal: **Polícia de Goiânia** · secundária: **concurso Polícia Municipal de Goiânia**.
-- Falada nos 3 primeiros segundos (TikTok transcreve a fala) e escrita no 1º texto da tela.
-- Capa: "POLÍCIA DE GOIÂNIA: 500 VAGAS ANUNCIADAS".
-- Nome do arquivo: `policia-de-goiania-concurso-500-vagas.mp4`.
-
-Narração opcional (Eduardo, rádio, ~14 s):
-> "Atenção, Goiânia: a Guarda virou Polícia de Goiânia. A Câmara aprovou, as viaturas já tão na rua, e E o concurso? Quinhentas vagas anunciadas. O edital tá previsto pra janeiro. Quem começa agora chega pronto. Comenta EU VOU."
+Narração (Eduardo, rádio):
+> "É oficial: a Guarda virou Polícia de Goiânia! E vem concurso. Quinhentas vagas: duzentas imediatas e trezentas de cadastro. O edital tá previsto pra janeiro, e o prefeito avisou: vai ser puxado. Na Operação Aprovação você já treina com simulados pra esse concurso. Manda pra quem vai fazer e comenta EU VOU."
 
 ## 3. SEO da LEGENDA (outras palavras, para alcançar outras buscas)
 Variações que NÃO repetem o vídeo: concurso GCM Goiânia · Guarda Civil Metropolitana · guarda municipal Goiás · edital 2027 · concurso polícia municipal.
 
 **Instagram**
 ```
-Concurso GCM Goiânia 2027: a Guarda Civil Metropolitana agora é Polícia Municipal 🚔
+Concurso GCM Goiânia 2027: conquista histórica! A Guarda Civil Metropolitana agora é Polícia Municipal 🚔🏆
 
 A Câmara aprovou a mudança e o prefeito anunciou concurso com 500 vagas (200 imediatas + 300 cadastro reserva). A previsão é de edital em janeiro; salário e banca ainda não foram divulgados.
 
@@ -55,7 +52,7 @@ Texto alternativo (IG): "Viaturas e agentes da Guarda Civil de Goiânia, agora P
 
 **TikTok**
 ```
-Concurso GCM Goiânia 2027: Guarda Civil virou Polícia Municipal 🚔 500 vagas anunciadas (200 + 300 CR), edital previsto pra janeiro. Comenta EU VOU 👇 #concursogcm #guardamunicipal #goiania #concursospoliciais #concursos2027
+Concurso GCM Goiânia 2027: conquista histórica, Guarda Civil virou Polícia Municipal 🚔🏆 500 vagas anunciadas (200 + 300 CR), edital previsto pra janeiro. Comenta EU VOU 👇 #concursogcm #guardamunicipal #goiania #concursospoliciais #concursos2027
 ```
 
 ## 4. Decisões (resolvidas)

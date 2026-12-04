@@ -1,22 +1,7 @@
 [
- [
-  "v1",
-  "Atenção, Goiânia: a Guarda virou Polícia de Goiânia."
- ],
- [
-  "v2",
-  "A Câmara aprovou, e as viaturas já tão na rua."
- ],
- [
-  "v3",
-  "E o concurso? Quinhentas vagas anunciadas."
- ],
- [
-  "v4",
-  "O edital tá previsto pra janeiro. Quem começa agora chega pronto."
- ],
- [
-  "v5",
-  "Comenta EU VOU e segue a Operação Aprovação."
- ]
+ ["v1", "É oficial: a Guarda virou Polícia de Goiânia! E vem concurso."],
+ ["v2", "Quinhentas vagas: duzentas imediatas e trezentas de cadastro."],
+ ["v3", "O edital tá previsto pra janeiro, e o prefeito avisou: vai ser puxado."],
+ ["v4", "Na Operação Aprovação você já treina com simulados pra esse concurso."],
+ ["v5", "Manda pra quem vai fazer e comenta EU VOU."]
 ]
