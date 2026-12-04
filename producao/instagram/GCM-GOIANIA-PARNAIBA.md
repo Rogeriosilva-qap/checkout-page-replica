@@ -5,10 +5,10 @@
 | Vídeo | Arquivo | Duração | Uso |
 |---|---|---|---|
 | 1. Goiânia · anúncio | `goiania-anuncio.mp4` | 20,7 s | Anúncio Instagram/Facebook, botão "Saiba mais" |
-| 2. Goiânia · orgânico | `goiania-organico.mp4` | 25,7 s | Reels / TikTok |
+| 2. Goiânia · orgânico | `goiania-organico.mp4` | 26,5 s | Reels / TikTok |
 | 3. Parnaíba · anúncio | `parnaiba-anuncio.mp4` | 20,0 s | Anúncio, gancho "Parnaíba: saiu o edital da GCM" |
 | 3b. Parnaíba · anúncio v2 | `parnaiba-anuncio-v2.mp4` | 22,4 s | Anúncio, gancho "Piauí: GCM de Parnaíba com salário de R$ 5.184" |
-| 4. Parnaíba · orgânico | `parnaiba-organico.mp4` | 28,5 s | Reels / TikTok |
+| 4. Parnaíba · orgânico | `parnaiba-organico.mp4` | 29,3 s | Reels / TikTok |
 
 Cada vídeo tem uma capa: `capa-<nome>.png`.
 
@@ -56,7 +56,7 @@ Quem esperar o edital vai largar atrás. Na Operação Aprovação você já tre
 - **Título:** Polícia Municipal de Goiânia: comece antes
 - **Botão:** Saiba mais
 
-## 2. Goiânia · orgânico (25,7 s)
+## 2. Goiânia · orgânico (26,5 s)
 
 | Tempo | Narração | Tela |
 |---|---|---|
@@ -109,7 +109,7 @@ Treine com simulados no estilo da IGEDUC, incluindo a legislação do município
 - **Título:** GCM Parnaíba: R$ 5.184 · banca IGEDUC
 - **Botão:** Saiba mais
 
-## 4. Parnaíba · orgânico (28,5 s)
+## 4. Parnaíba · orgânico (29,3 s)
 
 | Tempo | Narração | Tela |
 |---|---|---|

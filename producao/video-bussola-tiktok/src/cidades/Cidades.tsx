@@ -227,9 +227,9 @@ const Escolha: React.FC<{ errado: string; certo: string; errAt: number; certoAt:
         <div style={{ position: "absolute", inset: R * 0.55, borderRadius: "50%", border: `3px solid ${cor}` }} />
         {[0, 90, 180, 270].map((r) => <div key={r} style={{ position: "absolute", left: R - 3, top: -26, width: 6, height: R * 0.7, background: cor, transformOrigin: `3px ${R + 26}px`, transform: `rotate(${r}deg)` }} />)}
       </div>
-      <Sfx nome="mira" at={2} vol={0.25} dur={20} />
-      <Sfx nome="faaa" at={errAt} vol={0.55} dur={60} />
-      <Sfx nome="carimbo" at={errAt} vol={0.4} dur={20} />
+      {errAt >= 0 ? <Sfx nome="mira" at={2} vol={0.25} dur={20} /> : null}
+      {errAt >= 0 ? <Sfx nome="faaa" at={errAt} vol={0.55} dur={60} /> : null}
+      {errAt >= 0 ? <Sfx nome="carimbo" at={errAt} vol={0.4} dur={20} /> : null}
       <Sfx nome="impacto" at={certoAt} vol={0.5} dur={22} />
       <Sfx nome="ding" at={certoAt + 4} vol={0.4} dur={30} />
     </AbsoluteFill>
@@ -382,7 +382,7 @@ const GY_ANUNCIO: Def = {
 // ---- 2. Goiânia · orgânico ----
 const GY_ORGANICO: Def = {
   id: "goiania-organico", cid: GYN, topo: "CENTRAL // GOIÂNIA · GO",
-  cenas: [cena("gancho", "o1", 14), cena("c1", "o2", 14), cena("c2", "o3", 14), cena("c3", "o4", 14), cena("mira", "o5", 18, { antes: "ou", frames: 40 }), cena("cta", "o6", 12), muda("segue", 72), muda("logo", 48)],
+  cenas: [cena("gancho", "o1", 14), cena("c1", "o2", 14), cena("c2", "o3", 14), cena("c3", "o4", 14), cena("mira", "o5", 18, { antes: "ou", frames: 62 }), cena("cta", "o6", 12), muda("segue", 72), muda("logo", 48)],
   render: (c) => {
     if (c.id === "gancho") return gancho(c, GYN, "🚨 É oficial: Goiânia agora tem *Polícia Municipal*", ["APROVADO", "oficial"]);
     const cards: Record<string, [string, string, string]> = {
@@ -402,7 +402,7 @@ const GY_ORGANICO: Def = {
         </AbsoluteFill>
       );
     }
-    if (c.id === "mira") return <Escolha errado="Esperar o edital ❌" certo="Começar agora ✅" errAt={w(c, "ou") - 40} certoAt={w(c, "começar")} />;
+    if (c.id === "mira") return <Escolha errado="Esperar o edital ❌" certo="Começar agora ✅" errAt={w(c, "ou") - 62} certoAt={w(c, "começar")} />;
     if (c.id === "cta") return (
       <AbsoluteFill>
         <Manchete t="Vai fazer *essa prova*?" top={300} size={120} />
@@ -450,7 +450,7 @@ const paAnuncio = (g: "p1" | "p1b"): Def => ({
 // ---- 4. Parnaíba · orgânico ----
 const PA_ORGANICO: Def = {
   id: "parnaiba-organico", cid: PHB, topo: "CENTRAL // PARNAÍBA · PI",
-  cenas: [cena("gancho", "q1", 6), cena("pasta", "q2", 8), cena("erro", "q3", 44), cena("certo", "q4", 8), cena("cta", "q5", 6), muda("segue", 72), muda("logo", 48)],
+  cenas: [cena("gancho", "q1", 6), cena("pasta", "q2", 8), cena("erro", "q3", 66), cena("certo", "q4", 8), cena("cta", "q5", 6), muda("segue", 72), muda("logo", 48)],
   render: (c) => {
     if (c.id === "gancho") return (
       <AbsoluteFill>
