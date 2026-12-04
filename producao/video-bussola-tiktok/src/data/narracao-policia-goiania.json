@@ -107,8 +107,8 @@
   },
   "v3": {
    "arquivo": "voz-policia-goiania/final/v3.wav",
-   "duracao": 2.48,
-   "texto": "E o concurso? Setecentas vagas previstas.",
+   "duracao": 2.257,
+   "texto": "E o concurso? Quinhentas vagas anunciadas.",
    "palavras": [
     {
      "text": "E",
@@ -117,85 +117,90 @@
     },
     {
      "text": "o",
-     "start": 0.151,
-     "end": 0.174
+     "start": 0.174,
+     "end": 0.197
     },
     {
      "text": "concurso?",
-     "start": 0.221,
-     "end": 0.824
+     "start": 0.232,
+     "end": 0.766
     },
     {
-     "text": "Setecentas",
-     "start": 0.96,
-     "end": 1.54
+     "text": "Quinhentas",
+     "start": 0.862,
+     "end": 1.303
     },
     {
      "text": "vagas",
-     "start": 1.587,
-     "end": 1.796
+     "start": 1.361,
+     "end": 1.581
     },
     {
-     "text": "previstas.",
-     "start": 1.842,
-     "end": 2.481
+     "text": "anunciadas.",
+     "start": 1.628,
+     "end": 2.257
     }
    ]
   },
   "v4": {
    "arquivo": "voz-policia-goiania/final/v4.wav",
-   "duracao": 2.615,
-   "texto": "O edital ainda não saiu. Quem começa agora chega pronto.",
+   "duracao": 2.896,
+   "texto": "O edital tá previsto pra janeiro. Quem começa agora chega pronto.",
    "palavras": [
     {
      "text": "O",
      "start": 0.0,
-     "end": 0.104
+     "end": 0.081
     },
     {
      "text": "edital",
-     "start": 0.151,
-     "end": 0.464
+     "start": 0.128,
+     "end": 0.395
     },
     {
-     "text": "ainda",
-     "start": 0.488,
-     "end": 0.65
+     "text": "tá",
+     "start": 0.43,
+     "end": 0.499
     },
     {
-     "text": "não",
-     "start": 0.685,
-     "end": 0.766
+     "text": "previsto",
+     "start": 0.534,
+     "end": 0.859
     },
     {
-     "text": "saiu.",
-     "start": 0.801,
-     "end": 1.161
+     "text": "pra",
+     "start": 0.882,
+     "end": 0.987
+    },
+    {
+     "text": "janeiro.",
+     "start": 1.033,
+     "end": 1.474
     },
     {
      "text": "Quem",
-     "start": 1.239,
-     "end": 1.425
+     "start": 1.55,
+     "end": 1.689
     },
     {
      "text": "começa",
-     "start": 1.46,
-     "end": 1.738
+     "start": 1.736,
+     "end": 2.014
     },
     {
      "text": "agora",
-     "start": 1.762,
-     "end": 1.982
+     "start": 2.037,
+     "end": 2.27
     },
     {
      "text": "chega",
-     "start": 2.017,
-     "end": 2.226
+     "start": 2.293,
+     "end": 2.502
     },
     {
      "text": "pronto.",
-     "start": 2.272,
-     "end": 2.615
+     "start": 2.56,
+     "end": 2.896
     }
    ]
   },

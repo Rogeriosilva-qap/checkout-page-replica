@@ -14,7 +14,7 @@ export const TOTAL_POLICIA_GYN = 540; // 18,0 s = duração do clipe
 const t = (s: number) => Math.round(s * 30);
 
 /** quando cada fala começa (frames) — alinhadas aos cortes do clipe */
-const FALAS: [string, number][] = [["v1", 6], ["v2", 84], ["v3", 160], ["v4", 254], ["v5", 432]];
+const FALAS: [string, number][] = [["v1", 6], ["v2", 84], ["v3", 160], ["v4", 246], ["v5", 432]];
 
 /** textos de tela por corte do clipe: [início, fim, texto (*dourado*)] */
 const TEXTOS: [number, number, string][] = [
@@ -22,9 +22,9 @@ const TEXTOS: [number, number, string][] = [
   [t(1.5), t(3), "A GCM *VIROU POLÍCIA*"],
   [t(3), t(4.5), "*Câmara aprovou* a mudança"],
   [t(4.5), t(5.8), "E o *concurso*?"],
-  [t(5.8), t(7.13), "*700 vagas* previstas"],
-  [t(7.13), t(8.53), "*100* imediatas + *600* CR"],
-  [t(8.53), t(10), "Edital *ainda não saiu*"],
+  [t(5.8), t(7.13), "*500 vagas* anunciadas"],
+  [t(7.13), t(8.53), "*200* imediatas + *300* CR"],
+  [t(8.53), t(10), "Edital previsto: *janeiro*"],
   [t(10), t(11.4), "Quem começa *agora*…"],
   [t(11.4), t(12.9), "…chega *pronto* na prova"],
   [t(12.9), t(15.37), "Simulados no *padrão da prova*"],
@@ -46,8 +46,8 @@ const Titulo: React.FC<{ txt: string; dur: number }> = ({ txt, dur }) => {
 
 /** legenda karaokê da narração (faixa de baixo) */
 type Tok = { t: string; a: number; b: number; fim: boolean; key: boolean };
-const TROCAS: [string, string][] = [["setecentas", "700"], ["EU VOU", "EU VOU"], ["Operação Aprovação", "OPERAÇÃO APROVAÇÃO"]];
-const CHAVES = ["goiânia", "polícia", "câmara", "aprovou", "700", "vagas", "previstas", "edital", "agora", "pronto", "eu", "vou", "operação", "aprovação"];
+const TROCAS: [string, string][] = [["quinhentas", "500"], ["duzentas", "200"], ["trezentas", "300"], ["EU VOU", "EU VOU"], ["Operação Aprovação", "OPERAÇÃO APROVAÇÃO"]];
+const CHAVES = ["goiânia", "polícia", "câmara", "aprovou", "500", "vagas", "anunciadas", "janeiro", "edital", "agora", "pronto", "eu", "vou", "operação", "aprovação"];
 const nz = (x: string) => x.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const toks = (): Tok[] => {
   const out: Tok[] = [];
@@ -91,10 +91,10 @@ const Legenda: React.FC = () => {
   );
 };
 
-/** contador 0 → 700 */
+/** contador 0 → 500 */
 const Contador: React.FC = () => {
   const f = useCurrentFrame();
-  const n = Math.round(interpolate(f, [0, 22], [0, 700], { extrapolateRight: "clamp" }));
+  const n = Math.round(interpolate(f, [0, 22], [0, 500], { extrapolateRight: "clamp" }));
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: 760, textAlign: "center", fontFamily: OSW, fontWeight: 700, fontSize: 260, color: K.gold, WebkitTextStroke: "6px rgba(0,0,0,.6)", paintOrder: "stroke", textShadow: "0 10px 40px rgba(0,0,0,.9)" }}>{n}</div>
   );
@@ -139,7 +139,7 @@ export const PoliciaGoianiaVideo: React.FC = () => {
       <Sequence from={t(3) + 6} durationInFrames={t(1.5) - 6} layout="none"><Tag txt="APROVADO EM 2º TURNO · DEZ/2026" top={520} cor={K.gold} /></Sequence>
       <Sequence from={t(5.8)} durationInFrames={t(7.13) - t(5.8)} layout="none"><Contador /></Sequence>
       <Sequence from={t(8.53) + 6} durationInFrames={t(10) - t(8.53) - 6} layout="none">
-        <div style={{ position: "absolute", left: 0, right: 0, top: 820, textAlign: "center" }}><Carimbo t="BANCA A DEFINIR" cor={K.red} size={96} rot={-6} /></div>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 820, textAlign: "center" }}><Carimbo t="SALÁRIO A DEFINIR" cor={K.red} size={96} rot={-6} /></div>
       </Sequence>
       <Sequence from={t(12.9) + 4} durationInFrames={t(15.37) - t(12.9) - 4} layout="none"><Tag txt="RADAR DE EDITAIS · GCM GOIÂNIA" top={560} /></Sequence>
       <Sequence from={t(15.37)} layout="none"><Fecho /></Sequence>
@@ -170,7 +170,7 @@ export const CapaPoliciaGoiania: React.FC = () => (
     <OffthreadVideo src={staticFile("policia-goiania/clip.mp4")} muted startFrom={t(3.7)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0) 60%, rgba(0,0,0,.75) 100%)" }} />
     <div style={{ position: "absolute", left: 50, right: 50, top: 220, textAlign: "center", fontFamily: OSW, fontWeight: 700, fontSize: 120, lineHeight: 1.08, textTransform: "uppercase", color: K.white, textShadow: "0 6px 24px rgba(0,0,0,.9)" }}>
-      POLÍCIA DE GOIÂNIA: <span style={{ color: K.gold }}>700 VAGAS PREVISTAS</span>
+      POLÍCIA DE GOIÂNIA: <span style={{ color: K.gold }}>500 VAGAS ANUNCIADAS</span>
     </div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1500, display: "flex", justifyContent: "center" }}><Selo size={170} /></div>
   </AbsoluteFill>
