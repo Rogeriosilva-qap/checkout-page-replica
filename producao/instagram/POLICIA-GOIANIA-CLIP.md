@@ -23,15 +23,15 @@ Faixa fixa no topo o vídeo todo: logo + "PLATAFORMA DE SIMULADOS · CONCURSOS P
 | 10,0–11,4 | Braços cruzados | Vai ser puxado 😤 | carimbo PROVA PRÁTICA |
 | 11,4–12,9 | Bandeira | Na Operação Aprovação… | — |
 | 12,9–15,4 | Coldre | …você treina com simulados | tag "SIMULADOS NO PADRÃO DA PROVA" |
-| 15,4–16,6 | Equipe | Manda pra quem vai fazer 📲 | botão ENVIAR sendo tocado |
-| 16,6–18,0 | Equipe | Comenta EU VOU 👇 | logo + @ + "SIMULADOS NO LINK DA BIO" |
+| 14,6–16,8 | Coldre / equipe | Entra no grupo Missão Polícia de Goiânia | logo + @ + "GRUPO + SIMULADOS · LINK NA BIO 👆" |
+| 16,8–18,0 | Equipe | Manda pra quem vai fazer 📲 | botão ENVIAR sendo tocado |
 
 ## 2. SEO do VÍDEO
 Palavras faladas e escritas: **Polícia de Goiânia**, **concurso**, **500 vagas**, **simulados**.
 Capa: "GCM VIROU POLÍCIA DE GOIÂNIA: CONCURSO COM 500 VAGAS".
 
 Narração (Eduardo, rádio):
-> "É oficial: a Guarda virou Polícia de Goiânia! E vem concurso. Quinhentas vagas: duzentas imediatas e trezentas de cadastro. O edital tá previsto pra janeiro, e o prefeito avisou: vai ser puxado. Na Operação Aprovação você já treina com simulados pra esse concurso. Manda pra quem vai fazer e comenta EU VOU."
+> "É oficial: a Guarda virou Polícia de Goiânia! E vem concurso. Quinhentas vagas: duzentas imediatas e trezentas de cadastro. O edital tá previsto pra janeiro, e o prefeito avisou: vai ser puxado. Na Operação Aprovação você já treina com simulados pra esse concurso. Entra no grupo de estudos, link na bio, e manda pra quem vai fazer."
 
 ## 3. SEO da LEGENDA (outras palavras, para alcançar outras buscas)
 Variações que NÃO repetem o vídeo: concurso GCM Goiânia · Guarda Civil Metropolitana · guarda municipal Goiás · edital 2027 · concurso polícia municipal.
@@ -42,7 +42,7 @@ Concurso GCM Goiânia 2027: conquista histórica! A Guarda Civil Metropolitana a
 
 A Câmara aprovou a mudança e o prefeito anunciou concurso com 500 vagas (200 imediatas + 300 cadastro reserva). A previsão é de edital em janeiro; salário e banca ainda não foram divulgados.
 
-Quem quer guarda municipal em Goiás começa a treinar agora 🎯 Simulados no padrão de prova no link da bio.
+Quem quer guarda municipal em Goiás começa a treinar agora 🎯 No link da bio: grupo de estudos Missão Polícia de Goiânia (grátis) + simulados no padrão de prova.
 
 Comenta EU VOU 👇
 
@@ -52,7 +52,7 @@ Texto alternativo (IG): "Viaturas e agentes da Guarda Civil de Goiânia, agora P
 
 **TikTok**
 ```
-Concurso GCM Goiânia 2027: conquista histórica, Guarda Civil virou Polícia Municipal 🚔🏆 500 vagas anunciadas (200 + 300 CR), edital previsto pra janeiro. Comenta EU VOU 👇 #concursogcm #guardamunicipal #goiania #concursospoliciais #concursos2027
+Concurso GCM Goiânia 2027: conquista histórica, Guarda Civil virou Polícia Municipal 🚔🏆 500 vagas anunciadas (200 + 300 CR), edital previsto pra janeiro. Grupo de estudos + simulados no link da bio. Comenta EU VOU 👇 #concursogcm #guardamunicipal #goiania #concursospoliciais #concursos2027
 ```
 
 ## 4. Decisões (resolvidas)

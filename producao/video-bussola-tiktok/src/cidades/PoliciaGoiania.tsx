@@ -14,7 +14,7 @@ export const TOTAL_POLICIA_GYN = 540; // 18,0 s = duração do clipe
 const t = (s: number) => Math.round(s * 30);
 
 /** quando cada fala começa (frames) — alinhadas aos cortes do clipe */
-const FALAS: [string, number][] = [["v1", 4], ["v2", 128], ["v3", 238], ["v4", 344], ["v5", 466]];
+const FALAS: [string, number][] = [["v1", 4], ["v2", 128], ["v3", 234], ["v4", 337], ["v5", 439]];
 
 /** textos de tela por corte do clipe: [início, fim, texto (*dourado*)] */
 const TEXTOS: [number, number, string][] = [
@@ -26,9 +26,9 @@ const TEXTOS: [number, number, string][] = [
   [256, 300, "Edital previsto: *janeiro*"],
   [300, 342, "Vai ser *puxado* 😤"],
   [342, 387, "Na *Operação Aprovação*…"],
-  [387, 461, "…você treina com *simulados*"],
-  [461, 498, "*Manda* pra quem vai fazer 📲"],
-  [498, TOTAL_POLICIA_GYN, "Comenta *EU VOU* 👇"],
+  [387, 439, "…você treina com *simulados*"],
+  [439, 505, "Entra no grupo *Missão Polícia de Goiânia*"],
+  [505, TOTAL_POLICIA_GYN, "*Manda* pra quem vai fazer 📲"],
 ];
 
 const Titulo: React.FC<{ txt: string; dur: number }> = ({ txt, dur }) => {
@@ -46,8 +46,8 @@ const Titulo: React.FC<{ txt: string; dur: number }> = ({ txt, dur }) => {
 
 /** legenda karaokê da narração (faixa de baixo) */
 type Tok = { t: string; a: number; b: number; fim: boolean; key: boolean };
-const TROCAS: [string, string][] = [["quinhentas", "500"], ["duzentas", "200"], ["trezentas", "300"], ["Polícia de Goiânia", "POLÍCIA DE GOIÂNIA"], ["EU VOU", "EU VOU"], ["Operação Aprovação", "OPERAÇÃO APROVAÇÃO"]];
-const CHAVES = ["goiânia", "polícia", "câmara", "aprovou", "500", "200", "300", "vagas", "oficial", "concurso", "janeiro", "puxado", "simulados", "manda", "edital", "agora", "pronto", "eu", "vou", "operação", "aprovação"];
+const TROCAS: [string, string][] = [["quinhentas", "500"], ["duzentas", "200"], ["trezentas", "300"], ["Polícia de Goiânia", "POLÍCIA DE GOIÂNIA"], ["link na bio", "LINK NA BIO"], ["EU VOU", "EU VOU"], ["Operação Aprovação", "OPERAÇÃO APROVAÇÃO"]];
+const CHAVES = ["goiânia", "polícia", "câmara", "aprovou", "500", "200", "300", "vagas", "oficial", "concurso", "janeiro", "puxado", "simulados", "manda", "grupo", "estudos", "link", "bio", "edital", "agora", "pronto", "eu", "vou", "operação", "aprovação"];
 const nz = (x: string) => x.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const toks = (): Tok[] => {
   const out: Tok[] = [];
@@ -131,7 +131,7 @@ const Fecho: React.FC = () => {
     <div style={{ position: "absolute", left: 0, right: 0, top: 640, display: "flex", flexDirection: "column", alignItems: "center", gap: 18, opacity: s, transform: `scale(${0.85 + s * 0.15})` }}>
       <Selo size={200} />
       <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: 60, color: K.gold, background: "rgba(10,12,8,.8)", padding: "4px 24px", borderRadius: 10 }}>{HANDLE}</div>
-      <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: 54, color: K.bg, background: K.gold, padding: "8px 30px", borderRadius: 12 }}>SIMULADOS NO LINK DA BIO</div>
+      <div style={{ fontFamily: OSW, fontWeight: 700, fontSize: 54, color: K.bg, background: K.gold, padding: "8px 30px", borderRadius: 12 }}>GRUPO + SIMULADOS · LINK NA BIO 👆</div>
     </div>
   );
 };
@@ -159,9 +159,9 @@ export const PoliciaGoianiaVideo: React.FC = () => {
       <Sequence from={325} durationInFrames={17} layout="none">
         <div style={{ position: "absolute", left: 0, right: 0, top: 820, textAlign: "center" }}><Carimbo t="PROVA PRÁTICA" cor={K.red} size={110} rot={-6} /></div>
       </Sequence>
-      <Sequence from={400} durationInFrames={61} layout="none"><Tag txt="SIMULADOS NO PADRÃO DA PROVA" top={560} /></Sequence>
-      <Sequence from={461} durationInFrames={37} layout="none"><Enviar /></Sequence>
-      <Sequence from={498} layout="none"><Fecho /></Sequence>
+      <Sequence from={395} durationInFrames={44} layout="none"><Tag txt="SIMULADOS NO PADRÃO DA PROVA" top={560} /></Sequence>
+      <Sequence from={445} durationInFrames={60} layout="none"><Fecho /></Sequence>
+      <Sequence from={505} layout="none"><Enviar /></Sequence>
 
       <Legenda />
       <Mono size={20} color="rgba(255,255,255,.7)" style={{ position: "absolute", left: 0, right: 0, bottom: 70, textAlign: "center" }}>Imagens: Prefeitura de Goiânia / divulgação</Mono>
@@ -181,11 +181,11 @@ export const PoliciaGoianiaVideo: React.FC = () => {
       <Sfx nome="carimbo" at={53} vol={0.45} dur={20} />
       <Sfx nome="bipe" at={90} vol={0.3} dur={12} />
       <Sfx nome="impacto" at={135} vol={0.4} dur={25} />
-      <Sfx nome="radio" at={234} vol={0.22} dur={14} />
+      <Sfx nome="radio" at={230} vol={0.22} dur={14} />
       <Sfx nome="carimbo" at={325} vol={0.45} dur={20} />
-      <Sfx nome="ding" at={402} vol={0.35} dur={20} />
-      <Sfx nome="pop" at={477} vol={0.5} dur={15} />
-      <Sfx nome="whoosh" at={498} vol={0.35} dur={20} />
+      <Sfx nome="ding" at={395} vol={0.35} dur={20} />
+      <Sfx nome="pop" at={521} vol={0.5} dur={15} />
+      <Sfx nome="whoosh" at={445} vol={0.35} dur={20} />
       <Audio src={staticFile("trilha-policia-goiania.wav")} volume={(fr) => 0.16 * interpolate(fr, [total - 20, total], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
     </AbsoluteFill>
   );
