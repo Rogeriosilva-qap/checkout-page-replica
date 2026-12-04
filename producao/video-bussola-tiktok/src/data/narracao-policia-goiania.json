@@ -1,0 +1,250 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "v1": {
+   "arquivo": "voz-policia-goiania/final/v1.wav",
+   "duracao": 2.452,
+   "texto": "Atenção, Goiânia: a Guarda virou Polícia de Goiânia.",
+   "palavras": [
+    {
+     "text": "Atenção,",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "Goiânia:",
+     "start": 0.464,
+     "end": 0.859
+    },
+    {
+     "text": "a",
+     "start": 1.032,
+     "end": 1.09
+    },
+    {
+     "text": "Guarda",
+     "start": 1.159,
+     "end": 1.392
+    },
+    {
+     "text": "virou",
+     "start": 1.426,
+     "end": 1.601
+    },
+    {
+     "text": "Polícia",
+     "start": 1.647,
+     "end": 1.937
+    },
+    {
+     "text": "de",
+     "start": 1.961,
+     "end": 2.007
+    },
+    {
+     "text": "Goiânia.",
+     "start": 2.053,
+     "end": 2.452
+    }
+   ]
+  },
+  "v2": {
+   "arquivo": "voz-policia-goiania/final/v2.wav",
+   "duracao": 2.453,
+   "texto": "A Câmara aprovou, e as viaturas já tão na rua.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "Câmara",
+     "start": 0.151,
+     "end": 0.372
+    },
+    {
+     "text": "aprovou,",
+     "start": 0.395,
+     "end": 0.882
+    },
+    {
+     "text": "e",
+     "start": 0.906,
+     "end": 0.987
+    },
+    {
+     "text": "as",
+     "start": 1.022,
+     "end": 1.08
+    },
+    {
+     "text": "viaturas",
+     "start": 1.126,
+     "end": 1.498
+    },
+    {
+     "text": "já",
+     "start": 1.521,
+     "end": 1.637
+    },
+    {
+     "text": "tão",
+     "start": 1.776,
+     "end": 1.881
+    },
+    {
+     "text": "na",
+     "start": 1.927,
+     "end": 1.997
+    },
+    {
+     "text": "rua.",
+     "start": 2.043,
+     "end": 2.453
+    }
+   ]
+  },
+  "v3": {
+   "arquivo": "voz-policia-goiania/final/v3.wav",
+   "duracao": 2.48,
+   "texto": "E o concurso? Setecentas vagas previstas.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "o",
+     "start": 0.151,
+     "end": 0.174
+    },
+    {
+     "text": "concurso?",
+     "start": 0.221,
+     "end": 0.824
+    },
+    {
+     "text": "Setecentas",
+     "start": 0.96,
+     "end": 1.54
+    },
+    {
+     "text": "vagas",
+     "start": 1.587,
+     "end": 1.796
+    },
+    {
+     "text": "previstas.",
+     "start": 1.842,
+     "end": 2.481
+    }
+   ]
+  },
+  "v4": {
+   "arquivo": "voz-policia-goiania/final/v4.wav",
+   "duracao": 2.615,
+   "texto": "O edital ainda não saiu. Quem começa agora chega pronto.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "edital",
+     "start": 0.151,
+     "end": 0.464
+    },
+    {
+     "text": "ainda",
+     "start": 0.488,
+     "end": 0.65
+    },
+    {
+     "text": "não",
+     "start": 0.685,
+     "end": 0.766
+    },
+    {
+     "text": "saiu.",
+     "start": 0.801,
+     "end": 1.161
+    },
+    {
+     "text": "Quem",
+     "start": 1.239,
+     "end": 1.425
+    },
+    {
+     "text": "começa",
+     "start": 1.46,
+     "end": 1.738
+    },
+    {
+     "text": "agora",
+     "start": 1.762,
+     "end": 1.982
+    },
+    {
+     "text": "chega",
+     "start": 2.017,
+     "end": 2.226
+    },
+    {
+     "text": "pronto.",
+     "start": 2.272,
+     "end": 2.615
+    }
+   ]
+  },
+  "v5": {
+   "arquivo": "voz-policia-goiania/final/v5.wav",
+   "duracao": 2.654,
+   "texto": "Comenta EU VOU e segue a Operação Aprovação.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "EU",
+     "start": 0.534,
+     "end": 0.708
+    },
+    {
+     "text": "VOU",
+     "start": 0.789,
+     "end": 1.057
+    },
+    {
+     "text": "e",
+     "start": 1.173,
+     "end": 1.278
+    },
+    {
+     "text": "segue",
+     "start": 1.336,
+     "end": 1.591
+    },
+    {
+     "text": "a",
+     "start": 1.614,
+     "end": 1.637
+    },
+    {
+     "text": "Operação",
+     "start": 1.695,
+     "end": 2.125
+    },
+    {
+     "text": "Aprovação.",
+     "start": 2.148,
+     "end": 2.654
+    }
+   ]
+  }
+ }
+}

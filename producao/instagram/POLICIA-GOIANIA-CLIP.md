@@ -1,4 +1,7 @@
-# Polícia de Goiânia — vídeo só com o clipe enviado (PLANO, ainda não renderizado)
+# Polícia de Goiânia — vídeo só com o clipe enviado (RENDERIZADO)
+
+Arquivos: `producao/video-bussola-tiktok/out/cidades/policia-de-goiania-concurso-700-vagas.mp4` (18,0 s) e `capa-policia-de-goiania.png`.
+Composição: `PoliciaGoiania` / `CapaPoliciaGoiania` (src/cidades/PoliciaGoiania.tsx). Decisões: uso do clipe liberado (não há imagem do prefeito), só trilha original + narração do Eduardo, 18 s.
 
 Base: clipe enviado (18,0 s · 720x1280 · 30 fps · áudio = só música, sem fala).
 Regra: nenhuma imagem nova; só textos, legenda e informações por cima. Duração = a do clipe (~18 s, fecha em loop).
@@ -53,7 +56,7 @@ Texto alternativo (IG): "Viaturas e agentes da Guarda Civil de Goiânia, agora P
 Concurso GCM Goiânia 2027: Guarda Civil virou Polícia Municipal 🚔 700 vagas previstas, edital ainda não saiu. Comenta EU VOU 👇 #concursogcm #guardamunicipal #goiania #concursospoliciais #concursos2027
 ```
 
-## 4. Pendências antes de renderizar
+## 4. Decisões (resolvidas)
 1. Uso de imagem da prefeitura (conflita com a regra "sem imagens de prefeitura"): recomendado só orgânico, com crédito, sem impulsionar.
 2. Áudio: música original nossa (+ narração?) — o áudio original do clipe não será usado.
 3. Duração: manter 18 s (recomendado) ou desacelerar 2–3 planos para ~22 s.
