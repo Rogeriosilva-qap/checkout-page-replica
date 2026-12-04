@@ -57,6 +57,6 @@ Concurso GCM Goiânia 2027: Guarda Civil virou Polícia Municipal 🚔 700 vagas
 ```
 
 ## 4. Decisões (resolvidas)
-1. Uso de imagem da prefeitura (conflita com a regra "sem imagens de prefeitura"): recomendado só orgânico, com crédito, sem impulsionar.
-2. Áudio: música original nossa (+ narração?) — o áudio original do clipe não será usado.
-3. Duração: manter 18 s (recomendado) ou desacelerar 2–3 planos para ~22 s.
+1. Clipe liberado: não aparece o prefeito; crédito "Imagens: Prefeitura de Goiânia / divulgação" no rodapé.
+2. Áudio: só trilha original + narração do Eduardo (áudio original do clipe descartado).
+3. Duração: 18 s.
