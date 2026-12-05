@@ -1,0 +1,851 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-esqueleto/h.mp3",
+   "texto": "Esqueleto de redação de trinta linhas que serve pra qualquer concurso policial. Salva esse vídeo!",
+   "velocidade": 1.15,
+   "duracao": 4.676,
+   "fala_fim": 4.644,
+   "palavras": [
+    {
+     "text": "Esqueleto",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "de",
+     "start": 0.557,
+     "end": 0.615
+    },
+    {
+     "text": "redação",
+     "start": 0.65,
+     "end": 0.987
+    },
+    {
+     "text": "de",
+     "start": 1.022,
+     "end": 1.08
+    },
+    {
+     "text": "trinta",
+     "start": 1.126,
+     "end": 1.393
+    },
+    {
+     "text": "linhas",
+     "start": 1.428,
+     "end": 1.66
+    },
+    {
+     "text": "que",
+     "start": 1.695,
+     "end": 1.765
+    },
+    {
+     "text": "serve",
+     "start": 1.811,
+     "end": 2.067
+    },
+    {
+     "text": "pra",
+     "start": 2.113,
+     "end": 2.218
+    },
+    {
+     "text": "qualquer",
+     "start": 2.252,
+     "end": 2.543
+    },
+    {
+     "text": "concurso",
+     "start": 2.589,
+     "end": 2.902
+    },
+    {
+     "text": "policial.",
+     "start": 2.937,
+     "end": 3.471
+    },
+    {
+     "text": "Salva",
+     "start": 3.75,
+     "end": 4.017
+    },
+    {
+     "text": "esse",
+     "start": 4.04,
+     "end": 4.156
+    },
+    {
+     "text": "vídeo!",
+     "start": 4.191,
+     "end": 4.644
+    }
+   ]
+  },
+  "p": {
+   "arquivo": "voz-esqueleto/p.mp3",
+   "texto": "Não decora frase: decora a função de cada parágrafo. Texto pronto, o corretor pega.",
+   "velocidade": 1.15,
+   "duracao": 5.016,
+   "fala_fim": 4.969,
+   "palavras": [
+    {
+     "text": "Não",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "decora",
+     "start": 0.174,
+     "end": 0.395
+    },
+    {
+     "text": "frase:",
+     "start": 0.43,
+     "end": 0.801
+    },
+    {
+     "text": "decora",
+     "start": 0.987,
+     "end": 1.277
+    },
+    {
+     "text": "a",
+     "start": 1.3,
+     "end": 1.324
+    },
+    {
+     "text": "função",
+     "start": 1.37,
+     "end": 1.73
+    },
+    {
+     "text": "de",
+     "start": 1.765,
+     "end": 1.823
+    },
+    {
+     "text": "cada",
+     "start": 1.858,
+     "end": 2.043
+    },
+    {
+     "text": "parágrafo.",
+     "start": 2.078,
+     "end": 2.624
+    },
+    {
+     "text": "Texto",
+     "start": 2.961,
+     "end": 3.228
+    },
+    {
+     "text": "pronto,",
+     "start": 3.262,
+     "end": 3.634
+    },
+    {
+     "text": "o",
+     "start": 3.692,
+     "end": 3.727
+    },
+    {
+     "text": "corretor",
+     "start": 3.773,
+     "end": 4.075
+    },
+    {
+     "text": "pega.",
+     "start": 4.133,
+     "end": 4.969
+    }
+   ]
+  },
+  "b1": {
+   "arquivo": "voz-esqueleto/b1.mp3",
+   "texto": "Linha um a seis, introdução: uma lei, um fato ou um dado do tema, o problema, e os dois motivos que você vai discutir.",
+   "velocidade": 1.15,
+   "duracao": 7.34,
+   "fala_fim": 7.291,
+   "palavras": [
+    {
+     "text": "Linha",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "um",
+     "start": 0.302,
+     "end": 0.36
+    },
+    {
+     "text": "a",
+     "start": 0.406,
+     "end": 0.43
+    },
+    {
+     "text": "seis,",
+     "start": 0.488,
+     "end": 0.848
+    },
+    {
+     "text": "introdução:",
+     "start": 0.882,
+     "end": 1.556
+    },
+    {
+     "text": "uma",
+     "start": 1.892,
+     "end": 2.043
+    },
+    {
+     "text": "lei,",
+     "start": 2.09,
+     "end": 2.438
+    },
+    {
+     "text": "um",
+     "start": 2.589,
+     "end": 2.682
+    },
+    {
+     "text": "fato",
+     "start": 2.752,
+     "end": 3.088
+    },
+    {
+     "text": "ou",
+     "start": 3.367,
+     "end": 3.46
+    },
+    {
+     "text": "um",
+     "start": 3.483,
+     "end": 3.541
+    },
+    {
+     "text": "dado",
+     "start": 3.587,
+     "end": 3.808
+    },
+    {
+     "text": "do",
+     "start": 3.843,
+     "end": 3.913
+    },
+    {
+     "text": "tema,",
+     "start": 3.959,
+     "end": 4.307
+    },
+    {
+     "text": "o",
+     "start": 4.586,
+     "end": 4.632
+    },
+    {
+     "text": "problema,",
+     "start": 4.679,
+     "end": 5.155
+    },
+    {
+     "text": "e",
+     "start": 5.178,
+     "end": 5.283
+    },
+    {
+     "text": "os",
+     "start": 5.317,
+     "end": 5.387
+    },
+    {
+     "text": "dois",
+     "start": 5.422,
+     "end": 5.561
+    },
+    {
+     "text": "motivos",
+     "start": 5.608,
+     "end": 5.933
+    },
+    {
+     "text": "que",
+     "start": 5.968,
+     "end": 6.037
+    },
+    {
+     "text": "você",
+     "start": 6.072,
+     "end": 6.211
+    },
+    {
+     "text": "vai",
+     "start": 6.258,
+     "end": 6.351
+    },
+    {
+     "text": "discutir.",
+     "start": 6.385,
+     "end": 7.291
+    }
+   ]
+  },
+  "b2": {
+   "arquivo": "voz-esqueleto/b2.mp3",
+   "texto": "Sete a catorze: o primeiro motivo, a causa. Tópico frasal, prova, análise, e fecha ligando à tese.",
+   "velocidade": 1.15,
+   "duracao": 7.419,
+   "fala_fim": 7.384,
+   "palavras": [
+    {
+     "text": "Sete",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "a",
+     "start": 0.302,
+     "end": 0.325
+    },
+    {
+     "text": "catorze:",
+     "start": 0.36,
+     "end": 1.01
+    },
+    {
+     "text": "o",
+     "start": 1.219,
+     "end": 1.254
+    },
+    {
+     "text": "primeiro",
+     "start": 1.289,
+     "end": 1.567
+    },
+    {
+     "text": "motivo,",
+     "start": 1.591,
+     "end": 2.009
+    },
+    {
+     "text": "a",
+     "start": 2.159,
+     "end": 2.229
+    },
+    {
+     "text": "causa.",
+     "start": 2.299,
+     "end": 2.705
+    },
+    {
+     "text": "Tópico",
+     "start": 3.228,
+     "end": 3.553
+    },
+    {
+     "text": "frasal,",
+     "start": 3.587,
+     "end": 4.145
+    },
+    {
+     "text": "prova,",
+     "start": 4.331,
+     "end": 4.818
+    },
+    {
+     "text": "análise,",
+     "start": 4.946,
+     "end": 5.573
+    },
+    {
+     "text": "e",
+     "start": 5.759,
+     "end": 5.828
+    },
+    {
+     "text": "fecha",
+     "start": 5.898,
+     "end": 6.188
+    },
+    {
+     "text": "ligando",
+     "start": 6.223,
+     "end": 6.49
+    },
+    {
+     "text": "à",
+     "start": 6.513,
+     "end": 6.536
+    },
+    {
+     "text": "tese.",
+     "start": 6.571,
+     "end": 7.384
+    }
+   ]
+  },
+  "b3": {
+   "arquivo": "voz-esqueleto/b3.mp3",
+   "texto": "Quinze a vinte e dois: o segundo motivo, a consequência. Muda o tipo de prova: se usou lei, agora usa um fato.",
+   "velocidade": 1.15,
+   "duracao": 6.949,
+   "fala_fim": 6.92,
+   "palavras": [
+    {
+     "text": "Quinze",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "text": "a",
+     "start": 0.325,
+     "end": 0.348
+    },
+    {
+     "text": "vinte",
+     "start": 0.383,
+     "end": 0.592
+    },
+    {
+     "text": "e",
+     "start": 0.615,
+     "end": 0.639
+    },
+    {
+     "text": "dois:",
+     "start": 0.673,
+     "end": 1.08
+    },
+    {
+     "text": "o",
+     "start": 1.149,
+     "end": 1.207
+    },
+    {
+     "text": "segundo",
+     "start": 1.254,
+     "end": 1.521
+    },
+    {
+     "text": "motivo,",
+     "start": 1.556,
+     "end": 2.125
+    },
+    {
+     "text": "a",
+     "start": 2.229,
+     "end": 2.287
+    },
+    {
+     "text": "consequência.",
+     "start": 2.334,
+     "end": 3.019
+    },
+    {
+     "text": "Muda",
+     "start": 3.46,
+     "end": 3.727
+    },
+    {
+     "text": "o",
+     "start": 3.75,
+     "end": 3.785
+    },
+    {
+     "text": "tipo",
+     "start": 3.831,
+     "end": 3.994
+    },
+    {
+     "text": "de",
+     "start": 4.017,
+     "end": 4.075
+    },
+    {
+     "text": "prova:",
+     "start": 4.11,
+     "end": 4.563
+    },
+    {
+     "text": "se",
+     "start": 4.841,
+     "end": 4.934
+    },
+    {
+     "text": "usou",
+     "start": 4.969,
+     "end": 5.166
+    },
+    {
+     "text": "lei,",
+     "start": 5.213,
+     "end": 5.561
+    },
+    {
+     "text": "agora",
+     "start": 5.608,
+     "end": 5.875
+    },
+    {
+     "text": "usa",
+     "start": 5.898,
+     "end": 6.026
+    },
+    {
+     "text": "um",
+     "start": 6.049,
+     "end": 6.095
+    },
+    {
+     "text": "fato.",
+     "start": 6.177,
+     "end": 6.92
+    }
+   ]
+  },
+  "b4": {
+   "arquivo": "voz-esqueleto/b4.mp3",
+   "texto": "Vinte e três a vinte e oito: conclusão. Quem faz, o quê, como e pra quê, respondendo aos dois motivos.",
+   "velocidade": 1.15,
+   "duracao": 6.531,
+   "fala_fim": 6.502,
+   "palavras": [
+    {
+     "text": "Vinte",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "e",
+     "start": 0.255,
+     "end": 0.279
+    },
+    {
+     "text": "três",
+     "start": 0.313,
+     "end": 0.488
+    },
+    {
+     "text": "a",
+     "start": 0.534,
+     "end": 0.557
+    },
+    {
+     "text": "vinte",
+     "start": 0.592,
+     "end": 0.766
+    },
+    {
+     "text": "e",
+     "start": 0.789,
+     "end": 0.813
+    },
+    {
+     "text": "oito:",
+     "start": 0.836,
+     "end": 1.138
+    },
+    {
+     "text": "conclusão.",
+     "start": 1.184,
+     "end": 1.741
+    },
+    {
+     "text": "Quem",
+     "start": 2.078,
+     "end": 2.241
+    },
+    {
+     "text": "faz,",
+     "start": 2.299,
+     "end": 2.67
+    },
+    {
+     "text": "o",
+     "start": 2.74,
+     "end": 2.81
+    },
+    {
+     "text": "quê,",
+     "start": 2.879,
+     "end": 3.181
+    },
+    {
+     "text": "como",
+     "start": 3.367,
+     "end": 3.727
+    },
+    {
+     "text": "e",
+     "start": 3.808,
+     "end": 3.889
+    },
+    {
+     "text": "pra",
+     "start": 3.924,
+     "end": 4.04
+    },
+    {
+     "text": "quê,",
+     "start": 4.098,
+     "end": 4.516
+    },
+    {
+     "text": "respondendo",
+     "start": 4.667,
+     "end": 5.143
+    },
+    {
+     "text": "aos",
+     "start": 5.166,
+     "end": 5.248
+    },
+    {
+     "text": "dois",
+     "start": 5.294,
+     "end": 5.457
+    },
+    {
+     "text": "motivos.",
+     "start": 5.503,
+     "end": 6.502
+    }
+   ]
+  },
+  "m": {
+   "arquivo": "voz-esqueleto/m.mp3",
+   "texto": "Para na vinte e oito: sobra margem, e você nunca passa do limite.",
+   "velocidade": 1.15,
+   "duracao": 3.474,
+   "fala_fim": 3.437,
+   "palavras": [
+    {
+     "text": "Para",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "na",
+     "start": 0.255,
+     "end": 0.325
+    },
+    {
+     "text": "vinte",
+     "start": 0.36,
+     "end": 0.557
+    },
+    {
+     "text": "e",
+     "start": 0.58,
+     "end": 0.604
+    },
+    {
+     "text": "oito:",
+     "start": 0.639,
+     "end": 0.952
+    },
+    {
+     "text": "sobra",
+     "start": 1.022,
+     "end": 1.3
+    },
+    {
+     "text": "margem,",
+     "start": 1.335,
+     "end": 1.637
+    },
+    {
+     "text": "e",
+     "start": 1.672,
+     "end": 1.741
+    },
+    {
+     "text": "você",
+     "start": 1.776,
+     "end": 1.95
+    },
+    {
+     "text": "nunca",
+     "start": 2.009,
+     "end": 2.218
+    },
+    {
+     "text": "passa",
+     "start": 2.252,
+     "end": 2.461
+    },
+    {
+     "text": "do",
+     "start": 2.496,
+     "end": 2.543
+    },
+    {
+     "text": "limite.",
+     "start": 2.577,
+     "end": 3.437
+    }
+   ]
+  },
+  "o": {
+   "arquivo": "voz-esqueleto/o.mp3",
+   "texto": "Regra de ouro: a palavra do tema aparece nos quatro parágrafos.",
+   "velocidade": 1.15,
+   "duracao": 3.788,
+   "fala_fim": 3.762,
+   "palavras": [
+    {
+     "text": "Regra",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "de",
+     "start": 0.313,
+     "end": 0.383
+    },
+    {
+     "text": "ouro:",
+     "start": 0.418,
+     "end": 0.72
+    },
+    {
+     "text": "a",
+     "start": 1.103,
+     "end": 1.149
+    },
+    {
+     "text": "palavra",
+     "start": 1.207,
+     "end": 1.474
+    },
+    {
+     "text": "do",
+     "start": 1.509,
+     "end": 1.579
+    },
+    {
+     "text": "tema",
+     "start": 1.637,
+     "end": 1.881
+    },
+    {
+     "text": "aparece",
+     "start": 1.927,
+     "end": 2.31
+    },
+    {
+     "text": "nos",
+     "start": 2.345,
+     "end": 2.461
+    },
+    {
+     "text": "quatro",
+     "start": 2.508,
+     "end": 2.775
+    },
+    {
+     "text": "parágrafos.",
+     "start": 2.81,
+     "end": 3.762
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-esqueleto/fim.mp3",
+   "texto": "Confere o limite no seu edital. Segue pra mais, e treina redação nos simulados, link na bio.",
+   "velocidade": 1.15,
+   "duracao": 4.963,
+   "fala_fim": 4.923,
+   "palavras": [
+    {
+     "text": "Confere",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "o",
+     "start": 0.36,
+     "end": 0.383
+    },
+    {
+     "text": "limite",
+     "start": 0.418,
+     "end": 0.731
+    },
+    {
+     "text": "no",
+     "start": 0.766,
+     "end": 0.813
+    },
+    {
+     "text": "seu",
+     "start": 0.848,
+     "end": 0.975
+    },
+    {
+     "text": "edital.",
+     "start": 1.01,
+     "end": 1.451
+    },
+    {
+     "text": "Segue",
+     "start": 1.892,
+     "end": 2.148
+    },
+    {
+     "text": "pra",
+     "start": 2.183,
+     "end": 2.287
+    },
+    {
+     "text": "mais,",
+     "start": 2.322,
+     "end": 2.659
+    },
+    {
+     "text": "e",
+     "start": 2.694,
+     "end": 2.775
+    },
+    {
+     "text": "treina",
+     "start": 2.821,
+     "end": 3.053
+    },
+    {
+     "text": "redação",
+     "start": 3.088,
+     "end": 3.425
+    },
+    {
+     "text": "nos",
+     "start": 3.448,
+     "end": 3.529
+    },
+    {
+     "text": "simulados,",
+     "start": 3.553,
+     "end": 4.075
+    },
+    {
+     "text": "link",
+     "start": 4.133,
+     "end": 4.296
+    },
+    {
+     "text": "na",
+     "start": 4.342,
+     "end": 4.412
+    },
+    {
+     "text": "bio.",
+     "start": 4.458,
+     "end": 4.923
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
