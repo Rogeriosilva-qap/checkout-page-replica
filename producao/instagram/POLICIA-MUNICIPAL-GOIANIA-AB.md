@@ -8,7 +8,7 @@ Material recebido (05/12):
 - WA0042 (132 s, 1024x576, celular filmado): 0–4 cartão preenchido · 20–28 tela "Corrigir cartão-resposta" · 33–42 foto do cartão · 45–62 validando · 63–72 "SIMULADO CORRIGIDO 80,5 · 49 acertos · 10 erros" · 75–80 Central de Falhas · 85–98 Modo Redenção · 100–132 sessão de redenção.
 - Prints 720x1600: Raio-X Tático, Central de Falhas (Caderno de Erros), lista de questões erradas, Histórico de Combate.
 Privacidade: borrar nome/inscrição/QR do cartão; cortar o cabeçalho com a foto de perfil (tem agentes fardados); Raio-X só com as linhas gerais (sem as de CBM); não usar o Histórico (1º de 4).
-Identidade: fundo #12151C · dourado #D9A93A · texto #F5F2EA · Oswald caixa alta (títulos) · Inter (textos) · ícones livro/cronômetro/check · sem vermelho/azul de giroflex.
+Identidade (05/12, decisão do usuário): paleta do PERFIL — preto #0E0E11 + vermelho #E3192B + branco, Inter 900 com destaque em itálico vermelho, JetBrains Mono nos rótulos (mesmo padrão da série de português). O dourado do prompt original ficou só para a plataforma (aparece apenas dentro dos prints/gravações).
 Ambos: 1080x1920, sem imagens da prefeitura, sem armas/viaturas/uniformes, legendas grandes queimadas, trilha original baixa, voz do Eduardo.
 Exportação: `-instagram.mp4` e `-tiktok.mp4` (mesmo conteúdo, margens de segurança de cada app).
 
