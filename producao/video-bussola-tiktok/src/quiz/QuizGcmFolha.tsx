@@ -227,20 +227,17 @@ export const QuizGcmFolhaVideo: React.FC = () => {
       <Topo />
       <Folha />
       <Voz id="h" at={4} />
-      <Sfx nome="whoosh" at={0} vol={0.25} dur={16} />
       {QS.map((q, i) => {
         const ct = ini[i] + ROLA + d(`q${q.id}`);
         return (
           <React.Fragment key={q.id}>
-            <Sfx nome="whoosh" at={ini[i]} vol={0.16} dur={14} />
             <Voz id={`q${q.id}`} at={ini[i] + ROLA} />
-            <Sfx nome="tictac" at={ct} vol={0.32} dur={CONTA} />
-            <Sfx nome="ding" at={revela(i)} vol={0.45} dur={25} />
+            <Sfx nome="tictac" at={ct} vol={0.18} dur={CONTA} />
             <Voz id={`r${q.id}`} at={revela(i) + 2} />
           </React.Fragment>
         );
       })}
-      <Sequence from={tot - FIM}><Fim /><Voz id="fim" at={4} /><Sfx nome="pop" at={6} vol={0.4} dur={15} /></Sequence>
+      <Sequence from={tot - FIM}><Fim /><Voz id="fim" at={4} /></Sequence>
       <Audio src={staticFile("trilha-quiz-gcm-2.wav")} volume={(fr) => 0.11 * interpolate(fr, [tot - 20, tot], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
     </AbsoluteFill>
   );
