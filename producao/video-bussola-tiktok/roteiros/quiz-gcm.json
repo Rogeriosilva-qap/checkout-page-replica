@@ -1,0 +1,18 @@
+[
+ ["h", "Sete questões da lei das guardas municipais que caem em todo concurso. Conta quantas você acerta!"],
+ ["q1", "A guarda municipal tem caráter civil ou militar?"],
+ ["r1", "Civil!"],
+ ["q2", "Pela lei, o patrulhamento da guarda é preventivo ou ostensivo?"],
+ ["r2", "Preventivo!"],
+ ["q3", "Idade mínima pra ser guarda: dezoito ou vinte e um anos?"],
+ ["r3", "Dezoito!"],
+ ["q4", "Escolaridade mínima: nível médio ou superior?"],
+ ["r4", "Nível médio!"],
+ ["q5", "Quem faz o controle externo da guarda: ouvidoria ou corregedoria?"],
+ ["r5", "Ouvidoria!"],
+ ["q6", "Cidade com mais de quinhentos mil habitantes pode ter guarda de até quanto da população?"],
+ ["r6", "Zero vírgula dois por cento!"],
+ ["q7", "A guarda pode usar patente igual à militar, tipo sargento?"],
+ ["r7", "Não pode!"],
+ ["fim", "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio."]
+]

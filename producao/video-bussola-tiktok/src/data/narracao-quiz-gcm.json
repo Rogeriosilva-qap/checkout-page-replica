@@ -1,0 +1,687 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-gcm/final/fim.wav",
+   "duracao": 3.859,
+   "texto": "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "quantas",
+     "start": 0.372,
+     "end": 0.604
+    },
+    {
+     "text": "você",
+     "start": 0.639,
+     "end": 0.801
+    },
+    {
+     "text": "acertou!",
+     "start": 0.836,
+     "end": 1.335
+    },
+    {
+     "text": "Segue",
+     "start": 1.447,
+     "end": 1.656
+    },
+    {
+     "text": "pra",
+     "start": 1.68,
+     "end": 1.796
+    },
+    {
+     "text": "mais,",
+     "start": 1.842,
+     "end": 2.167
+    },
+    {
+     "text": "e",
+     "start": 2.202,
+     "end": 2.306
+    },
+    {
+     "text": "treina",
+     "start": 2.341,
+     "end": 2.573
+    },
+    {
+     "text": "com",
+     "start": 2.608,
+     "end": 2.701
+    },
+    {
+     "text": "simulados",
+     "start": 2.736,
+     "end": 3.166
+    },
+    {
+     "text": "no",
+     "start": 3.235,
+     "end": 3.305
+    },
+    {
+     "text": "link",
+     "start": 3.34,
+     "end": 3.479
+    },
+    {
+     "text": "da",
+     "start": 3.526,
+     "end": 3.595
+    },
+    {
+     "text": "bio.",
+     "start": 3.642,
+     "end": 3.859
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-gcm/final/h.wav",
+   "duracao": 4.131,
+   "texto": "Sete questões da lei das guardas municipais que caem em todo concurso. Conta quantas você acerta!",
+   "palavras": [
+    {
+     "text": "Sete",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "questões",
+     "start": 0.279,
+     "end": 0.592
+    },
+    {
+     "text": "da",
+     "start": 0.627,
+     "end": 0.685
+    },
+    {
+     "text": "lei",
+     "start": 0.72,
+     "end": 0.801
+    },
+    {
+     "text": "das",
+     "start": 0.836,
+     "end": 0.94
+    },
+    {
+     "text": "guardas",
+     "start": 0.975,
+     "end": 1.196
+    },
+    {
+     "text": "municipais",
+     "start": 1.231,
+     "end": 1.707
+    },
+    {
+     "text": "que",
+     "start": 1.741,
+     "end": 1.823
+    },
+    {
+     "text": "caem",
+     "start": 1.869,
+     "end": 2.043
+    },
+    {
+     "text": "em",
+     "start": 2.067,
+     "end": 2.113
+    },
+    {
+     "text": "todo",
+     "start": 2.171,
+     "end": 2.334
+    },
+    {
+     "text": "concurso.",
+     "start": 2.368,
+     "end": 2.937
+    },
+    {
+     "text": "Conta",
+     "start": 3.014,
+     "end": 3.293
+    },
+    {
+     "text": "quantas",
+     "start": 3.327,
+     "end": 3.548
+    },
+    {
+     "text": "você",
+     "start": 3.571,
+     "end": 3.734
+    },
+    {
+     "text": "acerta!",
+     "start": 3.78,
+     "end": 4.132
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-gcm/final/q1.wav",
+   "duracao": 1.91,
+   "texto": "A guarda municipal tem caráter civil ou militar?",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "guarda",
+     "start": 0.139,
+     "end": 0.337
+    },
+    {
+     "text": "municipal",
+     "start": 0.372,
+     "end": 0.697
+    },
+    {
+     "text": "tem",
+     "start": 0.731,
+     "end": 0.813
+    },
+    {
+     "text": "caráter",
+     "start": 0.848,
+     "end": 1.115
+    },
+    {
+     "text": "civil",
+     "start": 1.149,
+     "end": 1.428
+    },
+    {
+     "text": "ou",
+     "start": 1.451,
+     "end": 1.498
+    },
+    {
+     "text": "militar?",
+     "start": 1.533,
+     "end": 1.91
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-gcm/final/q2.wav",
+   "duracao": 2.93,
+   "texto": "Pela lei, o patrulhamento da guarda é preventivo ou ostensivo?",
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "lei,",
+     "start": 0.255,
+     "end": 0.499
+    },
+    {
+     "text": "o",
+     "start": 0.569,
+     "end": 0.627
+    },
+    {
+     "text": "patrulhamento",
+     "start": 0.662,
+     "end": 1.126
+    },
+    {
+     "text": "da",
+     "start": 1.149,
+     "end": 1.219
+    },
+    {
+     "text": "guarda",
+     "start": 1.265,
+     "end": 1.533
+    },
+    {
+     "text": "é",
+     "start": 1.556,
+     "end": 1.579
+    },
+    {
+     "text": "preventivo",
+     "start": 1.625,
+     "end": 2.148
+    },
+    {
+     "text": "ou",
+     "start": 2.252,
+     "end": 2.357
+    },
+    {
+     "text": "ostensivo?",
+     "start": 2.415,
+     "end": 2.931
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-gcm/final/q3.wav",
+   "duracao": 2.731,
+   "texto": "Idade mínima pra ser guarda: dezoito ou vinte e um anos?",
+   "palavras": [
+    {
+     "text": "Idade",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "mínima",
+     "start": 0.383,
+     "end": 0.615
+    },
+    {
+     "text": "pra",
+     "start": 0.65,
+     "end": 0.755
+    },
+    {
+     "text": "ser",
+     "start": 0.789,
+     "end": 0.906
+    },
+    {
+     "text": "guarda:",
+     "start": 0.952,
+     "end": 1.347
+    },
+    {
+     "text": "dezoito",
+     "start": 1.405,
+     "end": 1.846
+    },
+    {
+     "text": "ou",
+     "start": 1.869,
+     "end": 1.927
+    },
+    {
+     "text": "vinte",
+     "start": 1.985,
+     "end": 2.206
+    },
+    {
+     "text": "e",
+     "start": 2.229,
+     "end": 2.264
+    },
+    {
+     "text": "um",
+     "start": 2.299,
+     "end": 2.345
+    },
+    {
+     "text": "anos?",
+     "start": 2.426,
+     "end": 2.731
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-gcm/final/q4.wav",
+   "duracao": 2.511,
+   "texto": "Escolaridade mínima: nível médio ou superior?",
+   "palavras": [
+    {
+     "text": "Escolaridade",
+     "start": 0.0,
+     "end": 0.592
+    },
+    {
+     "text": "mínima:",
+     "start": 0.639,
+     "end": 1.022
+    },
+    {
+     "text": "nível",
+     "start": 1.153,
+     "end": 1.409
+    },
+    {
+     "text": "médio",
+     "start": 1.455,
+     "end": 1.804
+    },
+    {
+     "text": "ou",
+     "start": 1.931,
+     "end": 2.024
+    },
+    {
+     "text": "superior?",
+     "start": 2.059,
+     "end": 2.511
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-gcm/final/q5.wav",
+   "duracao": 3.044,
+   "texto": "Quem faz o controle externo da guarda: ouvidoria ou corregedoria?",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "faz",
+     "start": 0.221,
+     "end": 0.348
+    },
+    {
+     "text": "o",
+     "start": 0.372,
+     "end": 0.395
+    },
+    {
+     "text": "controle",
+     "start": 0.418,
+     "end": 0.708
+    },
+    {
+     "text": "externo",
+     "start": 0.731,
+     "end": 1.033
+    },
+    {
+     "text": "da",
+     "start": 1.068,
+     "end": 1.138
+    },
+    {
+     "text": "guarda:",
+     "start": 1.173,
+     "end": 1.556
+    },
+    {
+     "text": "ouvidoria",
+     "start": 1.683,
+     "end": 2.218
+    },
+    {
+     "text": "ou",
+     "start": 2.299,
+     "end": 2.38
+    },
+    {
+     "text": "corregedoria?",
+     "start": 2.415,
+     "end": 3.044
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-gcm/final/q6.wav",
+   "duracao": 3.703,
+   "texto": "Cidade com mais de quinhentos mil habitantes pode ter guarda de até quanto da população?",
+   "palavras": [
+    {
+     "text": "Cidade",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "com",
+     "start": 0.453,
+     "end": 0.557
+    },
+    {
+     "text": "mais",
+     "start": 0.58,
+     "end": 0.72
+    },
+    {
+     "text": "de",
+     "start": 0.743,
+     "end": 0.801
+    },
+    {
+     "text": "quinhentos",
+     "start": 0.848,
+     "end": 1.149
+    },
+    {
+     "text": "mil",
+     "start": 1.207,
+     "end": 1.335
+    },
+    {
+     "text": "habitantes",
+     "start": 1.358,
+     "end": 1.823
+    },
+    {
+     "text": "pode",
+     "start": 1.858,
+     "end": 2.043
+    },
+    {
+     "text": "ter",
+     "start": 2.078,
+     "end": 2.183
+    },
+    {
+     "text": "guarda",
+     "start": 2.241,
+     "end": 2.508
+    },
+    {
+     "text": "de",
+     "start": 2.543,
+     "end": 2.589
+    },
+    {
+     "text": "até",
+     "start": 2.624,
+     "end": 2.763
+    },
+    {
+     "text": "quanto",
+     "start": 2.821,
+     "end": 3.042
+    },
+    {
+     "text": "da",
+     "start": 3.077,
+     "end": 3.146
+    },
+    {
+     "text": "população?",
+     "start": 3.181,
+     "end": 3.703
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-gcm/final/q7.wav",
+   "duracao": 2.468,
+   "texto": "A guarda pode usar patente igual à militar, tipo sargento?",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "guarda",
+     "start": 0.151,
+     "end": 0.36
+    },
+    {
+     "text": "pode",
+     "start": 0.395,
+     "end": 0.58
+    },
+    {
+     "text": "usar",
+     "start": 0.604,
+     "end": 0.755
+    },
+    {
+     "text": "patente",
+     "start": 0.801,
+     "end": 1.103
+    },
+    {
+     "text": "igual",
+     "start": 1.126,
+     "end": 1.324
+    },
+    {
+     "text": "à",
+     "start": 1.347,
+     "end": 1.37
+    },
+    {
+     "text": "militar,",
+     "start": 1.416,
+     "end": 1.811
+    },
+    {
+     "text": "tipo",
+     "start": 1.834,
+     "end": 2.02
+    },
+    {
+     "text": "sargento?",
+     "start": 2.043,
+     "end": 2.468
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-gcm/final/r1.wav",
+   "duracao": 0.366,
+   "texto": "Civil!",
+   "palavras": [
+    {
+     "text": "Civil!",
+     "start": 0.0,
+     "end": 0.366
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-gcm/final/r2.wav",
+   "duracao": 0.507,
+   "texto": "Preventivo!",
+   "palavras": [
+    {
+     "text": "Preventivo!",
+     "start": 0.0,
+     "end": 0.507
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-gcm/final/r3.wav",
+   "duracao": 0.599,
+   "texto": "Dezoito!",
+   "palavras": [
+    {
+     "text": "Dezoito!",
+     "start": 0.0,
+     "end": 0.599
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-gcm/final/r4.wav",
+   "duracao": 0.604,
+   "texto": "Nível médio!",
+   "palavras": [
+    {
+     "text": "Nível",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "médio!",
+     "start": 0.302,
+     "end": 0.604
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-gcm/final/r5.wav",
+   "duracao": 0.52,
+   "texto": "Ouvidoria!",
+   "palavras": [
+    {
+     "text": "Ouvidoria!",
+     "start": 0.0,
+     "end": 0.52
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-gcm/final/r6.wav",
+   "duracao": 1.225,
+   "texto": "Zero vírgula dois por cento!",
+   "palavras": [
+    {
+     "text": "Zero",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "vírgula",
+     "start": 0.29,
+     "end": 0.557
+    },
+    {
+     "text": "dois",
+     "start": 0.592,
+     "end": 0.731
+    },
+    {
+     "text": "por",
+     "start": 0.778,
+     "end": 0.882
+    },
+    {
+     "text": "cento!",
+     "start": 0.917,
+     "end": 1.225
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-gcm/final/r7.wav",
+   "duracao": 0.569,
+   "texto": "Não pode!",
+   "palavras": [
+    {
+     "text": "Não",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "pode!",
+     "start": 0.209,
+     "end": 0.569
+    }
+   ]
+  }
+ }
+}
