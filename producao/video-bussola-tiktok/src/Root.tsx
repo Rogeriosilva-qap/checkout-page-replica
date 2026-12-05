@@ -28,6 +28,7 @@ import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
 import { CapaQuizGcmFolha, QuizGcmFolhaVideo, TOTAL_QUIZ_GCM_2 } from "./quiz/QuizGcmFolha";
 import { CapaQuizGcm, QuizGcmVideo, TOTAL_QUIZ_GCM } from "./quiz/QuizGcm";
+import { CapaEsqueletoPratica, EsqueletoPraticaVideo, TOTAL_ESQ_PRATICA } from "./redacao/EsqueletoPratica";
 import { CapaEsqueletoRedacao, EsqueletoRedacaoVideo, TOTAL_ESQUELETO } from "./redacao/EsqueletoRedacao";
 import { CapaPmGoianiaA, CapaPmGoianiaB, PM_GOIANIA, PmGoianiaA, PmGoianiaB } from "./goiania/PmGoiania";
 import { CapaPoliciaGoiania, PoliciaGoianiaVideo, TOTAL_POLICIA_GYN } from "./cidades/PoliciaGoiania";
@@ -87,6 +88,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaQuizGcm2" component={CapaQuizGcmFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="EsqueletoRedacao" component={EsqueletoRedacaoVideo} durationInFrames={TOTAL_ESQUELETO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaEsqueletoRedacao" component={CapaEsqueletoRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="EsqueletoPratica" component={EsqueletoPraticaVideo} durationInFrames={TOTAL_ESQ_PRATICA} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaEsqueletoPratica" component={CapaEsqueletoPratica} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       {EDITAIS.map(([e, gs]) => (
         <React.Fragment key={e.id}>
           {gs.map((g) => <Composition key={g} id={`Anuncio-${e.id}-${g}`} component={editalVideo(e, g)} durationInFrames={totalEdital(e, g)} fps={FPS} width={WIDTH} height={HEIGHT} />)}

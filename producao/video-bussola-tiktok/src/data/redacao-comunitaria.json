@@ -1,0 +1,166 @@
+{
+ "linhas": [
+  {
+   "p": 0,
+   "t": "A Constituição Federal, em seu artigo 144, define a segurança",
+   "ind": true
+  },
+  {
+   "p": 0,
+   "t": "pública como dever do Estado e responsabilidade de todos. Essa",
+   "ind": false
+  },
+  {
+   "p": 0,
+   "t": "responsabilidade compartilhada é a base da polícia comunitária, em",
+   "ind": false
+  },
+  {
+   "p": 0,
+   "t": "que o policial atua próximo dos moradores. No Brasil, porém, a",
+   "ind": false
+  },
+  {
+   "p": 0,
+   "t": "confiança da população na polícia ainda é frágil, pela distância entre",
+   "ind": false
+  },
+  {
+   "p": 0,
+   "t": "agentes e comunidade e pela falta de continuidade dos programas.",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "Em primeiro lugar, o policiamento baseado apenas em respostas",
+   "ind": true
+  },
+  {
+   "p": 1,
+   "t": "a ocorrências afasta o agente do cidadão. Nesse modelo, a viatura",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "só aparece depois do crime, e o morador passa a enxergar a polícia",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "somente em situações de conflito. Isso ocorre porque falta tempo e",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "estrutura para o contato preventivo. Como consequência,",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "informações valiosas deixam de chegar às autoridades, já que a",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "comunidade não se sente segura para colaborar. Dessa forma, a",
+   "ind": false
+  },
+  {
+   "p": 1,
+   "t": "distância alimenta a desconfiança e enfraquece a própria segurança.",
+   "ind": false
+  },
+  {
+   "p": 2,
+   "t": "Além disso, a falta de continuidade dos programas comunitários",
+   "ind": true
+  },
+  {
+   "p": 2,
+   "t": "agrava o problema. É o caso de bairros que recebem uma base",
+   "ind": false
+  },
+  {
+   "p": 2,
+   "t": "policial e, pouco tempo depois, a veem desativada ou têm os",
+   "ind": false
+  },
+  {
+   "p": 2,
+   "t": "agentes transferidos. A comunidade, que havia começado a confiar,",
+   "ind": false
+  },
+  {
+   "p": 2,
+   "t": "sente-se abandonada e volta a se calar. Assim, a confiança, que leva",
+   "ind": false
+  },
+  {
+   "p": 2,
+   "t": "anos para ser construída, desaparece em poucos meses, e o",
+   "ind": false
+  },
+  {
+   "p": 2,
+   "t": "trabalho preventivo recomeça do zero.",
+   "ind": false
+  },
+  {
+   "p": 3,
+   "t": "Portanto, a polícia comunitária é essencial para aproximar o",
+   "ind": true
+  },
+  {
+   "p": 3,
+   "t": "Estado do cidadão. Cabe às Secretarias de Segurança Pública",
+   "ind": false
+  },
+  {
+   "p": 3,
+   "t": "manter efetivo fixo nas bases comunitárias, por meio de",
+   "ind": false
+  },
+  {
+   "p": 3,
+   "t": "planejamento de longo prazo e de reuniões periódicas com os",
+   "ind": false
+  },
+  {
+   "p": 3,
+   "t": "moradores, a fim de reduzir a distância entre polícia e população e",
+   "ind": false
+  },
+  {
+   "p": 3,
+   "t": "garantir a continuidade do vínculo. Desse modo, a comunidade se",
+   "ind": false
+  },
+  {
+   "p": 3,
+   "t": "tornará parceira na prevenção do crime.",
+   "ind": false
+  }
+ ],
+ "circulos": [
+  {
+   "linha": 3,
+   "x": 554,
+   "w": 235
+  },
+  {
+   "linha": 13,
+   "x": 0,
+   "w": 154
+  },
+  {
+   "linha": 15,
+   "x": 678,
+   "w": 162
+  },
+  {
+   "linha": 22,
+   "x": 186,
+   "w": 235
+  }
+ ]
+}
