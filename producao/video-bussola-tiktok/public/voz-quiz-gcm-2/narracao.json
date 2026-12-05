@@ -1,0 +1,899 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-quiz-gcm-2/h.mp3",
+   "texto": "Quiz da lei das guardas municipais: sete perguntas, cinco segundos cada, e vão ficando mais difíceis. Conta quantas você acerta!",
+   "velocidade": 1.15,
+   "duracao": 7.784,
+   "fala_fim": 7.755,
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "da",
+     "start": 0.302,
+     "end": 0.372
+    },
+    {
+     "text": "lei",
+     "start": 0.418,
+     "end": 0.534
+    },
+    {
+     "text": "das",
+     "start": 0.569,
+     "end": 0.685
+    },
+    {
+     "text": "guardas",
+     "start": 0.743,
+     "end": 1.022
+    },
+    {
+     "text": "municipais:",
+     "start": 1.068,
+     "end": 1.8
+    },
+    {
+     "text": "sete",
+     "start": 2.136,
+     "end": 2.368
+    },
+    {
+     "text": "perguntas,",
+     "start": 2.403,
+     "end": 3.088
+    },
+    {
+     "text": "cinco",
+     "start": 3.193,
+     "end": 3.448
+    },
+    {
+     "text": "segundos",
+     "start": 3.483,
+     "end": 3.773
+    },
+    {
+     "text": "cada,",
+     "start": 3.82,
+     "end": 4.261
+    },
+    {
+     "text": "e",
+     "start": 4.365,
+     "end": 4.447
+    },
+    {
+     "text": "vão",
+     "start": 4.493,
+     "end": 4.609
+    },
+    {
+     "text": "ficando",
+     "start": 4.644,
+     "end": 4.934
+    },
+    {
+     "text": "mais",
+     "start": 4.969,
+     "end": 5.132
+    },
+    {
+     "text": "difíceis.",
+     "start": 5.155,
+     "end": 5.84
+    },
+    {
+     "text": "Conta",
+     "start": 6.177,
+     "end": 6.444
+    },
+    {
+     "text": "quantas",
+     "start": 6.478,
+     "end": 6.711
+    },
+    {
+     "text": "você",
+     "start": 6.745,
+     "end": 6.896
+    },
+    {
+     "text": "acerta!",
+     "start": 6.931,
+     "end": 7.755
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-gcm-2/q1.mp3",
+   "texto": "Pela lei, o uso da força pela guarda deve ser o quê?",
+   "velocidade": 1.15,
+   "duracao": 3.109,
+   "fala_fim": 3.065,
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "lei,",
+     "start": 0.279,
+     "end": 0.615
+    },
+    {
+     "text": "o",
+     "start": 0.894,
+     "end": 0.94
+    },
+    {
+     "text": "uso",
+     "start": 0.975,
+     "end": 1.138
+    },
+    {
+     "text": "da",
+     "start": 1.173,
+     "end": 1.242
+    },
+    {
+     "text": "força",
+     "start": 1.347,
+     "end": 1.567
+    },
+    {
+     "text": "pela",
+     "start": 1.602,
+     "end": 1.741
+    },
+    {
+     "text": "guarda",
+     "start": 1.788,
+     "end": 2.02
+    },
+    {
+     "text": "deve",
+     "start": 2.055,
+     "end": 2.206
+    },
+    {
+     "text": "ser",
+     "start": 2.229,
+     "end": 2.345
+    },
+    {
+     "text": "o",
+     "start": 2.38,
+     "end": 2.403
+    },
+    {
+     "text": "quê?",
+     "start": 2.438,
+     "end": 3.065
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-gcm-2/r1.mp3",
+   "texto": "Progressivo!",
+   "velocidade": 1.15,
+   "duracao": 0.967,
+   "fala_fim": 0.929,
+   "palavras": [
+    {
+     "text": "Progressivo!",
+     "start": 0.0,
+     "end": 0.929
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-gcm-2/q2.mp3",
+   "texto": "A idoneidade moral do candidato é comprovada como?",
+   "velocidade": 1.15,
+   "duracao": 2.456,
+   "fala_fim": 2.415,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "idoneidade",
+     "start": 0.116,
+     "end": 0.534
+    },
+    {
+     "text": "moral",
+     "start": 0.569,
+     "end": 0.755
+    },
+    {
+     "text": "do",
+     "start": 0.789,
+     "end": 0.848
+    },
+    {
+     "text": "candidato",
+     "start": 0.882,
+     "end": 1.242
+    },
+    {
+     "text": "é",
+     "start": 1.265,
+     "end": 1.289
+    },
+    {
+     "text": "comprovada",
+     "start": 1.324,
+     "end": 1.741
+    },
+    {
+     "text": "como?",
+     "start": 1.776,
+     "end": 2.415
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-gcm-2/r2.mp3",
+   "texto": "Por investigação social e certidões!",
+   "velocidade": 1.15,
+   "duracao": 2.038,
+   "fala_fim": 1.997,
+   "palavras": [
+    {
+     "text": "Por",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "investigação",
+     "start": 0.197,
+     "end": 0.65
+    },
+    {
+     "text": "social",
+     "start": 0.673,
+     "end": 0.952
+    },
+    {
+     "text": "e",
+     "start": 0.987,
+     "end": 1.022
+    },
+    {
+     "text": "certidões!",
+     "start": 1.045,
+     "end": 1.997
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-gcm-2/q3.mp3",
+   "texto": "Requisitos extras pra ser guarda podem ser criados pelo quê?",
+   "velocidade": 1.15,
+   "duracao": 3.239,
+   "fala_fim": 3.204,
+   "palavras": [
+    {
+     "text": "Requisitos",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "extras",
+     "start": 0.604,
+     "end": 0.836
+    },
+    {
+     "text": "pra",
+     "start": 0.882,
+     "end": 0.987
+    },
+    {
+     "text": "ser",
+     "start": 1.022,
+     "end": 1.149
+    },
+    {
+     "text": "guarda",
+     "start": 1.184,
+     "end": 1.451
+    },
+    {
+     "text": "podem",
+     "start": 1.486,
+     "end": 1.695
+    },
+    {
+     "text": "ser",
+     "start": 1.718,
+     "end": 1.834
+    },
+    {
+     "text": "criados",
+     "start": 1.881,
+     "end": 2.206
+    },
+    {
+     "text": "pelo",
+     "start": 2.241,
+     "end": 2.403
+    },
+    {
+     "text": "quê?",
+     "start": 2.45,
+     "end": 3.204
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-gcm-2/r3.mp3",
+   "texto": "Por lei municipal!",
+   "velocidade": 1.15,
+   "duracao": 1.097,
+   "fala_fim": 1.068,
+   "palavras": [
+    {
+     "text": "Por",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "lei",
+     "start": 0.232,
+     "end": 0.325
+    },
+    {
+     "text": "municipal!",
+     "start": 0.36,
+     "end": 1.068
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-gcm-2/q4.mp3",
+   "texto": "Cidade com cem mil habitantes pode ter guarda de até quanto da população?",
+   "velocidade": 1.15,
+   "duracao": 3.605,
+   "fala_fim": 3.576,
+   "palavras": [
+    {
+     "text": "Cidade",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "com",
+     "start": 0.348,
+     "end": 0.464
+    },
+    {
+     "text": "cem",
+     "start": 0.511,
+     "end": 0.685
+    },
+    {
+     "text": "mil",
+     "start": 0.72,
+     "end": 0.801
+    },
+    {
+     "text": "habitantes",
+     "start": 0.824,
+     "end": 1.242
+    },
+    {
+     "text": "pode",
+     "start": 1.289,
+     "end": 1.463
+    },
+    {
+     "text": "ter",
+     "start": 1.498,
+     "end": 1.614
+    },
+    {
+     "text": "guarda",
+     "start": 1.672,
+     "end": 1.904
+    },
+    {
+     "text": "de",
+     "start": 1.939,
+     "end": 1.985
+    },
+    {
+     "text": "até",
+     "start": 2.009,
+     "end": 2.136
+    },
+    {
+     "text": "quanto",
+     "start": 2.194,
+     "end": 2.403
+    },
+    {
+     "text": "da",
+     "start": 2.438,
+     "end": 2.508
+    },
+    {
+     "text": "população?",
+     "start": 2.543,
+     "end": 3.576
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-gcm-2/r4.mp3",
+   "texto": "Zero vírgula três por cento!",
+   "velocidade": 1.15,
+   "duracao": 1.698,
+   "fala_fim": 1.672,
+   "palavras": [
+    {
+     "text": "Zero",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "text": "vírgula",
+     "start": 0.337,
+     "end": 0.604
+    },
+    {
+     "text": "três",
+     "start": 0.639,
+     "end": 0.801
+    },
+    {
+     "text": "por",
+     "start": 0.836,
+     "end": 0.94
+    },
+    {
+     "text": "cento!",
+     "start": 0.975,
+     "end": 1.672
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-gcm-2/q5.mp3",
+   "texto": "A corregedoria é obrigatória na guarda com efetivo acima de quantos servidores?",
+   "velocidade": 1.15,
+   "duracao": 3.944,
+   "fala_fim": 3.901,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.058
+    },
+    {
+     "text": "corregedoria",
+     "start": 0.128,
+     "end": 0.673
+    },
+    {
+     "text": "é",
+     "start": 0.731,
+     "end": 0.778
+    },
+    {
+     "text": "obrigatória",
+     "start": 0.813,
+     "end": 1.382
+    },
+    {
+     "text": "na",
+     "start": 1.416,
+     "end": 1.474
+    },
+    {
+     "text": "guarda",
+     "start": 1.509,
+     "end": 1.776
+    },
+    {
+     "text": "com",
+     "start": 1.811,
+     "end": 1.892
+    },
+    {
+     "text": "efetivo",
+     "start": 1.916,
+     "end": 2.299
+    },
+    {
+     "text": "acima",
+     "start": 2.322,
+     "end": 2.577
+    },
+    {
+     "text": "de",
+     "start": 2.612,
+     "end": 2.67
+    },
+    {
+     "text": "quantos",
+     "start": 2.705,
+     "end": 2.984
+    },
+    {
+     "text": "servidores?",
+     "start": 3.007,
+     "end": 3.901
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-gcm-2/r5.mp3",
+   "texto": "Cinquenta! E em toda guarda que usa arma de fogo.",
+   "velocidade": 1.15,
+   "duracao": 2.691,
+   "fala_fim": 2.647,
+   "palavras": [
+    {
+     "text": "Cinquenta!",
+     "start": 0.0,
+     "end": 0.685
+    },
+    {
+     "text": "E",
+     "start": 0.836,
+     "end": 0.906
+    },
+    {
+     "text": "em",
+     "start": 1.01,
+     "end": 1.068
+    },
+    {
+     "text": "toda",
+     "start": 1.126,
+     "end": 1.324
+    },
+    {
+     "text": "guarda",
+     "start": 1.358,
+     "end": 1.579
+    },
+    {
+     "text": "que",
+     "start": 1.614,
+     "end": 1.695
+    },
+    {
+     "text": "usa",
+     "start": 1.718,
+     "end": 1.846
+    },
+    {
+     "text": "arma",
+     "start": 1.881,
+     "end": 2.032
+    },
+    {
+     "text": "de",
+     "start": 2.067,
+     "end": 2.113
+    },
+    {
+     "text": "fogo.",
+     "start": 2.159,
+     "end": 2.647
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-gcm-2/q6.mp3",
+   "texto": "Nos primeiros anos, a guarda pode ser dirigida por alguém de fora do quadro. Por quantos anos?",
+   "velocidade": 1.15,
+   "duracao": 4.963,
+   "fala_fim": 4.923,
+   "palavras": [
+    {
+     "text": "Nos",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "primeiros",
+     "start": 0.151,
+     "end": 0.476
+    },
+    {
+     "text": "anos,",
+     "start": 0.522,
+     "end": 0.697
+    },
+    {
+     "text": "a",
+     "start": 0.72,
+     "end": 0.743
+    },
+    {
+     "text": "guarda",
+     "start": 0.778,
+     "end": 1.033
+    },
+    {
+     "text": "pode",
+     "start": 1.068,
+     "end": 1.231
+    },
+    {
+     "text": "ser",
+     "start": 1.254,
+     "end": 1.37
+    },
+    {
+     "text": "dirigida",
+     "start": 1.416,
+     "end": 1.765
+    },
+    {
+     "text": "por",
+     "start": 1.8,
+     "end": 1.904
+    },
+    {
+     "text": "alguém",
+     "start": 1.939,
+     "end": 2.159
+    },
+    {
+     "text": "de",
+     "start": 2.194,
+     "end": 2.252
+    },
+    {
+     "text": "fora",
+     "start": 2.322,
+     "end": 2.473
+    },
+    {
+     "text": "do",
+     "start": 2.508,
+     "end": 2.566
+    },
+    {
+     "text": "quadro.",
+     "start": 2.601,
+     "end": 3.053
+    },
+    {
+     "text": "Por",
+     "start": 3.495,
+     "end": 3.599
+    },
+    {
+     "text": "quantos",
+     "start": 3.646,
+     "end": 3.901
+    },
+    {
+     "text": "anos?",
+     "start": 3.947,
+     "end": 4.923
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-gcm-2/r6.mp3",
+   "texto": "Quatro anos!",
+   "velocidade": 1.15,
+   "duracao": 0.836,
+   "fala_fim": 0.789,
+   "palavras": [
+    {
+     "text": "Quatro",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "anos!",
+     "start": 0.418,
+     "end": 0.789
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-gcm-2/q7.mp3",
+   "texto": "A perda do mandato do corregedor ou do ouvidor depende de quê?",
+   "velocidade": 1.15,
+   "duracao": 3.239,
+   "fala_fim": 3.204,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "perda",
+     "start": 0.186,
+     "end": 0.395
+    },
+    {
+     "text": "do",
+     "start": 0.43,
+     "end": 0.488
+    },
+    {
+     "text": "mandato",
+     "start": 0.522,
+     "end": 0.813
+    },
+    {
+     "text": "do",
+     "start": 0.848,
+     "end": 0.894
+    },
+    {
+     "text": "corregedor",
+     "start": 0.94,
+     "end": 1.463
+    },
+    {
+     "text": "ou",
+     "start": 1.509,
+     "end": 1.556
+    },
+    {
+     "text": "do",
+     "start": 1.591,
+     "end": 1.649
+    },
+    {
+     "text": "ouvidor",
+     "start": 1.672,
+     "end": 2.009
+    },
+    {
+     "text": "depende",
+     "start": 2.067,
+     "end": 2.322
+    },
+    {
+     "text": "de",
+     "start": 2.357,
+     "end": 2.426
+    },
+    {
+     "text": "quê?",
+     "start": 2.473,
+     "end": 3.204
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-gcm-2/r7.mp3",
+   "texto": "Maioria absoluta da Câmara Municipal!",
+   "velocidade": 1.15,
+   "duracao": 2.038,
+   "fala_fim": 1.997,
+   "palavras": [
+    {
+     "text": "Maioria",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "absoluta",
+     "start": 0.36,
+     "end": 0.755
+    },
+    {
+     "text": "da",
+     "start": 0.789,
+     "end": 0.859
+    },
+    {
+     "text": "Câmara",
+     "start": 0.906,
+     "end": 1.126
+    },
+    {
+     "text": "Municipal!",
+     "start": 1.161,
+     "end": 1.997
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-quiz-gcm-2/fim.mp3",
+   "texto": "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio.",
+   "velocidade": 1.15,
+   "duracao": 4.127,
+   "fala_fim": 4.087,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "quantas",
+     "start": 0.383,
+     "end": 0.639
+    },
+    {
+     "text": "você",
+     "start": 0.673,
+     "end": 0.813
+    },
+    {
+     "text": "acertou!",
+     "start": 0.836,
+     "end": 1.37
+    },
+    {
+     "text": "Segue",
+     "start": 1.614,
+     "end": 1.834
+    },
+    {
+     "text": "pra",
+     "start": 1.869,
+     "end": 1.974
+    },
+    {
+     "text": "mais,",
+     "start": 2.009,
+     "end": 2.229
+    },
+    {
+     "text": "e",
+     "start": 2.252,
+     "end": 2.276
+    },
+    {
+     "text": "treina",
+     "start": 2.31,
+     "end": 2.554
+    },
+    {
+     "text": "com",
+     "start": 2.589,
+     "end": 2.694
+    },
+    {
+     "text": "simulados",
+     "start": 2.728,
+     "end": 3.158
+    },
+    {
+     "text": "no",
+     "start": 3.228,
+     "end": 3.297
+    },
+    {
+     "text": "link",
+     "start": 3.332,
+     "end": 3.471
+    },
+    {
+     "text": "da",
+     "start": 3.518,
+     "end": 3.587
+    },
+    {
+     "text": "bio.",
+     "start": 3.634,
+     "end": 4.087
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

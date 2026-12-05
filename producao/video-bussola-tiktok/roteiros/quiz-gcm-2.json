@@ -1,0 +1,18 @@
+[
+ ["h", "Quiz da lei das guardas municipais: sete perguntas, cinco segundos cada, e vão ficando mais difíceis. Conta quantas você acerta!"],
+ ["q1", "Pela lei, o uso da força pela guarda deve ser o quê?"],
+ ["r1", "Progressivo!"],
+ ["q2", "A idoneidade moral do candidato é comprovada como?"],
+ ["r2", "Por investigação social e certidões!"],
+ ["q3", "Requisitos extras pra ser guarda podem ser criados pelo quê?"],
+ ["r3", "Por lei municipal!"],
+ ["q4", "Cidade com cem mil habitantes pode ter guarda de até quanto da população?"],
+ ["r4", "Zero vírgula três por cento!"],
+ ["q5", "A corregedoria é obrigatória na guarda com efetivo acima de quantos servidores?"],
+ ["r5", "Cinquenta! E em toda guarda que usa arma de fogo."],
+ ["q6", "Nos primeiros anos, a guarda pode ser dirigida por alguém de fora do quadro. Por quantos anos?"],
+ ["r6", "Quatro anos!"],
+ ["q7", "A perda do mandato do corregedor ou do ouvidor depende de quê?"],
+ ["r7", "Maioria absoluta da Câmara Municipal!"],
+ ["fim", "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio."]
+]
