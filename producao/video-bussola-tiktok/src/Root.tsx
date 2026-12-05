@@ -26,6 +26,7 @@ import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relamp
 import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
 import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
+import { CapaPmGoianiaA, CapaPmGoianiaB, PM_GOIANIA, PmGoianiaA, PmGoianiaB } from "./goiania/PmGoiania";
 import { CapaPoliciaGoiania, PoliciaGoianiaVideo, TOTAL_POLICIA_GYN } from "./cidades/PoliciaGoiania";
 import { capaCidade, totalCidade, videoCidade, VIDEOS_CIDADES } from "./cidades/Cidades";
 import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalAnuncio, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL, TOTAL_NATAL_AD } from "./operacao/Operacao";
@@ -73,6 +74,10 @@ export const RemotionRoot: React.FC = () => (
       ))}
       <Composition id="PoliciaGoiania" component={PoliciaGoianiaVideo} durationInFrames={TOTAL_POLICIA_GYN} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaPoliciaGoiania" component={CapaPoliciaGoiania} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="PmGoiania-A" component={PmGoianiaA} durationInFrames={PM_GOIANIA.A.total} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="PmGoiania-B" component={PmGoianiaB} durationInFrames={PM_GOIANIA.B.total} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaPmGoiania-A" component={CapaPmGoianiaA} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaPmGoiania-B" component={CapaPmGoianiaB} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       {EDITAIS.map(([e, gs]) => (
         <React.Fragment key={e.id}>
           {gs.map((g) => <Composition key={g} id={`Anuncio-${e.id}-${g}`} component={editalVideo(e, g)} durationInFrames={totalEdital(e, g)} fps={FPS} width={WIDTH} height={HEIGHT} />)}

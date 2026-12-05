@@ -1,0 +1,419 @@
+{
+ "cenas": {
+  "a1": {
+   "arquivo": "voz-pm-goiania-a/a1.mp3",
+   "texto": "Concurso da Polícia Municipal de Goiânia: quinhentas vagas!",
+   "velocidade": 1.15,
+   "duracao": 3.527,
+   "fala_fim": 3.483,
+   "palavras": [
+    {
+     "text": "Concurso",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "da",
+     "start": 0.488,
+     "end": 0.557
+    },
+    {
+     "text": "Polícia",
+     "start": 0.592,
+     "end": 0.871
+    },
+    {
+     "text": "Municipal",
+     "start": 0.906,
+     "end": 1.347
+    },
+    {
+     "text": "de",
+     "start": 1.393,
+     "end": 1.451
+    },
+    {
+     "text": "Goiânia:",
+     "start": 1.486,
+     "end": 1.974
+    },
+    {
+     "text": "quinhentas",
+     "start": 2.357,
+     "end": 2.821
+    },
+    {
+     "text": "vagas!",
+     "start": 2.879,
+     "end": 3.483
+    }
+   ]
+  },
+  "a2": {
+   "arquivo": "voz-pm-goiania-a/a2.mp3",
+   "texto": "A GCM virou Polícia Municipal: duzentas imediatas e trezentas de cadastro reserva.",
+   "velocidade": 1.15,
+   "duracao": 5.46,
+   "fala_fim": 5.433,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "GCM",
+     "start": 0.209,
+     "end": 0.801
+    },
+    {
+     "text": "virou",
+     "start": 1.184,
+     "end": 1.416
+    },
+    {
+     "text": "Polícia",
+     "start": 1.451,
+     "end": 1.707
+    },
+    {
+     "text": "Municipal:",
+     "start": 1.73,
+     "end": 2.357
+    },
+    {
+     "text": "duzentas",
+     "start": 2.74,
+     "end": 3.135
+    },
+    {
+     "text": "imediatas",
+     "start": 3.17,
+     "end": 3.646
+    },
+    {
+     "text": "e",
+     "start": 3.692,
+     "end": 3.715
+    },
+    {
+     "text": "trezentas",
+     "start": 3.75,
+     "end": 4.191
+    },
+    {
+     "text": "de",
+     "start": 4.226,
+     "end": 4.284
+    },
+    {
+     "text": "cadastro",
+     "start": 4.319,
+     "end": 4.679
+    },
+    {
+     "text": "reserva.",
+     "start": 4.714,
+     "end": 5.433
+    }
+   ]
+  },
+  "a3": {
+   "arquivo": "voz-pm-goiania-a/a3.mp3",
+   "texto": "O edital tá previsto pra janeiro, e vai ser puxado.",
+   "velocidade": 1.15,
+   "duracao": 2.769,
+   "fala_fim": 2.74,
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "edital",
+     "start": 0.174,
+     "end": 0.43
+    },
+    {
+     "text": "tá",
+     "start": 0.464,
+     "end": 0.522
+    },
+    {
+     "text": "previsto",
+     "start": 0.557,
+     "end": 0.929
+    },
+    {
+     "text": "pra",
+     "start": 0.975,
+     "end": 1.068
+    },
+    {
+     "text": "janeiro,",
+     "start": 1.115,
+     "end": 1.521
+    },
+    {
+     "text": "e",
+     "start": 1.556,
+     "end": 1.614
+    },
+    {
+     "text": "vai",
+     "start": 1.649,
+     "end": 1.753
+    },
+    {
+     "text": "ser",
+     "start": 1.788,
+     "end": 1.892
+    },
+    {
+     "text": "puxado.",
+     "start": 1.927,
+     "end": 2.74
+    }
+   ]
+  },
+  "a5": {
+   "arquivo": "voz-pm-goiania-a/a5.mp3",
+   "texto": "Quem esperar o edital já começa atrás.",
+   "velocidade": 1.15,
+   "duracao": 2.22,
+   "fala_fim": 2.183,
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "esperar",
+     "start": 0.232,
+     "end": 0.511
+    },
+    {
+     "text": "o",
+     "start": 0.546,
+     "end": 0.58
+    },
+    {
+     "text": "edital",
+     "start": 0.615,
+     "end": 0.917
+    },
+    {
+     "text": "já",
+     "start": 0.964,
+     "end": 1.033
+    },
+    {
+     "text": "começa",
+     "start": 1.068,
+     "end": 1.324
+    },
+    {
+     "text": "atrás.",
+     "start": 1.347,
+     "end": 2.183
+    }
+   ]
+  },
+  "a6": {
+   "arquivo": "voz-pm-goiania-a/a6.mp3",
+   "texto": "Na Operação Aprovação você imprime o simulado, marca o cartão, corrige pela câmera e vê onde perde ponto.",
+   "velocidade": 1.15,
+   "duracao": 5.251,
+   "fala_fim": 5.201,
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "Operação",
+     "start": 0.163,
+     "end": 0.464
+    },
+    {
+     "text": "Aprovação",
+     "start": 0.488,
+     "end": 0.929
+    },
+    {
+     "text": "você",
+     "start": 0.952,
+     "end": 1.091
+    },
+    {
+     "text": "imprime",
+     "start": 1.138,
+     "end": 1.44
+    },
+    {
+     "text": "o",
+     "start": 1.474,
+     "end": 1.498
+    },
+    {
+     "text": "simulado,",
+     "start": 1.533,
+     "end": 2.032
+    },
+    {
+     "text": "marca",
+     "start": 2.067,
+     "end": 2.299
+    },
+    {
+     "text": "o",
+     "start": 2.322,
+     "end": 2.345
+    },
+    {
+     "text": "cartão,",
+     "start": 2.38,
+     "end": 2.798
+    },
+    {
+     "text": "corrige",
+     "start": 2.833,
+     "end": 3.146
+    },
+    {
+     "text": "pela",
+     "start": 3.181,
+     "end": 3.332
+    },
+    {
+     "text": "câmera",
+     "start": 3.367,
+     "end": 3.704
+    },
+    {
+     "text": "e",
+     "start": 3.982,
+     "end": 4.087
+    },
+    {
+     "text": "vê",
+     "start": 4.122,
+     "end": 4.203
+    },
+    {
+     "text": "onde",
+     "start": 4.226,
+     "end": 4.377
+    },
+    {
+     "text": "perde",
+     "start": 4.412,
+     "end": 4.598
+    },
+    {
+     "text": "ponto.",
+     "start": 4.632,
+     "end": 5.201
+    }
+   ]
+  },
+  "a7": {
+   "arquivo": "voz-pm-goiania-a/a7.mp3",
+   "texto": "Segue o perfil, o grupo de estudos tá na bio. E manda pra quem vai fazer esse",
+   "velocidade": 1.15,
+   "duracao": 4.362,
+   "fala_fim": 4.319,
+   "palavras": [
+    {
+     "text": "Segue",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "o",
+     "start": 0.337,
+     "end": 0.36
+    },
+    {
+     "text": "perfil,",
+     "start": 0.395,
+     "end": 0.952
+    },
+    {
+     "text": "o",
+     "start": 1.161,
+     "end": 1.207
+    },
+    {
+     "text": "grupo",
+     "start": 1.242,
+     "end": 1.44
+    },
+    {
+     "text": "de",
+     "start": 1.474,
+     "end": 1.521
+    },
+    {
+     "text": "estudos",
+     "start": 1.544,
+     "end": 1.869
+    },
+    {
+     "text": "tá",
+     "start": 1.916,
+     "end": 1.985
+    },
+    {
+     "text": "na",
+     "start": 2.032,
+     "end": 2.09
+    },
+    {
+     "text": "bio.",
+     "start": 2.148,
+     "end": 2.438
+    },
+    {
+     "text": "E",
+     "start": 2.775,
+     "end": 2.856
+    },
+    {
+     "text": "manda",
+     "start": 2.937,
+     "end": 3.158
+    },
+    {
+     "text": "pra",
+     "start": 3.193,
+     "end": 3.286
+    },
+    {
+     "text": "quem",
+     "start": 3.32,
+     "end": 3.437
+    },
+    {
+     "text": "vai",
+     "start": 3.471,
+     "end": 3.564
+    },
+    {
+     "text": "fazer",
+     "start": 3.599,
+     "end": 3.878
+    },
+    {
+     "text": "esse",
+     "start": 3.924,
+     "end": 4.319
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

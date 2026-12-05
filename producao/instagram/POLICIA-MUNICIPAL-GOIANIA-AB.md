@@ -1,6 +1,6 @@
 # Polícia Municipal de Goiânia — Vídeo A (orgânico) e Vídeo B (anúncio)
 
-Status: ROTEIRO PARA APROVAÇÃO v2 (nada renderizado) — agora com material real do usuário.
+Status: RENDERIZADO (aprovado 05/12). Arquivos em producao/video-bussola-tiktok/out/goiania/ (A 22,4 s · B 17,5 s; versões instagram/tiktok idênticas, layout dentro da zona segura das duas). CTA final trocado para "segue o perfil + link na bio". Voz do Eduardo sem filtro.
 
 Material recebido (05/12):
 - WA0040 (19 s, 1024x576): mão marcando o cartão-resposta à caneta.
@@ -50,34 +50,35 @@ Anúncio — texto principal:
 "Concurso Polícia Municipal de Goiânia: 500 vagas previstas e edital previsto para janeiro de 2027. Treine com simulados no padrão de prova, veja seu desempenho por matéria no Raio-X e revise o que errou no Caderno de Erros. Comece grátis: 1 simulado por mês, sem cartão. Plataforma independente, sem vínculo com órgãos públicos."
 Título: "Simulados grátis para concursos policiais" · Descrição: "1 simulado por mês, sem cartão" · Botão: Saiba mais / Cadastre-se.
 
-## LEGENDAS
+## LEGENDAS (finais)
 
 Instagram — A
 ```
 Concurso Polícia Municipal de Goiânia: 500 vagas e edital previsto pra janeiro 🚔
 A GCM virou Polícia Municipal: 200 vagas imediatas + 300 de cadastro reserva.
 Salário e banca ainda não saíram, mas o concurso deve ser mais puxado. Quem começa a treinar antes do edital sai na frente.
-📲 Manda pra quem vai fazer esse concurso e comenta GOIÂNIA que eu te mando o grupo de estudos.
+👉 Segue o perfil e pega o grupo de estudos no link da bio.
+📲 Manda pra quem vai fazer esse concurso.
 #concursogoiania #policiamunicipaldegoiania #gcmgoiania #concursopolicial #goiania
 ```
 
 TikTok — A
 ```
-concurso polícia municipal goiânia 2027: 500 vagas (200 imediatas + 300 CR) e edital previsto pra janeiro. Manda pra quem vai fazer e comenta GOIÂNIA que eu te mando o grupo de estudos 📲 #concursogoiania #policiamunicipaldegoiania #gcmgoiania #concursopolicial
+concurso polícia municipal goiânia 2027: 500 vagas (200 imediatas + 300 CR) e edital previsto pra janeiro. Segue o perfil, o grupo de estudos tá no link da bio. Manda pra quem vai fazer 📲 #concursogoiania #policiamunicipaldegoiania #gcmgoiania #concursopolicial
 ```
 
 Instagram — B (se postar também no feed)
 ```
 Concurso Polícia Municipal de Goiânia: 500 vagas previstas e edital previsto pra janeiro 📚
 Treine com simulados no padrão de prova, veja no Raio-X onde está perdendo ponto e revise tudo no Caderno de Erros.
-Comece grátis: 1 simulado por mês, sem cartão. Link na bio.
+Comece grátis: 1 simulado por mês, sem cartão. Link na bio 👆 e segue o perfil.
 📲 Manda pra quem vai fazer esse concurso.
 #concursogoiania #policiamunicipaldegoiania #gcmgoiania #concursopolicial #goiania
 ```
 
 TikTok — B
 ```
-concurso polícia municipal goiânia 2027: 500 vagas previstas, edital previsto pra janeiro. Treine com simulados no padrão de prova. Comece grátis, 1 simulado por mês sem cartão. Link na bio 📚 #concursogoiania #policiamunicipaldegoiania #gcmgoiania #concursopolicial
+concurso polícia municipal goiânia 2027: 500 vagas previstas, edital previsto pra janeiro. Treine com simulados no padrão de prova. Comece grátis, 1 simulado por mês sem cartão. Link na bio e segue o perfil 📚 #concursogoiania #policiamunicipaldegoiania #gcmgoiania #concursopolicial
 ```
 
 Capas: A = "POLÍCIA MUNICIPAL GOIÂNIA: 500 VAGAS" · B = "500 VAGAS: JÁ COMEÇOU?"
