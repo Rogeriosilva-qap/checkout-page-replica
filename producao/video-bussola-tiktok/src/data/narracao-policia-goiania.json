@@ -1,0 +1,325 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "v1": {
+   "arquivo": "voz-policia-goiania/final/v1.wav",
+   "duracao": 3.307,
+   "texto": "É oficial: a Guarda virou Polícia de Goiânia! E vem concurso.",
+   "palavras": [
+    {
+     "text": "É",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "oficial:",
+     "start": 0.174,
+     "end": 0.765
+    },
+    {
+     "text": "a",
+     "start": 0.893,
+     "end": 0.951
+    },
+    {
+     "text": "Guarda",
+     "start": 1.032,
+     "end": 1.311
+    },
+    {
+     "text": "virou",
+     "start": 1.346,
+     "end": 1.555
+    },
+    {
+     "text": "Polícia",
+     "start": 1.601,
+     "end": 1.891
+    },
+    {
+     "text": "de",
+     "start": 1.926,
+     "end": 1.973
+    },
+    {
+     "text": "Goiânia!",
+     "start": 2.007,
+     "end": 2.472
+    },
+    {
+     "text": "E",
+     "start": 2.544,
+     "end": 2.602
+    },
+    {
+     "text": "vem",
+     "start": 2.66,
+     "end": 2.776
+    },
+    {
+     "text": "concurso.",
+     "start": 2.823,
+     "end": 3.307
+    }
+   ]
+  },
+  "v2": {
+   "arquivo": "voz-policia-goiania/final/v2.wav",
+   "duracao": 3.48,
+   "texto": "Quinhentas vagas: duzentas imediatas e trezentas de cadastro.",
+   "palavras": [
+    {
+     "text": "Quinhentas",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "vagas:",
+     "start": 0.511,
+     "end": 1.033
+    },
+    {
+     "text": "duzentas",
+     "start": 1.152,
+     "end": 1.616
+    },
+    {
+     "text": "imediatas",
+     "start": 1.674,
+     "end": 2.208
+    },
+    {
+     "text": "e",
+     "start": 2.29,
+     "end": 2.371
+    },
+    {
+     "text": "trezentas",
+     "start": 2.429,
+     "end": 2.87
+    },
+    {
+     "text": "de",
+     "start": 2.893,
+     "end": 2.94
+    },
+    {
+     "text": "cadastro.",
+     "start": 2.986,
+     "end": 3.48
+    }
+   ]
+  },
+  "v3": {
+   "arquivo": "voz-policia-goiania/final/v3.wav",
+   "duracao": 3.355,
+   "texto": "O edital tá previsto pra janeiro, e o prefeito avisou: vai ser puxado.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "edital",
+     "start": 0.151,
+     "end": 0.418
+    },
+    {
+     "text": "tá",
+     "start": 0.453,
+     "end": 0.511
+    },
+    {
+     "text": "previsto",
+     "start": 0.546,
+     "end": 0.859
+    },
+    {
+     "text": "pra",
+     "start": 0.882,
+     "end": 0.987
+    },
+    {
+     "text": "janeiro,",
+     "start": 1.045,
+     "end": 1.515
+    },
+    {
+     "text": "e",
+     "start": 1.538,
+     "end": 1.619
+    },
+    {
+     "text": "o",
+     "start": 1.654,
+     "end": 1.677
+    },
+    {
+     "text": "prefeito",
+     "start": 1.724,
+     "end": 2.095
+    },
+    {
+     "text": "avisou:",
+     "start": 2.119,
+     "end": 2.537
+    },
+    {
+     "text": "vai",
+     "start": 2.655,
+     "end": 2.771
+    },
+    {
+     "text": "ser",
+     "start": 2.794,
+     "end": 2.91
+    },
+    {
+     "text": "puxado.",
+     "start": 2.957,
+     "end": 3.355
+    }
+   ]
+  },
+  "v4": {
+   "arquivo": "voz-policia-goiania/final/v4.wav",
+   "duracao": 3.298,
+   "texto": "Na Operação Aprovação você já treina com simulados pra esse concurso.",
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "Operação",
+     "start": 0.186,
+     "end": 0.569
+    },
+    {
+     "text": "Aprovação",
+     "start": 0.592,
+     "end": 1.115
+    },
+    {
+     "text": "você",
+     "start": 1.149,
+     "end": 1.312
+    },
+    {
+     "text": "já",
+     "start": 1.37,
+     "end": 1.474
+    },
+    {
+     "text": "treina",
+     "start": 1.533,
+     "end": 1.753
+    },
+    {
+     "text": "com",
+     "start": 1.8,
+     "end": 1.892
+    },
+    {
+     "text": "simulados",
+     "start": 1.939,
+     "end": 2.334
+    },
+    {
+     "text": "pra",
+     "start": 2.368,
+     "end": 2.473
+    },
+    {
+     "text": "esse",
+     "start": 2.496,
+     "end": 2.589
+    },
+    {
+     "text": "concurso.",
+     "start": 2.612,
+     "end": 3.299
+    }
+   ]
+  },
+  "v5": {
+   "arquivo": "voz-policia-goiania/final/v5.wav",
+   "duracao": 3.143,
+   "texto": "Entra no grupo de estudos, link na bio, e manda pra quem vai fazer.",
+   "palavras": [
+    {
+     "text": "Entra",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "no",
+     "start": 0.36,
+     "end": 0.418
+    },
+    {
+     "text": "grupo",
+     "start": 0.453,
+     "end": 0.685
+    },
+    {
+     "text": "de",
+     "start": 0.72,
+     "end": 0.778
+    },
+    {
+     "text": "estudos,",
+     "start": 0.801,
+     "end": 1.3
+    },
+    {
+     "text": "link",
+     "start": 1.347,
+     "end": 1.544
+    },
+    {
+     "text": "na",
+     "start": 1.602,
+     "end": 1.683
+    },
+    {
+     "text": "bio,",
+     "start": 1.741,
+     "end": 2.067
+    },
+    {
+     "text": "e",
+     "start": 2.12,
+     "end": 2.201
+    },
+    {
+     "text": "manda",
+     "start": 2.259,
+     "end": 2.434
+    },
+    {
+     "text": "pra",
+     "start": 2.468,
+     "end": 2.55
+    },
+    {
+     "text": "quem",
+     "start": 2.585,
+     "end": 2.701
+    },
+    {
+     "text": "vai",
+     "start": 2.735,
+     "end": 2.828
+    },
+    {
+     "text": "fazer.",
+     "start": 2.863,
+     "end": 3.143
+    }
+   ]
+  }
+ }
+}

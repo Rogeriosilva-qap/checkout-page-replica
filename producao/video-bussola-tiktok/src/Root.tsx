@@ -1,0 +1,120 @@
+import React from "react";
+import { Composition } from "remotion";
+import { BussolaVideo, VideoProps } from "./Video";
+import { FPS, HEIGHT, TOTAL_FRAMES, WIDTH } from "./timing";
+import { PatentesVideo, TOTAL_PATENTES } from "./patentes/Patentes";
+import { TeaserVideo, TOTAL_TEASER } from "./patentes/Teaser";
+import { PorDentroVideo, TOTAL_POR_DENTRO } from "./patentes/PorDentro";
+import { CorrecaoVideo, TOTAL_CORRECAO } from "./patentes/Correcao";
+import { GabaritoVideo, QuestaoVideo, TOTAL_GABARITO, TOTAL_QUESTAO } from "./patentes/Questao";
+import { GabaritoGtaVideo, QuestaoGtaVideo, TOTAL_GABARITO_GTA, TOTAL_QUESTAO_GTA } from "./patentes/QuestaoGta";
+import { PlataformaVideo, TOTAL_PLATAFORMA } from "./patentes/Plataforma";
+import { SiteVideo, TOTAL_SITE } from "./site/Site";
+import { GoiasVideo, TOTAL_GOIAS } from "./goias/Goias";
+import { PmspVideo, TOTAL_PMSP } from "./pmsp/Pmsp";
+import { JornalVideo, TOTAL_JORNAL } from "./jornal/Jornal";
+import { PmgoMilitarVideo, TOTAL_PMGO_MILITAR } from "./pmgo/PmgoMilitar";
+import { CebraspeIg, CebraspeTiktok, totalCebraspe } from "./cebraspe/Cebraspe";
+import { GcmAd, GcmBio, GcmIg, totalGcm } from "./gcm/GcmGoiania";
+import { DezembroVideo, TOTAL_DEZEMBRO } from "./dezembro/Dezembro";
+import { PcmgBio, PcmgBioB, PcmgIg, PcmgIgB, totalPcmg } from "./pcmg/Pcmg";
+import { VideoaulaGanchoB, VideoaulaVideo, TOTAL_VIDEOAULA, TOTAL_VIDEOAULA_B } from "./videoaula/Videoaula";
+import { QuestaoFgvGcmSemFaaa, QuestaoFgvGcmVideo, TOTAL_FGV_GCM } from "./fgv/QuestaoFgvGcm";
+import { SERIE_PORT } from "./port/SeriePort";
+import { CENAS_15, CENAS_60, CENAS_SITE_15, CENAS_SITE_60, Promo15, Promo60, PromoSite15, PromoSite60, PROMO_DEFAULT, totalCenas } from "./promo/PromoLancamento";
+import { RELAMPAGOS, RELAMPAGO_FRAMES, relampagoVideo } from "./relampago/Relampago";
+import { HaverAulaVideo, TOTAL_HAVER_AULA } from "./port/HaverAula";
+import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
+import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
+import { CapaPmGoianiaA, CapaPmGoianiaB, PM_GOIANIA, PmGoianiaA, PmGoianiaB } from "./goiania/PmGoiania";
+import { CapaPoliciaGoiania, PoliciaGoianiaVideo, TOTAL_POLICIA_GYN } from "./cidades/PoliciaGoiania";
+import { capaCidade, totalCidade, videoCidade, VIDEOS_CIDADES } from "./cidades/Cidades";
+import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalAnuncio, OperacaoNatalB, TOTAL_CENTRAL, TOTAL_NATAL, TOTAL_NATAL_AD } from "./operacao/Operacao";
+import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
+import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
+
+export const RemotionRoot: React.FC = () => (
+  <>
+  <Composition
+    id="BussolaTikTok"
+    component={BussolaVideo}
+    durationInFrames={TOTAL_FRAMES}
+    fps={FPS}
+    width={WIDTH}
+    height={HEIGHT}
+    defaultProps={{ cta: "bio" } satisfies VideoProps}
+  />
+  <Composition id="PatentesSimulados" component={PatentesVideo} durationInFrames={TOTAL_PATENTES} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PorDentroSimulados" component={PorDentroVideo} durationInFrames={TOTAL_POR_DENTRO} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="CorrecaoSimulados" component={CorrecaoVideo} durationInFrames={TOTAL_CORRECAO} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="QuestaoDia" component={QuestaoVideo} durationInFrames={TOTAL_QUESTAO} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="GabaritoDia" component={GabaritoVideo} durationInFrames={TOTAL_GABARITO} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="QuestaoGta" component={QuestaoGtaVideo} durationInFrames={TOTAL_QUESTAO_GTA} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="GabaritoGta" component={GabaritoGtaVideo} durationInFrames={TOTAL_GABARITO_GTA} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PromoLancamento60" component={Promo60} durationInFrames={totalCenas(CENAS_60)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={PROMO_DEFAULT} />
+      <Composition id="PromoSite60" component={PromoSite60} durationInFrames={totalCenas(CENAS_SITE_60)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={PROMO_DEFAULT} />
+      <Composition id="PromoSite15" component={PromoSite15} durationInFrames={totalCenas(CENAS_SITE_15)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={PROMO_DEFAULT} />
+      <Composition id="PromoLancamento15" component={Promo15} durationInFrames={totalCenas(CENAS_15)} fps={FPS} width={WIDTH} height={HEIGHT} defaultProps={PROMO_DEFAULT} />
+      {RELAMPAGOS.map((r) => (
+        <Composition key={r.id} id={`Relampago-${r.id}`} component={relampagoVideo(r)} durationInFrames={RELAMPAGO_FRAMES} fps={FPS} width={WIDTH} height={HEIGHT} />
+      ))}
+      <Composition id="OperacaoPapaiNoel-A-WhatsApp" component={OperacaoNatalA} durationInFrames={TOTAL_NATAL + INTRO_A} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="OperacaoPapaiNoel-B-Anuncio" component={OperacaoNatalB} durationInFrames={TOTAL_NATAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="OperacaoPapaiNoel-Anuncio-Lancamento15" component={OperacaoNatalAnuncio} durationInFrames={TOTAL_NATAL_AD} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CentralChamando" component={CentralChamando} durationInFrames={TOTAL_CENTRAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="AnuncioNacional-h1" component={AnuncioNacionalH1} durationInFrames={totalNacional("h1")} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="AnuncioNacional-h2" component={AnuncioNacionalH2} durationInFrames={totalNacional("h2")} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="AnuncioNacional-h3" component={AnuncioNacionalH3} durationInFrames={totalNacional("h3")} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaNacional" component={CapaNacional} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {VIDEOS_CIDADES.map((d) => (
+        <React.Fragment key={d.id}>
+          <Composition id={`Cidade-${d.id}`} component={videoCidade(d)} durationInFrames={totalCidade(d)} fps={FPS} width={WIDTH} height={HEIGHT} />
+          <Composition id={`CapaCidade-${d.id}`} component={capaCidade(d)} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+        </React.Fragment>
+      ))}
+      <Composition id="PoliciaGoiania" component={PoliciaGoianiaVideo} durationInFrames={TOTAL_POLICIA_GYN} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaPoliciaGoiania" component={CapaPoliciaGoiania} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="PmGoiania-A" component={PmGoianiaA} durationInFrames={PM_GOIANIA.A.total} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="PmGoiania-B" component={PmGoianiaB} durationInFrames={PM_GOIANIA.B.total} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaPmGoiania-A" component={CapaPmGoianiaA} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaPmGoiania-B" component={CapaPmGoianiaB} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {EDITAIS.map(([e, gs]) => (
+        <React.Fragment key={e.id}>
+          {gs.map((g) => <Composition key={g} id={`Anuncio-${e.id}-${g}`} component={editalVideo(e, g)} durationInFrames={totalEdital(e, g)} fps={FPS} width={WIDTH} height={HEIGHT} />)}
+          <Composition id={`Capa-${e.id}`} component={editalCapa(e)} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+        </React.Fragment>
+      ))}
+      {DICAS.map((d) => <Composition key={d.id} id={`Dica-${d.id}`} component={dicaVideo(d)} durationInFrames={totalDica(d)} fps={FPS} width={WIDTH} height={HEIGHT} />)}
+      <Composition id="HaverAula" component={HaverAulaVideo} durationInFrames={TOTAL_HAVER_AULA} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {SERIE_PORT.map(({ q, Questao, Gabarito }) => (
+        <React.Fragment key={q.id}>
+          <Composition id={`Port-${q.id}-questao`} component={Questao} durationInFrames={totalFrames(scenesQuestao(q))} fps={FPS} width={WIDTH} height={HEIGHT} />
+          <Composition id={`Port-${q.id}-gabarito`} component={Gabarito} durationInFrames={totalFrames(scenesGabarito(q))} fps={FPS} width={WIDTH} height={HEIGHT} />
+        </React.Fragment>
+      ))}
+      <Composition id="QuestaoPort" component={QuestaoPortVideo} durationInFrames={TOTAL_QUESTAO_PORT} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="GabaritoPort" component={GabaritoPortVideo} durationInFrames={TOTAL_GABARITO_PORT} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PlataformaBussola" component={PlataformaVideo} durationInFrames={TOTAL_PLATAFORMA} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="QuestaoFgvGcm" component={QuestaoFgvGcmVideo} durationInFrames={TOTAL_FGV_GCM} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="QuestaoFgvGcmSemFaaa" component={QuestaoFgvGcmSemFaaa} durationInFrames={TOTAL_FGV_GCM} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="VideoaulaGanchoB" component={VideoaulaGanchoB} durationInFrames={TOTAL_VIDEOAULA_B} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="Videoaula" component={VideoaulaVideo} durationInFrames={TOTAL_VIDEOAULA} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PcmgIgB" component={PcmgIgB} durationInFrames={totalPcmg("ig", "b")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PcmgBioB" component={PcmgBioB} durationInFrames={totalPcmg("bio", "b")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PcmgIg" component={PcmgIg} durationInFrames={totalPcmg("ig")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PcmgBio" component={PcmgBio} durationInFrames={totalPcmg("bio")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="Dezembro3Concursos" component={DezembroVideo} durationInFrames={TOTAL_DEZEMBRO} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="GcmIg" component={GcmIg} durationInFrames={totalGcm("ig")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="GcmBio" component={GcmBio} durationInFrames={totalGcm("bio")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="GcmAd" component={GcmAd} durationInFrames={totalGcm("ad")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="CebraspeIg" component={CebraspeIg} durationInFrames={totalCebraspe("ig")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="CebraspeTiktok" component={CebraspeTiktok} durationInFrames={totalCebraspe("tiktok")} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PmgoMilitar" component={PmgoMilitarVideo} durationInFrames={TOTAL_PMGO_MILITAR} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="JornalPmsp" component={JornalVideo} durationInFrames={TOTAL_JORNAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="PmspDireito" component={PmspVideo} durationInFrames={TOTAL_PMSP} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="Goias2027" component={GoiasVideo} durationInFrames={TOTAL_GOIAS} fps={FPS} width={WIDTH} height={HEIGHT} />
+  <Composition id="SiteHorizontal" component={SiteVideo} durationInFrames={TOTAL_SITE} fps={FPS} width={1920} height={1080} />
+  <Composition id="SiteVertical" component={SiteVideo} durationInFrames={TOTAL_SITE} fps={FPS} width={1080} height={1350} />
+  <Composition id="TeaserSimulados" component={TeaserVideo} durationInFrames={TOTAL_TEASER} fps={FPS} width={WIDTH} height={HEIGHT} />
+  </>
+);

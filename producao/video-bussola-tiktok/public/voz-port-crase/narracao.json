@@ -1,0 +1,896 @@
+{
+ "cenas": {
+  "q1": {
+   "arquivo": "voz-port-crase/q1.mp3",
+   "texto": "Questão de crase que derruba muito candidato em prova policial. Você tem dez segundos.",
+   "velocidade": 1.08,
+   "duracao": 4.258,
+   "fala_fim": 4.226,
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "de",
+     "start": 0.372,
+     "end": 0.43
+    },
+    {
+     "text": "crase",
+     "start": 0.476,
+     "end": 0.743
+    },
+    {
+     "text": "que",
+     "start": 0.778,
+     "end": 0.848
+    },
+    {
+     "text": "derruba",
+     "start": 0.894,
+     "end": 1.242
+    },
+    {
+     "text": "muito",
+     "start": 1.289,
+     "end": 1.521
+    },
+    {
+     "text": "candidato",
+     "start": 1.544,
+     "end": 1.939
+    },
+    {
+     "text": "em",
+     "start": 1.962,
+     "end": 2.009
+    },
+    {
+     "text": "prova",
+     "start": 2.043,
+     "end": 2.229
+    },
+    {
+     "text": "policial.",
+     "start": 2.276,
+     "end": 2.833
+    },
+    {
+     "text": "Você",
+     "start": 3.193,
+     "end": 3.355
+    },
+    {
+     "text": "tem",
+     "start": 3.425,
+     "end": 3.541
+    },
+    {
+     "text": "dez",
+     "start": 3.587,
+     "end": 3.704
+    },
+    {
+     "text": "segundos.",
+     "start": 3.727,
+     "end": 4.226
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-port-crase/q2.mp3",
+   "texto": "Em qual frase o uso da crase está correto? A: Ficamos frente à frente. B: Ele começou à estudar. C: O policial se dirigiu à viatura. D: Entreguei o relatório à ele.",
+   "velocidade": 1.08,
+   "duracao": 13.035,
+   "fala_fim": 13.003,
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "qual",
+     "start": 0.163,
+     "end": 0.29
+    },
+    {
+     "text": "frase",
+     "start": 0.348,
+     "end": 0.639
+    },
+    {
+     "text": "o",
+     "start": 0.673,
+     "end": 0.697
+    },
+    {
+     "text": "uso",
+     "start": 0.731,
+     "end": 0.917
+    },
+    {
+     "text": "da",
+     "start": 0.952,
+     "end": 1.033
+    },
+    {
+     "text": "crase",
+     "start": 1.091,
+     "end": 1.393
+    },
+    {
+     "text": "está",
+     "start": 1.416,
+     "end": 1.591
+    },
+    {
+     "text": "correto?",
+     "start": 1.637,
+     "end": 2.113
+    },
+    {
+     "text": "A:",
+     "start": 3.146,
+     "end": 3.471
+    },
+    {
+     "text": "Ficamos",
+     "start": 3.773,
+     "end": 4.18
+    },
+    {
+     "text": "frente",
+     "start": 4.249,
+     "end": 4.516
+    },
+    {
+     "text": "à",
+     "start": 4.551,
+     "end": 4.574
+    },
+    {
+     "text": "frente.",
+     "start": 4.621,
+     "end": 5.097
+    },
+    {
+     "text": "B:",
+     "start": 5.747,
+     "end": 6.049
+    },
+    {
+     "text": "Ele",
+     "start": 6.246,
+     "end": 6.42
+    },
+    {
+     "text": "começou",
+     "start": 6.455,
+     "end": 6.815
+    },
+    {
+     "text": "à",
+     "start": 6.838,
+     "end": 6.861
+    },
+    {
+     "text": "estudar.",
+     "start": 6.885,
+     "end": 7.442
+    },
+    {
+     "text": "C:",
+     "start": 8.324,
+     "end": 8.719
+    },
+    {
+     "text": "O",
+     "start": 8.824,
+     "end": 8.893
+    },
+    {
+     "text": "policial",
+     "start": 8.963,
+     "end": 9.346
+    },
+    {
+     "text": "se",
+     "start": 9.392,
+     "end": 9.462
+    },
+    {
+     "text": "dirigiu",
+     "start": 9.509,
+     "end": 9.81
+    },
+    {
+     "text": "à",
+     "start": 9.868,
+     "end": 9.892
+    },
+    {
+     "text": "viatura.",
+     "start": 9.927,
+     "end": 10.519
+    },
+    {
+     "text": "D:",
+     "start": 11.169,
+     "end": 11.471
+    },
+    {
+     "text": "Entreguei",
+     "start": 11.61,
+     "end": 12.016
+    },
+    {
+     "text": "o",
+     "start": 12.04,
+     "end": 12.063
+    },
+    {
+     "text": "relatório",
+     "start": 12.086,
+     "end": 12.504
+    },
+    {
+     "text": "à",
+     "start": 12.527,
+     "end": 12.55
+    },
+    {
+     "text": "ele.",
+     "start": 12.597,
+     "end": 13.003
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-port-crase/q3.mp3",
+   "texto": "Comenta a sua resposta. O gabarito comentado sai às 19 horas. Segue o perfil pra não perder.",
+   "velocidade": 1.08,
+   "duracao": 6.113,
+   "fala_fim": 6.084,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "a",
+     "start": 0.464,
+     "end": 0.488
+    },
+    {
+     "text": "sua",
+     "start": 0.522,
+     "end": 0.662
+    },
+    {
+     "text": "resposta.",
+     "start": 0.697,
+     "end": 1.277
+    },
+    {
+     "text": "O",
+     "start": 1.498,
+     "end": 1.567
+    },
+    {
+     "text": "gabarito",
+     "start": 1.625,
+     "end": 2.009
+    },
+    {
+     "text": "comentado",
+     "start": 2.043,
+     "end": 2.554
+    },
+    {
+     "text": "sai",
+     "start": 2.612,
+     "end": 2.833
+    },
+    {
+     "text": "às",
+     "start": 2.868,
+     "end": 2.914
+    },
+    {
+     "text": "19",
+     "start": 2.972,
+     "end": 3.413
+    },
+    {
+     "text": "horas.",
+     "start": 3.437,
+     "end": 3.831
+    },
+    {
+     "text": "Segue",
+     "start": 4.191,
+     "end": 4.458
+    },
+    {
+     "text": "o",
+     "start": 4.481,
+     "end": 4.505
+    },
+    {
+     "text": "perfil",
+     "start": 4.54,
+     "end": 4.876
+    },
+    {
+     "text": "pra",
+     "start": 4.923,
+     "end": 5.05
+    },
+    {
+     "text": "não",
+     "start": 5.097,
+     "end": 5.213
+    },
+    {
+     "text": "perder.",
+     "start": 5.248,
+     "end": 6.084
+    }
+   ]
+  },
+  "g1": {
+   "arquivo": "voz-port-crase/g1.mp3",
+   "texto": "Quem marcou a letra A caiu na pegadinha.",
+   "velocidade": 1.08,
+   "duracao": 2.403,
+   "fala_fim": 2.368,
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "marcou",
+     "start": 0.209,
+     "end": 0.476
+    },
+    {
+     "text": "a",
+     "start": 0.522,
+     "end": 0.546
+    },
+    {
+     "text": "letra",
+     "start": 0.58,
+     "end": 0.906
+    },
+    {
+     "text": "A",
+     "start": 0.952,
+     "end": 0.987
+    },
+    {
+     "text": "caiu",
+     "start": 1.045,
+     "end": 1.254
+    },
+    {
+     "text": "na",
+     "start": 1.289,
+     "end": 1.347
+    },
+    {
+     "text": "pegadinha.",
+     "start": 1.393,
+     "end": 2.368
+    }
+   ]
+  },
+  "g2": {
+   "arquivo": "voz-port-crase/g2.mp3",
+   "texto": "A resposta é a letra C: o policial se dirigiu à viatura.",
+   "velocidade": 1.08,
+   "duracao": 3.579,
+   "fala_fim": 3.529,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "resposta",
+     "start": 0.139,
+     "end": 0.58
+    },
+    {
+     "text": "é",
+     "start": 0.604,
+     "end": 0.627
+    },
+    {
+     "text": "a",
+     "start": 0.662,
+     "end": 0.685
+    },
+    {
+     "text": "letra",
+     "start": 0.731,
+     "end": 0.987
+    },
+    {
+     "text": "C:",
+     "start": 1.033,
+     "end": 1.37
+    },
+    {
+     "text": "o",
+     "start": 1.672,
+     "end": 1.73
+    },
+    {
+     "text": "policial",
+     "start": 1.788,
+     "end": 2.206
+    },
+    {
+     "text": "se",
+     "start": 2.264,
+     "end": 2.345
+    },
+    {
+     "text": "dirigiu",
+     "start": 2.392,
+     "end": 2.763
+    },
+    {
+     "text": "à",
+     "start": 2.798,
+     "end": 2.821
+    },
+    {
+     "text": "viatura.",
+     "start": 2.856,
+     "end": 3.529
+    }
+   ]
+  },
+  "g3": {
+   "arquivo": "voz-port-crase/g3.mp3",
+   "texto": "Porque quem se dirige, se dirige a algum lugar. A preposição a, mais o artigo a de a viatura, vira crase.",
+   "velocidade": 1.08,
+   "duracao": 7.131,
+   "fala_fim": 7.105,
+   "palavras": [
+    {
+     "text": "Porque",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "quem",
+     "start": 0.313,
+     "end": 0.43
+    },
+    {
+     "text": "se",
+     "start": 0.488,
+     "end": 0.557
+    },
+    {
+     "text": "dirige,",
+     "start": 0.592,
+     "end": 0.975
+    },
+    {
+     "text": "se",
+     "start": 0.998,
+     "end": 1.08
+    },
+    {
+     "text": "dirige",
+     "start": 1.126,
+     "end": 1.428
+    },
+    {
+     "text": "a",
+     "start": 1.451,
+     "end": 1.474
+    },
+    {
+     "text": "algum",
+     "start": 1.498,
+     "end": 1.695
+    },
+    {
+     "text": "lugar.",
+     "start": 1.741,
+     "end": 2.136
+    },
+    {
+     "text": "A",
+     "start": 2.612,
+     "end": 2.682
+    },
+    {
+     "text": "preposição",
+     "start": 2.752,
+     "end": 3.402
+    },
+    {
+     "text": "a,",
+     "start": 3.471,
+     "end": 3.727
+    },
+    {
+     "text": "mais",
+     "start": 3.924,
+     "end": 4.156
+    },
+    {
+     "text": "o",
+     "start": 4.203,
+     "end": 4.226
+    },
+    {
+     "text": "artigo",
+     "start": 4.261,
+     "end": 4.725
+    },
+    {
+     "text": "a",
+     "start": 4.865,
+     "end": 4.969
+    },
+    {
+     "text": "de",
+     "start": 5.039,
+     "end": 5.097
+    },
+    {
+     "text": "a",
+     "start": 5.12,
+     "end": 5.143
+    },
+    {
+     "text": "viatura,",
+     "start": 5.178,
+     "end": 5.782
+    },
+    {
+     "text": "vira",
+     "start": 6.002,
+     "end": 6.211
+    },
+    {
+     "text": "crase.",
+     "start": 6.258,
+     "end": 7.105
+    }
+   ]
+  },
+  "g4": {
+   "arquivo": "voz-port-crase/g4.mp3",
+   "texto": "A pegadinha: não tem crase em palavra repetida, frente a frente. Nem antes de verbo: começou a estudar. Nem antes de pronome pessoal: entreguei a ele.",
+   "velocidade": 1.08,
+   "duracao": 10.031,
+   "fala_fim": 9.985,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "pegadinha:",
+     "start": 0.174,
+     "end": 0.743
+    },
+    {
+     "text": "não",
+     "start": 0.906,
+     "end": 1.068
+    },
+    {
+     "text": "tem",
+     "start": 1.115,
+     "end": 1.242
+    },
+    {
+     "text": "crase",
+     "start": 1.289,
+     "end": 1.544
+    },
+    {
+     "text": "em",
+     "start": 1.567,
+     "end": 1.625
+    },
+    {
+     "text": "palavra",
+     "start": 1.672,
+     "end": 2.009
+    },
+    {
+     "text": "repetida,",
+     "start": 2.043,
+     "end": 2.694
+    },
+    {
+     "text": "frente",
+     "start": 3.1,
+     "end": 3.39
+    },
+    {
+     "text": "a",
+     "start": 3.413,
+     "end": 3.437
+    },
+    {
+     "text": "frente.",
+     "start": 3.495,
+     "end": 3.924
+    },
+    {
+     "text": "Nem",
+     "start": 4.331,
+     "end": 4.493
+    },
+    {
+     "text": "antes",
+     "start": 4.516,
+     "end": 4.656
+    },
+    {
+     "text": "de",
+     "start": 4.69,
+     "end": 4.76
+    },
+    {
+     "text": "verbo:",
+     "start": 4.83,
+     "end": 5.248
+    },
+    {
+     "text": "começou",
+     "start": 5.654,
+     "end": 6.014
+    },
+    {
+     "text": "a",
+     "start": 6.037,
+     "end": 6.06
+    },
+    {
+     "text": "estudar.",
+     "start": 6.084,
+     "end": 6.629
+    },
+    {
+     "text": "Nem",
+     "start": 6.989,
+     "end": 7.152
+    },
+    {
+     "text": "antes",
+     "start": 7.187,
+     "end": 7.326
+    },
+    {
+     "text": "de",
+     "start": 7.361,
+     "end": 7.419
+    },
+    {
+     "text": "pronome",
+     "start": 7.477,
+     "end": 7.814
+    },
+    {
+     "text": "pessoal:",
+     "start": 7.86,
+     "end": 8.406
+    },
+    {
+     "text": "entreguei",
+     "start": 8.661,
+     "end": 9.137
+    },
+    {
+     "text": "a",
+     "start": 9.183,
+     "end": 9.218
+    },
+    {
+     "text": "ele.",
+     "start": 9.288,
+     "end": 9.985
+    }
+   ]
+  },
+  "g5": {
+   "arquivo": "voz-port-crase/g5.mp3",
+   "texto": "E na plataforma de simulados da Operação Aprovação, cada questão vem assim: gabarito, comentário e a pegadinha da banca.",
+   "velocidade": 1.08,
+   "duracao": 7.471,
+   "fala_fim": 7.43,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "na",
+     "start": 0.174,
+     "end": 0.232
+    },
+    {
+     "text": "plataforma",
+     "start": 0.267,
+     "end": 0.801
+    },
+    {
+     "text": "de",
+     "start": 0.836,
+     "end": 0.882
+    },
+    {
+     "text": "simulados",
+     "start": 0.917,
+     "end": 1.428
+    },
+    {
+     "text": "da",
+     "start": 1.474,
+     "end": 1.533
+    },
+    {
+     "text": "Operação",
+     "start": 1.556,
+     "end": 1.962
+    },
+    {
+     "text": "Aprovação,",
+     "start": 1.985,
+     "end": 2.682
+    },
+    {
+     "text": "cada",
+     "start": 2.937,
+     "end": 3.158
+    },
+    {
+     "text": "questão",
+     "start": 3.193,
+     "end": 3.483
+    },
+    {
+     "text": "vem",
+     "start": 3.518,
+     "end": 3.634
+    },
+    {
+     "text": "assim:",
+     "start": 3.68,
+     "end": 4.029
+    },
+    {
+     "text": "gabarito,",
+     "start": 4.389,
+     "end": 4.992
+    },
+    {
+     "text": "comentário",
+     "start": 5.213,
+     "end": 5.828
+    },
+    {
+     "text": "e",
+     "start": 5.898,
+     "end": 6.002
+    },
+    {
+     "text": "a",
+     "start": 6.049,
+     "end": 6.072
+    },
+    {
+     "text": "pegadinha",
+     "start": 6.107,
+     "end": 6.525
+    },
+    {
+     "text": "da",
+     "start": 6.571,
+     "end": 6.641
+    },
+    {
+     "text": "banca.",
+     "start": 6.687,
+     "end": 7.43
+    }
+   ]
+  },
+  "g6": {
+   "arquivo": "voz-port-crase/g6.mp3",
+   "texto": "Salva pra revisar antes da prova e segue o perfil pra próxima questão.",
+   "velocidade": 1.08,
+   "duracao": 3.84,
+   "fala_fim": 3.808,
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "pra",
+     "start": 0.348,
+     "end": 0.453
+    },
+    {
+     "text": "revisar",
+     "start": 0.488,
+     "end": 0.766
+    },
+    {
+     "text": "antes",
+     "start": 0.801,
+     "end": 0.929
+    },
+    {
+     "text": "da",
+     "start": 0.952,
+     "end": 1.022
+    },
+    {
+     "text": "prova",
+     "start": 1.068,
+     "end": 1.416
+    },
+    {
+     "text": "e",
+     "start": 1.718,
+     "end": 1.858
+    },
+    {
+     "text": "segue",
+     "start": 1.927,
+     "end": 2.171
+    },
+    {
+     "text": "o",
+     "start": 2.218,
+     "end": 2.276
+    },
+    {
+     "text": "perfil",
+     "start": 2.322,
+     "end": 2.647
+    },
+    {
+     "text": "pra",
+     "start": 2.682,
+     "end": 2.798
+    },
+    {
+     "text": "próxima",
+     "start": 2.833,
+     "end": 3.123
+    },
+    {
+     "text": "questão.",
+     "start": 3.17,
+     "end": 3.808
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

@@ -1,0 +1,886 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "p2": {
+   "arquivo": "voz-anuncio-pmsp/final/p2.wav",
+   "duracao": 5.845,
+   "texto": "As inscrições vão até vinte e dois de dezembro. A prova é dia vinte e oito de fevereiro, em São Paulo e em quatorze capitais.",
+   "palavras": [
+    {
+     "text": "As",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "inscrições",
+     "start": 0.197,
+     "end": 0.662
+    },
+    {
+     "text": "vão",
+     "start": 0.697,
+     "end": 0.813
+    },
+    {
+     "text": "até",
+     "start": 0.848,
+     "end": 0.975
+    },
+    {
+     "text": "vinte",
+     "start": 1.045,
+     "end": 1.312
+    },
+    {
+     "text": "e",
+     "start": 1.335,
+     "end": 1.358
+    },
+    {
+     "text": "dois",
+     "start": 1.393,
+     "end": 1.567
+    },
+    {
+     "text": "de",
+     "start": 1.602,
+     "end": 1.66
+    },
+    {
+     "text": "dezembro.",
+     "start": 1.707,
+     "end": 2.165
+    },
+    {
+     "text": "A",
+     "start": 2.213,
+     "end": 2.283
+    },
+    {
+     "text": "prova",
+     "start": 2.352,
+     "end": 2.573
+    },
+    {
+     "text": "é",
+     "start": 2.596,
+     "end": 2.619
+    },
+    {
+     "text": "dia",
+     "start": 2.654,
+     "end": 2.77
+    },
+    {
+     "text": "vinte",
+     "start": 2.84,
+     "end": 3.153
+    },
+    {
+     "text": "e",
+     "start": 3.176,
+     "end": 3.211
+    },
+    {
+     "text": "oito",
+     "start": 3.246,
+     "end": 3.455
+    },
+    {
+     "text": "de",
+     "start": 3.49,
+     "end": 3.536
+    },
+    {
+     "text": "fevereiro,",
+     "start": 3.583,
+     "end": 4.082
+    },
+    {
+     "text": "em",
+     "start": 4.105,
+     "end": 4.152
+    },
+    {
+     "text": "São",
+     "start": 4.187,
+     "end": 4.349
+    },
+    {
+     "text": "Paulo",
+     "start": 4.384,
+     "end": 4.663
+    },
+    {
+     "text": "e",
+     "start": 4.686,
+     "end": 4.721
+    },
+    {
+     "text": "em",
+     "start": 4.744,
+     "end": 4.802
+    },
+    {
+     "text": "quatorze",
+     "start": 4.848,
+     "end": 5.278
+    },
+    {
+     "text": "capitais.",
+     "start": 5.313,
+     "end": 5.845
+    }
+   ]
+  },
+  "p3": {
+   "arquivo": "voz-anuncio-pmsp/final/p3.wav",
+   "duracao": 9.353,
+   "texto": "A banca é a Vunesp: sessenta questões. Português, Matemática, Conhecimentos Gerais, Informática e Administração Pública. Aqui você treina no padrão Vunesp, com gabarito comentado.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "banca",
+     "start": 0.163,
+     "end": 0.406
+    },
+    {
+     "text": "é",
+     "start": 0.511,
+     "end": 0.569
+    },
+    {
+     "text": "a",
+     "start": 0.627,
+     "end": 0.65
+    },
+    {
+     "text": "Vunesp:",
+     "start": 0.685,
+     "end": 1.242
+    },
+    {
+     "text": "sessenta",
+     "start": 1.396,
+     "end": 1.756
+    },
+    {
+     "text": "questões.",
+     "start": 1.791,
+     "end": 2.394
+    },
+    {
+     "text": "Português,",
+     "start": 2.458,
+     "end": 3.05
+    },
+    {
+     "text": "Matemática,",
+     "start": 3.108,
+     "end": 3.774
+    },
+    {
+     "text": "Conhecimentos",
+     "start": 3.823,
+     "end": 4.276
+    },
+    {
+     "text": "Gerais,",
+     "start": 4.299,
+     "end": 4.798
+    },
+    {
+     "text": "Informática",
+     "start": 4.833,
+     "end": 5.46
+    },
+    {
+     "text": "e",
+     "start": 5.495,
+     "end": 5.6
+    },
+    {
+     "text": "Administração",
+     "start": 5.646,
+     "end": 6.25
+    },
+    {
+     "text": "Pública.",
+     "start": 6.285,
+     "end": 6.672
+    },
+    {
+     "text": "Aqui",
+     "start": 6.767,
+     "end": 6.999
+    },
+    {
+     "text": "você",
+     "start": 7.034,
+     "end": 7.197
+    },
+    {
+     "text": "treina",
+     "start": 7.255,
+     "end": 7.464
+    },
+    {
+     "text": "no",
+     "start": 7.499,
+     "end": 7.568
+    },
+    {
+     "text": "padrão",
+     "start": 7.603,
+     "end": 7.87
+    },
+    {
+     "text": "Vunesp,",
+     "start": 7.905,
+     "end": 8.404
+    },
+    {
+     "text": "com",
+     "start": 8.439,
+     "end": 8.543
+    },
+    {
+     "text": "gabarito",
+     "start": 8.59,
+     "end": 8.938
+    },
+    {
+     "text": "comentado.",
+     "start": 8.973,
+     "end": 9.353
+    }
+   ]
+  },
+  "p4": {
+   "arquivo": "voz-anuncio-pmsp/final/p4.wav",
+   "duracao": 4.943,
+   "texto": "Cada erro vai pro Caderno de Erros, e só sai quando você domina. E quando quiser apertar, tem o nível Caveira.",
+   "palavras": [
+    {
+     "text": "Cada",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "erro",
+     "start": 0.302,
+     "end": 0.453
+    },
+    {
+     "text": "vai",
+     "start": 0.488,
+     "end": 0.604
+    },
+    {
+     "text": "pro",
+     "start": 0.639,
+     "end": 0.731
+    },
+    {
+     "text": "Caderno",
+     "start": 0.755,
+     "end": 1.08
+    },
+    {
+     "text": "de",
+     "start": 1.126,
+     "end": 1.207
+    },
+    {
+     "text": "Erros,",
+     "start": 1.254,
+     "end": 1.586
+    },
+    {
+     "text": "e",
+     "start": 1.603,
+     "end": 1.684
+    },
+    {
+     "text": "só",
+     "start": 1.73,
+     "end": 1.823
+    },
+    {
+     "text": "sai",
+     "start": 1.904,
+     "end": 2.125
+    },
+    {
+     "text": "quando",
+     "start": 2.206,
+     "end": 2.415
+    },
+    {
+     "text": "você",
+     "start": 2.439,
+     "end": 2.589
+    },
+    {
+     "text": "domina.",
+     "start": 2.647,
+     "end": 3.036
+    },
+    {
+     "text": "E",
+     "start": 3.084,
+     "end": 3.142
+    },
+    {
+     "text": "quando",
+     "start": 3.2,
+     "end": 3.362
+    },
+    {
+     "text": "quiser",
+     "start": 3.385,
+     "end": 3.571
+    },
+    {
+     "text": "apertar,",
+     "start": 3.606,
+     "end": 4.122
+    },
+    {
+     "text": "tem",
+     "start": 4.176,
+     "end": 4.292
+    },
+    {
+     "text": "o",
+     "start": 4.315,
+     "end": 4.338
+    },
+    {
+     "text": "nível",
+     "start": 4.373,
+     "end": 4.582
+    },
+    {
+     "text": "Caveira.",
+     "start": 4.617,
+     "end": 4.944
+    }
+   ]
+  },
+  "p5": {
+   "arquivo": "voz-anuncio-pmsp/final/p5.wav",
+   "duracao": 7.355,
+   "texto": "Comece grátis: um simulado por mês. O plano anual sai por menos de um real por dia. E com o cupom lançamento quinze, você ganha quinze por cento de desconto.",
+   "palavras": [
+    {
+     "text": "Comece",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "grátis:",
+     "start": 0.348,
+     "end": 0.755
+    },
+    {
+     "text": "um",
+     "start": 0.871,
+     "end": 0.94
+    },
+    {
+     "text": "simulado",
+     "start": 0.975,
+     "end": 1.324
+    },
+    {
+     "text": "por",
+     "start": 1.358,
+     "end": 1.463
+    },
+    {
+     "text": "mês.",
+     "start": 1.521,
+     "end": 1.874
+    },
+    {
+     "text": "O",
+     "start": 1.93,
+     "end": 1.976
+    },
+    {
+     "text": "plano",
+     "start": 2.046,
+     "end": 2.243
+    },
+    {
+     "text": "anual",
+     "start": 2.266,
+     "end": 2.51
+    },
+    {
+     "text": "sai",
+     "start": 2.557,
+     "end": 2.673
+    },
+    {
+     "text": "por",
+     "start": 2.708,
+     "end": 2.824
+    },
+    {
+     "text": "menos",
+     "start": 2.893,
+     "end": 3.114
+    },
+    {
+     "text": "de",
+     "start": 3.149,
+     "end": 3.195
+    },
+    {
+     "text": "um",
+     "start": 3.242,
+     "end": 3.3
+    },
+    {
+     "text": "real",
+     "start": 3.346,
+     "end": 3.509
+    },
+    {
+     "text": "por",
+     "start": 3.567,
+     "end": 3.706
+    },
+    {
+     "text": "dia.",
+     "start": 3.764,
+     "end": 4.062
+    },
+    {
+     "text": "E",
+     "start": 4.086,
+     "end": 4.191
+    },
+    {
+     "text": "com",
+     "start": 4.26,
+     "end": 4.376
+    },
+    {
+     "text": "o",
+     "start": 4.411,
+     "end": 4.434
+    },
+    {
+     "text": "cupom",
+     "start": 4.469,
+     "end": 4.725
+    },
+    {
+     "text": "lançamento",
+     "start": 4.748,
+     "end": 5.154
+    },
+    {
+     "text": "quinze,",
+     "start": 5.201,
+     "end": 5.616
+    },
+    {
+     "text": "você",
+     "start": 5.717,
+     "end": 5.891
+    },
+    {
+     "text": "ganha",
+     "start": 5.949,
+     "end": 6.123
+    },
+    {
+     "text": "quinze",
+     "start": 6.181,
+     "end": 6.414
+    },
+    {
+     "text": "por",
+     "start": 6.448,
+     "end": 6.553
+    },
+    {
+     "text": "cento",
+     "start": 6.588,
+     "end": 6.82
+    },
+    {
+     "text": "de",
+     "start": 6.855,
+     "end": 6.913
+    },
+    {
+     "text": "desconto.",
+     "start": 6.959,
+     "end": 7.355
+    }
+   ]
+  },
+  "p6": {
+   "arquivo": "voz-anuncio-pmsp/final/p6.wav",
+   "duracao": 3.609,
+   "texto": "Crie sua conta grátis e treine pra prova da PM de São Paulo. Esse concurso é nosso.",
+   "palavras": [
+    {
+     "text": "Crie",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "sua",
+     "start": 0.29,
+     "end": 0.395
+    },
+    {
+     "text": "conta",
+     "start": 0.43,
+     "end": 0.627
+    },
+    {
+     "text": "grátis",
+     "start": 0.662,
+     "end": 0.929
+    },
+    {
+     "text": "e",
+     "start": 0.987,
+     "end": 1.033
+    },
+    {
+     "text": "treine",
+     "start": 1.08,
+     "end": 1.312
+    },
+    {
+     "text": "pra",
+     "start": 1.347,
+     "end": 1.463
+    },
+    {
+     "text": "prova",
+     "start": 1.498,
+     "end": 1.683
+    },
+    {
+     "text": "da",
+     "start": 1.707,
+     "end": 1.776
+    },
+    {
+     "text": "PM",
+     "start": 1.811,
+     "end": 1.974
+    },
+    {
+     "text": "de",
+     "start": 2.009,
+     "end": 2.055
+    },
+    {
+     "text": "São",
+     "start": 2.09,
+     "end": 2.241
+    },
+    {
+     "text": "Paulo.",
+     "start": 2.276,
+     "end": 2.612
+    },
+    {
+     "text": "Esse",
+     "start": 2.682,
+     "end": 2.868
+    },
+    {
+     "text": "concurso",
+     "start": 2.891,
+     "end": 3.228
+    },
+    {
+     "text": "é",
+     "start": 3.251,
+     "end": 3.274
+    },
+    {
+     "text": "nosso.",
+     "start": 3.309,
+     "end": 3.609
+    }
+   ]
+  },
+  "s1": {
+   "arquivo": "voz-anuncio-pmsp/final/s1.wav",
+   "duracao": 4.318,
+   "texto": "Duas mil vagas na PM de São Paulo, com salário inicial de mais de cinco mil e quatrocentos reais.",
+   "palavras": [
+    {
+     "text": "Duas",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "mil",
+     "start": 0.255,
+     "end": 0.36
+    },
+    {
+     "text": "vagas",
+     "start": 0.395,
+     "end": 0.615
+    },
+    {
+     "text": "na",
+     "start": 0.65,
+     "end": 0.72
+    },
+    {
+     "text": "PM",
+     "start": 0.778,
+     "end": 1.022
+    },
+    {
+     "text": "de",
+     "start": 1.08,
+     "end": 1.126
+    },
+    {
+     "text": "São",
+     "start": 1.161,
+     "end": 1.312
+    },
+    {
+     "text": "Paulo,",
+     "start": 1.347,
+     "end": 1.648
+    },
+    {
+     "text": "com",
+     "start": 1.694,
+     "end": 1.81
+    },
+    {
+     "text": "salário",
+     "start": 1.857,
+     "end": 2.158
+    },
+    {
+     "text": "inicial",
+     "start": 2.182,
+     "end": 2.484
+    },
+    {
+     "text": "de",
+     "start": 2.518,
+     "end": 2.576
+    },
+    {
+     "text": "mais",
+     "start": 2.634,
+     "end": 2.82
+    },
+    {
+     "text": "de",
+     "start": 2.855,
+     "end": 2.913
+    },
+    {
+     "text": "cinco",
+     "start": 2.948,
+     "end": 3.215
+    },
+    {
+     "text": "mil",
+     "start": 3.25,
+     "end": 3.378
+    },
+    {
+     "text": "e",
+     "start": 3.412,
+     "end": 3.447
+    },
+    {
+     "text": "quatrocentos",
+     "start": 3.482,
+     "end": 3.935
+    },
+    {
+     "text": "reais.",
+     "start": 3.97,
+     "end": 4.318
+    }
+   ]
+  },
+  "s2": {
+   "arquivo": "voz-anuncio-pmsp/final/s2.wav",
+   "duracao": 4.056,
+   "texto": "PM de São Paulo: duas mil vagas, e você pode fazer a prova em quatorze capitais.",
+   "palavras": [
+    {
+     "text": "PM",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "de",
+     "start": 0.302,
+     "end": 0.36
+    },
+    {
+     "text": "São",
+     "start": 0.395,
+     "end": 0.534
+    },
+    {
+     "text": "Paulo:",
+     "start": 0.569,
+     "end": 0.977
+    },
+    {
+     "text": "duas",
+     "start": 1.085,
+     "end": 1.329
+    },
+    {
+     "text": "mil",
+     "start": 1.376,
+     "end": 1.503
+    },
+    {
+     "text": "vagas,",
+     "start": 1.55,
+     "end": 1.979
+    },
+    {
+     "text": "e",
+     "start": 2.014,
+     "end": 2.049
+    },
+    {
+     "text": "você",
+     "start": 2.095,
+     "end": 2.246
+    },
+    {
+     "text": "pode",
+     "start": 2.304,
+     "end": 2.444
+    },
+    {
+     "text": "fazer",
+     "start": 2.479,
+     "end": 2.687
+    },
+    {
+     "text": "a",
+     "start": 2.722,
+     "end": 2.746
+    },
+    {
+     "text": "prova",
+     "start": 2.792,
+     "end": 3.001
+    },
+    {
+     "text": "em",
+     "start": 3.024,
+     "end": 3.071
+    },
+    {
+     "text": "quatorze",
+     "start": 3.105,
+     "end": 3.5
+    },
+    {
+     "text": "capitais.",
+     "start": 3.535,
+     "end": 4.056
+    }
+   ]
+  },
+  "s3": {
+   "arquivo": "voz-anuncio-pmsp/final/s3.wav",
+   "duracao": 3.291,
+   "texto": "Saiu o edital da PM de São Paulo: duas mil vagas pra Aluno-Soldado.",
+   "palavras": [
+    {
+     "text": "Saiu",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "o",
+     "start": 0.279,
+     "end": 0.302
+    },
+    {
+     "text": "edital",
+     "start": 0.337,
+     "end": 0.639
+    },
+    {
+     "text": "da",
+     "start": 0.673,
+     "end": 0.743
+    },
+    {
+     "text": "PM",
+     "start": 0.789,
+     "end": 1.057
+    },
+    {
+     "text": "de",
+     "start": 1.126,
+     "end": 1.173
+    },
+    {
+     "text": "São",
+     "start": 1.196,
+     "end": 1.347
+    },
+    {
+     "text": "Paulo:",
+     "start": 1.382,
+     "end": 1.724
+    },
+    {
+     "text": "duas",
+     "start": 1.83,
+     "end": 2.004
+    },
+    {
+     "text": "mil",
+     "start": 2.051,
+     "end": 2.167
+    },
+    {
+     "text": "vagas",
+     "start": 2.202,
+     "end": 2.469
+    },
+    {
+     "text": "pra",
+     "start": 2.527,
+     "end": 2.643
+    },
+    {
+     "text": "Aluno-Soldado.",
+     "start": 2.666,
+     "end": 3.291
+    }
+   ]
+  }
+ }
+}

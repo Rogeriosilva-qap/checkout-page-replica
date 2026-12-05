@@ -1,0 +1,1506 @@
+{
+ "cenas": {
+  "n1": {
+   "arquivo": "voz-promo/n1.mp3",
+   "texto": "Você estuda. Mas sabe o que a sua banca cobra?",
+   "velocidade": 1.0,
+   "duracao": 2.821,
+   "fala_fim": 2.786,
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "estuda.",
+     "start": 0.313,
+     "end": 0.743
+    },
+    {
+     "text": "Mas",
+     "start": 1.184,
+     "end": 1.312
+    },
+    {
+     "text": "sabe",
+     "start": 1.335,
+     "end": 1.486
+    },
+    {
+     "text": "o",
+     "start": 1.509,
+     "end": 1.533
+    },
+    {
+     "text": "que",
+     "start": 1.556,
+     "end": 1.625
+    },
+    {
+     "text": "a",
+     "start": 1.66,
+     "end": 1.683
+    },
+    {
+     "text": "sua",
+     "start": 1.718,
+     "end": 1.834
+    },
+    {
+     "text": "banca",
+     "start": 1.869,
+     "end": 2.101
+    },
+    {
+     "text": "cobra?",
+     "start": 2.148,
+     "end": 2.786
+    }
+   ]
+  },
+  "n2": {
+   "arquivo": "voz-promo/n2.mp3",
+   "texto": "Questão genérica não aprova. Pegadinha sem explicação derruba.",
+   "velocidade": 1.12,
+   "duracao": 4.18,
+   "fala_fim": 4.133,
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "genérica",
+     "start": 0.43,
+     "end": 0.894
+    },
+    {
+     "text": "não",
+     "start": 0.94,
+     "end": 1.045
+    },
+    {
+     "text": "aprova.",
+     "start": 1.08,
+     "end": 1.567
+    },
+    {
+     "text": "Pegadinha",
+     "start": 1.788,
+     "end": 2.194
+    },
+    {
+     "text": "sem",
+     "start": 2.229,
+     "end": 2.345
+    },
+    {
+     "text": "explicação",
+     "start": 2.368,
+     "end": 2.914
+    },
+    {
+     "text": "derruba.",
+     "start": 2.961,
+     "end": 4.133
+    }
+   ]
+  },
+  "n3": {
+   "arquivo": "voz-promo/n3.mp3",
+   "texto": "Chegou a Operação Aprovação: simulados táticos para concurso policial.",
+   "velocidade": 1.12,
+   "duracao": 4.206,
+   "fala_fim": 4.18,
+   "palavras": [
+    {
+     "text": "Chegou",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "a",
+     "start": 0.337,
+     "end": 0.36
+    },
+    {
+     "text": "Operação",
+     "start": 0.395,
+     "end": 0.813
+    },
+    {
+     "text": "Aprovação:",
+     "start": 0.848,
+     "end": 1.451
+    },
+    {
+     "text": "simulados",
+     "start": 1.741,
+     "end": 2.171
+    },
+    {
+     "text": "táticos",
+     "start": 2.229,
+     "end": 2.601
+    },
+    {
+     "text": "para",
+     "start": 2.659,
+     "end": 2.798
+    },
+    {
+     "text": "concurso",
+     "start": 2.833,
+     "end": 3.204
+    },
+    {
+     "text": "policial.",
+     "start": 3.239,
+     "end": 4.18
+    }
+   ]
+  },
+  "a1": {
+   "arquivo": "voz-promo/a1.mp3",
+   "texto": "Simulados no estilo da banca do seu edital.",
+   "velocidade": 1.12,
+   "duracao": 3.004,
+   "fala_fim": 2.972,
+   "palavras": [
+    {
+     "text": "Simulados",
+     "start": 0.0,
+     "end": 0.662
+    },
+    {
+     "text": "no",
+     "start": 0.813,
+     "end": 0.894
+    },
+    {
+     "text": "estilo",
+     "start": 0.94,
+     "end": 1.3
+    },
+    {
+     "text": "da",
+     "start": 1.347,
+     "end": 1.428
+    },
+    {
+     "text": "banca",
+     "start": 1.486,
+     "end": 1.73
+    },
+    {
+     "text": "do",
+     "start": 1.765,
+     "end": 1.834
+    },
+    {
+     "text": "seu",
+     "start": 1.881,
+     "end": 2.009
+    },
+    {
+     "text": "edital.",
+     "start": 2.043,
+     "end": 2.972
+    }
+   ]
+  },
+  "a2": {
+   "arquivo": "voz-promo/a2.mp3",
+   "texto": "Mais de quarenta e quatro mil questões, revisadas uma a uma.",
+   "velocidade": 1.12,
+   "duracao": 3.474,
+   "fala_fim": 3.437,
+   "palavras": [
+    {
+     "text": "Mais",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "de",
+     "start": 0.221,
+     "end": 0.279
+    },
+    {
+     "text": "quarenta",
+     "start": 0.325,
+     "end": 0.697
+    },
+    {
+     "text": "e",
+     "start": 0.72,
+     "end": 0.755
+    },
+    {
+     "text": "quatro",
+     "start": 0.789,
+     "end": 1.033
+    },
+    {
+     "text": "mil",
+     "start": 1.068,
+     "end": 1.173
+    },
+    {
+     "text": "questões,",
+     "start": 1.207,
+     "end": 1.741
+    },
+    {
+     "text": "revisadas",
+     "start": 1.8,
+     "end": 2.287
+    },
+    {
+     "text": "uma",
+     "start": 2.368,
+     "end": 2.554
+    },
+    {
+     "text": "a",
+     "start": 2.635,
+     "end": 2.74
+    },
+    {
+     "text": "uma.",
+     "start": 2.786,
+     "end": 3.437
+    }
+   ]
+  },
+  "a3": {
+   "arquivo": "voz-promo/a3.mp3",
+   "texto": "Gabarito comentado: a lei, o porquê e a pegadinha.",
+   "velocidade": 1.12,
+   "duracao": 3.422,
+   "fala_fim": 3.39,
+   "palavras": [
+    {
+     "text": "Gabarito",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "comentado:",
+     "start": 0.43,
+     "end": 0.975
+    },
+    {
+     "text": "a",
+     "start": 1.091,
+     "end": 1.161
+    },
+    {
+     "text": "lei,",
+     "start": 1.231,
+     "end": 1.509
+    },
+    {
+     "text": "o",
+     "start": 1.591,
+     "end": 1.66
+    },
+    {
+     "text": "porquê",
+     "start": 1.707,
+     "end": 2.067
+    },
+    {
+     "text": "e",
+     "start": 2.206,
+     "end": 2.31
+    },
+    {
+     "text": "a",
+     "start": 2.357,
+     "end": 2.38
+    },
+    {
+     "text": "pegadinha.",
+     "start": 2.426,
+     "end": 3.39
+    }
+   ]
+  },
+  "a4": {
+   "arquivo": "voz-promo/a4.mp3",
+   "texto": "Cadastre o seu edital em PDF.",
+   "velocidade": 1.12,
+   "duracao": 2.638,
+   "fala_fim": 2.601,
+   "palavras": [
+    {
+     "text": "Cadastre",
+     "start": 0.0,
+     "end": 0.534
+    },
+    {
+     "text": "o",
+     "start": 0.557,
+     "end": 0.58
+    },
+    {
+     "text": "seu",
+     "start": 0.639,
+     "end": 0.813
+    },
+    {
+     "text": "edital",
+     "start": 0.859,
+     "end": 1.231
+    },
+    {
+     "text": "em",
+     "start": 1.335,
+     "end": 1.474
+    },
+    {
+     "text": "PDF.",
+     "start": 1.556,
+     "end": 2.601
+    }
+   ]
+  },
+  "a5": {
+   "arquivo": "voz-promo/a5.mp3",
+   "texto": "Prova impressa, com cartão-resposta e QR Code.",
+   "velocidade": 1.12,
+   "duracao": 3.161,
+   "fala_fim": 3.111,
+   "palavras": [
+    {
+     "text": "Prova",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "impressa,",
+     "start": 0.232,
+     "end": 0.731
+    },
+    {
+     "text": "com",
+     "start": 0.836,
+     "end": 0.964
+    },
+    {
+     "text": "cartão-resposta",
+     "start": 1.01,
+     "end": 1.8
+    },
+    {
+     "text": "e",
+     "start": 1.846,
+     "end": 1.962
+    },
+    {
+     "text": "QR",
+     "start": 2.009,
+     "end": 2.229
+    },
+    {
+     "text": "Code.",
+     "start": 2.334,
+     "end": 3.111
+    }
+   ]
+  },
+  "a6": {
+   "arquivo": "voz-promo/a6.mp3",
+   "texto": "Correção pela câmera do celular.",
+   "velocidade": 1.12,
+   "duracao": 1.567,
+   "fala_fim": 1.533,
+   "palavras": [
+    {
+     "text": "Correção",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "pela",
+     "start": 0.418,
+     "end": 0.58
+    },
+    {
+     "text": "câmera",
+     "start": 0.627,
+     "end": 0.859
+    },
+    {
+     "text": "do",
+     "start": 0.906,
+     "end": 0.952
+    },
+    {
+     "text": "celular.",
+     "start": 0.975,
+     "end": 1.533
+    }
+   ]
+  },
+  "a7": {
+   "arquivo": "voz-promo/a7.mp3",
+   "texto": "Caderno de Erros e Modo Redenção.",
+   "velocidade": 1.12,
+   "duracao": 2.116,
+   "fala_fim": 2.09,
+   "palavras": [
+    {
+     "text": "Caderno",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "de",
+     "start": 0.43,
+     "end": 0.522
+    },
+    {
+     "text": "Erros",
+     "start": 0.569,
+     "end": 0.789
+    },
+    {
+     "text": "e",
+     "start": 0.894,
+     "end": 0.964
+    },
+    {
+     "text": "Modo",
+     "start": 1.033,
+     "end": 1.277
+    },
+    {
+     "text": "Redenção.",
+     "start": 1.312,
+     "end": 2.09
+    }
+   ]
+  },
+  "a8": {
+   "arquivo": "voz-promo/a8.mp3",
+   "texto": "Flashcards com missão do dia.",
+   "velocidade": 1.12,
+   "duracao": 1.933,
+   "fala_fim": 1.904,
+   "palavras": [
+    {
+     "text": "Flashcards",
+     "start": 0.0,
+     "end": 0.65
+    },
+    {
+     "text": "com",
+     "start": 0.708,
+     "end": 0.824
+    },
+    {
+     "text": "missão",
+     "start": 0.859,
+     "end": 1.138
+    },
+    {
+     "text": "do",
+     "start": 1.173,
+     "end": 1.242
+    },
+    {
+     "text": "dia.",
+     "start": 1.289,
+     "end": 1.904
+    }
+   ]
+  },
+  "a9": {
+   "arquivo": "voz-promo/a9.mp3",
+   "texto": "Raio-X Tático por matéria.",
+   "velocidade": 1.12,
+   "duracao": 1.75,
+   "fala_fim": 1.718,
+   "palavras": [
+    {
+     "text": "Raio-X",
+     "start": 0.0,
+     "end": 0.511
+    },
+    {
+     "text": "Tático",
+     "start": 0.592,
+     "end": 0.929
+    },
+    {
+     "text": "por",
+     "start": 0.975,
+     "end": 1.08
+    },
+    {
+     "text": "matéria.",
+     "start": 1.126,
+     "end": 1.718
+    }
+   ]
+  },
+  "a10": {
+   "arquivo": "voz-promo/a10.mp3",
+   "texto": "Bússola Tática: o que a sua banca mais cobra.",
+   "velocidade": 1.12,
+   "duracao": 3.291,
+   "fala_fim": 3.251,
+   "palavras": [
+    {
+     "text": "Bússola",
+     "start": 0.0,
+     "end": 0.476
+    },
+    {
+     "text": "Tática:",
+     "start": 1.196,
+     "end": 1.707
+    },
+    {
+     "text": "o",
+     "start": 1.811,
+     "end": 1.881
+    },
+    {
+     "text": "que",
+     "start": 1.927,
+     "end": 1.997
+    },
+    {
+     "text": "a",
+     "start": 2.02,
+     "end": 2.043
+    },
+    {
+     "text": "sua",
+     "start": 2.09,
+     "end": 2.206
+    },
+    {
+     "text": "banca",
+     "start": 2.252,
+     "end": 2.45
+    },
+    {
+     "text": "mais",
+     "start": 2.496,
+     "end": 2.647
+    },
+    {
+     "text": "cobra.",
+     "start": 2.705,
+     "end": 3.251
+    }
+   ]
+  },
+  "a11": {
+   "arquivo": "voz-promo/a11.mp3",
+   "texto": "Correção de redação por foto.",
+   "velocidade": 1.12,
+   "duracao": 1.907,
+   "fala_fim": 1.858,
+   "palavras": [
+    {
+     "text": "Correção",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "de",
+     "start": 0.406,
+     "end": 0.464
+    },
+    {
+     "text": "redação",
+     "start": 0.499,
+     "end": 0.859
+    },
+    {
+     "text": "por",
+     "start": 0.894,
+     "end": 1.01
+    },
+    {
+     "text": "foto.",
+     "start": 1.068,
+     "end": 1.858
+    }
+   ]
+  },
+  "a12": {
+   "arquivo": "voz-promo/a12.mp3",
+   "texto": "Ranking Nacional.",
+   "velocidade": 1.12,
+   "duracao": 1.019,
+   "fala_fim": 0.975,
+   "palavras": [
+    {
+     "text": "Ranking",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "Nacional.",
+     "start": 0.337,
+     "end": 0.975
+    }
+   ]
+  },
+  "a13": {
+   "arquivo": "voz-promo/a13.mp3",
+   "texto": "E o QG, a Área do Combatente.",
+   "velocidade": 1.12,
+   "duracao": 1.985,
+   "fala_fim": 1.95,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "o",
+     "start": 0.139,
+     "end": 0.174
+    },
+    {
+     "text": "QG,",
+     "start": 0.221,
+     "end": 0.697
+    },
+    {
+     "text": "a",
+     "start": 0.813,
+     "end": 0.882
+    },
+    {
+     "text": "Área",
+     "start": 0.929,
+     "end": 1.138
+    },
+    {
+     "text": "do",
+     "start": 1.173,
+     "end": 1.242
+    },
+    {
+     "text": "Combatente.",
+     "start": 1.289,
+     "end": 1.95
+    }
+   ]
+  },
+  "e1": {
+   "arquivo": "voz-promo/e1.mp3",
+   "texto": "Em breve: Cronograma Tático, montado pela data da sua prova.",
+   "velocidade": 1.12,
+   "duracao": 3.997,
+   "fala_fim": 3.947,
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "breve:",
+     "start": 0.232,
+     "end": 0.708
+    },
+    {
+     "text": "Cronograma",
+     "start": 0.952,
+     "end": 1.474
+    },
+    {
+     "text": "Tático,",
+     "start": 1.533,
+     "end": 1.974
+    },
+    {
+     "text": "montado",
+     "start": 2.125,
+     "end": 2.496
+    },
+    {
+     "text": "pela",
+     "start": 2.531,
+     "end": 2.682
+    },
+    {
+     "text": "data",
+     "start": 2.74,
+     "end": 3.007
+    },
+    {
+     "text": "da",
+     "start": 3.053,
+     "end": 3.123
+    },
+    {
+     "text": "sua",
+     "start": 3.17,
+     "end": 3.309
+    },
+    {
+     "text": "prova.",
+     "start": 3.355,
+     "end": 3.947
+    }
+   ]
+  },
+  "e2": {
+   "arquivo": "voz-promo/e2.mp3",
+   "texto": "E o Planejamento do Táfi, integrado ao seu cronograma.",
+   "velocidade": 1.12,
+   "duracao": 2.821,
+   "fala_fim": 2.786,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "o",
+     "start": 0.128,
+     "end": 0.151
+    },
+    {
+     "text": "Planejamento",
+     "start": 0.197,
+     "end": 0.72
+    },
+    {
+     "text": "do",
+     "start": 0.766,
+     "end": 0.836
+    },
+    {
+     "text": "Táfi,",
+     "start": 0.882,
+     "end": 1.207
+    },
+    {
+     "text": "integrado",
+     "start": 1.358,
+     "end": 1.8
+    },
+    {
+     "text": "ao",
+     "start": 1.823,
+     "end": 1.869
+    },
+    {
+     "text": "seu",
+     "start": 1.904,
+     "end": 2.009
+    },
+    {
+     "text": "cronograma.",
+     "start": 2.043,
+     "end": 2.786
+    }
+   ]
+  },
+  "p1": {
+   "arquivo": "voz-promo/p1.mp3",
+   "texto": "Tem plano gratuito, com um simulado por mês. E os planos mensal, semestral, anual por noventa e cinco centavos por dia, e simulado avulso.",
+   "velocidade": 1.12,
+   "duracao": 8.202,
+   "fala_fim": 8.173,
+   "palavras": [
+    {
+     "text": "Tem",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "plano",
+     "start": 0.186,
+     "end": 0.372
+    },
+    {
+     "text": "gratuito,",
+     "start": 0.406,
+     "end": 0.871
+    },
+    {
+     "text": "com",
+     "start": 0.917,
+     "end": 1.057
+    },
+    {
+     "text": "um",
+     "start": 1.08,
+     "end": 1.126
+    },
+    {
+     "text": "simulado",
+     "start": 1.173,
+     "end": 1.579
+    },
+    {
+     "text": "por",
+     "start": 1.614,
+     "end": 1.707
+    },
+    {
+     "text": "mês.",
+     "start": 1.753,
+     "end": 2.136
+    },
+    {
+     "text": "E",
+     "start": 2.473,
+     "end": 2.543
+    },
+    {
+     "text": "os",
+     "start": 2.589,
+     "end": 2.647
+    },
+    {
+     "text": "planos",
+     "start": 2.694,
+     "end": 2.926
+    },
+    {
+     "text": "mensal,",
+     "start": 2.972,
+     "end": 3.402
+    },
+    {
+     "text": "semestral,",
+     "start": 3.448,
+     "end": 4.156
+    },
+    {
+     "text": "anual",
+     "start": 4.261,
+     "end": 4.644
+    },
+    {
+     "text": "por",
+     "start": 4.69,
+     "end": 4.83
+    },
+    {
+     "text": "noventa",
+     "start": 4.888,
+     "end": 5.213
+    },
+    {
+     "text": "e",
+     "start": 5.236,
+     "end": 5.259
+    },
+    {
+     "text": "cinco",
+     "start": 5.294,
+     "end": 5.55
+    },
+    {
+     "text": "centavos",
+     "start": 5.573,
+     "end": 5.991
+    },
+    {
+     "text": "por",
+     "start": 6.037,
+     "end": 6.177
+    },
+    {
+     "text": "dia,",
+     "start": 6.235,
+     "end": 6.618
+    },
+    {
+     "text": "e",
+     "start": 6.838,
+     "end": 6.943
+    },
+    {
+     "text": "simulado",
+     "start": 6.989,
+     "end": 7.338
+    },
+    {
+     "text": "avulso.",
+     "start": 7.361,
+     "end": 8.173
+    }
+   ]
+  },
+  "c1": {
+   "arquivo": "voz-promo/c1.mp3",
+   "texto": "Lançamento dia três de dezembro. Use o cupom do seu parceiro e garanta condição especial. Sua aprovação é uma operação. Comece a sua.",
+   "velocidade": 1.12,
+   "duracao": 7.784,
+   "fala_fim": 7.755,
+   "palavras": [
+    {
+     "text": "Lançamento",
+     "start": 0.0,
+     "end": 0.534
+    },
+    {
+     "text": "dia",
+     "start": 0.58,
+     "end": 0.731
+    },
+    {
+     "text": "três",
+     "start": 0.778,
+     "end": 0.998
+    },
+    {
+     "text": "de",
+     "start": 1.022,
+     "end": 1.08
+    },
+    {
+     "text": "dezembro.",
+     "start": 1.126,
+     "end": 1.649
+    },
+    {
+     "text": "Use",
+     "start": 1.788,
+     "end": 1.985
+    },
+    {
+     "text": "o",
+     "start": 2.009,
+     "end": 2.032
+    },
+    {
+     "text": "cupom",
+     "start": 2.067,
+     "end": 2.31
+    },
+    {
+     "text": "do",
+     "start": 2.334,
+     "end": 2.392
+    },
+    {
+     "text": "seu",
+     "start": 2.426,
+     "end": 2.543
+    },
+    {
+     "text": "parceiro",
+     "start": 2.589,
+     "end": 3.019
+    },
+    {
+     "text": "e",
+     "start": 3.042,
+     "end": 3.065
+    },
+    {
+     "text": "garanta",
+     "start": 3.1,
+     "end": 3.39
+    },
+    {
+     "text": "condição",
+     "start": 3.437,
+     "end": 3.738
+    },
+    {
+     "text": "especial.",
+     "start": 3.762,
+     "end": 4.354
+    },
+    {
+     "text": "Sua",
+     "start": 4.644,
+     "end": 4.795
+    },
+    {
+     "text": "aprovação",
+     "start": 4.818,
+     "end": 5.259
+    },
+    {
+     "text": "é",
+     "start": 5.294,
+     "end": 5.341
+    },
+    {
+     "text": "uma",
+     "start": 5.375,
+     "end": 5.48
+    },
+    {
+     "text": "operação.",
+     "start": 5.515,
+     "end": 6.118
+    },
+    {
+     "text": "Comece",
+     "start": 6.177,
+     "end": 6.444
+    },
+    {
+     "text": "a",
+     "start": 6.467,
+     "end": 6.49
+    },
+    {
+     "text": "sua.",
+     "start": 6.536,
+     "end": 7.755
+    }
+   ]
+  },
+  "x1": {
+   "arquivo": "voz-promo/x1.mp3",
+   "texto": "Você sabe o que a sua banca cobra?",
+   "velocidade": 1.12,
+   "duracao": 1.985,
+   "fala_fim": 1.95,
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "sabe",
+     "start": 0.267,
+     "end": 0.43
+    },
+    {
+     "text": "o",
+     "start": 0.453,
+     "end": 0.476
+    },
+    {
+     "text": "que",
+     "start": 0.522,
+     "end": 0.604
+    },
+    {
+     "text": "a",
+     "start": 0.639,
+     "end": 0.662
+    },
+    {
+     "text": "sua",
+     "start": 0.697,
+     "end": 0.824
+    },
+    {
+     "text": "banca",
+     "start": 0.871,
+     "end": 1.08
+    },
+    {
+     "text": "cobra?",
+     "start": 1.126,
+     "end": 1.95
+    }
+   ]
+  },
+  "x3": {
+   "arquivo": "voz-promo/x3.mp3",
+   "texto": "Operação Aprovação: simulados táticos para concurso policial.",
+   "velocidade": 1.12,
+   "duracao": 3.997,
+   "fala_fim": 3.947,
+   "palavras": [
+    {
+     "text": "Operação",
+     "start": 0.0,
+     "end": 0.673
+    },
+    {
+     "text": "Aprovação:",
+     "start": 0.824,
+     "end": 1.521
+    },
+    {
+     "text": "simulados",
+     "start": 1.707,
+     "end": 2.148
+    },
+    {
+     "text": "táticos",
+     "start": 2.206,
+     "end": 2.577
+    },
+    {
+     "text": "para",
+     "start": 2.624,
+     "end": 2.763
+    },
+    {
+     "text": "concurso",
+     "start": 2.798,
+     "end": 3.135
+    },
+    {
+     "text": "policial.",
+     "start": 3.17,
+     "end": 3.947
+    }
+   ]
+  },
+  "b1": {
+   "arquivo": "voz-promo/b1.mp3",
+   "texto": "No estilo da sua banca.",
+   "velocidade": 1.12,
+   "duracao": 1.437,
+   "fala_fim": 1.393,
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "estilo",
+     "start": 0.186,
+     "end": 0.453
+    },
+    {
+     "text": "da",
+     "start": 0.488,
+     "end": 0.569
+    },
+    {
+     "text": "sua",
+     "start": 0.615,
+     "end": 0.731
+    },
+    {
+     "text": "banca.",
+     "start": 0.778,
+     "end": 1.393
+    }
+   ]
+  },
+  "b2": {
+   "arquivo": "voz-promo/b2.mp3",
+   "texto": "Mais de quarenta e quatro mil questões.",
+   "velocidade": 1.12,
+   "duracao": 1.672,
+   "fala_fim": 1.625,
+   "palavras": [
+    {
+     "text": "Mais",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "de",
+     "start": 0.244,
+     "end": 0.302
+    },
+    {
+     "text": "quarenta",
+     "start": 0.348,
+     "end": 0.604
+    },
+    {
+     "text": "e",
+     "start": 0.627,
+     "end": 0.65
+    },
+    {
+     "text": "quatro",
+     "start": 0.685,
+     "end": 0.917
+    },
+    {
+     "text": "mil",
+     "start": 0.952,
+     "end": 1.045
+    },
+    {
+     "text": "questões.",
+     "start": 1.08,
+     "end": 1.625
+    }
+   ]
+  },
+  "b3": {
+   "arquivo": "voz-promo/b3.mp3",
+   "texto": "Gabarito comentado.",
+   "velocidade": 1.12,
+   "duracao": 1.149,
+   "fala_fim": 1.115,
+   "palavras": [
+    {
+     "text": "Gabarito",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "comentado.",
+     "start": 0.395,
+     "end": 1.115
+    }
+   ]
+  },
+  "b4": {
+   "arquivo": "voz-promo/b4.mp3",
+   "texto": "Correção pela câmera.",
+   "velocidade": 1.12,
+   "duracao": 1.28,
+   "fala_fim": 1.254,
+   "palavras": [
+    {
+     "text": "Correção",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "pela",
+     "start": 0.476,
+     "end": 0.639
+    },
+    {
+     "text": "câmera.",
+     "start": 0.685,
+     "end": 1.254
+    }
+   ]
+  },
+  "x7": {
+   "arquivo": "voz-promo/x7.mp3",
+   "texto": "Lançamento três de dezembro. Use o cupom do seu parceiro!",
+   "velocidade": 1.12,
+   "duracao": 3.187,
+   "fala_fim": 3.158,
+   "palavras": [
+    {
+     "text": "Lançamento",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "três",
+     "start": 0.464,
+     "end": 0.673
+    },
+    {
+     "text": "de",
+     "start": 0.708,
+     "end": 0.766
+    },
+    {
+     "text": "dezembro.",
+     "start": 0.813,
+     "end": 1.277
+    },
+    {
+     "text": "Use",
+     "start": 1.672,
+     "end": 1.858
+    },
+    {
+     "text": "o",
+     "start": 1.881,
+     "end": 1.904
+    },
+    {
+     "text": "cupom",
+     "start": 1.939,
+     "end": 2.206
+    },
+    {
+     "text": "do",
+     "start": 2.229,
+     "end": 2.276
+    },
+    {
+     "text": "seu",
+     "start": 2.31,
+     "end": 2.415
+    },
+    {
+     "text": "parceiro!",
+     "start": 2.461,
+     "end": 3.158
+    }
+   ]
+  },
+  "c2": {
+   "arquivo": "voz-promo/c2.mp3",
+   "texto": "Lançamento dia três de dezembro. Acesse: simulados operação aprovação, ponto com, ponto br. Sua aprovação é uma operação. Comece a sua.",
+   "velocidade": 1.12,
+   "duracao": 9.038,
+   "fala_fim": 9.009,
+   "palavras": [
+    {
+     "text": "Lançamento",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "dia",
+     "start": 0.534,
+     "end": 0.662
+    },
+    {
+     "text": "três",
+     "start": 0.708,
+     "end": 0.906
+    },
+    {
+     "text": "de",
+     "start": 0.929,
+     "end": 0.987
+    },
+    {
+     "text": "dezembro.",
+     "start": 1.033,
+     "end": 1.498
+    },
+    {
+     "text": "Acesse:",
+     "start": 1.892,
+     "end": 2.357
+    },
+    {
+     "text": "simulados",
+     "start": 2.38,
+     "end": 2.844
+    },
+    {
+     "text": "operação",
+     "start": 2.891,
+     "end": 3.274
+    },
+    {
+     "text": "aprovação,",
+     "start": 3.297,
+     "end": 3.936
+    },
+    {
+     "text": "ponto",
+     "start": 4.389,
+     "end": 4.679
+    },
+    {
+     "text": "com,",
+     "start": 4.737,
+     "end": 5.05
+    },
+    {
+     "text": "ponto",
+     "start": 5.236,
+     "end": 5.492
+    },
+    {
+     "text": "br.",
+     "start": 5.538,
+     "end": 5.979
+    },
+    {
+     "text": "Sua",
+     "start": 6.432,
+     "end": 6.583
+    },
+    {
+     "text": "aprovação",
+     "start": 6.606,
+     "end": 7.047
+    },
+    {
+     "text": "é",
+     "start": 7.07,
+     "end": 7.094
+    },
+    {
+     "text": "uma",
+     "start": 7.117,
+     "end": 7.21
+    },
+    {
+     "text": "operação.",
+     "start": 7.233,
+     "end": 7.755
+    },
+    {
+     "text": "Comece",
+     "start": 7.906,
+     "end": 8.197
+    },
+    {
+     "text": "a",
+     "start": 8.22,
+     "end": 8.243
+    },
+    {
+     "text": "sua.",
+     "start": 8.29,
+     "end": 9.009
+    }
+   ]
+  },
+  "x8": {
+   "arquivo": "voz-promo/x8.mp3",
+   "texto": "Acesse: simulados operação aprovação, ponto com, ponto br.",
+   "velocidade": 1.12,
+   "duracao": 4.833,
+   "fala_fim": 4.783,
+   "palavras": [
+    {
+     "text": "Acesse:",
+     "start": 0.0,
+     "end": 0.65
+    },
+    {
+     "text": "simulados",
+     "start": 0.801,
+     "end": 1.254
+    },
+    {
+     "text": "operação",
+     "start": 1.277,
+     "end": 1.683
+    },
+    {
+     "text": "aprovação,",
+     "start": 1.707,
+     "end": 2.415
+    },
+    {
+     "text": "ponto",
+     "start": 2.752,
+     "end": 3.053
+    },
+    {
+     "text": "com,",
+     "start": 3.1,
+     "end": 3.471
+    },
+    {
+     "text": "ponto",
+     "start": 3.808,
+     "end": 4.122
+    },
+    {
+     "text": "br.",
+     "start": 4.168,
+     "end": 4.783
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

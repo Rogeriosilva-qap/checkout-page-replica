@@ -1,0 +1,424 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "r1": {
+   "arquivo": "voz-dica-correcao/final/r1.wav",
+   "duracao": 3.053,
+   "texto": "Fez o simulado e só olhou a nota? Você desperdiçou o simulado.",
+   "palavras": [
+    {
+     "text": "Fez",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "o",
+     "start": 0.255,
+     "end": 0.279
+    },
+    {
+     "text": "simulado",
+     "start": 0.302,
+     "end": 0.708
+    },
+    {
+     "text": "e",
+     "start": 0.731,
+     "end": 0.755
+    },
+    {
+     "text": "só",
+     "start": 0.801,
+     "end": 0.975
+    },
+    {
+     "text": "olhou",
+     "start": 1.01,
+     "end": 1.219
+    },
+    {
+     "text": "a",
+     "start": 1.277,
+     "end": 1.3
+    },
+    {
+     "text": "nota?",
+     "start": 1.358,
+     "end": 1.73
+    },
+    {
+     "text": "Você",
+     "start": 1.85,
+     "end": 2.013
+    },
+    {
+     "text": "desperdiçou",
+     "start": 2.071,
+     "end": 2.558
+    },
+    {
+     "text": "o",
+     "start": 2.581,
+     "end": 2.605
+    },
+    {
+     "text": "simulado.",
+     "start": 2.64,
+     "end": 3.053
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-dica-correcao/final/r2.wav",
+   "duracao": 1.725,
+   "texto": "Corrige assim, em três passos.",
+   "palavras": [
+    {
+     "text": "Corrige",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "assim,",
+     "start": 0.395,
+     "end": 0.743
+    },
+    {
+     "text": "em",
+     "start": 0.789,
+     "end": 0.917
+    },
+    {
+     "text": "três",
+     "start": 0.987,
+     "end": 1.207
+    },
+    {
+     "text": "passos.",
+     "start": 1.265,
+     "end": 1.725
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-dica-correcao/final/r3.wav",
+   "duracao": 3.611,
+   "texto": "Um: separa os erros. Não sabia, sabia e errou, ou chutou.",
+   "palavras": [
+    {
+     "text": "Um:",
+     "start": 0.0,
+     "end": 0.398
+    },
+    {
+     "text": "separa",
+     "start": 0.513,
+     "end": 0.897
+    },
+    {
+     "text": "os",
+     "start": 0.92,
+     "end": 0.989
+    },
+    {
+     "text": "erros.",
+     "start": 1.059,
+     "end": 1.477
+    },
+    {
+     "text": "Não",
+     "start": 1.558,
+     "end": 1.709
+    },
+    {
+     "text": "sabia,",
+     "start": 1.743,
+     "end": 2.08
+    },
+    {
+     "text": "sabia",
+     "start": 2.103,
+     "end": 2.463
+    },
+    {
+     "text": "e",
+     "start": 2.521,
+     "end": 2.568
+    },
+    {
+     "text": "errou,",
+     "start": 2.591,
+     "end": 3.016
+    },
+    {
+     "text": "ou",
+     "start": 3.116,
+     "end": 3.22
+    },
+    {
+     "text": "chutou.",
+     "start": 3.255,
+     "end": 3.611
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-dica-correcao/final/r4.wav",
+   "duracao": 1.883,
+   "texto": "Acertou no chute? Conta como erro.",
+   "palavras": [
+    {
+     "text": "Acertou",
+     "start": 0.0,
+     "end": 0.43
+    },
+    {
+     "text": "no",
+     "start": 0.453,
+     "end": 0.522
+    },
+    {
+     "text": "chute?",
+     "start": 0.557,
+     "end": 1.021
+    },
+    {
+     "text": "Conta",
+     "start": 1.093,
+     "end": 1.418
+    },
+    {
+     "text": "como",
+     "start": 1.453,
+     "end": 1.616
+    },
+    {
+     "text": "erro.",
+     "start": 1.674,
+     "end": 1.884
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-dica-correcao/final/r5.wav",
+   "duracao": 4.619,
+   "texto": "Dois: escreve cada erro em uma linha, com a regra certa. Esse é o seu caderno de erros.",
+   "palavras": [
+    {
+     "text": "Dois:",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "escreve",
+     "start": 0.599,
+     "end": 1.005
+    },
+    {
+     "text": "cada",
+     "start": 1.04,
+     "end": 1.284
+    },
+    {
+     "text": "erro",
+     "start": 1.342,
+     "end": 1.493
+    },
+    {
+     "text": "em",
+     "start": 1.516,
+     "end": 1.563
+    },
+    {
+     "text": "uma",
+     "start": 1.586,
+     "end": 1.702
+    },
+    {
+     "text": "linha,",
+     "start": 1.76,
+     "end": 2.062
+    },
+    {
+     "text": "com",
+     "start": 2.143,
+     "end": 2.294
+    },
+    {
+     "text": "a",
+     "start": 2.341,
+     "end": 2.364
+    },
+    {
+     "text": "regra",
+     "start": 2.41,
+     "end": 2.642
+    },
+    {
+     "text": "certa.",
+     "start": 2.677,
+     "end": 3.085
+    },
+    {
+     "text": "Esse",
+     "start": 3.185,
+     "end": 3.475
+    },
+    {
+     "text": "é",
+     "start": 3.498,
+     "end": 3.521
+    },
+    {
+     "text": "o",
+     "start": 3.556,
+     "end": 3.579
+    },
+    {
+     "text": "seu",
+     "start": 3.614,
+     "end": 3.719
+    },
+    {
+     "text": "caderno",
+     "start": 3.765,
+     "end": 4.125
+    },
+    {
+     "text": "de",
+     "start": 4.16,
+     "end": 4.264
+    },
+    {
+     "text": "erros.",
+     "start": 4.299,
+     "end": 4.619
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-dica-correcao/final/r6.wav",
+   "duracao": 3.417,
+   "texto": "Três: refaz só as questões que você errou, uma semana depois.",
+   "palavras": [
+    {
+     "text": "Três:",
+     "start": 0.0,
+     "end": 0.541
+    },
+    {
+     "text": "refaz",
+     "start": 0.636,
+     "end": 0.914
+    },
+    {
+     "text": "só",
+     "start": 0.949,
+     "end": 1.112
+    },
+    {
+     "text": "as",
+     "start": 1.135,
+     "end": 1.181
+    },
+    {
+     "text": "questões",
+     "start": 1.24,
+     "end": 1.634
+    },
+    {
+     "text": "que",
+     "start": 1.669,
+     "end": 1.739
+    },
+    {
+     "text": "você",
+     "start": 1.774,
+     "end": 1.994
+    },
+    {
+     "text": "errou,",
+     "start": 2.052,
+     "end": 2.441
+    },
+    {
+     "text": "uma",
+     "start": 2.528,
+     "end": 2.679
+    },
+    {
+     "text": "semana",
+     "start": 2.714,
+     "end": 2.958
+    },
+    {
+     "text": "depois.",
+     "start": 2.992,
+     "end": 3.417
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-dica-correcao/final/r7.wav",
+   "duracao": 3.105,
+   "texto": "Salva esse vídeo pra não esquecer, e segue a Operação Aprovação.",
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "esse",
+     "start": 0.313,
+     "end": 0.418
+    },
+    {
+     "text": "vídeo",
+     "start": 0.453,
+     "end": 0.673
+    },
+    {
+     "text": "pra",
+     "start": 0.708,
+     "end": 0.824
+    },
+    {
+     "text": "não",
+     "start": 0.859,
+     "end": 0.952
+    },
+    {
+     "text": "esquecer,",
+     "start": 0.975,
+     "end": 1.514
+    },
+    {
+     "text": "e",
+     "start": 1.543,
+     "end": 1.647
+    },
+    {
+     "text": "segue",
+     "start": 1.717,
+     "end": 1.996
+    },
+    {
+     "text": "a",
+     "start": 2.019,
+     "end": 2.054
+    },
+    {
+     "text": "Operação",
+     "start": 2.123,
+     "end": 2.599
+    },
+    {
+     "text": "Aprovação.",
+     "start": 2.623,
+     "end": 3.105
+    }
+   ]
+  }
+ }
+}

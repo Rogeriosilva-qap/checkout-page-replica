@@ -1,0 +1,295 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "b1": {
+   "arquivo": "voz-pm-goiania-b/final/b1.wav",
+   "duracao": 3.27,
+   "texto": "Concurso Polícia Municipal de Goiânia: quinhentas vagas previstas.",
+   "palavras": [
+    {
+     "text": "Concurso",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "Polícia",
+     "start": 0.488,
+     "end": 0.789
+    },
+    {
+     "text": "Municipal",
+     "start": 0.824,
+     "end": 1.184
+    },
+    {
+     "text": "de",
+     "start": 1.219,
+     "end": 1.265
+    },
+    {
+     "text": "Goiânia:",
+     "start": 1.312,
+     "end": 1.753
+    },
+    {
+     "text": "quinhentas",
+     "start": 1.888,
+     "end": 2.306
+    },
+    {
+     "text": "vagas",
+     "start": 2.353,
+     "end": 2.562
+    },
+    {
+     "text": "previstas.",
+     "start": 2.608,
+     "end": 3.27
+    }
+   ]
+  },
+  "b2": {
+   "arquivo": "voz-pm-goiania-b/final/b2.wav",
+   "duracao": 1.381,
+   "texto": "O edital tá previsto pra janeiro.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "edital",
+     "start": 0.139,
+     "end": 0.383
+    },
+    {
+     "text": "tá",
+     "start": 0.418,
+     "end": 0.476
+    },
+    {
+     "text": "previsto",
+     "start": 0.522,
+     "end": 0.836
+    },
+    {
+     "text": "pra",
+     "start": 0.871,
+     "end": 0.975
+    },
+    {
+     "text": "janeiro.",
+     "start": 1.022,
+     "end": 1.382
+    }
+   ]
+  },
+  "b3": {
+   "arquivo": "voz-pm-goiania-b/final/b3.wav",
+   "duracao": 1.133,
+   "texto": "Você já começou a treinar?",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "já",
+     "start": 0.244,
+     "end": 0.313
+    },
+    {
+     "text": "começou",
+     "start": 0.36,
+     "end": 0.639
+    },
+    {
+     "text": "a",
+     "start": 0.662,
+     "end": 0.685
+    },
+    {
+     "text": "treinar?",
+     "start": 0.708,
+     "end": 1.133
+    }
+   ]
+  },
+  "b4": {
+   "arquivo": "voz-pm-goiania-b/final/b4.wav",
+   "duracao": 4.33,
+   "texto": "Treine com simulados no padrão de prova, veja onde está perdendo ponto e revise seus erros.",
+   "palavras": [
+    {
+     "text": "Treine",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "com",
+     "start": 0.395,
+     "end": 0.499
+    },
+    {
+     "text": "simulados",
+     "start": 0.557,
+     "end": 1.068
+    },
+    {
+     "text": "no",
+     "start": 1.115,
+     "end": 1.184
+    },
+    {
+     "text": "padrão",
+     "start": 1.231,
+     "end": 1.498
+    },
+    {
+     "text": "de",
+     "start": 1.533,
+     "end": 1.591
+    },
+    {
+     "text": "prova,",
+     "start": 1.637,
+     "end": 2.009
+    },
+    {
+     "text": "veja",
+     "start": 2.13,
+     "end": 2.339
+    },
+    {
+     "text": "onde",
+     "start": 2.362,
+     "end": 2.467
+    },
+    {
+     "text": "está",
+     "start": 2.49,
+     "end": 2.641
+    },
+    {
+     "text": "perdendo",
+     "start": 2.699,
+     "end": 3.012
+    },
+    {
+     "text": "ponto",
+     "start": 3.059,
+     "end": 3.326
+    },
+    {
+     "text": "e",
+     "start": 3.361,
+     "end": 3.396
+    },
+    {
+     "text": "revise",
+     "start": 3.419,
+     "end": 3.732
+    },
+    {
+     "text": "seus",
+     "start": 3.779,
+     "end": 3.953
+    },
+    {
+     "text": "erros.",
+     "start": 4.011,
+     "end": 4.33
+    }
+   ]
+  },
+  "b5": {
+   "arquivo": "voz-pm-goiania-b/final/b5.wav",
+   "duracao": 5.678,
+   "texto": "Comece grátis: um simulado por mês, sem cartão. Link na bio, e segue a Operação Aprovação.",
+   "palavras": [
+    {
+     "text": "Comece",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "grátis:",
+     "start": 0.383,
+     "end": 0.964
+    },
+    {
+     "text": "um",
+     "start": 1.068,
+     "end": 1.149
+    },
+    {
+     "text": "simulado",
+     "start": 1.196,
+     "end": 1.579
+    },
+    {
+     "text": "por",
+     "start": 1.614,
+     "end": 1.741
+    },
+    {
+     "text": "mês,",
+     "start": 1.8,
+     "end": 2.078
+    },
+    {
+     "text": "sem",
+     "start": 2.136,
+     "end": 2.31
+    },
+    {
+     "text": "cartão.",
+     "start": 2.345,
+     "end": 2.783
+    },
+    {
+     "text": "Link",
+     "start": 3.121,
+     "end": 3.341
+    },
+    {
+     "text": "na",
+     "start": 3.399,
+     "end": 3.481
+    },
+    {
+     "text": "bio,",
+     "start": 3.539,
+     "end": 3.864
+    },
+    {
+     "text": "e",
+     "start": 3.887,
+     "end": 4.003
+    },
+    {
+     "text": "segue",
+     "start": 4.061,
+     "end": 4.328
+    },
+    {
+     "text": "a",
+     "start": 4.352,
+     "end": 4.375
+    },
+    {
+     "text": "Operação",
+     "start": 4.433,
+     "end": 4.944
+    },
+    {
+     "text": "Aprovação.",
+     "start": 5.087,
+     "end": 5.679
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1390 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "g1": {
+   "arquivo": "voz-gcm-cidades/final/g1.wav",
+   "duracao": 2.676,
+   "texto": "Aprovado! A Guarda de Goiânia virou Polícia Municipal.",
+   "palavras": [
+    {
+     "text": "Aprovado!",
+     "start": 0.0,
+     "end": 0.639
+    },
+    {
+     "text": "A",
+     "start": 0.728,
+     "end": 0.786
+    },
+    {
+     "text": "Guarda",
+     "start": 0.856,
+     "end": 1.111
+    },
+    {
+     "text": "de",
+     "start": 1.146,
+     "end": 1.192
+    },
+    {
+     "text": "Goiânia",
+     "start": 1.239,
+     "end": 1.541
+    },
+    {
+     "text": "virou",
+     "start": 1.576,
+     "end": 1.785
+    },
+    {
+     "text": "Polícia",
+     "start": 1.843,
+     "end": 2.145
+    },
+    {
+     "text": "Municipal.",
+     "start": 2.179,
+     "end": 2.676
+    }
+   ]
+  },
+  "g2": {
+   "arquivo": "voz-gcm-cidades/final/g2.wav",
+   "duracao": 3.771,
+   "texto": "E o concurso, com setecentas vagas previstas, pode sair a qualquer momento.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "o",
+     "start": 0.128,
+     "end": 0.151
+    },
+    {
+     "text": "concurso,",
+     "start": 0.197,
+     "end": 0.65
+    },
+    {
+     "text": "com",
+     "start": 0.673,
+     "end": 0.801
+    },
+    {
+     "text": "setecentas",
+     "start": 0.882,
+     "end": 1.474
+    },
+    {
+     "text": "vagas",
+     "start": 1.533,
+     "end": 1.788
+    },
+    {
+     "text": "previstas,",
+     "start": 1.834,
+     "end": 2.478
+    },
+    {
+     "text": "pode",
+     "start": 2.517,
+     "end": 2.714
+    },
+    {
+     "text": "sair",
+     "start": 2.737,
+     "end": 2.946
+    },
+    {
+     "text": "a",
+     "start": 2.981,
+     "end": 3.004
+    },
+    {
+     "text": "qualquer",
+     "start": 3.039,
+     "end": 3.341
+    },
+    {
+     "text": "momento.",
+     "start": 3.399,
+     "end": 3.771
+    }
+   ]
+  },
+  "g3": {
+   "arquivo": "voz-gcm-cidades/final/g3.wav",
+   "duracao": 6.512,
+   "texto": "Quem esperar o edital vai largar atrás. Na Operação Aprovação você já treina com simulados de guarda municipal e a legislação de Goiânia.",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "esperar",
+     "start": 0.209,
+     "end": 0.534
+    },
+    {
+     "text": "o",
+     "start": 0.569,
+     "end": 0.592
+    },
+    {
+     "text": "edital",
+     "start": 0.627,
+     "end": 0.94
+    },
+    {
+     "text": "vai",
+     "start": 0.987,
+     "end": 1.08
+    },
+    {
+     "text": "largar",
+     "start": 1.103,
+     "end": 1.37
+    },
+    {
+     "text": "atrás.",
+     "start": 1.405,
+     "end": 1.886
+    },
+    {
+     "text": "Na",
+     "start": 1.965,
+     "end": 2.058
+    },
+    {
+     "text": "Operação",
+     "start": 2.081,
+     "end": 2.452
+    },
+    {
+     "text": "Aprovação",
+     "start": 2.476,
+     "end": 3.126
+    },
+    {
+     "text": "você",
+     "start": 3.21,
+     "end": 3.419
+    },
+    {
+     "text": "já",
+     "start": 3.477,
+     "end": 3.559
+    },
+    {
+     "text": "treina",
+     "start": 3.605,
+     "end": 3.837
+    },
+    {
+     "text": "com",
+     "start": 3.884,
+     "end": 3.988
+    },
+    {
+     "text": "simulados",
+     "start": 4.023,
+     "end": 4.441
+    },
+    {
+     "text": "de",
+     "start": 4.476,
+     "end": 4.534
+    },
+    {
+     "text": "guarda",
+     "start": 4.592,
+     "end": 4.847
+    },
+    {
+     "text": "municipal",
+     "start": 4.882,
+     "end": 5.358
+    },
+    {
+     "text": "e",
+     "start": 5.416,
+     "end": 5.521
+    },
+    {
+     "text": "a",
+     "start": 5.555,
+     "end": 5.579
+    },
+    {
+     "text": "legislação",
+     "start": 5.613,
+     "end": 6.066
+    },
+    {
+     "text": "de",
+     "start": 6.089,
+     "end": 6.136
+    },
+    {
+     "text": "Goiânia.",
+     "start": 6.182,
+     "end": 6.512
+    }
+   ]
+  },
+  "g4": {
+   "arquivo": "voz-gcm-cidades/final/g4.wav",
+   "duracao": 2.607,
+   "texto": "Comece antes de todo mundo. Clica em Saiba mais.",
+   "palavras": [
+    {
+     "text": "Comece",
+     "start": 0.0,
+     "end": 0.43
+    },
+    {
+     "text": "antes",
+     "start": 0.464,
+     "end": 0.697
+    },
+    {
+     "text": "de",
+     "start": 0.731,
+     "end": 0.789
+    },
+    {
+     "text": "todo",
+     "start": 0.848,
+     "end": 1.057
+    },
+    {
+     "text": "mundo.",
+     "start": 1.103,
+     "end": 1.416
+    },
+    {
+     "text": "Clica",
+     "start": 1.515,
+     "end": 1.782
+    },
+    {
+     "text": "em",
+     "start": 1.805,
+     "end": 1.852
+    },
+    {
+     "text": "Saiba",
+     "start": 1.91,
+     "end": 2.165
+    },
+    {
+     "text": "mais.",
+     "start": 2.212,
+     "end": 2.607
+    }
+   ]
+  },
+  "o1": {
+   "arquivo": "voz-gcm-cidades/final/o1.wav",
+   "duracao": 2.595,
+   "texto": "É oficial: Goiânia agora tem Polícia Municipal!",
+   "palavras": [
+    {
+     "text": "É",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "oficial:",
+     "start": 0.151,
+     "end": 0.677
+    },
+    {
+     "text": "Goiânia",
+     "start": 0.783,
+     "end": 1.213
+    },
+    {
+     "text": "agora",
+     "start": 1.283,
+     "end": 1.573
+    },
+    {
+     "text": "tem",
+     "start": 1.608,
+     "end": 1.724
+    },
+    {
+     "text": "Polícia",
+     "start": 1.782,
+     "end": 2.118
+    },
+    {
+     "text": "Municipal!",
+     "start": 2.153,
+     "end": 2.595
+    }
+   ]
+  },
+  "o2": {
+   "arquivo": "voz-gcm-cidades/final/o2.wav",
+   "duracao": 2.366,
+   "texto": "A Câmara aprovou a troca de nome da Guarda Civil.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "Câmara",
+     "start": 0.197,
+     "end": 0.464
+    },
+    {
+     "text": "aprovou",
+     "start": 0.488,
+     "end": 0.859
+    },
+    {
+     "text": "a",
+     "start": 0.917,
+     "end": 0.94
+    },
+    {
+     "text": "troca",
+     "start": 0.998,
+     "end": 1.277
+    },
+    {
+     "text": "de",
+     "start": 1.312,
+     "end": 1.382
+    },
+    {
+     "text": "nome",
+     "start": 1.428,
+     "end": 1.591
+    },
+    {
+     "text": "da",
+     "start": 1.625,
+     "end": 1.683
+    },
+    {
+     "text": "Guarda",
+     "start": 1.73,
+     "end": 1.974
+    },
+    {
+     "text": "Civil.",
+     "start": 2.009,
+     "end": 2.366
+    }
+   ]
+  },
+  "o3": {
+   "arquivo": "voz-gcm-cidades/final/o3.wav",
+   "duracao": 2.246,
+   "texto": "O concurso tem setecentas vagas previstas.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "concurso",
+     "start": 0.163,
+     "end": 0.569
+    },
+    {
+     "text": "tem",
+     "start": 0.592,
+     "end": 0.708
+    },
+    {
+     "text": "setecentas",
+     "start": 0.755,
+     "end": 1.324
+    },
+    {
+     "text": "vagas",
+     "start": 1.37,
+     "end": 1.567
+    },
+    {
+     "text": "previstas.",
+     "start": 1.614,
+     "end": 2.246
+    }
+   ]
+  },
+  "o4": {
+   "arquivo": "voz-gcm-cidades/final/o4.wav",
+   "duracao": 1.868,
+   "texto": "E o edital pode sair a qualquer momento.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "o",
+     "start": 0.209,
+     "end": 0.255
+    },
+    {
+     "text": "edital",
+     "start": 0.29,
+     "end": 0.615
+    },
+    {
+     "text": "pode",
+     "start": 0.673,
+     "end": 0.859
+    },
+    {
+     "text": "sair",
+     "start": 0.882,
+     "end": 1.057
+    },
+    {
+     "text": "a",
+     "start": 1.103,
+     "end": 1.126
+    },
+    {
+     "text": "qualquer",
+     "start": 1.161,
+     "end": 1.451
+    },
+    {
+     "text": "momento.",
+     "start": 1.509,
+     "end": 1.868
+    }
+   ]
+  },
+  "o5": {
+   "arquivo": "voz-gcm-cidades/final/o5.wav",
+   "duracao": 2.858,
+   "texto": "E aí: você vai esperar o edital? Ou vai começar agora?",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "aí:",
+     "start": 0.174,
+     "end": 0.465
+    },
+    {
+     "text": "você",
+     "start": 0.567,
+     "end": 0.741
+    },
+    {
+     "text": "vai",
+     "start": 0.788,
+     "end": 0.869
+    },
+    {
+     "text": "esperar",
+     "start": 0.892,
+     "end": 1.24
+    },
+    {
+     "text": "o",
+     "start": 1.275,
+     "end": 1.322
+    },
+    {
+     "text": "edital?",
+     "start": 1.357,
+     "end": 1.844
+    },
+    {
+     "text": "Ou",
+     "start": 1.935,
+     "end": 2.027
+    },
+    {
+     "text": "vai",
+     "start": 2.051,
+     "end": 2.132
+    },
+    {
+     "text": "começar",
+     "start": 2.167,
+     "end": 2.48
+    },
+    {
+     "text": "agora?",
+     "start": 2.527,
+     "end": 2.858
+    }
+   ]
+  },
+  "o6": {
+   "arquivo": "voz-gcm-cidades/final/o6.wav",
+   "duracao": 4.676,
+   "texto": "Vai fazer essa prova? Comenta EU VOU, e me segue pra não perder quando o edital sair.",
+   "palavras": [
+    {
+     "text": "Vai",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "fazer",
+     "start": 0.186,
+     "end": 0.418
+    },
+    {
+     "text": "essa",
+     "start": 0.441,
+     "end": 0.58
+    },
+    {
+     "text": "prova?",
+     "start": 0.627,
+     "end": 0.998
+    },
+    {
+     "text": "Comenta",
+     "start": 1.129,
+     "end": 1.651
+    },
+    {
+     "text": "EU",
+     "start": 1.732,
+     "end": 1.999
+    },
+    {
+     "text": "VOU,",
+     "start": 2.104,
+     "end": 2.51
+    },
+    {
+     "text": "e",
+     "start": 2.559,
+     "end": 2.64
+    },
+    {
+     "text": "me",
+     "start": 2.698,
+     "end": 2.779
+    },
+    {
+     "text": "segue",
+     "start": 2.837,
+     "end": 3.093
+    },
+    {
+     "text": "pra",
+     "start": 3.128,
+     "end": 3.244
+    },
+    {
+     "text": "não",
+     "start": 3.267,
+     "end": 3.348
+    },
+    {
+     "text": "perder",
+     "start": 3.395,
+     "end": 3.72
+    },
+    {
+     "text": "quando",
+     "start": 3.754,
+     "end": 3.975
+    },
+    {
+     "text": "o",
+     "start": 3.998,
+     "end": 4.021
+    },
+    {
+     "text": "edital",
+     "start": 4.056,
+     "end": 4.358
+    },
+    {
+     "text": "sair.",
+     "start": 4.416,
+     "end": 4.676
+    }
+   ]
+  },
+  "p1": {
+   "arquivo": "voz-gcm-cidades/final/p1.wav",
+   "duracao": 2.804,
+   "texto": "Atenção, Parnaíba! O concurso da Guarda Municipal saiu.",
+   "palavras": [
+    {
+     "text": "Atenção,",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "Parnaíba!",
+     "start": 0.511,
+     "end": 1.115
+    },
+    {
+     "text": "O",
+     "start": 1.154,
+     "end": 1.212
+    },
+    {
+     "text": "concurso",
+     "start": 1.27,
+     "end": 1.63
+    },
+    {
+     "text": "da",
+     "start": 1.653,
+     "end": 1.723
+    },
+    {
+     "text": "Guarda",
+     "start": 1.781,
+     "end": 2.001
+    },
+    {
+     "text": "Municipal",
+     "start": 2.036,
+     "end": 2.396
+    },
+    {
+     "text": "saiu.",
+     "start": 2.443,
+     "end": 2.804
+    }
+   ]
+  },
+  "p1b": {
+   "arquivo": "voz-gcm-cidades/final/p1b.wav",
+   "duracao": 5.142,
+   "texto": "Piauí: Guarda Municipal de Parnaíba, com salário de cinco mil, cento e oitenta e quatro reais.",
+   "palavras": [
+    {
+     "text": "Piauí:",
+     "start": 0.0,
+     "end": 0.581
+    },
+    {
+     "text": "Guarda",
+     "start": 0.645,
+     "end": 0.901
+    },
+    {
+     "text": "Municipal",
+     "start": 0.936,
+     "end": 1.296
+    },
+    {
+     "text": "de",
+     "start": 1.33,
+     "end": 1.377
+    },
+    {
+     "text": "Parnaíba,",
+     "start": 1.423,
+     "end": 1.911
+    },
+    {
+     "text": "com",
+     "start": 1.934,
+     "end": 2.05
+    },
+    {
+     "text": "salário",
+     "start": 2.097,
+     "end": 2.422
+    },
+    {
+     "text": "de",
+     "start": 2.445,
+     "end": 2.538
+    },
+    {
+     "text": "cinco",
+     "start": 2.573,
+     "end": 2.828
+    },
+    {
+     "text": "mil,",
+     "start": 2.886,
+     "end": 3.162
+    },
+    {
+     "text": "cento",
+     "start": 3.303,
+     "end": 3.674
+    },
+    {
+     "text": "e",
+     "start": 3.698,
+     "end": 3.721
+    },
+    {
+     "text": "oitenta",
+     "start": 3.744,
+     "end": 4.232
+    },
+    {
+     "text": "e",
+     "start": 4.29,
+     "end": 4.359
+    },
+    {
+     "text": "quatro",
+     "start": 4.418,
+     "end": 4.696
+    },
+    {
+     "text": "reais.",
+     "start": 4.743,
+     "end": 5.143
+    }
+   ]
+  },
+  "p2": {
+   "arquivo": "voz-gcm-cidades/final/p2.wav",
+   "duracao": 3.67,
+   "texto": "Salário de mais de cinco mil, cem vagas no total, banca IGEDUC.",
+   "palavras": [
+    {
+     "text": "Salário",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "de",
+     "start": 0.383,
+     "end": 0.441
+    },
+    {
+     "text": "mais",
+     "start": 0.488,
+     "end": 0.673
+    },
+    {
+     "text": "de",
+     "start": 0.697,
+     "end": 0.766
+    },
+    {
+     "text": "cinco",
+     "start": 0.813,
+     "end": 1.057
+    },
+    {
+     "text": "mil,",
+     "start": 1.103,
+     "end": 1.337
+    },
+    {
+     "text": "cem",
+     "start": 1.444,
+     "end": 1.641
+    },
+    {
+     "text": "vagas",
+     "start": 1.699,
+     "end": 1.978
+    },
+    {
+     "text": "no",
+     "start": 2.013,
+     "end": 2.071
+    },
+    {
+     "text": "total,",
+     "start": 2.106,
+     "end": 2.471
+    },
+    {
+     "text": "banca",
+     "start": 2.548,
+     "end": 2.931
+    },
+    {
+     "text": "IGEDUC.",
+     "start": 3.036,
+     "end": 3.67
+    }
+   ]
+  },
+  "p3": {
+   "arquivo": "voz-gcm-cidades/final/p3.wav",
+   "duracao": 5.237,
+   "texto": "Na Operação Aprovação você treina com simulados no estilo da IGEDUC, incluindo a legislação do município.",
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "Operação",
+     "start": 0.151,
+     "end": 0.522
+    },
+    {
+     "text": "Aprovação",
+     "start": 0.546,
+     "end": 1.115
+    },
+    {
+     "text": "você",
+     "start": 1.173,
+     "end": 1.358
+    },
+    {
+     "text": "treina",
+     "start": 1.428,
+     "end": 1.66
+    },
+    {
+     "text": "com",
+     "start": 1.695,
+     "end": 1.8
+    },
+    {
+     "text": "simulados",
+     "start": 1.834,
+     "end": 2.299
+    },
+    {
+     "text": "no",
+     "start": 2.368,
+     "end": 2.426
+    },
+    {
+     "text": "estilo",
+     "start": 2.45,
+     "end": 2.728
+    },
+    {
+     "text": "da",
+     "start": 2.775,
+     "end": 2.879
+    },
+    {
+     "text": "IGEDUC,",
+     "start": 2.937,
+     "end": 3.506
+    },
+    {
+     "text": "incluindo",
+     "start": 3.577,
+     "end": 4.018
+    },
+    {
+     "text": "a",
+     "start": 4.041,
+     "end": 4.064
+    },
+    {
+     "text": "legislação",
+     "start": 4.088,
+     "end": 4.633
+    },
+    {
+     "text": "do",
+     "start": 4.668,
+     "end": 4.714
+    },
+    {
+     "text": "município.",
+     "start": 4.749,
+     "end": 5.237
+    }
+   ]
+  },
+  "p4": {
+   "arquivo": "voz-gcm-cidades/final/p4.wav",
+   "duracao": 2.882,
+   "texto": "Quem começa agora chega pronto. Clica em Saiba mais.",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "começa",
+     "start": 0.232,
+     "end": 0.534
+    },
+    {
+     "text": "agora",
+     "start": 0.557,
+     "end": 0.848
+    },
+    {
+     "text": "chega",
+     "start": 0.882,
+     "end": 1.08
+    },
+    {
+     "text": "pronto.",
+     "start": 1.126,
+     "end": 1.591
+    },
+    {
+     "text": "Clica",
+     "start": 1.668,
+     "end": 1.912
+    },
+    {
+     "text": "em",
+     "start": 1.935,
+     "end": 1.981
+    },
+    {
+     "text": "Saiba",
+     "start": 2.039,
+     "end": 2.306
+    },
+    {
+     "text": "mais.",
+     "start": 2.353,
+     "end": 2.882
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-gcm-cidades/final/q1.wav",
+   "duracao": 5.067,
+   "texto": "Parnaíba: cinco mil, cento e oitenta e quatro reais de salário, e você ainda não começou?",
+   "palavras": [
+    {
+     "text": "Parnaíba:",
+     "start": 0.0,
+     "end": 0.771
+    },
+    {
+     "text": "cinco",
+     "start": 0.884,
+     "end": 1.175
+    },
+    {
+     "text": "mil,",
+     "start": 1.221,
+     "end": 1.476
+    },
+    {
+     "text": "cento",
+     "start": 1.511,
+     "end": 1.79
+    },
+    {
+     "text": "e",
+     "start": 1.825,
+     "end": 1.848
+    },
+    {
+     "text": "oitenta",
+     "start": 1.883,
+     "end": 2.336
+    },
+    {
+     "text": "e",
+     "start": 2.359,
+     "end": 2.405
+    },
+    {
+     "text": "quatro",
+     "start": 2.463,
+     "end": 2.8
+    },
+    {
+     "text": "reais",
+     "start": 2.846,
+     "end": 3.137
+    },
+    {
+     "text": "de",
+     "start": 3.16,
+     "end": 3.218
+    },
+    {
+     "text": "salário,",
+     "start": 3.264,
+     "end": 3.736
+    },
+    {
+     "text": "e",
+     "start": 3.749,
+     "end": 3.853
+    },
+    {
+     "text": "você",
+     "start": 3.9,
+     "end": 4.109
+    },
+    {
+     "text": "ainda",
+     "start": 4.155,
+     "end": 4.376
+    },
+    {
+     "text": "não",
+     "start": 4.41,
+     "end": 4.538
+    },
+    {
+     "text": "começou?",
+     "start": 4.573,
+     "end": 5.067
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-gcm-cidades/final/q2.wav",
+   "duracao": 6.677,
+   "texto": "Olha o que tem no edital da Guarda: vinte e cinco vagas, mais setenta e cinco de cadastro reserva. E a banca é a IGEDUC.",
+   "palavras": [
+    {
+     "text": "Olha",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "o",
+     "start": 0.279,
+     "end": 0.337
+    },
+    {
+     "text": "que",
+     "start": 0.395,
+     "end": 0.476
+    },
+    {
+     "text": "tem",
+     "start": 0.522,
+     "end": 0.65
+    },
+    {
+     "text": "no",
+     "start": 0.673,
+     "end": 0.731
+    },
+    {
+     "text": "edital",
+     "start": 0.755,
+     "end": 1.01
+    },
+    {
+     "text": "da",
+     "start": 1.045,
+     "end": 1.115
+    },
+    {
+     "text": "Guarda:",
+     "start": 1.161,
+     "end": 1.579
+    },
+    {
+     "text": "vinte",
+     "start": 1.747,
+     "end": 2.037
+    },
+    {
+     "text": "e",
+     "start": 2.06,
+     "end": 2.107
+    },
+    {
+     "text": "cinco",
+     "start": 2.13,
+     "end": 2.35
+    },
+    {
+     "text": "vagas,",
+     "start": 2.397,
+     "end": 2.929
+    },
+    {
+     "text": "mais",
+     "start": 3.006,
+     "end": 3.181
+    },
+    {
+     "text": "setenta",
+     "start": 3.204,
+     "end": 3.575
+    },
+    {
+     "text": "e",
+     "start": 3.599,
+     "end": 3.622
+    },
+    {
+     "text": "cinco",
+     "start": 3.668,
+     "end": 3.935
+    },
+    {
+     "text": "de",
+     "start": 3.97,
+     "end": 4.028
+    },
+    {
+     "text": "cadastro",
+     "start": 4.063,
+     "end": 4.435
+    },
+    {
+     "text": "reserva.",
+     "start": 4.469,
+     "end": 5.009
+    },
+    {
+     "text": "E",
+     "start": 5.336,
+     "end": 5.441
+    },
+    {
+     "text": "a",
+     "start": 5.499,
+     "end": 5.522
+    },
+    {
+     "text": "banca",
+     "start": 5.58,
+     "end": 5.847
+    },
+    {
+     "text": "é",
+     "start": 5.952,
+     "end": 6.033
+    },
+    {
+     "text": "a",
+     "start": 6.091,
+     "end": 6.114
+    },
+    {
+     "text": "IGEDUC.",
+     "start": 6.172,
+     "end": 6.677
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-gcm-cidades/final/q3.wav",
+   "duracao": 2.188,
+   "texto": "O erro? Estudar sem saber o estilo da banca.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "erro?",
+     "start": 0.232,
+     "end": 0.499
+    },
+    {
+     "text": "Estudar",
+     "start": 0.58,
+     "end": 1.021
+    },
+    {
+     "text": "sem",
+     "start": 1.079,
+     "end": 1.184
+    },
+    {
+     "text": "saber",
+     "start": 1.23,
+     "end": 1.451
+    },
+    {
+     "text": "o",
+     "start": 1.474,
+     "end": 1.497
+    },
+    {
+     "text": "estilo",
+     "start": 1.532,
+     "end": 1.787
+    },
+    {
+     "text": "da",
+     "start": 1.822,
+     "end": 1.903
+    },
+    {
+     "text": "banca.",
+     "start": 1.95,
+     "end": 2.188
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-gcm-cidades/final/q4.wav",
+   "duracao": 1.963,
+   "texto": "O certo: treinar no padrão da IGEDUC.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "certo:",
+     "start": 0.163,
+     "end": 0.476
+    },
+    {
+     "text": "treinar",
+     "start": 0.511,
+     "end": 0.906
+    },
+    {
+     "text": "no",
+     "start": 0.94,
+     "end": 1.01
+    },
+    {
+     "text": "padrão",
+     "start": 1.057,
+     "end": 1.347
+    },
+    {
+     "text": "da",
+     "start": 1.393,
+     "end": 1.451
+    },
+    {
+     "text": "IGEDUC.",
+     "start": 1.474,
+     "end": 1.963
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-gcm-cidades/final/q5.wav",
+   "duracao": 5.494,
+   "texto": "Vai fazer essa prova? Comenta GCM, que eu te mando o link dos simulados. E me segue pra mais dicas.",
+   "palavras": [
+    {
+     "text": "Vai",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "fazer",
+     "start": 0.186,
+     "end": 0.406
+    },
+    {
+     "text": "essa",
+     "start": 0.441,
+     "end": 0.569
+    },
+    {
+     "text": "prova?",
+     "start": 0.615,
+     "end": 0.998
+    },
+    {
+     "text": "Comenta",
+     "start": 1.078,
+     "end": 1.461
+    },
+    {
+     "text": "GCM,",
+     "start": 1.519,
+     "end": 2.355
+    },
+    {
+     "text": "que",
+     "start": 2.415,
+     "end": 2.508
+    },
+    {
+     "text": "eu",
+     "start": 2.531,
+     "end": 2.601
+    },
+    {
+     "text": "te",
+     "start": 2.648,
+     "end": 2.717
+    },
+    {
+     "text": "mando",
+     "start": 2.775,
+     "end": 2.996
+    },
+    {
+     "text": "o",
+     "start": 3.019,
+     "end": 3.042
+    },
+    {
+     "text": "link",
+     "start": 3.089,
+     "end": 3.298
+    },
+    {
+     "text": "dos",
+     "start": 3.367,
+     "end": 3.472
+    },
+    {
+     "text": "simulados.",
+     "start": 3.495,
+     "end": 4.181
+    },
+    {
+     "text": "E",
+     "start": 4.231,
+     "end": 4.3
+    },
+    {
+     "text": "me",
+     "start": 4.358,
+     "end": 4.428
+    },
+    {
+     "text": "segue",
+     "start": 4.474,
+     "end": 4.707
+    },
+    {
+     "text": "pra",
+     "start": 4.741,
+     "end": 4.858
+    },
+    {
+     "text": "mais",
+     "start": 4.904,
+     "end": 5.09
+    },
+    {
+     "text": "dicas.",
+     "start": 5.125,
+     "end": 5.494
+    }
+   ]
+  }
+ }
+}

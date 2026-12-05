@@ -1,0 +1,451 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "x1": {
+   "arquivo": "voz-erro-reprova/final/x1.wav",
+   "duracao": 2.452,
+   "texto": "Sabe o erro que reprova muita gente em concurso policial?",
+   "palavras": [
+    {
+     "text": "Sabe",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "o",
+     "start": 0.337,
+     "end": 0.383
+    },
+    {
+     "text": "erro",
+     "start": 0.43,
+     "end": 0.58
+    },
+    {
+     "text": "que",
+     "start": 0.627,
+     "end": 0.697
+    },
+    {
+     "text": "reprova",
+     "start": 0.731,
+     "end": 1.045
+    },
+    {
+     "text": "muita",
+     "start": 1.08,
+     "end": 1.265
+    },
+    {
+     "text": "gente",
+     "start": 1.312,
+     "end": 1.486
+    },
+    {
+     "text": "em",
+     "start": 1.509,
+     "end": 1.556
+    },
+    {
+     "text": "concurso",
+     "start": 1.602,
+     "end": 1.95
+    },
+    {
+     "text": "policial?",
+     "start": 1.985,
+     "end": 2.452
+    }
+   ]
+  },
+  "x2": {
+   "arquivo": "voz-erro-reprova/final/x2.wav",
+   "duracao": 2.152,
+   "texto": "Errar de novo o que você já errou no simulado.",
+   "palavras": [
+    {
+     "text": "Errar",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "de",
+     "start": 0.348,
+     "end": 0.395
+    },
+    {
+     "text": "novo",
+     "start": 0.464,
+     "end": 0.697
+    },
+    {
+     "text": "o",
+     "start": 0.743,
+     "end": 0.824
+    },
+    {
+     "text": "que",
+     "start": 0.882,
+     "end": 0.964
+    },
+    {
+     "text": "você",
+     "start": 1.01,
+     "end": 1.207
+    },
+    {
+     "text": "já",
+     "start": 1.277,
+     "end": 1.347
+    },
+    {
+     "text": "errou",
+     "start": 1.382,
+     "end": 1.556
+    },
+    {
+     "text": "no",
+     "start": 1.591,
+     "end": 1.649
+    },
+    {
+     "text": "simulado.",
+     "start": 1.672,
+     "end": 2.152
+    }
+   ]
+  },
+  "x3": {
+   "arquivo": "voz-erro-reprova/final/x3.wav",
+   "duracao": 3.845,
+   "texto": "Você vê o gabarito, entende… e na prova cai igual. E você erra de novo.",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.203
+    },
+    {
+     "text": "vê",
+     "start": 0.272,
+     "end": 0.342
+    },
+    {
+     "text": "o",
+     "start": 0.365,
+     "end": 0.389
+    },
+    {
+     "text": "gabarito,",
+     "start": 0.435,
+     "end": 0.923
+    },
+    {
+     "text": "entende…",
+     "start": 0.946,
+     "end": 1.511
+    },
+    {
+     "text": "e",
+     "start": 1.544,
+     "end": 1.613
+    },
+    {
+     "text": "na",
+     "start": 1.671,
+     "end": 1.753
+    },
+    {
+     "text": "prova",
+     "start": 1.811,
+     "end": 2.066
+    },
+    {
+     "text": "cai",
+     "start": 2.101,
+     "end": 2.24
+    },
+    {
+     "text": "igual.",
+     "start": 2.264,
+     "end": 2.707
+    },
+    {
+     "text": "E",
+     "start": 2.741,
+     "end": 2.799
+    },
+    {
+     "text": "você",
+     "start": 2.857,
+     "end": 3.043
+    },
+    {
+     "text": "erra",
+     "start": 3.077,
+     "end": 3.217
+    },
+    {
+     "text": "de",
+     "start": 3.263,
+     "end": 3.321
+    },
+    {
+     "text": "novo.",
+     "start": 3.368,
+     "end": 3.846
+    }
+   ]
+  },
+  "x4": {
+   "arquivo": "voz-erro-reprova/final/x4.wav",
+   "duracao": 2.694,
+   "texto": "Na nossa plataforma, cada erro vai pro Caderno de Erros.",
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "nossa",
+     "start": 0.174,
+     "end": 0.36
+    },
+    {
+     "text": "plataforma,",
+     "start": 0.383,
+     "end": 0.906
+    },
+    {
+     "text": "cada",
+     "start": 0.929,
+     "end": 1.173
+    },
+    {
+     "text": "erro",
+     "start": 1.207,
+     "end": 1.347
+    },
+    {
+     "text": "vai",
+     "start": 1.382,
+     "end": 1.474
+    },
+    {
+     "text": "pro",
+     "start": 1.509,
+     "end": 1.614
+    },
+    {
+     "text": "Caderno",
+     "start": 1.637,
+     "end": 1.962
+    },
+    {
+     "text": "de",
+     "start": 2.009,
+     "end": 2.101
+    },
+    {
+     "text": "Erros.",
+     "start": 2.171,
+     "end": 2.694
+    }
+   ]
+  },
+  "x5": {
+   "arquivo": "voz-erro-reprova/final/x5.wav",
+   "duracao": 2.594,
+   "texto": "E o Modo Redenção te faz refazer, até dominar.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "o",
+     "start": 0.116,
+     "end": 0.139
+    },
+    {
+     "text": "Modo",
+     "start": 0.186,
+     "end": 0.372
+    },
+    {
+     "text": "Redenção",
+     "start": 0.406,
+     "end": 0.929
+    },
+    {
+     "text": "te",
+     "start": 0.952,
+     "end": 1.01
+    },
+    {
+     "text": "faz",
+     "start": 1.068,
+     "end": 1.231
+    },
+    {
+     "text": "refazer,",
+     "start": 1.3,
+     "end": 1.846
+    },
+    {
+     "text": "até",
+     "start": 1.916,
+     "end": 2.136
+    },
+    {
+     "text": "dominar.",
+     "start": 2.194,
+     "end": 2.595
+    }
+   ]
+  },
+  "x6": {
+   "arquivo": "voz-erro-reprova/final/x6.wav",
+   "duracao": 2.74,
+   "texto": "O Raio-X ainda mostra qual matéria está te derrubando.",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "Raio-X",
+     "start": 0.197,
+     "end": 0.58
+    },
+    {
+     "text": "ainda",
+     "start": 0.65,
+     "end": 0.848
+    },
+    {
+     "text": "mostra",
+     "start": 0.906,
+     "end": 1.265
+    },
+    {
+     "text": "qual",
+     "start": 1.3,
+     "end": 1.428
+    },
+    {
+     "text": "matéria",
+     "start": 1.463,
+     "end": 1.8
+    },
+    {
+     "text": "está",
+     "start": 1.869,
+     "end": 2.055
+    },
+    {
+     "text": "te",
+     "start": 2.125,
+     "end": 2.206
+    },
+    {
+     "text": "derrubando.",
+     "start": 2.252,
+     "end": 2.74
+    }
+   ]
+  },
+  "x7": {
+   "arquivo": "voz-erro-reprova/final/x7.wav",
+   "duracao": 2.183,
+   "texto": "Tem plano gratuito: um simulado por mês.",
+   "palavras": [
+    {
+     "text": "Tem",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "plano",
+     "start": 0.255,
+     "end": 0.453
+    },
+    {
+     "text": "gratuito:",
+     "start": 0.476,
+     "end": 1.022
+    },
+    {
+     "text": "um",
+     "start": 1.138,
+     "end": 1.219
+    },
+    {
+     "text": "simulado",
+     "start": 1.265,
+     "end": 1.649
+    },
+    {
+     "text": "por",
+     "start": 1.672,
+     "end": 1.788
+    },
+    {
+     "text": "mês.",
+     "start": 1.846,
+     "end": 2.183
+    }
+   ]
+  },
+  "x8": {
+   "arquivo": "voz-erro-reprova/final/x8.wav",
+   "duracao": 3.583,
+   "texto": "Acesse: simulados operação aprovação, ponto com, ponto br.",
+   "palavras": [
+    {
+     "text": "Acesse:",
+     "start": 0.0,
+     "end": 0.546
+    },
+    {
+     "text": "simulados",
+     "start": 0.687,
+     "end": 1.093
+    },
+    {
+     "text": "operação",
+     "start": 1.128,
+     "end": 1.488
+    },
+    {
+     "text": "aprovação,",
+     "start": 1.511,
+     "end": 2.106
+    },
+    {
+     "text": "ponto",
+     "start": 2.135,
+     "end": 2.425
+    },
+    {
+     "text": "com,",
+     "start": 2.471,
+     "end": 2.785
+    },
+    {
+     "text": "ponto",
+     "start": 2.861,
+     "end": 3.14
+    },
+    {
+     "text": "br.",
+     "start": 3.198,
+     "end": 3.583
+    }
+   ]
+  }
+ }
+}
