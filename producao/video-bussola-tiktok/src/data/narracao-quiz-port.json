@@ -192,38 +192,48 @@
   },
   "q1": {
    "arquivo": "voz-quiz-port/final/q1.wav",
-   "duracao": 2.068,
-   "texto": "Vou, lacuna, delegacia. Qual opção completa?",
+   "duracao": 1.684,
+   "texto": "Vou a delegacia: tem crase ou não tem?",
    "palavras": [
     {
-     "text": "Vou,",
+     "text": "Vou",
      "start": 0.0,
-     "end": 0.279
+     "end": 0.186
     },
     {
-     "text": "lacuna,",
-     "start": 0.302,
-     "end": 0.685
+     "text": "a",
+     "start": 0.221,
+     "end": 0.244
     },
     {
-     "text": "delegacia.",
-     "start": 0.708,
-     "end": 1.242
+     "text": "delegacia:",
+     "start": 0.279,
+     "end": 0.789
     },
     {
-     "text": "Qual",
-     "start": 1.265,
-     "end": 1.382
+     "text": "tem",
+     "start": 0.855,
+     "end": 0.994
     },
     {
-     "text": "opção",
-     "start": 1.416,
-     "end": 1.66
+     "text": "crase",
+     "start": 1.029,
+     "end": 1.272
     },
     {
-     "text": "completa?",
-     "start": 1.695,
-     "end": 2.068
+     "text": "ou",
+     "start": 1.296,
+     "end": 1.342
+    },
+    {
+     "text": "não",
+     "start": 1.377,
+     "end": 1.481
+    },
+    {
+     "text": "tem?",
+     "start": 1.516,
+     "end": 1.684
     }
    ]
   },
@@ -271,60 +281,70 @@
   },
   "q3": {
    "arquivo": "voz-quiz-port/final/q3.wav",
-   "duracao": 2.576,
-   "texto": "Lacuna, dez anos que ele é policial. Qual opção?",
+   "duracao": 2.031,
+   "texto": "Faz dez anos, ou fazem dez anos que ele é policial?",
    "palavras": [
     {
-     "text": "Lacuna,",
+     "text": "Faz",
      "start": 0.0,
-     "end": 0.515
+     "end": 0.186
     },
     {
      "text": "dez",
-     "start": 0.604,
-     "end": 0.825
+     "start": 0.232,
+     "end": 0.395
+    },
+    {
+     "text": "anos,",
+     "start": 0.476,
+     "end": 0.627
+    },
+    {
+     "text": "ou",
+     "start": 0.673,
+     "end": 0.72
+    },
+    {
+     "text": "fazem",
+     "start": 0.766,
+     "end": 0.998
+    },
+    {
+     "text": "dez",
+     "start": 1.033,
+     "end": 1.196
     },
     {
      "text": "anos",
-     "start": 0.895,
-     "end": 1.034
+     "start": 1.242,
+     "end": 1.37
     },
     {
      "text": "que",
-     "start": 1.069,
-     "end": 1.139
+     "start": 1.393,
+     "end": 1.463
     },
     {
      "text": "ele",
-     "start": 1.162,
-     "end": 1.243
+     "start": 1.486,
+     "end": 1.567
     },
     {
      "text": "é",
-     "start": 1.266,
-     "end": 1.289
+     "start": 1.591,
+     "end": 1.614
     },
     {
-     "text": "policial.",
-     "start": 1.324,
-     "end": 1.769
-    },
-    {
-     "text": "Qual",
-     "start": 1.842,
-     "end": 2.005
-    },
-    {
-     "text": "opção?",
-     "start": 2.039,
-     "end": 2.576
+     "text": "policial?",
+     "start": 1.649,
+     "end": 2.032
     }
    ]
   },
   "q4": {
    "arquivo": "voz-quiz-port/final/q4.wav",
-   "duracao": 1.855,
-   "texto": "Não sei, lacuna, ele faltou. Qual porquê?",
+   "duracao": 3.473,
+   "texto": "Não sei por que ele faltou. Esse por que é junto, separado, ou com acento?",
    "palavras": [
     {
      "text": "Não",
@@ -332,41 +352,81 @@
      "end": 0.174
     },
     {
-     "text": "sei,",
+     "text": "sei",
      "start": 0.209,
-     "end": 0.36
+     "end": 0.337
     },
     {
-     "text": "lacuna,",
-     "start": 0.383,
-     "end": 0.731
+     "text": "por",
+     "start": 0.372,
+     "end": 0.464
+    },
+    {
+     "text": "que",
+     "start": 0.499,
+     "end": 0.569
     },
     {
      "text": "ele",
-     "start": 0.766,
-     "end": 0.871
+     "start": 0.592,
+     "end": 0.673
     },
     {
      "text": "faltou.",
-     "start": 0.906,
-     "end": 1.299
+     "start": 0.708,
+     "end": 1.126
     },
     {
-     "text": "Qual",
-     "start": 1.385,
-     "end": 1.513
+     "text": "Esse",
+     "start": 1.214,
+     "end": 1.458
     },
     {
-     "text": "porquê?",
-     "start": 1.547,
-     "end": 1.856
+     "text": "por",
+     "start": 1.493,
+     "end": 1.586
+    },
+    {
+     "text": "que",
+     "start": 1.621,
+     "end": 1.702
+    },
+    {
+     "text": "é",
+     "start": 1.737,
+     "end": 1.76
+    },
+    {
+     "text": "junto,",
+     "start": 1.865,
+     "end": 2.166
+    },
+    {
+     "text": "separado,",
+     "start": 2.19,
+     "end": 2.793
+    },
+    {
+     "text": "ou",
+     "start": 2.851,
+     "end": 2.921
+    },
+    {
+     "text": "com",
+     "start": 2.967,
+     "end": 3.06
+    },
+    {
+     "text": "acento?",
+     "start": 3.107,
+     "end": 3.473
     }
    ]
   },
   "q5": {
    "arquivo": "voz-quiz-port/final/q5.wav",
-   "duracao": 3.511,
-   "texto": "O candidato aspira, lacuna, cargo de soldado. Qual opção completa?",
+   "duracao": 3.58,
+   "texto": "O candidato aspira o cargo, aspira pelo cargo, ou aspira ao cargo de soldado?",
    "palavras": [
     {
      "text": "O",
@@ -375,48 +435,68 @@
     },
     {
      "text": "candidato",
-     "start": 0.139,
-     "end": 0.534
+     "start": 0.128,
+     "end": 0.488
     },
     {
-     "text": "aspira,",
-     "start": 0.557,
-     "end": 1.022
+     "text": "aspira",
+     "start": 0.522,
+     "end": 0.789
     },
     {
-     "text": "lacuna,",
-     "start": 1.126,
-     "end": 1.614
+     "text": "o",
+     "start": 0.813,
+     "end": 0.836
+    },
+    {
+     "text": "cargo,",
+     "start": 0.871,
+     "end": 1.219
+    },
+    {
+     "text": "aspira",
+     "start": 1.254,
+     "end": 1.66
+    },
+    {
+     "text": "pelo",
+     "start": 1.695,
+     "end": 1.846
+    },
+    {
+     "text": "cargo,",
+     "start": 1.881,
+     "end": 2.206
+    },
+    {
+     "text": "ou",
+     "start": 2.241,
+     "end": 2.322
+    },
+    {
+     "text": "aspira",
+     "start": 2.38,
+     "end": 2.694
+    },
+    {
+     "text": "ao",
+     "start": 2.717,
+     "end": 2.775
     },
     {
      "text": "cargo",
-     "start": 1.71,
-     "end": 1.977
+     "start": 2.81,
+     "end": 3.03
     },
     {
      "text": "de",
-     "start": 2.012,
-     "end": 2.059
+     "start": 3.065,
+     "end": 3.111
     },
     {
-     "text": "soldado.",
-     "start": 2.082,
-     "end": 2.564
-    },
-    {
-     "text": "Qual",
-     "start": 2.637,
-     "end": 2.777
-    },
-    {
-     "text": "opção",
-     "start": 2.811,
-     "end": 3.055
-    },
-    {
-     "text": "completa?",
-     "start": 3.09,
-     "end": 3.511
+     "text": "soldado?",
+     "start": 3.135,
+     "end": 3.58
     }
    ]
   },
@@ -454,48 +534,63 @@
   },
   "q7": {
    "arquivo": "voz-quiz-port/final/q7.wav",
-   "duracao": 3.154,
-   "texto": "Entregou o relatório, lacuna, Vossa Excelência. Qual opção?",
+   "duracao": 2.568,
+   "texto": "Entregou o relatório a Vossa Excelência: tem crase ou não tem?",
    "palavras": [
     {
      "text": "Entregou",
      "start": 0.0,
-     "end": 0.418
+     "end": 0.383
     },
     {
      "text": "o",
-     "start": 0.441,
-     "end": 0.464
+     "start": 0.406,
+     "end": 0.43
     },
     {
-     "text": "relatório,",
-     "start": 0.499,
-     "end": 1.057
+     "text": "relatório",
+     "start": 0.464,
+     "end": 0.871
     },
     {
-     "text": "lacuna,",
-     "start": 1.161,
-     "end": 1.614
+     "text": "a",
+     "start": 0.894,
+     "end": 0.917
     },
     {
      "text": "Vossa",
-     "start": 1.695,
-     "end": 1.962
+     "start": 0.952,
+     "end": 1.138
     },
     {
-     "text": "Excelência.",
-     "start": 1.985,
-     "end": 2.508
+     "text": "Excelência:",
+     "start": 1.161,
+     "end": 1.679
     },
     {
-     "text": "Qual",
-     "start": 2.599,
-     "end": 2.738
+     "text": "tem",
+     "start": 1.756,
+     "end": 1.884
     },
     {
-     "text": "opção?",
-     "start": 2.773,
-     "end": 3.154
+     "text": "crase",
+     "start": 1.919,
+     "end": 2.151
+    },
+    {
+     "text": "ou",
+     "start": 2.174,
+     "end": 2.221
+    },
+    {
+     "text": "não",
+     "start": 2.256,
+     "end": 2.337
+    },
+    {
+     "text": "tem?",
+     "start": 2.383,
+     "end": 2.569
     }
    ]
   },

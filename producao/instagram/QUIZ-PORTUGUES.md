@@ -20,7 +20,7 @@ Dificuldade crescente:
 
 | # | Pergunta | Certa | Regra |
 |---|---|---|---|
-| 1 | Vou ___ delegacia. | à | ir a + a delegacia = crase |
+| 1 | Vou ___ delegacia. (falado: "Vou a delegacia: tem crase ou não tem?") | à | ir a + a delegacia = crase |
 | 2 | Qual está escrita corretamente? | Exceção | grafia com xc e ç |
 | 3 | ___ dez anos que ele é policial. | Faz | "fazer" indicando tempo é impessoal (singular) |
 | 4 | Não sei ___ ele faltou. | por que | interrogativa indireta = "por qual motivo" |
@@ -46,3 +46,5 @@ quiz de português concurso policial: 7 questões, 5 segundos cada, crase, porqu
 ```
 
 Capa: "QUIZ DE PORTUGUÊS · ⏱️ 5 SEGUNDOS CADA".
+
+Narração: as perguntas faladas nunca dizem "lacuna"; são formuladas para quem só ouve (pedido do usuário em 06/12).

@@ -5,7 +5,7 @@
  ],
  [
   "q1",
-  "Vou, lacuna, delegacia. Qual opção completa?"
+  "Vou a delegacia: tem crase ou não tem?"
  ],
  [
   "r1",
@@ -21,7 +21,7 @@
  ],
  [
   "q3",
-  "Lacuna, dez anos que ele é policial. Qual opção?"
+  "Faz dez anos, ou fazem dez anos que ele é policial?"
  ],
  [
   "r3",
@@ -29,7 +29,7 @@
  ],
  [
   "q4",
-  "Não sei, lacuna, ele faltou. Qual porquê?"
+  "Não sei por que ele faltou. Esse por que é junto, separado, ou com acento?"
  ],
  [
   "r4",
@@ -37,7 +37,7 @@
  ],
  [
   "q5",
-  "O candidato aspira, lacuna, cargo de soldado. Qual opção completa?"
+  "O candidato aspira o cargo, aspira pelo cargo, ou aspira ao cargo de soldado?"
  ],
  [
   "r5",
@@ -53,7 +53,7 @@
  ],
  [
   "q7",
-  "Entregou o relatório, lacuna, Vossa Excelência. Qual opção?"
+  "Entregou o relatório a Vossa Excelência: tem crase ou não tem?"
  ],
  [
   "r7",
