@@ -60,6 +60,24 @@ const IMGS = {
       ${item("Documento com foto e chegue cedo")}</div>
     <div class="w" style="top:1330px"><div class="trap" style="text-align:center;font-size:40px">Você treinou pra isso. <b>Confia no seu preparo.</b> 🛡️</div></div>`),
 };
+const FOTO = "data:image/jpeg;base64," + fs.readFileSync(path.join(ROOT, "assets/viatura-gcm-caldas-novas.jpg")).toString("base64");
+const DICA = (n, t, x) => `<div style="display:flex;gap:22px;align-items:flex-start;margin-bottom:30px"><div style="flex:none;width:58px;height:58px;border-radius:50%;background:#E3192B;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:32px">${n}</div><div><div style="font-weight:900;font-size:42px;line-height:1.1;letter-spacing:-.5px">${t}</div><div style="font-weight:600;font-size:32px;line-height:1.3;color:#A7A7AD;margin-top:6px">${x}</div></div></div>`;
+IMGS["boa-sorte-gcm-caldas-novas-viatura"] = `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>
+  <div style="position:absolute;left:0;right:0;top:0;height:760px;background:url(${FOTO}) right center/cover no-repeat"></div>
+  <div style="position:absolute;left:0;right:0;top:380px;height:390px;background:linear-gradient(rgba(14,14,17,0),#0E0E11 92%)"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:260px;background:linear-gradient(rgba(14,14,17,.75),rgba(14,14,17,0))"></div>
+  <div class="top"></div>
+  <div style="position:absolute;left:60px;top:200px"><span class="mono" style="font-size:28px;background:#E3192B;color:#fff;padding:10px 18px;border-radius:8px">HOJE · PROVA GCM CALDAS NOVAS</span></div>
+  <div class="w" style="top:610px;font-weight:800;font-size:40px;color:#fff">Pra você que vai fazer a prova hoje:</div>
+  <div class="w" style="top:665px"><h1 style="font-size:112px">Boa prova,<br><span class="hit">guerreiro!</span> ❤️</h1></div>
+  <div class="w" style="top:970px">
+    ${DICA(1, "Comece pelo que você sabe", "Garante os pontos e ganha confiança.")}
+    ${DICA(2, "Deixe as difíceis pra depois", "Não brigue com a questão na primeira volta.")}
+    ${DICA(3, "Matemática em 2 voltas", "Passou de 3 minutos? Pula e volta no fim.")}
+    ${DICA(4, "Reserve 20 min pro gabarito", "Passe com calma, sem rasura.")}</div>
+  <div class="w" style="top:1560px;font-weight:700;font-size:38px;line-height:1.3;text-align:center">Respira. Você treinou pra isso.<br><span class="red">A gente tá torcendo por você.</span></div>
+  <div style="position:absolute;left:0;right:0;bottom:150px;display:flex;justify-content:center;align-items:center;gap:16px"><img src="${SELO}" style="width:64px"><span class="mono" style="font-size:24px;color:rgba(255,255,255,.7)">Operação Aprovação · @operacaoaprovacaoconcursos</span></div>
+</body></html>`;
 const out = path.join(ROOT, "imagens-06-12");
 fs.mkdirSync(out, { recursive: true });
 const browser = await chromium.launch();
