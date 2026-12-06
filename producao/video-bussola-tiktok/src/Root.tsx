@@ -28,6 +28,7 @@ import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
 import { CapaQuizGcmFolha, QuizGcmFolhaVideo, TOTAL_QUIZ_GCM_2 } from "./quiz/QuizGcmFolha";
 import { CapaQuizGcm, QuizGcmVideo, TOTAL_QUIZ_GCM } from "./quiz/QuizGcm";
+import { CapaQuizPortFolha, QuizPortFolhaVideo, TOTAL_QUIZ_PORT } from "./quiz/QuizPortFolha";
 import { CapaEsqueletoPratica, EsqueletoPraticaVideo, TOTAL_ESQ_PRATICA } from "./redacao/EsqueletoPratica";
 import { CapaEsqueletoRedacao, EsqueletoRedacaoVideo, TOTAL_ESQUELETO } from "./redacao/EsqueletoRedacao";
 import { CapaPmGoianiaA, CapaPmGoianiaB, PM_GOIANIA, PmGoianiaA, PmGoianiaB } from "./goiania/PmGoiania";
@@ -86,6 +87,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaQuizGcm" component={CapaQuizGcm} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="QuizGcm2" component={QuizGcmFolhaVideo} durationInFrames={TOTAL_QUIZ_GCM_2} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaQuizGcm2" component={CapaQuizGcmFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="QuizPort" component={QuizPortFolhaVideo} durationInFrames={TOTAL_QUIZ_PORT} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaQuizPort" component={CapaQuizPortFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="EsqueletoRedacao" component={EsqueletoRedacaoVideo} durationInFrames={TOTAL_ESQUELETO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaEsqueletoRedacao" component={CapaEsqueletoRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="EsqueletoPratica" component={EsqueletoPraticaVideo} durationInFrames={TOTAL_ESQ_PRATICA} fps={FPS} width={WIDTH} height={HEIGHT} />

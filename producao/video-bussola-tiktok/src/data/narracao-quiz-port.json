@@ -1,0 +1,922 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-port/final/fim.wav",
+   "duracao": 4.026,
+   "texto": "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "quantas",
+     "start": 0.453,
+     "end": 0.685
+    },
+    {
+     "text": "você",
+     "start": 0.72,
+     "end": 0.906
+    },
+    {
+     "text": "acertou!",
+     "start": 0.94,
+     "end": 1.414
+    },
+    {
+     "text": "Segue",
+     "start": 1.519,
+     "end": 1.762
+    },
+    {
+     "text": "pra",
+     "start": 1.786,
+     "end": 1.902
+    },
+    {
+     "text": "mais,",
+     "start": 1.948,
+     "end": 2.273
+    },
+    {
+     "text": "e",
+     "start": 2.296,
+     "end": 2.401
+    },
+    {
+     "text": "treina",
+     "start": 2.459,
+     "end": 2.714
+    },
+    {
+     "text": "com",
+     "start": 2.749,
+     "end": 2.854
+    },
+    {
+     "text": "simulados",
+     "start": 2.9,
+     "end": 3.376
+    },
+    {
+     "text": "no",
+     "start": 3.446,
+     "end": 3.515
+    },
+    {
+     "text": "link",
+     "start": 3.55,
+     "end": 3.69
+    },
+    {
+     "text": "da",
+     "start": 3.736,
+     "end": 3.806
+    },
+    {
+     "text": "bio.",
+     "start": 3.841,
+     "end": 4.026
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-port/final/h.wav",
+   "duracao": 6.303,
+   "texto": "Quiz de português pra concurso policial: sete perguntas, cinco segundos cada, e vão ficando mais difíceis. Conta quantas você acerta!",
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "de",
+     "start": 0.279,
+     "end": 0.325
+    },
+    {
+     "text": "português",
+     "start": 0.36,
+     "end": 0.731
+    },
+    {
+     "text": "pra",
+     "start": 0.766,
+     "end": 0.871
+    },
+    {
+     "text": "concurso",
+     "start": 0.906,
+     "end": 1.196
+    },
+    {
+     "text": "policial:",
+     "start": 1.231,
+     "end": 1.746
+    },
+    {
+     "text": "sete",
+     "start": 1.864,
+     "end": 2.05
+    },
+    {
+     "text": "perguntas,",
+     "start": 2.085,
+     "end": 2.69
+    },
+    {
+     "text": "cinco",
+     "start": 2.771,
+     "end": 3.004
+    },
+    {
+     "text": "segundos",
+     "start": 3.027,
+     "end": 3.317
+    },
+    {
+     "text": "cada,",
+     "start": 3.375,
+     "end": 3.712
+    },
+    {
+     "text": "e",
+     "start": 3.747,
+     "end": 3.805
+    },
+    {
+     "text": "vão",
+     "start": 3.84,
+     "end": 3.944
+    },
+    {
+     "text": "ficando",
+     "start": 3.979,
+     "end": 4.199
+    },
+    {
+     "text": "mais",
+     "start": 4.223,
+     "end": 4.362
+    },
+    {
+     "text": "difíceis.",
+     "start": 4.385,
+     "end": 5.04
+    },
+    {
+     "text": "Conta",
+     "start": 5.118,
+     "end": 5.361
+    },
+    {
+     "text": "quantas",
+     "start": 5.396,
+     "end": 5.617
+    },
+    {
+     "text": "você",
+     "start": 5.652,
+     "end": 5.814
+    },
+    {
+     "text": "acerta!",
+     "start": 5.861,
+     "end": 6.303
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-port/final/q1.wav",
+   "duracao": 2.068,
+   "texto": "Vou, lacuna, delegacia. Qual opção completa?",
+   "palavras": [
+    {
+     "text": "Vou,",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "lacuna,",
+     "start": 0.302,
+     "end": 0.685
+    },
+    {
+     "text": "delegacia.",
+     "start": 0.708,
+     "end": 1.242
+    },
+    {
+     "text": "Qual",
+     "start": 1.265,
+     "end": 1.382
+    },
+    {
+     "text": "opção",
+     "start": 1.416,
+     "end": 1.66
+    },
+    {
+     "text": "completa?",
+     "start": 1.695,
+     "end": 2.068
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-port/final/q2.wav",
+   "duracao": 1.619,
+   "texto": "Qual palavra está escrita do jeito certo?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "palavra",
+     "start": 0.186,
+     "end": 0.476
+    },
+    {
+     "text": "está",
+     "start": 0.499,
+     "end": 0.627
+    },
+    {
+     "text": "escrita",
+     "start": 0.662,
+     "end": 0.964
+    },
+    {
+     "text": "do",
+     "start": 0.998,
+     "end": 1.057
+    },
+    {
+     "text": "jeito",
+     "start": 1.091,
+     "end": 1.289
+    },
+    {
+     "text": "certo?",
+     "start": 1.312,
+     "end": 1.62
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-port/final/q3.wav",
+   "duracao": 2.576,
+   "texto": "Lacuna, dez anos que ele é policial. Qual opção?",
+   "palavras": [
+    {
+     "text": "Lacuna,",
+     "start": 0.0,
+     "end": 0.515
+    },
+    {
+     "text": "dez",
+     "start": 0.604,
+     "end": 0.825
+    },
+    {
+     "text": "anos",
+     "start": 0.895,
+     "end": 1.034
+    },
+    {
+     "text": "que",
+     "start": 1.069,
+     "end": 1.139
+    },
+    {
+     "text": "ele",
+     "start": 1.162,
+     "end": 1.243
+    },
+    {
+     "text": "é",
+     "start": 1.266,
+     "end": 1.289
+    },
+    {
+     "text": "policial.",
+     "start": 1.324,
+     "end": 1.769
+    },
+    {
+     "text": "Qual",
+     "start": 1.842,
+     "end": 2.005
+    },
+    {
+     "text": "opção?",
+     "start": 2.039,
+     "end": 2.576
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-port/final/q4.wav",
+   "duracao": 1.855,
+   "texto": "Não sei, lacuna, ele faltou. Qual porquê?",
+   "palavras": [
+    {
+     "text": "Não",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "sei,",
+     "start": 0.209,
+     "end": 0.36
+    },
+    {
+     "text": "lacuna,",
+     "start": 0.383,
+     "end": 0.731
+    },
+    {
+     "text": "ele",
+     "start": 0.766,
+     "end": 0.871
+    },
+    {
+     "text": "faltou.",
+     "start": 0.906,
+     "end": 1.299
+    },
+    {
+     "text": "Qual",
+     "start": 1.385,
+     "end": 1.513
+    },
+    {
+     "text": "porquê?",
+     "start": 1.547,
+     "end": 1.856
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-port/final/q5.wav",
+   "duracao": 3.511,
+   "texto": "O candidato aspira, lacuna, cargo de soldado. Qual opção completa?",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "candidato",
+     "start": 0.139,
+     "end": 0.534
+    },
+    {
+     "text": "aspira,",
+     "start": 0.557,
+     "end": 1.022
+    },
+    {
+     "text": "lacuna,",
+     "start": 1.126,
+     "end": 1.614
+    },
+    {
+     "text": "cargo",
+     "start": 1.71,
+     "end": 1.977
+    },
+    {
+     "text": "de",
+     "start": 2.012,
+     "end": 2.059
+    },
+    {
+     "text": "soldado.",
+     "start": 2.082,
+     "end": 2.564
+    },
+    {
+     "text": "Qual",
+     "start": 2.637,
+     "end": 2.777
+    },
+    {
+     "text": "opção",
+     "start": 2.811,
+     "end": 3.055
+    },
+    {
+     "text": "completa?",
+     "start": 3.09,
+     "end": 3.511
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-port/final/q6.wav",
+   "duracao": 1.434,
+   "texto": "Qual frase segue a norma-padrão?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "frase",
+     "start": 0.209,
+     "end": 0.476
+    },
+    {
+     "text": "segue",
+     "start": 0.522,
+     "end": 0.743
+    },
+    {
+     "text": "a",
+     "start": 0.766,
+     "end": 0.789
+    },
+    {
+     "text": "norma-padrão?",
+     "start": 0.836,
+     "end": 1.434
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-port/final/q7.wav",
+   "duracao": 3.154,
+   "texto": "Entregou o relatório, lacuna, Vossa Excelência. Qual opção?",
+   "palavras": [
+    {
+     "text": "Entregou",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "o",
+     "start": 0.441,
+     "end": 0.464
+    },
+    {
+     "text": "relatório,",
+     "start": 0.499,
+     "end": 1.057
+    },
+    {
+     "text": "lacuna,",
+     "start": 1.161,
+     "end": 1.614
+    },
+    {
+     "text": "Vossa",
+     "start": 1.695,
+     "end": 1.962
+    },
+    {
+     "text": "Excelência.",
+     "start": 1.985,
+     "end": 2.508
+    },
+    {
+     "text": "Qual",
+     "start": 2.599,
+     "end": 2.738
+    },
+    {
+     "text": "opção?",
+     "start": 2.773,
+     "end": 3.154
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-port/final/r1.wav",
+   "duracao": 3.047,
+   "texto": "A com crase! Quem vai, vai a algum lugar: a mais a.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "com",
+     "start": 0.174,
+     "end": 0.29
+    },
+    {
+     "text": "crase!",
+     "start": 0.36,
+     "end": 0.894
+    },
+    {
+     "text": "Quem",
+     "start": 0.968,
+     "end": 1.142
+    },
+    {
+     "text": "vai,",
+     "start": 1.2,
+     "end": 1.561
+    },
+    {
+     "text": "vai",
+     "start": 1.643,
+     "end": 1.852
+    },
+    {
+     "text": "a",
+     "start": 1.886,
+     "end": 1.91
+    },
+    {
+     "text": "algum",
+     "start": 1.933,
+     "end": 2.119
+    },
+    {
+     "text": "lugar:",
+     "start": 2.153,
+     "end": 2.524
+    },
+    {
+     "text": "a",
+     "start": 2.607,
+     "end": 2.641
+    },
+    {
+     "text": "mais",
+     "start": 2.688,
+     "end": 2.839
+    },
+    {
+     "text": "a.",
+     "start": 2.92,
+     "end": 3.048
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-port/final/r2.wav",
+   "duracao": 2.478,
+   "texto": "Exceção: com xis, cê e cedilha!",
+   "palavras": [
+    {
+     "text": "Exceção:",
+     "start": 0.0,
+     "end": 0.662
+    },
+    {
+     "text": "com",
+     "start": 0.697,
+     "end": 0.836
+    },
+    {
+     "text": "xis,",
+     "start": 0.906,
+     "end": 1.346
+    },
+    {
+     "text": "cê",
+     "start": 1.448,
+     "end": 1.68
+    },
+    {
+     "text": "e",
+     "start": 1.848,
+     "end": 1.989
+    },
+    {
+     "text": "cedilha!",
+     "start": 2.023,
+     "end": 2.479
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-port/final/r3.wav",
+   "duracao": 2.5,
+   "texto": "Faz! O verbo fazer indicando tempo não vai pro plural.",
+   "palavras": [
+    {
+     "text": "Faz!",
+     "start": 0.0,
+     "end": 0.508
+    },
+    {
+     "text": "O",
+     "start": 0.539,
+     "end": 0.609
+    },
+    {
+     "text": "verbo",
+     "start": 0.678,
+     "end": 0.853
+    },
+    {
+     "text": "fazer",
+     "start": 0.887,
+     "end": 1.108
+    },
+    {
+     "text": "indicando",
+     "start": 1.143,
+     "end": 1.479
+    },
+    {
+     "text": "tempo",
+     "start": 1.526,
+     "end": 1.758
+    },
+    {
+     "text": "não",
+     "start": 1.793,
+     "end": 1.874
+    },
+    {
+     "text": "vai",
+     "start": 1.909,
+     "end": 2.014
+    },
+    {
+     "text": "pro",
+     "start": 2.048,
+     "end": 2.153
+    },
+    {
+     "text": "plural.",
+     "start": 2.188,
+     "end": 2.5
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-port/final/r4.wav",
+   "duracao": 3.192,
+   "texto": "Por que, separado e sem acento! Equivale a: por qual motivo.",
+   "palavras": [
+    {
+     "text": "Por",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "que,",
+     "start": 0.209,
+     "end": 0.313
+    },
+    {
+     "text": "separado",
+     "start": 0.348,
+     "end": 0.906
+    },
+    {
+     "text": "e",
+     "start": 0.929,
+     "end": 0.952
+    },
+    {
+     "text": "sem",
+     "start": 0.975,
+     "end": 1.115
+    },
+    {
+     "text": "acento!",
+     "start": 1.161,
+     "end": 1.649
+    },
+    {
+     "text": "Equivale",
+     "start": 1.754,
+     "end": 2.137
+    },
+    {
+     "text": "a:",
+     "start": 2.172,
+     "end": 2.36
+    },
+    {
+     "text": "por",
+     "start": 2.442,
+     "end": 2.582
+    },
+    {
+     "text": "qual",
+     "start": 2.628,
+     "end": 2.744
+    },
+    {
+     "text": "motivo.",
+     "start": 2.768,
+     "end": 3.192
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-port/final/r5.wav",
+   "duracao": 3.591,
+   "texto": "Ao! Aspirar, no sentido de desejar, pede a preposição a.",
+   "palavras": [
+    {
+     "text": "Ao!",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "Aspirar,",
+     "start": 0.483,
+     "end": 1.017
+    },
+    {
+     "text": "no",
+     "start": 1.098,
+     "end": 1.191
+    },
+    {
+     "text": "sentido",
+     "start": 1.226,
+     "end": 1.655
+    },
+    {
+     "text": "de",
+     "start": 1.713,
+     "end": 1.783
+    },
+    {
+     "text": "desejar,",
+     "start": 1.83,
+     "end": 2.49
+    },
+    {
+     "text": "pede",
+     "start": 2.52,
+     "end": 2.74
+    },
+    {
+     "text": "a",
+     "start": 2.764,
+     "end": 2.787
+    },
+    {
+     "text": "preposição",
+     "start": 2.822,
+     "end": 3.391
+    },
+    {
+     "text": "a.",
+     "start": 3.46,
+     "end": 3.592
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-port/final/r6.wav",
+   "duracao": 3.068,
+   "texto": "Nunca se esqueça disso! A palavra nunca puxa o pronome pra antes do verbo.",
+   "palavras": [
+    {
+     "text": "Nunca",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "se",
+     "start": 0.325,
+     "end": 0.383
+    },
+    {
+     "text": "esqueça",
+     "start": 0.406,
+     "end": 0.662
+    },
+    {
+     "text": "disso!",
+     "start": 0.697,
+     "end": 1.068
+    },
+    {
+     "text": "A",
+     "start": 1.103,
+     "end": 1.138
+    },
+    {
+     "text": "palavra",
+     "start": 1.184,
+     "end": 1.451
+    },
+    {
+     "text": "nunca",
+     "start": 1.486,
+     "end": 1.66
+    },
+    {
+     "text": "puxa",
+     "start": 1.707,
+     "end": 1.916
+    },
+    {
+     "text": "o",
+     "start": 1.939,
+     "end": 1.962
+    },
+    {
+     "text": "pronome",
+     "start": 1.997,
+     "end": 2.31
+    },
+    {
+     "text": "pra",
+     "start": 2.345,
+     "end": 2.461
+    },
+    {
+     "text": "antes",
+     "start": 2.496,
+     "end": 2.647
+    },
+    {
+     "text": "do",
+     "start": 2.67,
+     "end": 2.728
+    },
+    {
+     "text": "verbo.",
+     "start": 2.775,
+     "end": 3.068
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-port/final/r7.wav",
+   "duracao": 2.948,
+   "texto": "A, sem crase! Não tem crase antes de pronome de tratamento.",
+   "palavras": [
+    {
+     "text": "A,",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "sem",
+     "start": 0.244,
+     "end": 0.383
+    },
+    {
+     "text": "crase!",
+     "start": 0.418,
+     "end": 0.902
+    },
+    {
+     "text": "Não",
+     "start": 1.222,
+     "end": 1.35
+    },
+    {
+     "text": "tem",
+     "start": 1.384,
+     "end": 1.489
+    },
+    {
+     "text": "crase",
+     "start": 1.524,
+     "end": 1.791
+    },
+    {
+     "text": "antes",
+     "start": 1.826,
+     "end": 1.953
+    },
+    {
+     "text": "de",
+     "start": 1.977,
+     "end": 2.035
+    },
+    {
+     "text": "pronome",
+     "start": 2.069,
+     "end": 2.336
+    },
+    {
+     "text": "de",
+     "start": 2.36,
+     "end": 2.418
+    },
+    {
+     "text": "tratamento.",
+     "start": 2.453,
+     "end": 2.948
+    }
+   ]
+  }
+ }
+}
