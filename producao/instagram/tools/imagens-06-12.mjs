@@ -69,7 +69,7 @@ IMGS["boa-sorte-gcm-caldas-novas-viatura"] = `<!doctype html><html><head><meta c
   <div class="top"></div>
   <div style="position:absolute;left:60px;top:200px"><span class="mono" style="font-size:28px;background:#E3192B;color:#fff;padding:10px 18px;border-radius:8px">HOJE · PROVA GCM CALDAS NOVAS</span></div>
   <div class="w" style="top:610px;font-weight:800;font-size:40px;color:#fff">Pra você que vai fazer a prova hoje:</div>
-  <div class="w" style="top:665px"><h1 style="font-size:112px">Boa prova,<br><span class="hit">guerreiro!</span> ❤️</h1></div>
+  <div class="w" style="top:665px"><h1 style="font-size:112px">Boa prova,<br><span class="hit">guerreiro!</span> 💀</h1></div>
   <div class="w" style="top:970px">
     ${DICA(1, "Comece pelo que você sabe", "Garante os pontos e ganha confiança.")}
     ${DICA(2, "Deixe as difíceis pra depois", "Não brigue com a questão na primeira volta.")}
