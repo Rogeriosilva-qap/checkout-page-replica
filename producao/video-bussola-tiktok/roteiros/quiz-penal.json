@@ -1,0 +1,18 @@
+[
+ ["h", "Quiz de direito penal pra concurso policial: sete perguntas, quatro alternativas, cinco segundos cada. E vão ficando mais difíceis!"],
+ ["q1", "Subtrair coisa alheia móvel, sem violência nem grave ameaça. Que crime é esse?"],
+ ["r1", "Furto! Com violência ou grave ameaça, aí é roubo."],
+ ["q2", "E o roubo que termina em morte, tem qual nome?"],
+ ["r2", "Latrocínio! É o roubo com resultado morte."],
+ ["q3", "Com quantos anos a pessoa passa a ser penalmente imputável?"],
+ ["r3", "Dezoito anos! O menor de dezoito responde pela legislação especial, o Estatuto da Criança e do Adolescente."],
+ ["q4", "A legítima defesa exclui o quê?"],
+ ["r4", "A ilicitude! Não há crime quando o agente age em legítima defesa."],
+ ["q5", "Pelo Código Penal, em que momento o crime é considerado praticado?"],
+ ["r5", "No momento da ação ou omissão, mesmo que o resultado venha depois. É a teoria da atividade."],
+ ["q6", "E o lugar do crime? Onde ele é considerado praticado?"],
+ ["r6", "Onde ocorreu a ação ou o resultado: teoria da ubiquidade. Macete: LUTA. Lugar, ubiquidade. Tempo, atividade."],
+ ["q7", "Na desistência voluntária, o agente responde por quê?"],
+ ["r7", "Só pelos atos já praticados! Ele não responde pela tentativa."],
+ ["fim", "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio."]
+]

@@ -1,0 +1,1099 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-quiz-penal/h.mp3",
+   "texto": "Quiz de direito penal pra concurso policial: sete perguntas, quatro alternativas, cinco segundos cada. E vão ficando mais difíceis!",
+   "velocidade": 1.15,
+   "duracao": 7.523,
+   "fala_fim": 7.477,
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "de",
+     "start": 0.302,
+     "end": 0.36
+    },
+    {
+     "text": "direito",
+     "start": 0.406,
+     "end": 0.65
+    },
+    {
+     "text": "penal",
+     "start": 0.673,
+     "end": 0.906
+    },
+    {
+     "text": "pra",
+     "start": 0.94,
+     "end": 1.045
+    },
+    {
+     "text": "concurso",
+     "start": 1.08,
+     "end": 1.358
+    },
+    {
+     "text": "policial:",
+     "start": 1.393,
+     "end": 1.834
+    },
+    {
+     "text": "sete",
+     "start": 2.113,
+     "end": 2.334
+    },
+    {
+     "text": "perguntas,",
+     "start": 2.368,
+     "end": 2.937
+    },
+    {
+     "text": "quatro",
+     "start": 2.972,
+     "end": 3.262
+    },
+    {
+     "text": "alternativas,",
+     "start": 3.286,
+     "end": 4.249
+    },
+    {
+     "text": "cinco",
+     "start": 4.493,
+     "end": 4.748
+    },
+    {
+     "text": "segundos",
+     "start": 4.783,
+     "end": 5.143
+    },
+    {
+     "text": "cada.",
+     "start": 5.19,
+     "end": 5.538
+    },
+    {
+     "text": "E",
+     "start": 5.817,
+     "end": 5.886
+    },
+    {
+     "text": "vão",
+     "start": 5.944,
+     "end": 6.049
+    },
+    {
+     "text": "ficando",
+     "start": 6.084,
+     "end": 6.339
+    },
+    {
+     "text": "mais",
+     "start": 6.374,
+     "end": 6.513
+    },
+    {
+     "text": "difíceis!",
+     "start": 6.536,
+     "end": 7.477
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-penal/q1.mp3",
+   "texto": "Subtrair coisa alheia móvel, sem violência nem grave ameaça. Que crime é esse?",
+   "velocidade": 1.15,
+   "duracao": 4.545,
+   "fala_fim": 4.505,
+   "palavras": [
+    {
+     "text": "Subtrair",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "coisa",
+     "start": 0.569,
+     "end": 0.755
+    },
+    {
+     "text": "alheia",
+     "start": 0.778,
+     "end": 1.022
+    },
+    {
+     "text": "móvel,",
+     "start": 1.057,
+     "end": 1.451
+    },
+    {
+     "text": "sem",
+     "start": 1.73,
+     "end": 1.881
+    },
+    {
+     "text": "violência",
+     "start": 1.916,
+     "end": 2.334
+    },
+    {
+     "text": "nem",
+     "start": 2.368,
+     "end": 2.461
+    },
+    {
+     "text": "grave",
+     "start": 2.496,
+     "end": 2.682
+    },
+    {
+     "text": "ameaça.",
+     "start": 2.705,
+     "end": 3.204
+    },
+    {
+     "text": "Que",
+     "start": 3.355,
+     "end": 3.46
+    },
+    {
+     "text": "crime",
+     "start": 3.495,
+     "end": 3.704
+    },
+    {
+     "text": "é",
+     "start": 3.738,
+     "end": 3.762
+    },
+    {
+     "text": "esse?",
+     "start": 3.808,
+     "end": 4.505
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-penal/r1.mp3",
+   "texto": "Furto! Com violência ou grave ameaça, aí é roubo.",
+   "velocidade": 1.15,
+   "duracao": 2.926,
+   "fala_fim": 2.879,
+   "palavras": [
+    {
+     "text": "Furto!",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "Com",
+     "start": 0.569,
+     "end": 0.708
+    },
+    {
+     "text": "violência",
+     "start": 0.743,
+     "end": 1.184
+    },
+    {
+     "text": "ou",
+     "start": 1.207,
+     "end": 1.254
+    },
+    {
+     "text": "grave",
+     "start": 1.3,
+     "end": 1.509
+    },
+    {
+     "text": "ameaça,",
+     "start": 1.533,
+     "end": 1.927
+    },
+    {
+     "text": "aí",
+     "start": 2.032,
+     "end": 2.194
+    },
+    {
+     "text": "é",
+     "start": 2.229,
+     "end": 2.264
+    },
+    {
+     "text": "roubo.",
+     "start": 2.299,
+     "end": 2.879
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-penal/q2.mp3",
+   "texto": "E o roubo que termina em morte, tem qual nome?",
+   "velocidade": 1.15,
+   "duracao": 2.273,
+   "fala_fim": 2.229,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "o",
+     "start": 0.174,
+     "end": 0.197
+    },
+    {
+     "text": "roubo",
+     "start": 0.232,
+     "end": 0.418
+    },
+    {
+     "text": "que",
+     "start": 0.453,
+     "end": 0.522
+    },
+    {
+     "text": "termina",
+     "start": 0.557,
+     "end": 0.824
+    },
+    {
+     "text": "em",
+     "start": 0.848,
+     "end": 0.894
+    },
+    {
+     "text": "morte,",
+     "start": 0.94,
+     "end": 1.242
+    },
+    {
+     "text": "tem",
+     "start": 1.265,
+     "end": 1.358
+    },
+    {
+     "text": "qual",
+     "start": 1.393,
+     "end": 1.521
+    },
+    {
+     "text": "nome?",
+     "start": 1.556,
+     "end": 2.229
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-penal/r2.mp3",
+   "texto": "Latrocínio! É o roubo com resultado morte.",
+   "velocidade": 1.15,
+   "duracao": 2.638,
+   "fala_fim": 2.601,
+   "palavras": [
+    {
+     "text": "Latrocínio!",
+     "start": 0.0,
+     "end": 0.766
+    },
+    {
+     "text": "É",
+     "start": 1.149,
+     "end": 1.196
+    },
+    {
+     "text": "o",
+     "start": 1.277,
+     "end": 1.312
+    },
+    {
+     "text": "roubo",
+     "start": 1.347,
+     "end": 1.567
+    },
+    {
+     "text": "com",
+     "start": 1.602,
+     "end": 1.707
+    },
+    {
+     "text": "resultado",
+     "start": 1.753,
+     "end": 2.148
+    },
+    {
+     "text": "morte.",
+     "start": 2.194,
+     "end": 2.601
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-penal/q3.mp3",
+   "texto": "Com quantos anos a pessoa passa a ser penalmente imputável?",
+   "velocidade": 1.15,
+   "duracao": 2.821,
+   "fala_fim": 2.786,
+   "palavras": [
+    {
+     "text": "Com",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "quantos",
+     "start": 0.197,
+     "end": 0.453
+    },
+    {
+     "text": "anos",
+     "start": 0.488,
+     "end": 0.615
+    },
+    {
+     "text": "a",
+     "start": 0.65,
+     "end": 0.673
+    },
+    {
+     "text": "pessoa",
+     "start": 0.708,
+     "end": 0.929
+    },
+    {
+     "text": "passa",
+     "start": 0.964,
+     "end": 1.161
+    },
+    {
+     "text": "a",
+     "start": 1.184,
+     "end": 1.207
+    },
+    {
+     "text": "ser",
+     "start": 1.277,
+     "end": 1.405
+    },
+    {
+     "text": "penalmente",
+     "start": 1.474,
+     "end": 1.858
+    },
+    {
+     "text": "imputável?",
+     "start": 1.881,
+     "end": 2.786
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-penal/r3.mp3",
+   "texto": "Dezoito anos! O menor de dezoito responde pela legislação especial, o Estatuto da Criança e do Adolescente.",
+   "velocidade": 1.15,
+   "duracao": 5.747,
+   "fala_fim": 5.712,
+   "palavras": [
+    {
+     "text": "Dezoito",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "anos!",
+     "start": 0.453,
+     "end": 0.72
+    },
+    {
+     "text": "O",
+     "start": 0.778,
+     "end": 0.824
+    },
+    {
+     "text": "menor",
+     "start": 0.871,
+     "end": 1.057
+    },
+    {
+     "text": "de",
+     "start": 1.103,
+     "end": 1.161
+    },
+    {
+     "text": "dezoito",
+     "start": 1.207,
+     "end": 1.591
+    },
+    {
+     "text": "responde",
+     "start": 1.625,
+     "end": 1.997
+    },
+    {
+     "text": "pela",
+     "start": 2.032,
+     "end": 2.194
+    },
+    {
+     "text": "legislação",
+     "start": 2.229,
+     "end": 2.694
+    },
+    {
+     "text": "especial,",
+     "start": 2.717,
+     "end": 3.251
+    },
+    {
+     "text": "o",
+     "start": 3.529,
+     "end": 3.576
+    },
+    {
+     "text": "Estatuto",
+     "start": 3.599,
+     "end": 3.971
+    },
+    {
+     "text": "da",
+     "start": 4.005,
+     "end": 4.075
+    },
+    {
+     "text": "Criança",
+     "start": 4.11,
+     "end": 4.4
+    },
+    {
+     "text": "e",
+     "start": 4.447,
+     "end": 4.516
+    },
+    {
+     "text": "do",
+     "start": 4.551,
+     "end": 4.621
+    },
+    {
+     "text": "Adolescente.",
+     "start": 4.667,
+     "end": 5.712
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-penal/q4.mp3",
+   "texto": "A legítima defesa exclui o quê?",
+   "velocidade": 1.15,
+   "duracao": 1.698,
+   "fala_fim": 1.672,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "legítima",
+     "start": 0.139,
+     "end": 0.453
+    },
+    {
+     "text": "defesa",
+     "start": 0.476,
+     "end": 0.789
+    },
+    {
+     "text": "exclui",
+     "start": 0.824,
+     "end": 1.057
+    },
+    {
+     "text": "o",
+     "start": 1.091,
+     "end": 1.115
+    },
+    {
+     "text": "quê?",
+     "start": 1.161,
+     "end": 1.672
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-penal/r4.mp3",
+   "texto": "A ilicitude! Não há crime quando o agente age em legítima defesa.",
+   "velocidade": 1.15,
+   "duracao": 3.892,
+   "fala_fim": 3.855,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.058
+    },
+    {
+     "text": "ilicitude!",
+     "start": 0.104,
+     "end": 0.789
+    },
+    {
+     "text": "Não",
+     "start": 1.312,
+     "end": 1.451
+    },
+    {
+     "text": "há",
+     "start": 1.474,
+     "end": 1.533
+    },
+    {
+     "text": "crime",
+     "start": 1.579,
+     "end": 1.823
+    },
+    {
+     "text": "quando",
+     "start": 1.858,
+     "end": 2.043
+    },
+    {
+     "text": "o",
+     "start": 2.067,
+     "end": 2.09
+    },
+    {
+     "text": "agente",
+     "start": 2.125,
+     "end": 2.415
+    },
+    {
+     "text": "age",
+     "start": 2.461,
+     "end": 2.659
+    },
+    {
+     "text": "em",
+     "start": 2.682,
+     "end": 2.728
+    },
+    {
+     "text": "legítima",
+     "start": 2.775,
+     "end": 3.123
+    },
+    {
+     "text": "defesa.",
+     "start": 3.158,
+     "end": 3.855
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-penal/q5.mp3",
+   "texto": "Pelo Código Penal, em que momento o crime é considerado praticado?",
+   "velocidade": 1.15,
+   "duracao": 3.579,
+   "fala_fim": 3.529,
+   "palavras": [
+    {
+     "text": "Pelo",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "Código",
+     "start": 0.221,
+     "end": 0.441
+    },
+    {
+     "text": "Penal,",
+     "start": 0.476,
+     "end": 0.929
+    },
+    {
+     "text": "em",
+     "start": 1.115,
+     "end": 1.219
+    },
+    {
+     "text": "que",
+     "start": 1.254,
+     "end": 1.324
+    },
+    {
+     "text": "momento",
+     "start": 1.358,
+     "end": 1.649
+    },
+    {
+     "text": "o",
+     "start": 1.672,
+     "end": 1.695
+    },
+    {
+     "text": "crime",
+     "start": 1.73,
+     "end": 1.939
+    },
+    {
+     "text": "é",
+     "start": 1.962,
+     "end": 1.985
+    },
+    {
+     "text": "considerado",
+     "start": 2.02,
+     "end": 2.45
+    },
+    {
+     "text": "praticado?",
+     "start": 2.473,
+     "end": 3.529
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-penal/r5.mp3",
+   "texto": "No momento da ação ou omissão, mesmo que o resultado venha depois. É a teoria da atividade.",
+   "velocidade": 1.15,
+   "duracao": 5.433,
+   "fala_fim": 5.387,
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "momento",
+     "start": 0.116,
+     "end": 0.395
+    },
+    {
+     "text": "da",
+     "start": 0.43,
+     "end": 0.499
+    },
+    {
+     "text": "ação",
+     "start": 0.522,
+     "end": 0.917
+    },
+    {
+     "text": "ou",
+     "start": 1.022,
+     "end": 1.149
+    },
+    {
+     "text": "omissão,",
+     "start": 1.207,
+     "end": 1.776
+    },
+    {
+     "text": "mesmo",
+     "start": 2.113,
+     "end": 2.368
+    },
+    {
+     "text": "que",
+     "start": 2.392,
+     "end": 2.461
+    },
+    {
+     "text": "o",
+     "start": 2.496,
+     "end": 2.519
+    },
+    {
+     "text": "resultado",
+     "start": 2.543,
+     "end": 2.926
+    },
+    {
+     "text": "venha",
+     "start": 2.961,
+     "end": 3.111
+    },
+    {
+     "text": "depois.",
+     "start": 3.146,
+     "end": 3.634
+    },
+    {
+     "text": "É",
+     "start": 3.913,
+     "end": 3.959
+    },
+    {
+     "text": "a",
+     "start": 3.994,
+     "end": 4.017
+    },
+    {
+     "text": "teoria",
+     "start": 4.075,
+     "end": 4.307
+    },
+    {
+     "text": "da",
+     "start": 4.342,
+     "end": 4.412
+    },
+    {
+     "text": "atividade.",
+     "start": 4.435,
+     "end": 5.387
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-penal/q6.mp3",
+   "texto": "E o lugar do crime? Onde ele é considerado praticado?",
+   "velocidade": 1.15,
+   "duracao": 3.056,
+   "fala_fim": 3.019,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "o",
+     "start": 0.151,
+     "end": 0.174
+    },
+    {
+     "text": "lugar",
+     "start": 0.197,
+     "end": 0.406
+    },
+    {
+     "text": "do",
+     "start": 0.453,
+     "end": 0.511
+    },
+    {
+     "text": "crime?",
+     "start": 0.546,
+     "end": 0.859
+    },
+    {
+     "text": "Onde",
+     "start": 1.242,
+     "end": 1.44
+    },
+    {
+     "text": "ele",
+     "start": 1.463,
+     "end": 1.544
+    },
+    {
+     "text": "é",
+     "start": 1.567,
+     "end": 1.591
+    },
+    {
+     "text": "considerado",
+     "start": 1.625,
+     "end": 2.02
+    },
+    {
+     "text": "praticado?",
+     "start": 2.055,
+     "end": 3.019
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-penal/r6.mp3",
+   "texto": "Onde ocorreu a ação ou o resultado: teoria da ubiquidade. Macete: LUTA. Lugar, ubiquidade. Tempo, atividade.",
+   "velocidade": 1.15,
+   "duracao": 8.124,
+   "fala_fim": 8.081,
+   "palavras": [
+    {
+     "text": "Onde",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "ocorreu",
+     "start": 0.244,
+     "end": 0.534
+    },
+    {
+     "text": "a",
+     "start": 0.569,
+     "end": 0.604
+    },
+    {
+     "text": "ação",
+     "start": 0.708,
+     "end": 1.068
+    },
+    {
+     "text": "ou",
+     "start": 1.173,
+     "end": 1.3
+    },
+    {
+     "text": "o",
+     "start": 1.324,
+     "end": 1.347
+    },
+    {
+     "text": "resultado:",
+     "start": 1.382,
+     "end": 1.927
+    },
+    {
+     "text": "teoria",
+     "start": 2.264,
+     "end": 2.543
+    },
+    {
+     "text": "da",
+     "start": 2.577,
+     "end": 2.647
+    },
+    {
+     "text": "ubiquidade.",
+     "start": 2.682,
+     "end": 3.379
+    },
+    {
+     "text": "Macete:",
+     "start": 3.715,
+     "end": 4.272
+    },
+    {
+     "text": "LUTA.",
+     "start": 4.377,
+     "end": 4.772
+    },
+    {
+     "text": "Lugar,",
+     "start": 5.213,
+     "end": 5.619
+    },
+    {
+     "text": "ubiquidade.",
+     "start": 5.666,
+     "end": 6.351
+    },
+    {
+     "text": "Tempo,",
+     "start": 6.594,
+     "end": 6.989
+    },
+    {
+     "text": "atividade.",
+     "start": 7.024,
+     "end": 8.081
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-penal/q7.mp3",
+   "texto": "Na desistência voluntária, o agente responde por quê?",
+   "velocidade": 1.15,
+   "duracao": 3.056,
+   "fala_fim": 3.019,
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "desistência",
+     "start": 0.163,
+     "end": 0.627
+    },
+    {
+     "text": "voluntária,",
+     "start": 0.662,
+     "end": 1.242
+    },
+    {
+     "text": "o",
+     "start": 1.289,
+     "end": 1.335
+    },
+    {
+     "text": "agente",
+     "start": 1.37,
+     "end": 1.602
+    },
+    {
+     "text": "responde",
+     "start": 1.637,
+     "end": 2.032
+    },
+    {
+     "text": "por",
+     "start": 2.067,
+     "end": 2.194
+    },
+    {
+     "text": "quê?",
+     "start": 2.241,
+     "end": 3.019
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-penal/r7.mp3",
+   "texto": "Só pelos atos já praticados! Ele não responde pela tentativa.",
+   "velocidade": 1.15,
+   "duracao": 3.056,
+   "fala_fim": 3.019,
+   "palavras": [
+    {
+     "text": "Só",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "pelos",
+     "start": 0.232,
+     "end": 0.418
+    },
+    {
+     "text": "atos",
+     "start": 0.476,
+     "end": 0.65
+    },
+    {
+     "text": "já",
+     "start": 0.685,
+     "end": 0.755
+    },
+    {
+     "text": "praticados!",
+     "start": 0.789,
+     "end": 1.358
+    },
+    {
+     "text": "Ele",
+     "start": 1.393,
+     "end": 1.579
+    },
+    {
+     "text": "não",
+     "start": 1.614,
+     "end": 1.718
+    },
+    {
+     "text": "responde",
+     "start": 1.741,
+     "end": 2.055
+    },
+    {
+     "text": "pela",
+     "start": 2.078,
+     "end": 2.206
+    },
+    {
+     "text": "tentativa.",
+     "start": 2.241,
+     "end": 3.019
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-quiz-penal/fim.mp3",
+   "texto": "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio.",
+   "velocidade": 1.15,
+   "duracao": 4.362,
+   "fala_fim": 4.319,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "quantas",
+     "start": 0.372,
+     "end": 0.615
+    },
+    {
+     "text": "você",
+     "start": 0.65,
+     "end": 0.801
+    },
+    {
+     "text": "acertou!",
+     "start": 0.836,
+     "end": 1.335
+    },
+    {
+     "text": "Segue",
+     "start": 1.718,
+     "end": 1.962
+    },
+    {
+     "text": "pra",
+     "start": 1.997,
+     "end": 2.101
+    },
+    {
+     "text": "mais,",
+     "start": 2.136,
+     "end": 2.461
+    },
+    {
+     "text": "e",
+     "start": 2.496,
+     "end": 2.554
+    },
+    {
+     "text": "treina",
+     "start": 2.601,
+     "end": 2.821
+    },
+    {
+     "text": "com",
+     "start": 2.856,
+     "end": 2.949
+    },
+    {
+     "text": "simulados",
+     "start": 2.984,
+     "end": 3.448
+    },
+    {
+     "text": "no",
+     "start": 3.529,
+     "end": 3.587
+    },
+    {
+     "text": "link",
+     "start": 3.622,
+     "end": 3.762
+    },
+    {
+     "text": "da",
+     "start": 3.808,
+     "end": 3.878
+    },
+    {
+     "text": "bio.",
+     "start": 3.913,
+     "end": 4.319
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
