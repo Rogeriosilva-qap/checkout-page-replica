@@ -1,0 +1,769 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "e": {
+   "arquivo": "voz-tudo/final/e.wav",
+   "duracao": 1.779,
+   "texto": "Oito ferramentas. Uma plataforma só.",
+   "palavras": [
+    {
+     "text": "Oito",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "ferramentas.",
+     "start": 0.325,
+     "end": 0.917
+    },
+    {
+     "text": "Uma",
+     "start": 1.022,
+     "end": 1.138
+    },
+    {
+     "text": "plataforma",
+     "start": 1.173,
+     "end": 1.556
+    },
+    {
+     "text": "só.",
+     "start": 1.602,
+     "end": 1.779
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-tudo/final/fim.wav",
+   "duracao": 1.754,
+   "texto": "Começa pelo plano gratuito. Link na bio!",
+   "palavras": [
+    {
+     "text": "Começa",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "pelo",
+     "start": 0.302,
+     "end": 0.43
+    },
+    {
+     "text": "plano",
+     "start": 0.464,
+     "end": 0.639
+    },
+    {
+     "text": "gratuito.",
+     "start": 0.673,
+     "end": 1.091
+    },
+    {
+     "text": "Link",
+     "start": 1.241,
+     "end": 1.438
+    },
+    {
+     "text": "na",
+     "start": 1.496,
+     "end": 1.566
+    },
+    {
+     "text": "bio!",
+     "start": 1.6,
+     "end": 1.754
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-tudo/final/h.wav",
+   "duracao": 5.044,
+   "texto": "Um app pra flashcard, um site pra questão, outro pra simulado… e o resumo num PDF perdido?",
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "app",
+     "start": 0.163,
+     "end": 0.255
+    },
+    {
+     "text": "pra",
+     "start": 0.337,
+     "end": 0.453
+    },
+    {
+     "text": "flashcard,",
+     "start": 0.499,
+     "end": 1.173
+    },
+    {
+     "text": "um",
+     "start": 1.324,
+     "end": 1.393
+    },
+    {
+     "text": "site",
+     "start": 1.463,
+     "end": 1.707
+    },
+    {
+     "text": "pra",
+     "start": 1.741,
+     "end": 1.846
+    },
+    {
+     "text": "questão,",
+     "start": 1.881,
+     "end": 2.403
+    },
+    {
+     "text": "outro",
+     "start": 2.508,
+     "end": 2.705
+    },
+    {
+     "text": "pra",
+     "start": 2.74,
+     "end": 2.844
+    },
+    {
+     "text": "simulado…",
+     "start": 2.879,
+     "end": 3.439
+    },
+    {
+     "text": "e",
+     "start": 3.439,
+     "end": 3.544
+    },
+    {
+     "text": "o",
+     "start": 3.579,
+     "end": 3.602
+    },
+    {
+     "text": "resumo",
+     "start": 3.637,
+     "end": 3.927
+    },
+    {
+     "text": "num",
+     "start": 3.962,
+     "end": 4.078
+    },
+    {
+     "text": "PDF",
+     "start": 4.124,
+     "end": 4.461
+    },
+    {
+     "text": "perdido?",
+     "start": 4.566,
+     "end": 5.044
+    }
+   ]
+  },
+  "t1": {
+   "arquivo": "voz-tudo/final/t1.wav",
+   "duracao": 4.149,
+   "texto": "Um: simulado no padrão da sua banca, com gabarito comentado e a pegadinha explicada.",
+   "palavras": [
+    {
+     "text": "Um:",
+     "start": 0.0,
+     "end": 0.347
+    },
+    {
+     "text": "simulado",
+     "start": 0.468,
+     "end": 0.91
+    },
+    {
+     "text": "no",
+     "start": 0.944,
+     "end": 1.003
+    },
+    {
+     "text": "padrão",
+     "start": 1.037,
+     "end": 1.316
+    },
+    {
+     "text": "da",
+     "start": 1.351,
+     "end": 1.409
+    },
+    {
+     "text": "sua",
+     "start": 1.444,
+     "end": 1.56
+    },
+    {
+     "text": "banca,",
+     "start": 1.618,
+     "end": 1.873
+    },
+    {
+     "text": "com",
+     "start": 1.897,
+     "end": 2.013
+    },
+    {
+     "text": "gabarito",
+     "start": 2.059,
+     "end": 2.454
+    },
+    {
+     "text": "comentado",
+     "start": 2.489,
+     "end": 3.023
+    },
+    {
+     "text": "e",
+     "start": 3.069,
+     "end": 3.174
+    },
+    {
+     "text": "a",
+     "start": 3.208,
+     "end": 3.243
+    },
+    {
+     "text": "pegadinha",
+     "start": 3.29,
+     "end": 3.684
+    },
+    {
+     "text": "explicada.",
+     "start": 3.708,
+     "end": 4.149
+    }
+   ]
+  },
+  "t2": {
+   "arquivo": "voz-tudo/final/t2.wav",
+   "duracao": 3.578,
+   "texto": "Dois: errou? A questão vai pro caderno de erros e volta até você dominar.",
+   "palavras": [
+    {
+     "text": "Dois:",
+     "start": 0.0,
+     "end": 0.541
+    },
+    {
+     "text": "errou?",
+     "start": 0.653,
+     "end": 1.036
+    },
+    {
+     "text": "A",
+     "start": 1.105,
+     "end": 1.152
+    },
+    {
+     "text": "questão",
+     "start": 1.221,
+     "end": 1.465
+    },
+    {
+     "text": "vai",
+     "start": 1.488,
+     "end": 1.581
+    },
+    {
+     "text": "pro",
+     "start": 1.616,
+     "end": 1.72
+    },
+    {
+     "text": "caderno",
+     "start": 1.744,
+     "end": 2.127
+    },
+    {
+     "text": "de",
+     "start": 2.162,
+     "end": 2.254
+    },
+    {
+     "text": "erros",
+     "start": 2.301,
+     "end": 2.51
+    },
+    {
+     "text": "e",
+     "start": 2.545,
+     "end": 2.568
+    },
+    {
+     "text": "volta",
+     "start": 2.614,
+     "end": 2.858
+    },
+    {
+     "text": "até",
+     "start": 2.881,
+     "end": 3.032
+    },
+    {
+     "text": "você",
+     "start": 3.067,
+     "end": 3.206
+    },
+    {
+     "text": "dominar.",
+     "start": 3.265,
+     "end": 3.578
+    }
+   ]
+  },
+  "t3": {
+   "arquivo": "voz-tudo/final/t3.wav",
+   "duracao": 3.032,
+   "texto": "Três: flashcards dos seus erros, no dia certo de revisar.",
+   "palavras": [
+    {
+     "text": "Três:",
+     "start": 0.0,
+     "end": 0.531
+    },
+    {
+     "text": "flashcards",
+     "start": 0.618,
+     "end": 1.14
+    },
+    {
+     "text": "dos",
+     "start": 1.175,
+     "end": 1.28
+    },
+    {
+     "text": "seus",
+     "start": 1.303,
+     "end": 1.477
+    },
+    {
+     "text": "erros,",
+     "start": 1.547,
+     "end": 1.767
+    },
+    {
+     "text": "no",
+     "start": 1.802,
+     "end": 1.883
+    },
+    {
+     "text": "dia",
+     "start": 1.918,
+     "end": 2.069
+    },
+    {
+     "text": "certo",
+     "start": 2.116,
+     "end": 2.441
+    },
+    {
+     "text": "de",
+     "start": 2.476,
+     "end": 2.534
+    },
+    {
+     "text": "revisar.",
+     "start": 2.568,
+     "end": 3.032
+    }
+   ]
+  },
+  "t4": {
+   "arquivo": "voz-tudo/final/t4.wav",
+   "duracao": 4.22,
+   "texto": "Quatro: fichas táticas. A lei, a jurisprudência e a pegadinha, numa tela só.",
+   "palavras": [
+    {
+     "text": "Quatro:",
+     "start": 0.0,
+     "end": 0.468
+    },
+    {
+     "text": "fichas",
+     "start": 0.548,
+     "end": 0.873
+    },
+    {
+     "text": "táticas.",
+     "start": 0.931,
+     "end": 1.508
+    },
+    {
+     "text": "A",
+     "start": 1.565,
+     "end": 1.623
+    },
+    {
+     "text": "lei,",
+     "start": 1.727,
+     "end": 2.038
+    },
+    {
+     "text": "a",
+     "start": 2.12,
+     "end": 2.167
+    },
+    {
+     "text": "jurisprudência",
+     "start": 2.225,
+     "end": 2.898
+    },
+    {
+     "text": "e",
+     "start": 2.933,
+     "end": 3.038
+    },
+    {
+     "text": "a",
+     "start": 3.072,
+     "end": 3.096
+    },
+    {
+     "text": "pegadinha,",
+     "start": 3.142,
+     "end": 3.63
+    },
+    {
+     "text": "numa",
+     "start": 3.653,
+     "end": 3.804
+    },
+    {
+     "text": "tela",
+     "start": 3.839,
+     "end": 4.013
+    },
+    {
+     "text": "só.",
+     "start": 4.059,
+     "end": 4.22
+    }
+   ]
+  },
+  "t5": {
+   "arquivo": "voz-tudo/final/t5.wav",
+   "duracao": 3.114,
+   "texto": "Cinco: raio-x. Mostra em qual matéria você tá perdendo ponto.",
+   "palavras": [
+    {
+     "text": "Cinco:",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "raio-x.",
+     "start": 0.606,
+     "end": 1.21
+    },
+    {
+     "text": "Mostra",
+     "start": 1.35,
+     "end": 1.663
+    },
+    {
+     "text": "em",
+     "start": 1.686,
+     "end": 1.733
+    },
+    {
+     "text": "qual",
+     "start": 1.768,
+     "end": 1.895
+    },
+    {
+     "text": "matéria",
+     "start": 1.93,
+     "end": 2.185
+    },
+    {
+     "text": "você",
+     "start": 2.209,
+     "end": 2.336
+    },
+    {
+     "text": "tá",
+     "start": 2.371,
+     "end": 2.429
+    },
+    {
+     "text": "perdendo",
+     "start": 2.476,
+     "end": 2.766
+    },
+    {
+     "text": "ponto.",
+     "start": 2.801,
+     "end": 3.114
+    }
+   ]
+  },
+  "t6": {
+   "arquivo": "voz-tudo/final/t6.wav",
+   "duracao": 2.775,
+   "texto": "Seis: bússola tática. O que a sua banca mais cobra.",
+   "palavras": [
+    {
+     "text": "Seis:",
+     "start": 0.0,
+     "end": 0.569
+    },
+    {
+     "text": "bússola",
+     "start": 0.674,
+     "end": 0.976
+    },
+    {
+     "text": "tática.",
+     "start": 1.022,
+     "end": 1.409
+    },
+    {
+     "text": "O",
+     "start": 1.444,
+     "end": 1.502
+    },
+    {
+     "text": "que",
+     "start": 1.56,
+     "end": 1.63
+    },
+    {
+     "text": "a",
+     "start": 1.653,
+     "end": 1.676
+    },
+    {
+     "text": "sua",
+     "start": 1.711,
+     "end": 1.839
+    },
+    {
+     "text": "banca",
+     "start": 1.885,
+     "end": 2.094
+    },
+    {
+     "text": "mais",
+     "start": 2.129,
+     "end": 2.245
+    },
+    {
+     "text": "cobra.",
+     "start": 2.303,
+     "end": 2.776
+    }
+   ]
+  },
+  "t7": {
+   "arquivo": "voz-tudo/final/t7.wav",
+   "duracao": 3.418,
+   "texto": "Sete: esqueleto de redação, montado pelas regras do seu edital.",
+   "palavras": [
+    {
+     "text": "Sete:",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "esqueleto",
+     "start": 0.556,
+     "end": 1.02
+    },
+    {
+     "text": "de",
+     "start": 1.055,
+     "end": 1.101
+    },
+    {
+     "text": "redação,",
+     "start": 1.136,
+     "end": 1.694
+    },
+    {
+     "text": "montado",
+     "start": 1.806,
+     "end": 2.19
+    },
+    {
+     "text": "pelas",
+     "start": 2.224,
+     "end": 2.445
+    },
+    {
+     "text": "regras",
+     "start": 2.503,
+     "end": 2.758
+    },
+    {
+     "text": "do",
+     "start": 2.793,
+     "end": 2.863
+    },
+    {
+     "text": "seu",
+     "start": 2.898,
+     "end": 3.026
+    },
+    {
+     "text": "edital.",
+     "start": 3.06,
+     "end": 3.418
+    }
+   ]
+  },
+  "t8": {
+   "arquivo": "voz-tudo/final/t8.wav",
+   "duracao": 3.347,
+   "texto": "Oito: cronograma de estudos e plano de TAF, pela data da sua prova.",
+   "palavras": [
+    {
+     "text": "Oito:",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "cronograma",
+     "start": 0.523,
+     "end": 0.941
+    },
+    {
+     "text": "de",
+     "start": 0.964,
+     "end": 1.022
+    },
+    {
+     "text": "estudos",
+     "start": 1.045,
+     "end": 1.359
+    },
+    {
+     "text": "e",
+     "start": 1.405,
+     "end": 1.429
+    },
+    {
+     "text": "plano",
+     "start": 1.463,
+     "end": 1.649
+    },
+    {
+     "text": "de",
+     "start": 1.684,
+     "end": 1.742
+    },
+    {
+     "text": "TAF,",
+     "start": 1.777,
+     "end": 2.323
+    },
+    {
+     "text": "pela",
+     "start": 2.404,
+     "end": 2.59
+    },
+    {
+     "text": "data",
+     "start": 2.624,
+     "end": 2.799
+    },
+    {
+     "text": "da",
+     "start": 2.833,
+     "end": 2.903
+    },
+    {
+     "text": "sua",
+     "start": 2.938,
+     "end": 3.042
+    },
+    {
+     "text": "prova.",
+     "start": 3.077,
+     "end": 3.347
+    }
+   ]
+  },
+  "v": {
+   "arquivo": "voz-tudo/final/v.wav",
+   "duracao": 3.382,
+   "texto": "Na Operação Aprovação, tá tudo num lugar só. Sobe comigo, degrau por degrau.",
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "Operação",
+     "start": 0.128,
+     "end": 0.418
+    },
+    {
+     "text": "Aprovação,",
+     "start": 0.441,
+     "end": 0.929
+    },
+    {
+     "text": "tá",
+     "start": 0.952,
+     "end": 1.022
+    },
+    {
+     "text": "tudo",
+     "start": 1.068,
+     "end": 1.231
+    },
+    {
+     "text": "num",
+     "start": 1.265,
+     "end": 1.347
+    },
+    {
+     "text": "lugar",
+     "start": 1.382,
+     "end": 1.602
+    },
+    {
+     "text": "só.",
+     "start": 1.672,
+     "end": 1.928
+    },
+    {
+     "text": "Sobe",
+     "start": 2.033,
+     "end": 2.265
+    },
+    {
+     "text": "comigo,",
+     "start": 2.3,
+     "end": 2.625
+    },
+    {
+     "text": "degrau",
+     "start": 2.66,
+     "end": 2.915
+    },
+    {
+     "text": "por",
+     "start": 2.95,
+     "end": 3.043
+    },
+    {
+     "text": "degrau.",
+     "start": 3.089,
+     "end": 3.382
+    }
+   ]
+  }
+ }
+}
