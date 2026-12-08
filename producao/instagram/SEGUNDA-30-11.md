@@ -1,5 +1,7 @@
 # Conteúdo de segunda (30/11): feed + TikTok
 
+> ⚠️ **Atualização 08/12:** a retificação (comunicado DP-34/321/26) **prorrogou as inscrições da PM SP até 07/01/2027, às 23h59**, pelo site da Vunesp. A taxa pode ser paga até 08/01. Toda menção a "22/12" abaixo está **desatualizada**. A retificação também reservou 100 das 2.000 vagas para PcD.
+
 ## Feed do Instagram: "Sua semana de estudo em 7 dias (pra quem trabalha)"
 
 **Arquivos:** `semana-7-dias/semana-01.png` … `semana-07.png` (1080×1350, com o @ como marca d'água)

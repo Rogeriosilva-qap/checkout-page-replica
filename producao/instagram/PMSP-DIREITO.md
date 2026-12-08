@@ -1,5 +1,7 @@
 # PM SP: "A prova da PM SP quase não tem Direito"
 
+> ⚠️ **Atualização 08/12:** a retificação (comunicado DP-34/321/26) **prorrogou as inscrições da PM SP até 07/01/2027, às 23h59**, pelo site da Vunesp. A taxa pode ser paga até 08/01. Toda menção a "22/12" abaixo está **desatualizada**. A retificação também reservou 100 das 2.000 vagas para PcD.
+
 **Base factual:** edital DP-4/321/26 (Aluno-Soldado PM, Vunesp).
 - 2.000 vagas, nível médio.
 - Inscrições de 9/11 a **22/12/2026**, só pelo site da Vunesp, com taxa de R$ 110 (há isenção ou redução para quem se enquadra).

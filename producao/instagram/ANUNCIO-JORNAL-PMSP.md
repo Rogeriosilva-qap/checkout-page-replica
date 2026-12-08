@@ -1,5 +1,7 @@
 # Anúncio estilo jornal: "Jornal do Concurseiro" · PM SP
 
+> ⚠️ **Atualização 08/12:** a retificação (comunicado DP-34/321/26) **prorrogou as inscrições da PM SP até 07/01/2027, às 23h59**, pelo site da Vunesp. A taxa pode ser paga até 08/01. Toda menção a "22/12" abaixo está **desatualizada**. A retificação também reservou 100 das 2.000 vagas para PcD.
+
 **Formato:** telejornal (vídeo) e matéria de portal (carrossel).
 - A marca **"Jornal do Concurseiro, uma produção Operação Aprovação"** é **própria**. Não imita nenhum jornal real.
 - No vídeo e no último slide aparece "conteúdo publicitário".

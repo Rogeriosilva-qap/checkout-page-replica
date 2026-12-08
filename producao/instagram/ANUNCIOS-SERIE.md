@@ -1,5 +1,7 @@
 # Série de anúncios: Reels, Stories e TikTok (9:16)
 
+> ⚠️ **Atualização 08/12:** a retificação (comunicado DP-34/321/26) **prorrogou as inscrições da PM SP até 07/01/2027, às 23h59**, pelo site da Vunesp. A taxa pode ser paga até 08/01. Toda menção a "22/12" abaixo está **desatualizada**. A retificação também reservou 100 das 2.000 vagas para PcD.
+
 **Identidade:**
 - **Cores:** fundo grafite `#141518` e destaque dourado `#D4A72C`. O verde aparece só em "acertou" e o vermelho só em "errou".
 - **Fontes:** títulos em Barlow Condensed Bold, textos em Barlow e detalhes técnicos em JetBrains Mono.
