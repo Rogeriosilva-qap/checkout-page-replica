@@ -1,0 +1,1062 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-const/final/fim.wav",
+   "duracao": 3.835,
+   "texto": "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "quantas",
+     "start": 0.36,
+     "end": 0.615
+    },
+    {
+     "text": "você",
+     "start": 0.65,
+     "end": 0.789
+    },
+    {
+     "text": "acertou!",
+     "start": 0.824,
+     "end": 1.275
+    },
+    {
+     "text": "Segue",
+     "start": 1.389,
+     "end": 1.633
+    },
+    {
+     "text": "pra",
+     "start": 1.668,
+     "end": 1.772
+    },
+    {
+     "text": "mais,",
+     "start": 1.807,
+     "end": 2.144
+    },
+    {
+     "text": "e",
+     "start": 2.167,
+     "end": 2.271
+    },
+    {
+     "text": "treina",
+     "start": 2.318,
+     "end": 2.538
+    },
+    {
+     "text": "com",
+     "start": 2.573,
+     "end": 2.654
+    },
+    {
+     "text": "simulados",
+     "start": 2.701,
+     "end": 3.154
+    },
+    {
+     "text": "no",
+     "start": 3.212,
+     "end": 3.281
+    },
+    {
+     "text": "link",
+     "start": 3.316,
+     "end": 3.455
+    },
+    {
+     "text": "da",
+     "start": 3.513,
+     "end": 3.583
+    },
+    {
+     "text": "bio.",
+     "start": 3.63,
+     "end": 3.836
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-const/final/h.wav",
+   "duracao": 6.905,
+   "texto": "Quiz de Direito Constitucional pra concurso policial: sete perguntas, quatro alternativas, cinco segundos cada. E vão ficando mais difíceis!",
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "de",
+     "start": 0.313,
+     "end": 0.372
+    },
+    {
+     "text": "Direito",
+     "start": 0.418,
+     "end": 0.685
+    },
+    {
+     "text": "Constitucional",
+     "start": 0.708,
+     "end": 1.347
+    },
+    {
+     "text": "pra",
+     "start": 1.382,
+     "end": 1.486
+    },
+    {
+     "text": "concurso",
+     "start": 1.521,
+     "end": 1.869
+    },
+    {
+     "text": "policial:",
+     "start": 1.904,
+     "end": 2.398
+    },
+    {
+     "text": "sete",
+     "start": 2.529,
+     "end": 2.773
+    },
+    {
+     "text": "perguntas,",
+     "start": 2.807,
+     "end": 3.318
+    },
+    {
+     "text": "quatro",
+     "start": 3.376,
+     "end": 3.69
+    },
+    {
+     "text": "alternativas,",
+     "start": 3.713,
+     "end": 4.537
+    },
+    {
+     "text": "cinco",
+     "start": 4.572,
+     "end": 4.874
+    },
+    {
+     "text": "segundos",
+     "start": 4.909,
+     "end": 5.222
+    },
+    {
+     "text": "cada.",
+     "start": 5.269,
+     "end": 5.597
+    },
+    {
+     "text": "E",
+     "start": 5.63,
+     "end": 5.7
+    },
+    {
+     "text": "vão",
+     "start": 5.746,
+     "end": 5.851
+    },
+    {
+     "text": "ficando",
+     "start": 5.885,
+     "end": 6.141
+    },
+    {
+     "text": "mais",
+     "start": 6.176,
+     "end": 6.292
+    },
+    {
+     "text": "difíceis!",
+     "start": 6.315,
+     "end": 6.905
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-const/final/q1.wav",
+   "duracao": 2.335,
+   "texto": "Segundo a Constituição, a casa é o quê do indivíduo?",
+   "palavras": [
+    {
+     "text": "Segundo",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "a",
+     "start": 0.36,
+     "end": 0.383
+    },
+    {
+     "text": "Constituição,",
+     "start": 0.43,
+     "end": 1.149
+    },
+    {
+     "text": "a",
+     "start": 1.196,
+     "end": 1.254
+    },
+    {
+     "text": "casa",
+     "start": 1.3,
+     "end": 1.521
+    },
+    {
+     "text": "é",
+     "start": 1.544,
+     "end": 1.567
+    },
+    {
+     "text": "o",
+     "start": 1.614,
+     "end": 1.637
+    },
+    {
+     "text": "quê",
+     "start": 1.683,
+     "end": 1.8
+    },
+    {
+     "text": "do",
+     "start": 1.846,
+     "end": 1.904
+    },
+    {
+     "text": "indivíduo?",
+     "start": 1.939,
+     "end": 2.335
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-const/final/q2.wav",
+   "duracao": 2.929,
+   "texto": "Quem exerce, com exclusividade, a polícia judiciária da União?",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "exerce,",
+     "start": 0.255,
+     "end": 0.65
+    },
+    {
+     "text": "com",
+     "start": 0.685,
+     "end": 0.801
+    },
+    {
+     "text": "exclusividade,",
+     "start": 0.882,
+     "end": 1.579
+    },
+    {
+     "text": "a",
+     "start": 1.602,
+     "end": 1.637
+    },
+    {
+     "text": "polícia",
+     "start": 1.683,
+     "end": 1.997
+    },
+    {
+     "text": "judiciária",
+     "start": 2.032,
+     "end": 2.473
+    },
+    {
+     "text": "da",
+     "start": 2.508,
+     "end": 2.566
+    },
+    {
+     "text": "União?",
+     "start": 2.601,
+     "end": 2.929
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-const/final/q3.wav",
+   "duracao": 2.716,
+   "texto": "E o patrulhamento ostensivo das rodovias federais, é de quem?",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "o",
+     "start": 0.128,
+     "end": 0.151
+    },
+    {
+     "text": "patrulhamento",
+     "start": 0.186,
+     "end": 0.708
+    },
+    {
+     "text": "ostensivo",
+     "start": 0.731,
+     "end": 1.184
+    },
+    {
+     "text": "das",
+     "start": 1.207,
+     "end": 1.312
+    },
+    {
+     "text": "rodovias",
+     "start": 1.347,
+     "end": 1.683
+    },
+    {
+     "text": "federais,",
+     "start": 1.718,
+     "end": 2.229
+    },
+    {
+     "text": "é",
+     "start": 2.264,
+     "end": 2.287
+    },
+    {
+     "text": "de",
+     "start": 2.334,
+     "end": 2.403
+    },
+    {
+     "text": "quem?",
+     "start": 2.45,
+     "end": 2.716
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-const/final/q4.wav",
+   "duracao": 3.518,
+   "texto": "Polícias militares e bombeiros militares são forças auxiliares e reserva de quem?",
+   "palavras": [
+    {
+     "text": "Polícias",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "militares",
+     "start": 0.383,
+     "end": 0.836
+    },
+    {
+     "text": "e",
+     "start": 0.871,
+     "end": 0.894
+    },
+    {
+     "text": "bombeiros",
+     "start": 0.929,
+     "end": 1.289
+    },
+    {
+     "text": "militares",
+     "start": 1.335,
+     "end": 1.73
+    },
+    {
+     "text": "são",
+     "start": 1.753,
+     "end": 1.892
+    },
+    {
+     "text": "forças",
+     "start": 1.927,
+     "end": 2.229
+    },
+    {
+     "text": "auxiliares",
+     "start": 2.264,
+     "end": 2.786
+    },
+    {
+     "text": "e",
+     "start": 2.821,
+     "end": 2.844
+    },
+    {
+     "text": "reserva",
+     "start": 2.891,
+     "end": 3.204
+    },
+    {
+     "text": "de",
+     "start": 3.228,
+     "end": 3.286
+    },
+    {
+     "text": "quem?",
+     "start": 3.332,
+     "end": 3.518
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-const/final/q5.wav",
+   "duracao": 2.546,
+   "texto": "Pela Constituição, as guardas municipais protegem o quê?",
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "Constituição,",
+     "start": 0.221,
+     "end": 0.96
+    },
+    {
+     "text": "as",
+     "start": 1.057,
+     "end": 1.173
+    },
+    {
+     "text": "guardas",
+     "start": 1.219,
+     "end": 1.463
+    },
+    {
+     "text": "municipais",
+     "start": 1.509,
+     "end": 1.881
+    },
+    {
+     "text": "protegem",
+     "start": 1.916,
+     "end": 2.264
+    },
+    {
+     "text": "o",
+     "start": 2.299,
+     "end": 2.322
+    },
+    {
+     "text": "quê?",
+     "start": 2.357,
+     "end": 2.547
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-const/final/q6.wav",
+   "duracao": 3.75,
+   "texto": "Durante a noite, sem o consentimento do morador, em qual situação dá pra entrar na casa?",
+   "palavras": [
+    {
+     "text": "Durante",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "a",
+     "start": 0.302,
+     "end": 0.325
+    },
+    {
+     "text": "noite,",
+     "start": 0.36,
+     "end": 0.662
+    },
+    {
+     "text": "sem",
+     "start": 0.697,
+     "end": 0.871
+    },
+    {
+     "text": "o",
+     "start": 0.906,
+     "end": 0.929
+    },
+    {
+     "text": "consentimento",
+     "start": 0.964,
+     "end": 1.474
+    },
+    {
+     "text": "do",
+     "start": 1.509,
+     "end": 1.556
+    },
+    {
+     "text": "morador,",
+     "start": 1.591,
+     "end": 2.077
+    },
+    {
+     "text": "em",
+     "start": 2.123,
+     "end": 2.251
+    },
+    {
+     "text": "qual",
+     "start": 2.309,
+     "end": 2.448
+    },
+    {
+     "text": "situação",
+     "start": 2.495,
+     "end": 2.889
+    },
+    {
+     "text": "dá",
+     "start": 2.924,
+     "end": 2.994
+    },
+    {
+     "text": "pra",
+     "start": 3.029,
+     "end": 3.122
+    },
+    {
+     "text": "entrar",
+     "start": 3.145,
+     "end": 3.354
+    },
+    {
+     "text": "na",
+     "start": 3.389,
+     "end": 3.447
+    },
+    {
+     "text": "casa?",
+     "start": 3.481,
+     "end": 3.75
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-const/final/q7.wav",
+   "duracao": 2.753,
+   "texto": "Última e mais difícil: as polícias penais são vinculadas a quem?",
+   "palavras": [
+    {
+     "text": "Última",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "text": "e",
+     "start": 0.325,
+     "end": 0.348
+    },
+    {
+     "text": "mais",
+     "start": 0.383,
+     "end": 0.511
+    },
+    {
+     "text": "difícil:",
+     "start": 0.546,
+     "end": 0.987
+    },
+    {
+     "text": "as",
+     "start": 1.091,
+     "end": 1.231
+    },
+    {
+     "text": "polícias",
+     "start": 1.289,
+     "end": 1.602
+    },
+    {
+     "text": "penais",
+     "start": 1.649,
+     "end": 1.927
+    },
+    {
+     "text": "são",
+     "start": 1.95,
+     "end": 2.067
+    },
+    {
+     "text": "vinculadas",
+     "start": 2.09,
+     "end": 2.426
+    },
+    {
+     "text": "a",
+     "start": 2.473,
+     "end": 2.496
+    },
+    {
+     "text": "quem?",
+     "start": 2.543,
+     "end": 2.753
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-const/final/r1.wav",
+   "duracao": 2.754,
+   "texto": "Asilo inviolável! Está no artigo quinto, inciso onze.",
+   "palavras": [
+    {
+     "text": "Asilo",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "inviolável!",
+     "start": 0.337,
+     "end": 0.964
+    },
+    {
+     "text": "Está",
+     "start": 1.027,
+     "end": 1.225
+    },
+    {
+     "text": "no",
+     "start": 1.271,
+     "end": 1.318
+    },
+    {
+     "text": "artigo",
+     "start": 1.341,
+     "end": 1.619
+    },
+    {
+     "text": "quinto,",
+     "start": 1.666,
+     "end": 2.037
+    },
+    {
+     "text": "inciso",
+     "start": 2.072,
+     "end": 2.467
+    },
+    {
+     "text": "onze.",
+     "start": 2.502,
+     "end": 2.754
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-const/final/r2.wav",
+   "duracao": 3.308,
+   "texto": "A Polícia Federal! Artigo cento e quarenta e quatro, parágrafo primeiro.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "Polícia",
+     "start": 0.163,
+     "end": 0.418
+    },
+    {
+     "text": "Federal!",
+     "start": 0.453,
+     "end": 0.917
+    },
+    {
+     "text": "Artigo",
+     "start": 1.265,
+     "end": 1.555
+    },
+    {
+     "text": "cento",
+     "start": 1.59,
+     "end": 1.787
+    },
+    {
+     "text": "e",
+     "start": 1.81,
+     "end": 1.834
+    },
+    {
+     "text": "quarenta",
+     "start": 1.868,
+     "end": 2.147
+    },
+    {
+     "text": "e",
+     "start": 2.17,
+     "end": 2.193
+    },
+    {
+     "text": "quatro,",
+     "start": 2.24,
+     "end": 2.588
+    },
+    {
+     "text": "parágrafo",
+     "start": 2.611,
+     "end": 2.96
+    },
+    {
+     "text": "primeiro.",
+     "start": 2.995,
+     "end": 3.308
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-const/final/r3.wav",
+   "duracao": 1.117,
+   "texto": "Da Polícia Rodoviária Federal!",
+   "palavras": [
+    {
+     "text": "Da",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "Polícia",
+     "start": 0.128,
+     "end": 0.372
+    },
+    {
+     "text": "Rodoviária",
+     "start": 0.395,
+     "end": 0.755
+    },
+    {
+     "text": "Federal!",
+     "start": 0.789,
+     "end": 1.117
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-const/final/r4.wav",
+   "duracao": 2.949,
+   "texto": "Do Exército! Parágrafo sexto do artigo cento e quarenta e quatro.",
+   "palavras": [
+    {
+     "text": "Do",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "Exército!",
+     "start": 0.209,
+     "end": 0.743
+    },
+    {
+     "text": "Parágrafo",
+     "start": 0.82,
+     "end": 1.227
+    },
+    {
+     "text": "sexto",
+     "start": 1.273,
+     "end": 1.552
+    },
+    {
+     "text": "do",
+     "start": 1.587,
+     "end": 1.645
+    },
+    {
+     "text": "artigo",
+     "start": 1.679,
+     "end": 1.947
+    },
+    {
+     "text": "cento",
+     "start": 1.981,
+     "end": 2.225
+    },
+    {
+     "text": "e",
+     "start": 2.248,
+     "end": 2.272
+    },
+    {
+     "text": "quarenta",
+     "start": 2.306,
+     "end": 2.562
+    },
+    {
+     "text": "e",
+     "start": 2.585,
+     "end": 2.608
+    },
+    {
+     "text": "quatro.",
+     "start": 2.643,
+     "end": 2.949
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-const/final/r5.wav",
+   "duracao": 3.711,
+   "texto": "Os bens, serviços e instalações do município, conforme dispuser a lei.",
+   "palavras": [
+    {
+     "text": "Os",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "bens,",
+     "start": 0.221,
+     "end": 0.604
+    },
+    {
+     "text": "serviços",
+     "start": 0.685,
+     "end": 1.277
+    },
+    {
+     "text": "e",
+     "start": 1.382,
+     "end": 1.428
+    },
+    {
+     "text": "instalações",
+     "start": 1.463,
+     "end": 1.985
+    },
+    {
+     "text": "do",
+     "start": 2.009,
+     "end": 2.055
+    },
+    {
+     "text": "município,",
+     "start": 2.09,
+     "end": 2.627
+    },
+    {
+     "text": "conforme",
+     "start": 2.689,
+     "end": 3.037
+    },
+    {
+     "text": "dispuser",
+     "start": 3.072,
+     "end": 3.432
+    },
+    {
+     "text": "a",
+     "start": 3.478,
+     "end": 3.501
+    },
+    {
+     "text": "lei.",
+     "start": 3.536,
+     "end": 3.711
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-const/final/r6.wav",
+   "duracao": 4.982,
+   "texto": "Em flagrante delito! Também em desastre ou pra prestar socorro. Ordem judicial, só durante o dia.",
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "flagrante",
+     "start": 0.151,
+     "end": 0.511
+    },
+    {
+     "text": "delito!",
+     "start": 0.546,
+     "end": 0.952
+    },
+    {
+     "text": "Também",
+     "start": 1.045,
+     "end": 1.312
+    },
+    {
+     "text": "em",
+     "start": 1.335,
+     "end": 1.382
+    },
+    {
+     "text": "desastre",
+     "start": 1.416,
+     "end": 1.916
+    },
+    {
+     "text": "ou",
+     "start": 1.939,
+     "end": 1.985
+    },
+    {
+     "text": "pra",
+     "start": 2.02,
+     "end": 2.101
+    },
+    {
+     "text": "prestar",
+     "start": 2.136,
+     "end": 2.368
+    },
+    {
+     "text": "socorro.",
+     "start": 2.403,
+     "end": 2.886
+    },
+    {
+     "text": "Ordem",
+     "start": 3.202,
+     "end": 3.457
+    },
+    {
+     "text": "judicial,",
+     "start": 3.492,
+     "end": 3.945
+    },
+    {
+     "text": "só",
+     "start": 3.968,
+     "end": 4.142
+    },
+    {
+     "text": "durante",
+     "start": 4.212,
+     "end": 4.456
+    },
+    {
+     "text": "o",
+     "start": 4.479,
+     "end": 4.502
+    },
+    {
+     "text": "dia.",
+     "start": 4.548,
+     "end": 4.981
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-const/final/r7.wav",
+   "duracao": 5.282,
+   "texto": "Ao órgão administrador do sistema penal do seu estado. Parágrafo quinto-A do artigo cento e quarenta e quatro.",
+   "palavras": [
+    {
+     "text": "Ao",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "órgão",
+     "start": 0.244,
+     "end": 0.522
+    },
+    {
+     "text": "administrador",
+     "start": 0.557,
+     "end": 1.173
+    },
+    {
+     "text": "do",
+     "start": 1.207,
+     "end": 1.254
+    },
+    {
+     "text": "sistema",
+     "start": 1.289,
+     "end": 1.591
+    },
+    {
+     "text": "penal",
+     "start": 1.625,
+     "end": 1.858
+    },
+    {
+     "text": "do",
+     "start": 1.892,
+     "end": 1.939
+    },
+    {
+     "text": "seu",
+     "start": 1.985,
+     "end": 2.101
+    },
+    {
+     "text": "estado.",
+     "start": 2.136,
+     "end": 2.561
+    },
+    {
+     "text": "Parágrafo",
+     "start": 2.621,
+     "end": 3.085
+    },
+    {
+     "text": "quinto-A",
+     "start": 3.12,
+     "end": 3.652
+    },
+    {
+     "text": "do",
+     "start": 3.71,
+     "end": 3.78
+    },
+    {
+     "text": "artigo",
+     "start": 3.814,
+     "end": 4.105
+    },
+    {
+     "text": "cento",
+     "start": 4.163,
+     "end": 4.43
+    },
+    {
+     "text": "e",
+     "start": 4.453,
+     "end": 4.476
+    },
+    {
+     "text": "quarenta",
+     "start": 4.511,
+     "end": 4.859
+    },
+    {
+     "text": "e",
+     "start": 4.883,
+     "end": 4.917
+    },
+    {
+     "text": "quatro.",
+     "start": 4.952,
+     "end": 5.282
+    }
+   ]
+  }
+ }
+}

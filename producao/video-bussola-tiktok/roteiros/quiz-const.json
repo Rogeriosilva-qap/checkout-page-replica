@@ -1,0 +1,18 @@
+[
+ ["h", "Quiz de Direito Constitucional pra concurso policial: sete perguntas, quatro alternativas, cinco segundos cada. E vão ficando mais difíceis!"],
+ ["q1", "Segundo a Constituição, a casa é o quê do indivíduo?"],
+ ["r1", "Asilo inviolável! Está no artigo quinto, inciso onze."],
+ ["q2", "Quem exerce, com exclusividade, a polícia judiciária da União?"],
+ ["r2", "A Polícia Federal! Artigo cento e quarenta e quatro, parágrafo primeiro."],
+ ["q3", "E o patrulhamento ostensivo das rodovias federais, é de quem?"],
+ ["r3", "Da Polícia Rodoviária Federal!"],
+ ["q4", "Polícias militares e bombeiros militares são forças auxiliares e reserva de quem?"],
+ ["r4", "Do Exército! Parágrafo sexto do artigo cento e quarenta e quatro."],
+ ["q5", "Pela Constituição, as guardas municipais protegem o quê?"],
+ ["r5", "Os bens, serviços e instalações do município, conforme dispuser a lei."],
+ ["q6", "Durante a noite, sem o consentimento do morador, em qual situação dá pra entrar na casa?"],
+ ["r6", "Em flagrante delito! Também em desastre ou pra prestar socorro. Ordem judicial, só durante o dia."],
+ ["q7", "Última e mais difícil: as polícias penais são vinculadas a quem?"],
+ ["r7", "Ao órgão administrador do sistema penal do seu estado. Parágrafo quinto-A do artigo cento e quarenta e quatro."],
+ ["fim", "Comenta quantas você acertou! Segue pra mais, e treina com simulados no link da bio."]
+]
