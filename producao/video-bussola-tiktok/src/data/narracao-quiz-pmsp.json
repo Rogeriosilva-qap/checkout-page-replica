@@ -1,0 +1,1312 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-pmsp/final/fim.wav",
+   "duracao": 6.729,
+   "texto": "Comenta quantas você acertou! As inscrições da PM de São Paulo vão até sete de janeiro. Treina com o simulado no padrão Vunesp, no link da bio.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "quantas",
+     "start": 0.313,
+     "end": 0.557
+    },
+    {
+     "text": "você",
+     "start": 0.592,
+     "end": 0.766
+    },
+    {
+     "text": "acertou!",
+     "start": 0.801,
+     "end": 1.265
+    },
+    {
+     "text": "As",
+     "start": 1.346,
+     "end": 1.462
+    },
+    {
+     "text": "inscrições",
+     "start": 1.509,
+     "end": 1.938
+    },
+    {
+     "text": "da",
+     "start": 1.962,
+     "end": 2.031
+    },
+    {
+     "text": "PM",
+     "start": 2.089,
+     "end": 2.322
+    },
+    {
+     "text": "de",
+     "start": 2.356,
+     "end": 2.414
+    },
+    {
+     "text": "São",
+     "start": 2.449,
+     "end": 2.589
+    },
+    {
+     "text": "Paulo",
+     "start": 2.623,
+     "end": 2.856
+    },
+    {
+     "text": "vão",
+     "start": 2.89,
+     "end": 3.007
+    },
+    {
+     "text": "até",
+     "start": 3.041,
+     "end": 3.169
+    },
+    {
+     "text": "sete",
+     "start": 3.25,
+     "end": 3.517
+    },
+    {
+     "text": "de",
+     "start": 3.552,
+     "end": 3.599
+    },
+    {
+     "text": "janeiro.",
+     "start": 3.633,
+     "end": 4.018
+    },
+    {
+     "text": "Treina",
+     "start": 4.289,
+     "end": 4.557
+    },
+    {
+     "text": "com",
+     "start": 4.591,
+     "end": 4.684
+    },
+    {
+     "text": "o",
+     "start": 4.707,
+     "end": 4.731
+    },
+    {
+     "text": "simulado",
+     "start": 4.754,
+     "end": 5.149
+    },
+    {
+     "text": "no",
+     "start": 5.183,
+     "end": 5.242
+    },
+    {
+     "text": "padrão",
+     "start": 5.276,
+     "end": 5.543
+    },
+    {
+     "text": "Vunesp,",
+     "start": 5.578,
+     "end": 6.043
+    },
+    {
+     "text": "no",
+     "start": 6.147,
+     "end": 6.24
+    },
+    {
+     "text": "link",
+     "start": 6.275,
+     "end": 6.414
+    },
+    {
+     "text": "da",
+     "start": 6.461,
+     "end": 6.519
+    },
+    {
+     "text": "bio.",
+     "start": 6.553,
+     "end": 6.729
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-pmsp/final/h.wav",
+   "duracao": 6.108,
+   "texto": "Você passaria na PM de São Paulo? Sete questões no estilo Vunesp, cinco segundos cada. E as três últimas são difíceis!",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "passaria",
+     "start": 0.255,
+     "end": 0.557
+    },
+    {
+     "text": "na",
+     "start": 0.592,
+     "end": 0.662
+    },
+    {
+     "text": "PM",
+     "start": 0.731,
+     "end": 0.987
+    },
+    {
+     "text": "de",
+     "start": 1.057,
+     "end": 1.103
+    },
+    {
+     "text": "São",
+     "start": 1.138,
+     "end": 1.3
+    },
+    {
+     "text": "Paulo?",
+     "start": 1.335,
+     "end": 1.707
+    },
+    {
+     "text": "Sete",
+     "start": 1.862,
+     "end": 2.082
+    },
+    {
+     "text": "questões",
+     "start": 2.117,
+     "end": 2.477
+    },
+    {
+     "text": "no",
+     "start": 2.524,
+     "end": 2.582
+    },
+    {
+     "text": "estilo",
+     "start": 2.616,
+     "end": 2.872
+    },
+    {
+     "text": "Vunesp,",
+     "start": 2.907,
+     "end": 3.394
+    },
+    {
+     "text": "cinco",
+     "start": 3.441,
+     "end": 3.708
+    },
+    {
+     "text": "segundos",
+     "start": 3.743,
+     "end": 4.045
+    },
+    {
+     "text": "cada.",
+     "start": 4.091,
+     "end": 4.386
+    },
+    {
+     "text": "E",
+     "start": 4.419,
+     "end": 4.488
+    },
+    {
+     "text": "as",
+     "start": 4.523,
+     "end": 4.581
+    },
+    {
+     "text": "três",
+     "start": 4.616,
+     "end": 4.79
+    },
+    {
+     "text": "últimas",
+     "start": 4.86,
+     "end": 5.115
+    },
+    {
+     "text": "são",
+     "start": 5.138,
+     "end": 5.289
+    },
+    {
+     "text": "difíceis!",
+     "start": 5.324,
+     "end": 6.109
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-pmsp/final/q1.wav",
+   "duracao": 3.041,
+   "texto": "O verbo haver, no sentido de existir: qual forma está certa?",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.058
+    },
+    {
+     "text": "verbo",
+     "start": 0.128,
+     "end": 0.348
+    },
+    {
+     "text": "haver,",
+     "start": 0.395,
+     "end": 0.848
+    },
+    {
+     "text": "no",
+     "start": 0.998,
+     "end": 1.091
+    },
+    {
+     "text": "sentido",
+     "start": 1.126,
+     "end": 1.428
+    },
+    {
+     "text": "de",
+     "start": 1.463,
+     "end": 1.521
+    },
+    {
+     "text": "existir:",
+     "start": 1.544,
+     "end": 2.067
+    },
+    {
+     "text": "qual",
+     "start": 2.155,
+     "end": 2.282
+    },
+    {
+     "text": "forma",
+     "start": 2.329,
+     "end": 2.514
+    },
+    {
+     "text": "está",
+     "start": 2.538,
+     "end": 2.689
+    },
+    {
+     "text": "certa?",
+     "start": 2.747,
+     "end": 3.041
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-pmsp/final/q2.wav",
+   "duracao": 3.487,
+   "texto": "Um produto de duzentos reais teve quinze por cento de desconto. Quanto ficou?",
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "produto",
+     "start": 0.128,
+     "end": 0.406
+    },
+    {
+     "text": "de",
+     "start": 0.441,
+     "end": 0.499
+    },
+    {
+     "text": "duzentos",
+     "start": 0.546,
+     "end": 0.871
+    },
+    {
+     "text": "reais",
+     "start": 0.929,
+     "end": 1.184
+    },
+    {
+     "text": "teve",
+     "start": 1.219,
+     "end": 1.393
+    },
+    {
+     "text": "quinze",
+     "start": 1.44,
+     "end": 1.66
+    },
+    {
+     "text": "por",
+     "start": 1.695,
+     "end": 1.8
+    },
+    {
+     "text": "cento",
+     "start": 1.846,
+     "end": 2.043
+    },
+    {
+     "text": "de",
+     "start": 2.078,
+     "end": 2.148
+    },
+    {
+     "text": "desconto.",
+     "start": 2.194,
+     "end": 2.694
+    },
+    {
+     "text": "Quanto",
+     "start": 2.776,
+     "end": 2.962
+    },
+    {
+     "text": "ficou?",
+     "start": 2.997,
+     "end": 3.487
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-pmsp/final/q3.wav",
+   "duracao": 1.51,
+   "texto": "Em qual frase a crase está correta?",
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "qual",
+     "start": 0.197,
+     "end": 0.313
+    },
+    {
+     "text": "frase",
+     "start": 0.36,
+     "end": 0.592
+    },
+    {
+     "text": "a",
+     "start": 0.615,
+     "end": 0.639
+    },
+    {
+     "text": "crase",
+     "start": 0.673,
+     "end": 0.917
+    },
+    {
+     "text": "está",
+     "start": 0.94,
+     "end": 1.068
+    },
+    {
+     "text": "correta?",
+     "start": 1.115,
+     "end": 1.51
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-pmsp/final/q4.wav",
+   "duracao": 2.12,
+   "texto": "No Windows, o atalho control zê serve pra quê?",
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "Windows,",
+     "start": 0.151,
+     "end": 0.546
+    },
+    {
+     "text": "o",
+     "start": 0.65,
+     "end": 0.697
+    },
+    {
+     "text": "atalho",
+     "start": 0.731,
+     "end": 0.975
+    },
+    {
+     "text": "control",
+     "start": 0.998,
+     "end": 1.254
+    },
+    {
+     "text": "zê",
+     "start": 1.3,
+     "end": 1.44
+    },
+    {
+     "text": "serve",
+     "start": 1.509,
+     "end": 1.707
+    },
+    {
+     "text": "pra",
+     "start": 1.741,
+     "end": 1.858
+    },
+    {
+     "text": "quê?",
+     "start": 1.904,
+     "end": 2.12
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-pmsp/final/q5.wav",
+   "duracao": 5.404,
+   "texto": "Agora as difíceis. Seis policiais fazem uma tarefa em oito horas. Quatro policiais, no mesmo ritmo, levariam quanto tempo?",
+   "palavras": [
+    {
+     "text": "Agora",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "as",
+     "start": 0.313,
+     "end": 0.36
+    },
+    {
+     "text": "difíceis.",
+     "start": 0.395,
+     "end": 1.007
+    },
+    {
+     "text": "Seis",
+     "start": 1.097,
+     "end": 1.283
+    },
+    {
+     "text": "policiais",
+     "start": 1.33,
+     "end": 1.678
+    },
+    {
+     "text": "fazem",
+     "start": 1.713,
+     "end": 1.91
+    },
+    {
+     "text": "uma",
+     "start": 1.933,
+     "end": 2.038
+    },
+    {
+     "text": "tarefa",
+     "start": 2.073,
+     "end": 2.409
+    },
+    {
+     "text": "em",
+     "start": 2.432,
+     "end": 2.479
+    },
+    {
+     "text": "oito",
+     "start": 2.514,
+     "end": 2.699
+    },
+    {
+     "text": "horas.",
+     "start": 2.723,
+     "end": 3.09
+    },
+    {
+     "text": "Quatro",
+     "start": 3.155,
+     "end": 3.399
+    },
+    {
+     "text": "policiais,",
+     "start": 3.433,
+     "end": 3.817
+    },
+    {
+     "text": "no",
+     "start": 3.84,
+     "end": 3.898
+    },
+    {
+     "text": "mesmo",
+     "start": 3.933,
+     "end": 4.176
+    },
+    {
+     "text": "ritmo,",
+     "start": 4.223,
+     "end": 4.525
+    },
+    {
+     "text": "levariam",
+     "start": 4.548,
+     "end": 4.861
+    },
+    {
+     "text": "quanto",
+     "start": 4.908,
+     "end": 5.105
+    },
+    {
+     "text": "tempo?",
+     "start": 5.14,
+     "end": 5.404
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-pmsp/final/q6.wav",
+   "duracao": 2.705,
+   "texto": "Pela norma-padrão, em qual frase o pronome está no lugar certo?",
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "norma-padrão,",
+     "start": 0.255,
+     "end": 0.871
+    },
+    {
+     "text": "em",
+     "start": 0.906,
+     "end": 0.998
+    },
+    {
+     "text": "qual",
+     "start": 1.045,
+     "end": 1.184
+    },
+    {
+     "text": "frase",
+     "start": 1.254,
+     "end": 1.474
+    },
+    {
+     "text": "o",
+     "start": 1.509,
+     "end": 1.533
+    },
+    {
+     "text": "pronome",
+     "start": 1.567,
+     "end": 1.846
+    },
+    {
+     "text": "está",
+     "start": 1.869,
+     "end": 2.032
+    },
+    {
+     "text": "no",
+     "start": 2.078,
+     "end": 2.136
+    },
+    {
+     "text": "lugar",
+     "start": 2.159,
+     "end": 2.368
+    },
+    {
+     "text": "certo?",
+     "start": 2.426,
+     "end": 2.705
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-pmsp/final/q7.wav",
+   "duracao": 3.66,
+   "texto": "Qual destes não é princípio expresso no artigo trinta e sete da Constituição?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "destes",
+     "start": 0.244,
+     "end": 0.534
+    },
+    {
+     "text": "não",
+     "start": 0.569,
+     "end": 0.662
+    },
+    {
+     "text": "é",
+     "start": 0.697,
+     "end": 0.731
+    },
+    {
+     "text": "princípio",
+     "start": 0.766,
+     "end": 1.149
+    },
+    {
+     "text": "expresso",
+     "start": 1.173,
+     "end": 1.579
+    },
+    {
+     "text": "no",
+     "start": 1.614,
+     "end": 1.695
+    },
+    {
+     "text": "artigo",
+     "start": 1.718,
+     "end": 1.985
+    },
+    {
+     "text": "trinta",
+     "start": 2.02,
+     "end": 2.241
+    },
+    {
+     "text": "e",
+     "start": 2.264,
+     "end": 2.287
+    },
+    {
+     "text": "sete",
+     "start": 2.334,
+     "end": 2.566
+    },
+    {
+     "text": "da",
+     "start": 2.601,
+     "end": 2.67
+    },
+    {
+     "text": "Constituição?",
+     "start": 2.705,
+     "end": 3.66
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-pmsp/final/r1.wav",
+   "duracao": 3.95,
+   "texto": "Havia muitas pessoas! No sentido de existir, o verbo haver não vai pro plural.",
+   "palavras": [
+    {
+     "text": "Havia",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "muitas",
+     "start": 0.255,
+     "end": 0.453
+    },
+    {
+     "text": "pessoas!",
+     "start": 0.488,
+     "end": 0.99
+    },
+    {
+     "text": "No",
+     "start": 1.033,
+     "end": 1.114
+    },
+    {
+     "text": "sentido",
+     "start": 1.149,
+     "end": 1.451
+    },
+    {
+     "text": "de",
+     "start": 1.485,
+     "end": 1.555
+    },
+    {
+     "text": "existir,",
+     "start": 1.578,
+     "end": 2.089
+    },
+    {
+     "text": "o",
+     "start": 2.184,
+     "end": 2.242
+    },
+    {
+     "text": "verbo",
+     "start": 2.3,
+     "end": 2.567
+    },
+    {
+     "text": "haver",
+     "start": 2.602,
+     "end": 2.927
+    },
+    {
+     "text": "não",
+     "start": 3.113,
+     "end": 3.264
+    },
+    {
+     "text": "vai",
+     "start": 3.299,
+     "end": 3.45
+    },
+    {
+     "text": "pro",
+     "start": 3.485,
+     "end": 3.589
+    },
+    {
+     "text": "plural.",
+     "start": 3.624,
+     "end": 3.95
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-pmsp/final/r2.wav",
+   "duracao": 3.945,
+   "texto": "Cento e setenta reais! O desconto é de trinta reais: quinze por cento de duzentos.",
+   "palavras": [
+    {
+     "text": "Cento",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "e",
+     "start": 0.372,
+     "end": 0.395
+    },
+    {
+     "text": "setenta",
+     "start": 0.43,
+     "end": 0.755
+    },
+    {
+     "text": "reais!",
+     "start": 0.789,
+     "end": 1.269
+    },
+    {
+     "text": "O",
+     "start": 1.31,
+     "end": 1.345
+    },
+    {
+     "text": "desconto",
+     "start": 1.403,
+     "end": 1.705
+    },
+    {
+     "text": "é",
+     "start": 1.728,
+     "end": 1.752
+    },
+    {
+     "text": "de",
+     "start": 1.775,
+     "end": 1.844
+    },
+    {
+     "text": "trinta",
+     "start": 1.879,
+     "end": 2.112
+    },
+    {
+     "text": "reais:",
+     "start": 2.146,
+     "end": 2.632
+    },
+    {
+     "text": "quinze",
+     "start": 2.718,
+     "end": 2.973
+    },
+    {
+     "text": "por",
+     "start": 3.008,
+     "end": 3.113
+    },
+    {
+     "text": "cento",
+     "start": 3.147,
+     "end": 3.345
+    },
+    {
+     "text": "de",
+     "start": 3.38,
+     "end": 3.438
+    },
+    {
+     "text": "duzentos.",
+     "start": 3.473,
+     "end": 3.945
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-pmsp/final/r3.wav",
+   "duracao": 3.75,
+   "texto": "Fui à delegacia! Quem vai, vai a algum lugar, e delegacia é palavra feminina.",
+   "palavras": [
+    {
+     "text": "Fui",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "à",
+     "start": 0.197,
+     "end": 0.221
+    },
+    {
+     "text": "delegacia!",
+     "start": 0.255,
+     "end": 0.94
+    },
+    {
+     "text": "Quem",
+     "start": 1.081,
+     "end": 1.255
+    },
+    {
+     "text": "vai,",
+     "start": 1.325,
+     "end": 1.604
+    },
+    {
+     "text": "vai",
+     "start": 1.708,
+     "end": 1.836
+    },
+    {
+     "text": "a",
+     "start": 1.859,
+     "end": 1.882
+    },
+    {
+     "text": "algum",
+     "start": 1.906,
+     "end": 2.115
+    },
+    {
+     "text": "lugar,",
+     "start": 2.149,
+     "end": 2.521
+    },
+    {
+     "text": "e",
+     "start": 2.544,
+     "end": 2.567
+    },
+    {
+     "text": "delegacia",
+     "start": 2.602,
+     "end": 2.985
+    },
+    {
+     "text": "é",
+     "start": 3.008,
+     "end": 3.032
+    },
+    {
+     "text": "palavra",
+     "start": 3.078,
+     "end": 3.334
+    },
+    {
+     "text": "feminina.",
+     "start": 3.368,
+     "end": 3.75
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-pmsp/final/r4.wav",
+   "duracao": 2.514,
+   "texto": "Desfazer! Control cê copia, e control vê cola.",
+   "palavras": [
+    {
+     "text": "Desfazer!",
+     "start": 0.0,
+     "end": 0.721
+    },
+    {
+     "text": "Control",
+     "start": 0.775,
+     "end": 1.042
+    },
+    {
+     "text": "cê",
+     "start": 1.065,
+     "end": 1.135
+    },
+    {
+     "text": "copia,",
+     "start": 1.181,
+     "end": 1.692
+    },
+    {
+     "text": "e",
+     "start": 1.748,
+     "end": 1.817
+    },
+    {
+     "text": "control",
+     "start": 1.864,
+     "end": 2.108
+    },
+    {
+     "text": "vê",
+     "start": 2.142,
+     "end": 2.235
+    },
+    {
+     "text": "cola.",
+     "start": 2.27,
+     "end": 2.514
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-pmsp/final/r5.wav",
+   "duracao": 6.404,
+   "texto": "Doze horas! Menos gente, mais tempo: é regra de três inversa. Seis vezes oito dá quarenta e oito, dividido por quatro, doze.",
+   "palavras": [
+    {
+     "text": "Doze",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "horas!",
+     "start": 0.36,
+     "end": 0.781
+    },
+    {
+     "text": "Menos",
+     "start": 0.878,
+     "end": 1.11
+    },
+    {
+     "text": "gente,",
+     "start": 1.133,
+     "end": 1.412
+    },
+    {
+     "text": "mais",
+     "start": 1.435,
+     "end": 1.586
+    },
+    {
+     "text": "tempo:",
+     "start": 1.644,
+     "end": 1.965
+    },
+    {
+     "text": "é",
+     "start": 2.05,
+     "end": 2.096
+    },
+    {
+     "text": "regra",
+     "start": 2.143,
+     "end": 2.363
+    },
+    {
+     "text": "de",
+     "start": 2.398,
+     "end": 2.456
+    },
+    {
+     "text": "três",
+     "start": 2.503,
+     "end": 2.689
+    },
+    {
+     "text": "inversa.",
+     "start": 2.747,
+     "end": 3.185
+    },
+    {
+     "text": "Seis",
+     "start": 3.301,
+     "end": 3.533
+    },
+    {
+     "text": "vezes",
+     "start": 3.579,
+     "end": 3.87
+    },
+    {
+     "text": "oito",
+     "start": 3.951,
+     "end": 4.218
+    },
+    {
+     "text": "dá",
+     "start": 4.253,
+     "end": 4.334
+    },
+    {
+     "text": "quarenta",
+     "start": 4.38,
+     "end": 4.717
+    },
+    {
+     "text": "e",
+     "start": 4.74,
+     "end": 4.775
+    },
+    {
+     "text": "oito,",
+     "start": 4.798,
+     "end": 5.153
+    },
+    {
+     "text": "dividido",
+     "start": 5.177,
+     "end": 5.536
+    },
+    {
+     "text": "por",
+     "start": 5.571,
+     "end": 5.676
+    },
+    {
+     "text": "quatro,",
+     "start": 5.734,
+     "end": 6.082
+    },
+    {
+     "text": "doze.",
+     "start": 6.105,
+     "end": 6.404
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-pmsp/final/r6.wav",
+   "duracao": 5.843,
+   "texto": "Disseram-me a verdade! Não se começa frase com pronome oblíquo, e palavras como não e nunca puxam o pronome pra antes do verbo.",
+   "palavras": [
+    {
+     "text": "Disseram-me",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "a",
+     "start": 0.511,
+     "end": 0.534
+    },
+    {
+     "text": "verdade!",
+     "start": 0.569,
+     "end": 1.09
+    },
+    {
+     "text": "Não",
+     "start": 1.163,
+     "end": 1.279
+    },
+    {
+     "text": "se",
+     "start": 1.313,
+     "end": 1.371
+    },
+    {
+     "text": "começa",
+     "start": 1.406,
+     "end": 1.708
+    },
+    {
+     "text": "frase",
+     "start": 1.766,
+     "end": 2.033
+    },
+    {
+     "text": "com",
+     "start": 2.068,
+     "end": 2.173
+    },
+    {
+     "text": "pronome",
+     "start": 2.207,
+     "end": 2.498
+    },
+    {
+     "text": "oblíquo,",
+     "start": 2.532,
+     "end": 2.931
+    },
+    {
+     "text": "e",
+     "start": 2.95,
+     "end": 3.055
+    },
+    {
+     "text": "palavras",
+     "start": 3.101,
+     "end": 3.415
+    },
+    {
+     "text": "como",
+     "start": 3.461,
+     "end": 3.635
+    },
+    {
+     "text": "não",
+     "start": 3.694,
+     "end": 3.961
+    },
+    {
+     "text": "e",
+     "start": 4.065,
+     "end": 4.146
+    },
+    {
+     "text": "nunca",
+     "start": 4.204,
+     "end": 4.425
+    },
+    {
+     "text": "puxam",
+     "start": 4.471,
+     "end": 4.75
+    },
+    {
+     "text": "o",
+     "start": 4.773,
+     "end": 4.796
+    },
+    {
+     "text": "pronome",
+     "start": 4.82,
+     "end": 5.11
+    },
+    {
+     "text": "pra",
+     "start": 5.145,
+     "end": 5.261
+    },
+    {
+     "text": "antes",
+     "start": 5.284,
+     "end": 5.447
+    },
+    {
+     "text": "do",
+     "start": 5.481,
+     "end": 5.54
+    },
+    {
+     "text": "verbo.",
+     "start": 5.586,
+     "end": 5.843
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-pmsp/final/r7.wav",
+   "duracao": 6.626,
+   "texto": "Razoabilidade! Os expressos são o LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+   "palavras": [
+    {
+     "text": "Razoabilidade!",
+     "start": 0.0,
+     "end": 0.836
+    },
+    {
+     "text": "Os",
+     "start": 0.937,
+     "end": 1.065
+    },
+    {
+     "text": "expressos",
+     "start": 1.111,
+     "end": 1.552
+    },
+    {
+     "text": "são",
+     "start": 1.576,
+     "end": 1.819
+    },
+    {
+     "text": "o",
+     "start": 1.877,
+     "end": 1.982
+    },
+    {
+     "text": "LIMPE:",
+     "start": 2.133,
+     "end": 2.504
+    },
+    {
+     "text": "legalidade,",
+     "start": 2.655,
+     "end": 3.317
+    },
+    {
+     "text": "impessoalidade,",
+     "start": 3.375,
+     "end": 4.258
+    },
+    {
+     "text": "moralidade,",
+     "start": 4.349,
+     "end": 5.041
+    },
+    {
+     "text": "publicidade",
+     "start": 5.088,
+     "end": 5.645
+    },
+    {
+     "text": "e",
+     "start": 5.703,
+     "end": 5.854
+    },
+    {
+     "text": "eficiência.",
+     "start": 5.889,
+     "end": 6.626
+    }
+   ]
+  }
+ }
+}
