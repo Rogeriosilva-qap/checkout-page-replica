@@ -1,0 +1,857 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-macetes-redacao/final/fim.wav",
+   "duracao": 5.524,
+   "texto": "Salva pra treinar! E na plataforma tem o esqueleto de redação montado pelas regras do seu edital. Link na bio.",
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "pra",
+     "start": 0.302,
+     "end": 0.383
+    },
+    {
+     "text": "treinar!",
+     "start": 0.418,
+     "end": 0.906
+    },
+    {
+     "text": "E",
+     "start": 1.148,
+     "end": 1.218
+    },
+    {
+     "text": "na",
+     "start": 1.264,
+     "end": 1.322
+    },
+    {
+     "text": "plataforma",
+     "start": 1.357,
+     "end": 1.856
+    },
+    {
+     "text": "tem",
+     "start": 1.891,
+     "end": 2.007
+    },
+    {
+     "text": "o",
+     "start": 2.042,
+     "end": 2.065
+    },
+    {
+     "text": "esqueleto",
+     "start": 2.1,
+     "end": 2.564
+    },
+    {
+     "text": "de",
+     "start": 2.599,
+     "end": 2.657
+    },
+    {
+     "text": "redação",
+     "start": 2.692,
+     "end": 3.087
+    },
+    {
+     "text": "montado",
+     "start": 3.11,
+     "end": 3.493
+    },
+    {
+     "text": "pelas",
+     "start": 3.528,
+     "end": 3.702
+    },
+    {
+     "text": "regras",
+     "start": 3.749,
+     "end": 4.016
+    },
+    {
+     "text": "do",
+     "start": 4.051,
+     "end": 4.109
+    },
+    {
+     "text": "seu",
+     "start": 4.155,
+     "end": 4.283
+    },
+    {
+     "text": "edital.",
+     "start": 4.318,
+     "end": 4.784
+    },
+    {
+     "text": "Link",
+     "start": 4.902,
+     "end": 5.099
+    },
+    {
+     "text": "na",
+     "start": 5.169,
+     "end": 5.238
+    },
+    {
+     "text": "bio.",
+     "start": 5.285,
+     "end": 5.524
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-macetes-redacao/final/h.wav",
+   "duracao": 5.08,
+   "texto": "Trava na primeira linha da redação? Ou faz a introdução e não consegue desenvolver? Anota esses três macetes.",
+   "palavras": [
+    {
+     "text": "Trava",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "na",
+     "start": 0.279,
+     "end": 0.337
+    },
+    {
+     "text": "primeira",
+     "start": 0.372,
+     "end": 0.639
+    },
+    {
+     "text": "linha",
+     "start": 0.673,
+     "end": 0.813
+    },
+    {
+     "text": "da",
+     "start": 0.848,
+     "end": 0.894
+    },
+    {
+     "text": "redação?",
+     "start": 0.929,
+     "end": 1.44
+    },
+    {
+     "text": "Ou",
+     "start": 1.558,
+     "end": 1.674
+    },
+    {
+     "text": "faz",
+     "start": 1.709,
+     "end": 1.907
+    },
+    {
+     "text": "a",
+     "start": 1.942,
+     "end": 1.965
+    },
+    {
+     "text": "introdução",
+     "start": 2.0,
+     "end": 2.487
+    },
+    {
+     "text": "e",
+     "start": 2.522,
+     "end": 2.603
+    },
+    {
+     "text": "não",
+     "start": 2.638,
+     "end": 2.743
+    },
+    {
+     "text": "consegue",
+     "start": 2.777,
+     "end": 3.137
+    },
+    {
+     "text": "desenvolver?",
+     "start": 3.161,
+     "end": 3.744
+    },
+    {
+     "text": "Anota",
+     "start": 3.798,
+     "end": 4.134
+    },
+    {
+     "text": "esses",
+     "start": 4.157,
+     "end": 4.343
+    },
+    {
+     "text": "três",
+     "start": 4.378,
+     "end": 4.541
+    },
+    {
+     "text": "macetes.",
+     "start": 4.575,
+     "end": 5.08
+    }
+   ]
+  },
+  "m1": {
+   "arquivo": "voz-macetes-redacao/final/m1.wav",
+   "duracao": 10.621,
+   "texto": "Macete um: a primeira linha nasce do tema. Use a fórmula: lei ou fato, mais um porém. Por exemplo: a Constituição diz que a segurança pública é dever do Estado. No entanto, a violência ainda assusta muitas cidades.",
+   "palavras": [
+    {
+     "text": "Macete",
+     "start": 0.0,
+     "end": 0.464
+    },
+    {
+     "text": "um:",
+     "start": 0.522,
+     "end": 0.728
+    },
+    {
+     "text": "a",
+     "start": 0.796,
+     "end": 0.831
+    },
+    {
+     "text": "primeira",
+     "start": 0.877,
+     "end": 1.179
+    },
+    {
+     "text": "linha",
+     "start": 1.214,
+     "end": 1.376
+    },
+    {
+     "text": "nasce",
+     "start": 1.423,
+     "end": 1.644
+    },
+    {
+     "text": "do",
+     "start": 1.678,
+     "end": 1.748
+    },
+    {
+     "text": "tema.",
+     "start": 1.806,
+     "end": 2.178
+    },
+    {
+     "text": "Use",
+     "start": 2.28,
+     "end": 2.477
+    },
+    {
+     "text": "a",
+     "start": 2.5,
+     "end": 2.523
+    },
+    {
+     "text": "fórmula:",
+     "start": 2.581,
+     "end": 3.06
+    },
+    {
+     "text": "lei",
+     "start": 3.18,
+     "end": 3.389
+    },
+    {
+     "text": "ou",
+     "start": 3.54,
+     "end": 3.645
+    },
+    {
+     "text": "fato,",
+     "start": 3.715,
+     "end": 4.084
+    },
+    {
+     "text": "mais",
+     "start": 4.161,
+     "end": 4.347
+    },
+    {
+     "text": "um",
+     "start": 4.417,
+     "end": 4.475
+    },
+    {
+     "text": "porém.",
+     "start": 4.51,
+     "end": 4.847
+    },
+    {
+     "text": "Por",
+     "start": 4.896,
+     "end": 5.036
+    },
+    {
+     "text": "exemplo:",
+     "start": 5.082,
+     "end": 5.406
+    },
+    {
+     "text": "a",
+     "start": 5.474,
+     "end": 5.521
+    },
+    {
+     "text": "Constituição",
+     "start": 5.567,
+     "end": 6.159
+    },
+    {
+     "text": "diz",
+     "start": 6.194,
+     "end": 6.368
+    },
+    {
+     "text": "que",
+     "start": 6.426,
+     "end": 6.496
+    },
+    {
+     "text": "a",
+     "start": 6.519,
+     "end": 6.542
+    },
+    {
+     "text": "segurança",
+     "start": 6.577,
+     "end": 6.902
+    },
+    {
+     "text": "pública",
+     "start": 6.949,
+     "end": 7.262
+    },
+    {
+     "text": "é",
+     "start": 7.285,
+     "end": 7.308
+    },
+    {
+     "text": "dever",
+     "start": 7.366,
+     "end": 7.61
+    },
+    {
+     "text": "do",
+     "start": 7.668,
+     "end": 7.726
+    },
+    {
+     "text": "Estado.",
+     "start": 7.761,
+     "end": 8.151
+    },
+    {
+     "text": "No",
+     "start": 8.207,
+     "end": 8.277
+    },
+    {
+     "text": "entanto,",
+     "start": 8.312,
+     "end": 8.648
+    },
+    {
+     "text": "a",
+     "start": 8.799,
+     "end": 8.846
+    },
+    {
+     "text": "violência",
+     "start": 8.892,
+     "end": 9.287
+    },
+    {
+     "text": "ainda",
+     "start": 9.322,
+     "end": 9.507
+    },
+    {
+     "text": "assusta",
+     "start": 9.531,
+     "end": 9.856
+    },
+    {
+     "text": "muitas",
+     "start": 9.891,
+     "end": 10.158
+    },
+    {
+     "text": "cidades.",
+     "start": 10.181,
+     "end": 10.621
+    }
+   ]
+  },
+  "m2": {
+   "arquivo": "voz-macetes-redacao/final/m2.wav",
+   "duracao": 11.486,
+   "texto": "Macete dois: termine a introdução prometendo dois motivos. Por exemplo: isso ocorre pela falta de prevenção e pela desigualdade social. Pronto: o primeiro motivo vira o primeiro parágrafo de desenvolvimento, e o segundo motivo, o segundo parágrafo.",
+   "palavras": [
+    {
+     "text": "Macete",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "dois:",
+     "start": 0.453,
+     "end": 0.906
+    },
+    {
+     "text": "termine",
+     "start": 0.985,
+     "end": 1.321
+    },
+    {
+     "text": "a",
+     "start": 1.344,
+     "end": 1.368
+    },
+    {
+     "text": "introdução",
+     "start": 1.403,
+     "end": 1.937
+    },
+    {
+     "text": "prometendo",
+     "start": 1.971,
+     "end": 2.378
+    },
+    {
+     "text": "dois",
+     "start": 2.424,
+     "end": 2.587
+    },
+    {
+     "text": "motivos.",
+     "start": 2.633,
+     "end": 3.214
+    },
+    {
+     "text": "Por",
+     "start": 3.308,
+     "end": 3.435
+    },
+    {
+     "text": "exemplo:",
+     "start": 3.47,
+     "end": 3.795
+    },
+    {
+     "text": "isso",
+     "start": 3.892,
+     "end": 4.055
+    },
+    {
+     "text": "ocorre",
+     "start": 4.078,
+     "end": 4.322
+    },
+    {
+     "text": "pela",
+     "start": 4.357,
+     "end": 4.508
+    },
+    {
+     "text": "falta",
+     "start": 4.566,
+     "end": 4.775
+    },
+    {
+     "text": "de",
+     "start": 4.81,
+     "end": 4.856
+    },
+    {
+     "text": "prevenção",
+     "start": 4.891,
+     "end": 5.402
+    },
+    {
+     "text": "e",
+     "start": 5.471,
+     "end": 5.553
+    },
+    {
+     "text": "pela",
+     "start": 5.599,
+     "end": 5.75
+    },
+    {
+     "text": "desigualdade",
+     "start": 5.785,
+     "end": 6.226
+    },
+    {
+     "text": "social.",
+     "start": 6.249,
+     "end": 6.708
+    },
+    {
+     "text": "Pronto:",
+     "start": 6.78,
+     "end": 7.175
+    },
+    {
+     "text": "o",
+     "start": 7.259,
+     "end": 7.305
+    },
+    {
+     "text": "primeiro",
+     "start": 7.34,
+     "end": 7.607
+    },
+    {
+     "text": "motivo",
+     "start": 7.642,
+     "end": 7.99
+    },
+    {
+     "text": "vira",
+     "start": 8.037,
+     "end": 8.211
+    },
+    {
+     "text": "o",
+     "start": 8.234,
+     "end": 8.257
+    },
+    {
+     "text": "primeiro",
+     "start": 8.292,
+     "end": 8.618
+    },
+    {
+     "text": "parágrafo",
+     "start": 8.653,
+     "end": 9.036
+    },
+    {
+     "text": "de",
+     "start": 9.071,
+     "end": 9.129
+    },
+    {
+     "text": "desenvolvimento,",
+     "start": 9.175,
+     "end": 9.893
+    },
+    {
+     "text": "e",
+     "start": 9.903,
+     "end": 10.007
+    },
+    {
+     "text": "o",
+     "start": 10.042,
+     "end": 10.077
+    },
+    {
+     "text": "segundo",
+     "start": 10.112,
+     "end": 10.344
+    },
+    {
+     "text": "motivo,",
+     "start": 10.379,
+     "end": 10.75
+    },
+    {
+     "text": "o",
+     "start": 10.82,
+     "end": 10.866
+    },
+    {
+     "text": "segundo",
+     "start": 10.901,
+     "end": 11.156
+    },
+    {
+     "text": "parágrafo.",
+     "start": 11.191,
+     "end": 11.486
+    }
+   ]
+  },
+  "m3": {
+   "arquivo": "voz-macetes-redacao/final/m3.wav",
+   "duracao": 10.052,
+   "texto": "Macete três: todo parágrafo de desenvolvimento tem três passos. Frase-tópico, que diz o motivo. Prova, com uma lei, um dado ou um fato. E análise, explicando como isso confirma a sua tese.",
+   "palavras": [
+    {
+     "text": "Macete",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "três:",
+     "start": 0.453,
+     "end": 0.921
+    },
+    {
+     "text": "todo",
+     "start": 0.989,
+     "end": 1.221
+    },
+    {
+     "text": "parágrafo",
+     "start": 1.256,
+     "end": 1.604
+    },
+    {
+     "text": "de",
+     "start": 1.628,
+     "end": 1.686
+    },
+    {
+     "text": "desenvolvimento",
+     "start": 1.744,
+     "end": 2.382
+    },
+    {
+     "text": "tem",
+     "start": 2.429,
+     "end": 2.545
+    },
+    {
+     "text": "três",
+     "start": 2.603,
+     "end": 2.8
+    },
+    {
+     "text": "passos.",
+     "start": 2.858,
+     "end": 3.37
+    },
+    {
+     "text": "Frase-tópico,",
+     "start": 3.464,
+     "end": 4.138
+    },
+    {
+     "text": "que",
+     "start": 4.234,
+     "end": 4.338
+    },
+    {
+     "text": "diz",
+     "start": 4.384,
+     "end": 4.524
+    },
+    {
+     "text": "o",
+     "start": 4.559,
+     "end": 4.582
+    },
+    {
+     "text": "motivo.",
+     "start": 4.617,
+     "end": 5.047
+    },
+    {
+     "text": "Prova,",
+     "start": 5.104,
+     "end": 5.58
+    },
+    {
+     "text": "com",
+     "start": 5.615,
+     "end": 5.754
+    },
+    {
+     "text": "uma",
+     "start": 5.778,
+     "end": 5.894
+    },
+    {
+     "text": "lei,",
+     "start": 5.94,
+     "end": 6.213
+    },
+    {
+     "text": "um",
+     "start": 6.304,
+     "end": 6.386
+    },
+    {
+     "text": "dado",
+     "start": 6.432,
+     "end": 6.699
+    },
+    {
+     "text": "ou",
+     "start": 6.85,
+     "end": 6.955
+    },
+    {
+     "text": "um",
+     "start": 6.989,
+     "end": 7.047
+    },
+    {
+     "text": "fato.",
+     "start": 7.106,
+     "end": 7.451
+    },
+    {
+     "text": "E",
+     "start": 7.477,
+     "end": 7.559
+    },
+    {
+     "text": "análise,",
+     "start": 7.628,
+     "end": 8.112
+    },
+    {
+     "text": "explicando",
+     "start": 8.136,
+     "end": 8.647
+    },
+    {
+     "text": "como",
+     "start": 8.682,
+     "end": 8.867
+    },
+    {
+     "text": "isso",
+     "start": 8.914,
+     "end": 9.053
+    },
+    {
+     "text": "confirma",
+     "start": 9.088,
+     "end": 9.483
+    },
+    {
+     "text": "a",
+     "start": 9.506,
+     "end": 9.541
+    },
+    {
+     "text": "sua",
+     "start": 9.576,
+     "end": 9.703
+    },
+    {
+     "text": "tese.",
+     "start": 9.75,
+     "end": 10.052
+    }
+   ]
+  },
+  "rec": {
+   "arquivo": "voz-macetes-redacao/final/rec.wav",
+   "duracao": 7.102,
+   "texto": "Resumindo: primeira linha, lei ou fato mais porém. Introdução promete dois motivos. Desenvolvimento: tópico, prova e análise.",
+   "palavras": [
+    {
+     "text": "Resumindo:",
+     "start": 0.0,
+     "end": 0.556
+    },
+    {
+     "text": "primeira",
+     "start": 0.621,
+     "end": 0.923
+    },
+    {
+     "text": "linha,",
+     "start": 0.958,
+     "end": 1.289
+    },
+    {
+     "text": "lei",
+     "start": 1.4,
+     "end": 1.586
+    },
+    {
+     "text": "ou",
+     "start": 1.667,
+     "end": 1.795
+    },
+    {
+     "text": "fato",
+     "start": 1.864,
+     "end": 2.12
+    },
+    {
+     "text": "mais",
+     "start": 2.154,
+     "end": 2.282
+    },
+    {
+     "text": "porém.",
+     "start": 2.34,
+     "end": 2.677
+    },
+    {
+     "text": "Introdução",
+     "start": 2.741,
+     "end": 3.31
+    },
+    {
+     "text": "promete",
+     "start": 3.345,
+     "end": 3.635
+    },
+    {
+     "text": "dois",
+     "start": 3.67,
+     "end": 3.821
+    },
+    {
+     "text": "motivos.",
+     "start": 3.855,
+     "end": 4.465
+    },
+    {
+     "text": "Desenvolvimento:",
+     "start": 4.546,
+     "end": 5.278
+    },
+    {
+     "text": "tópico,",
+     "start": 5.368,
+     "end": 5.847
+    },
+    {
+     "text": "prova",
+     "start": 5.901,
+     "end": 6.284
+    },
+    {
+     "text": "e",
+     "start": 6.365,
+     "end": 6.47
+    },
+    {
+     "text": "análise.",
+     "start": 6.504,
+     "end": 7.103
+    }
+   ]
+  }
+ }
+}
