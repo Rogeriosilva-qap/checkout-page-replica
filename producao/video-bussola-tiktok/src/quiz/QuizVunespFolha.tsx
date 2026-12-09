@@ -1,5 +1,5 @@
 // Quiz "Você acertaria a Vunesp?" — 7 questões no estilo da banca (não são questões oficiais), 4 alternativas, 5 s; 3 últimas 🔥.
-// Bases: fazer indicando tempo é impessoal; grafia "exceção"; 80 + 25% = 100; Cco = cópia oculta; negação de "todo A é B" =
+// Bases: plural "cidadãos"; "mal" (advérbio, oposto de bem) x "mau" (adjetivo, oposto de bom); 80 + 25% = 100; Cco = cópia oculta; negação de "todo A é B" =
 // "algum A não é B"; assistir (ver) é transitivo indireto ("assistir ao"); CF art. 37, III (validade até 2 anos, prorrogável 1x por igual período).
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
@@ -19,8 +19,8 @@ const ROLA = 14;
 
 type Q = { id: number; q: string; ops: [string, string, string, string]; certa: 0 | 1 | 2 | 3 };
 const QS: Q[] = [
-  { id: 1, q: "Qual frase está de acordo com a norma-padrão?", ops: ["Fazem dez anos que estudo", "Faz dez anos que estudo", "Fizeram dez anos que estudo", "Farão dez anos que estudo"], certa: 1 },
-  { id: 2, q: "Qual palavra está escrita corretamente?", ops: ["Excessão", "Exceção", "Esceção", "Exseção"], certa: 1 },
+  { id: 1, q: "Qual é o plural de “cidadão”?", ops: ["Cidadões", "Cidadãos", "Cidadães", "Cidadans"], certa: 1 },
+  { id: 2, q: "Em qual frase “mal” está correto?", ops: ["Ele é um mal aluno", "Ele dormiu mal", "Ele está de mal humor", "Que mal professor"], certa: 1 },
   { id: 3, q: "Um produto de R$ 80 subiu 25%. Novo preço:", ops: ["R$ 100", "R$ 105", "R$ 95", "R$ 120"], certa: 0 },
   { id: 4, q: "No e-mail, o campo Cco serve para…", ops: ["Enviar cópia oculta", "Anexar arquivos", "Marcar como urgente", "Responder a todos"], certa: 0 },
   { id: 5, q: "🔥 A negação de “Todo policial é disciplinado” é:", ops: ["Nenhum policial é disciplinado", "Algum policial não é disciplinado", "Todo policial é indisciplinado", "Algum policial é disciplinado"], certa: 1 },

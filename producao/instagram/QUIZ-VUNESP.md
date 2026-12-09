@@ -1,13 +1,13 @@
 # Quiz "Você acertaria a Vunesp?" (09/12)
 
-- Vídeo: `producao/video-bussola-tiktok/out/quiz/quiz-vunesp-voce-acertaria.mp4` (103,7 s)
+- Vídeo: `producao/video-bussola-tiktok/out/quiz/quiz-vunesp-voce-acertaria.mp4` (103,3 s)
 - Capa: `producao/video-bussola-tiktok/out/quiz/capa-quiz-vunesp.png`
 - Composição: `QuizVunesp` / `CapaQuizVunesp` (`src/quiz/QuizVunespFolha.tsx`). Questões no estilo da banca, não são questões oficiais.
 
 | # | Questão | Gabarito | Base |
 |---|---|---|---|
-| 1 | Faz/fazem dez anos | B: Faz dez anos que estudo | "fazer" indicando tempo é impessoal |
-| 2 | Grafia | B: Exceção | ortografia |
+| 1 | Plural de "cidadão" | B: Cidadãos | plural irregular |
+| 2 | Mal x mau | B: Ele dormiu mal | mal = oposto de bem; mau = oposto de bom |
 | 3 | R$ 80 + 25% | A: R$ 100 | 25% de 80 = 20 |
 | 4 | Campo Cco | A: cópia oculta | Cco = com cópia oculta |
 | 5 🔥 | Negação de "Todo policial é disciplinado" | B: Algum policial não é disciplinado | negação de "todo A é B" |

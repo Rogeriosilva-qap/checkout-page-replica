@@ -116,257 +116,292 @@
   },
   "q1": {
    "arquivo": "voz-quiz-vunesp/q1.mp3",
-   "texto": "Faz dez anos ou fazem dez anos que eu estudo? Qual é o certo?",
+   "texto": "Qual é o plural de cidadão?",
    "velocidade": 1.15,
-   "duracao": 3.788,
-   "fala_fim": 3.762,
+   "duracao": 1.332,
+   "fala_fim": 1.3,
    "palavras": [
     {
-     "text": "Faz",
-     "start": 0.0,
-     "end": 0.209
-    },
-    {
-     "text": "dez",
-     "start": 0.279,
-     "end": 0.464
-    },
-    {
-     "text": "anos",
-     "start": 0.569,
-     "end": 0.778
-    },
-    {
-     "text": "ou",
-     "start": 0.882,
-     "end": 0.94
-    },
-    {
-     "text": "fazem",
-     "start": 0.975,
-     "end": 1.173
-    },
-    {
-     "text": "dez",
-     "start": 1.219,
-     "end": 1.382
-    },
-    {
-     "text": "anos",
-     "start": 1.428,
-     "end": 1.556
-    },
-    {
-     "text": "que",
-     "start": 1.591,
-     "end": 1.66
-    },
-    {
-     "text": "eu",
-     "start": 1.683,
-     "end": 1.741
-    },
-    {
-     "text": "estudo?",
-     "start": 1.765,
-     "end": 2.229
-    },
-    {
      "text": "Qual",
-     "start": 2.566,
-     "end": 2.717
+     "start": 0.0,
+     "end": 0.174
     },
     {
      "text": "é",
-     "start": 2.74,
-     "end": 2.798
+     "start": 0.209,
+     "end": 0.244
     },
     {
      "text": "o",
-     "start": 2.833,
-     "end": 2.868
+     "start": 0.267,
+     "end": 0.29
     },
     {
-     "text": "certo?",
-     "start": 2.902,
-     "end": 3.762
+     "text": "plural",
+     "start": 0.325,
+     "end": 0.615
+    },
+    {
+     "text": "de",
+     "start": 0.65,
+     "end": 0.697
+    },
+    {
+     "text": "cidadão?",
+     "start": 0.72,
+     "end": 1.3
     }
    ]
   },
   "r1": {
    "arquivo": "voz-quiz-vunesp/r1.mp3",
-   "texto": "Faz dez anos! Indicando tempo, o verbo fazer não vai pro plural.",
+   "texto": "Cidadãos! Cidadões e cidadães não existem.",
    "velocidade": 1.15,
-   "duracao": 4.624,
-   "fala_fim": 4.598,
+   "duracao": 3.239,
+   "fala_fim": 3.204,
    "palavras": [
     {
-     "text": "Faz",
+     "text": "Cidadãos!",
      "start": 0.0,
-     "end": 0.232
+     "end": 0.824
     },
     {
-     "text": "dez",
-     "start": 0.29,
-     "end": 0.511
+     "text": "Cidadões",
+     "start": 1.161,
+     "end": 1.649
     },
     {
-     "text": "anos!",
-     "start": 0.592,
-     "end": 0.987
+     "text": "e",
+     "start": 1.683,
+     "end": 1.707
     },
     {
-     "text": "Indicando",
-     "start": 1.37,
-     "end": 1.811
-    },
-    {
-     "text": "tempo,",
-     "start": 1.846,
-     "end": 2.252
-    },
-    {
-     "text": "o",
-     "start": 2.694,
-     "end": 2.752
-    },
-    {
-     "text": "verbo",
-     "start": 2.798,
-     "end": 3.03
-    },
-    {
-     "text": "fazer",
-     "start": 3.065,
-     "end": 3.332
+     "text": "cidadães",
+     "start": 1.741,
+     "end": 2.171
     },
     {
      "text": "não",
-     "start": 3.379,
-     "end": 3.471
+     "start": 2.241,
+     "end": 2.345
     },
     {
-     "text": "vai",
-     "start": 3.506,
-     "end": 3.622
-    },
-    {
-     "text": "pro",
-     "start": 3.657,
-     "end": 3.762
-    },
-    {
-     "text": "plural.",
-     "start": 3.785,
-     "end": 4.598
+     "text": "existem.",
+     "start": 2.38,
+     "end": 3.204
     }
    ]
   },
   "q2": {
    "arquivo": "voz-quiz-vunesp/q2.mp3",
-   "texto": "Qual destas palavras está escrita corretamente?",
+   "texto": "Mal com éle ou mau com u: em qual frase o mal com éle está certo?",
    "velocidade": 1.15,
-   "duracao": 2.038,
-   "fala_fim": 1.997,
+   "duracao": 4.127,
+   "fala_fim": 4.087,
    "palavras": [
     {
-     "text": "Qual",
+     "text": "Mal",
      "start": 0.0,
-     "end": 0.163
+     "end": 0.197
     },
     {
-     "text": "destas",
-     "start": 0.197,
-     "end": 0.441
+     "text": "com",
+     "start": 0.232,
+     "end": 0.348
     },
     {
-     "text": "palavras",
-     "start": 0.476,
-     "end": 0.801
+     "text": "éle",
+     "start": 0.453,
+     "end": 0.697
+    },
+    {
+     "text": "ou",
+     "start": 0.824,
+     "end": 0.906
+    },
+    {
+     "text": "mau",
+     "start": 0.964,
+     "end": 1.126
+    },
+    {
+     "text": "com",
+     "start": 1.161,
+     "end": 1.289
+    },
+    {
+     "text": "u:",
+     "start": 1.416,
+     "end": 1.718
+    },
+    {
+     "text": "em",
+     "start": 1.997,
+     "end": 2.101
+    },
+    {
+     "text": "qual",
+     "start": 2.148,
+     "end": 2.264
+    },
+    {
+     "text": "frase",
+     "start": 2.299,
+     "end": 2.508
+    },
+    {
+     "text": "o",
+     "start": 2.531,
+     "end": 2.554
+    },
+    {
+     "text": "mal",
+     "start": 2.589,
+     "end": 2.694
+    },
+    {
+     "text": "com",
+     "start": 2.728,
+     "end": 2.844
+    },
+    {
+     "text": "éle",
+     "start": 2.902,
+     "end": 2.995
     },
     {
      "text": "está",
-     "start": 0.848,
-     "end": 0.987
+     "start": 3.019,
+     "end": 3.17
     },
     {
-     "text": "escrita",
-     "start": 1.022,
-     "end": 1.324
-    },
-    {
-     "text": "corretamente?",
-     "start": 1.358,
-     "end": 1.997
+     "text": "certo?",
+     "start": 3.216,
+     "end": 4.087
     }
    ]
   },
   "r2": {
    "arquivo": "voz-quiz-vunesp/r2.mp3",
-   "texto": "Exceção! Com xis, cê e cedilha. Excessão, com dois esses, não existe.",
+   "texto": "Ele dormiu mal! Mal com éle é o contrário de bem. Mau com u é o contrário de bom: mau aluno, mau humor.",
    "velocidade": 1.15,
-   "duracao": 6.087,
-   "fala_fim": 6.037,
+   "duracao": 7.184,
+   "fala_fim": 7.152,
    "palavras": [
     {
-     "text": "Exceção!",
+     "text": "Ele",
      "start": 0.0,
-     "end": 0.72
+     "end": 0.174
     },
     {
-     "text": "Com",
-     "start": 1.242,
-     "end": 1.405
+     "text": "dormiu",
+     "start": 0.209,
+     "end": 0.441
     },
     {
-     "text": "xis,",
-     "start": 1.509,
-     "end": 1.985
+     "text": "mal!",
+     "start": 0.499,
+     "end": 0.848
     },
     {
-     "text": "cê",
-     "start": 2.113,
-     "end": 2.368
-    },
-    {
-     "text": "e",
-     "start": 2.647,
-     "end": 2.752
-    },
-    {
-     "text": "cedilha.",
-     "start": 2.775,
-     "end": 3.262
-    },
-    {
-     "text": "Excessão,",
-     "start": 3.785,
-     "end": 4.249
+     "text": "Mal",
+     "start": 1.37,
+     "end": 1.567
     },
     {
      "text": "com",
-     "start": 4.272,
-     "end": 4.389
+     "start": 1.614,
+     "end": 1.753
     },
     {
-     "text": "dois",
-     "start": 4.447,
-     "end": 4.644
+     "text": "éle",
+     "start": 1.823,
+     "end": 1.939
     },
     {
-     "text": "esses,",
-     "start": 4.76,
-     "end": 5.027
+     "text": "é",
+     "start": 1.962,
+     "end": 1.985
     },
     {
-     "text": "não",
-     "start": 5.062,
-     "end": 5.166
+     "text": "o",
+     "start": 2.032,
+     "end": 2.067
     },
     {
-     "text": "existe.",
-     "start": 5.201,
-     "end": 6.037
+     "text": "contrário",
+     "start": 2.101,
+     "end": 2.45
+    },
+    {
+     "text": "de",
+     "start": 2.485,
+     "end": 2.554
+    },
+    {
+     "text": "bem.",
+     "start": 2.589,
+     "end": 2.868
+    },
+    {
+     "text": "Mau",
+     "start": 3.309,
+     "end": 3.483
+    },
+    {
+     "text": "com",
+     "start": 3.529,
+     "end": 3.646
+    },
+    {
+     "text": "u",
+     "start": 3.75,
+     "end": 3.901
+    },
+    {
+     "text": "é",
+     "start": 4.029,
+     "end": 4.087
+    },
+    {
+     "text": "o",
+     "start": 4.122,
+     "end": 4.145
+    },
+    {
+     "text": "contrário",
+     "start": 4.18,
+     "end": 4.54
+    },
+    {
+     "text": "de",
+     "start": 4.574,
+     "end": 4.632
+    },
+    {
+     "text": "bom:",
+     "start": 4.679,
+     "end": 4.992
+    },
+    {
+     "text": "mau",
+     "start": 5.375,
+     "end": 5.55
+    },
+    {
+     "text": "aluno,",
+     "start": 5.584,
+     "end": 6.049
+    },
+    {
+     "text": "mau",
+     "start": 6.293,
+     "end": 6.478
+    },
+    {
+     "text": "humor.",
+     "start": 6.502,
+     "end": 7.152
     }
    ]
   },
