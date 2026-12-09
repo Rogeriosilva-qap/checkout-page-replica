@@ -852,6 +852,110 @@
      "end": 7.103
     }
    ]
+  },
+  "h1": {
+   "duracao": 1.5,
+   "texto": "Trava na primeira linha da redação?",
+   "arquivo": "voz-macetes-redacao/final/h1.wav",
+   "palavras": [
+    {
+     "text": "Trava",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "na",
+     "start": 0.279,
+     "end": 0.337
+    },
+    {
+     "text": "primeira",
+     "start": 0.372,
+     "end": 0.639
+    },
+    {
+     "text": "linha",
+     "start": 0.673,
+     "end": 0.813
+    },
+    {
+     "text": "da",
+     "start": 0.848,
+     "end": 0.894
+    },
+    {
+     "text": "redação?",
+     "start": 0.929,
+     "end": 1.44
+    }
+   ]
+  },
+  "h2": {
+   "duracao": 3.58,
+   "texto": "Ou faz a introdução e não consegue desenvolver? Anota esses três macetes.",
+   "arquivo": "voz-macetes-redacao/final/h2.wav",
+   "palavras": [
+    {
+     "text": "Ou",
+     "start": 0.058,
+     "end": 0.174
+    },
+    {
+     "text": "faz",
+     "start": 0.209,
+     "end": 0.407
+    },
+    {
+     "text": "a",
+     "start": 0.442,
+     "end": 0.465
+    },
+    {
+     "text": "introdução",
+     "start": 0.5,
+     "end": 0.987
+    },
+    {
+     "text": "e",
+     "start": 1.022,
+     "end": 1.103
+    },
+    {
+     "text": "não",
+     "start": 1.138,
+     "end": 1.243
+    },
+    {
+     "text": "consegue",
+     "start": 1.277,
+     "end": 1.637
+    },
+    {
+     "text": "desenvolver?",
+     "start": 1.661,
+     "end": 2.244
+    },
+    {
+     "text": "Anota",
+     "start": 2.298,
+     "end": 2.634
+    },
+    {
+     "text": "esses",
+     "start": 2.657,
+     "end": 2.843
+    },
+    {
+     "text": "três",
+     "start": 2.878,
+     "end": 3.041
+    },
+    {
+     "text": "macetes.",
+     "start": 3.075,
+     "end": 3.58
+    }
+   ]
   }
  }
 }

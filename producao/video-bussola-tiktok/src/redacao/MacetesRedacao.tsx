@@ -1,7 +1,7 @@
 // Série Macetes: "Trava na 1ª linha da redação?": 3 macetes (1ª linha = lei/fato + porém; intro promete 2 motivos;
 // desenvolvimento = tópico, prova, análise). Paleta do perfil. Base: CF art. 144 ("dever do Estado").
 import React from "react";
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import narrJson from "../data/narracao-macetes-redacao.json";
 import { C, FONT, MONO, TACTICAL } from "../theme";
 import { Check, Mono, Title, useSpring } from "../components/ui";
@@ -10,7 +10,8 @@ import { Narr, Scene, ShortVideo, total, wordAt } from "../kit";
 
 const NARR = narrJson as Narr;
 export const SCENES_MACETES_RED: Scene[] = [
-  { id: "h", frames: 166, voz: "h" },
+  { id: "h1", frames: 128, voz: "h1" },
+  { id: "h2", frames: 121, voz: "h2" },
   { id: "m1", frames: 330, voz: "m1" },
   { id: "m2", frames: 356, voz: "m2" },
   { id: "m3", frames: 314, voz: "m3" },
@@ -52,20 +53,25 @@ const Folha: React.FC<{ top: number; h: number; texto: string; de: number; ate: 
   );
 };
 
-const Gancho: React.FC = () => {
+/** FAAAH (som enviado pelo usuário) logo depois de "Trava na primeira linha da redação?", na pausa da fala */
+const FAAAH_AT = 52;
+const Gancho: React.FC<{ parte: 1 | 2 }> = ({ parte }) => {
   const f = useCurrentFrame();
-  const intro = wordAt(NARR, "h", "ou", 70);
-  const s2 = useSpring(intro);
-  const shake = f > 20 && f < intro ? Math.sin(f * 2.3) * 3 : 0;
+  const s2 = useSpring(4);
+  const shake = parte === 1 && f > FAAAH_AT && f < FAAAH_AT + 60 ? Math.sin(f * 2.3) * 9 : 0;
   return (
     <AbsoluteFill>
       <Label t="// MACETES · REDAÇÃO" />
-      <Title size={104} parts={[{ t: "Travou na", br: true }, { t: "1ª linha?", hit: true }]} style={{ position: "absolute", left: 80, top: 260 }} />
-      <div style={{ transform: `translateX(${shake}px)` }}><Folha top={540} h={330} texto="" de={0} ate={1} /></div>
+      <Title size={104} parts={[{ t: "Travou na", br: true }, { t: "1ª linha?", hit: true }]} style={{ position: "absolute", left: 80, top: 260 }} delay={parte === 1 ? 0 : -30} />
+      <div style={{ transform: `translateX(${shake}px) rotate(${shake * 0.15}deg)` }}><Folha top={540} h={330} texto="" de={0} ate={1} /></div>
       <Mono size={26} color={C.gray} style={{ position: "absolute", left: 80, top: 890 }}>LINHAS: 0/30</Mono>
-      <div style={{ position: "absolute", left: 80, top: 960, width: 920, fontFamily: FONT, fontWeight: 900, fontSize: 52, lineHeight: 1.1, textTransform: "uppercase", color: C.white, opacity: s2, transform: `translateY(${(1 - s2) * 24}px)` }}>
-        Ou a introdução sai e o <span style={{ color: C.red, fontStyle: "italic" }}>desenvolvimento não?</span>
-      </div>
+      {parte === 1 && f > FAAAH_AT ? <div style={{ position: "absolute", left: 0, width: 1080, top: 600, textAlign: "center", fontSize: 150, transform: `scale(${Math.min(1, (f - FAAAH_AT) / 6)})` }}>😩</div> : null}
+      {parte === 1 ? <Sequence from={FAAAH_AT} durationInFrames={76}><Audio src={staticFile("sfx/memes/faaa-meme.mp3")} volume={(fr) => 0.55 * interpolate(fr, [60, 76], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} /></Sequence> : null}
+      {parte === 2 ? (
+        <div style={{ position: "absolute", left: 80, top: 960, width: 920, fontFamily: FONT, fontWeight: 900, fontSize: 52, lineHeight: 1.1, textTransform: "uppercase", color: C.white, opacity: s2, transform: `translateY(${(1 - s2) * 24}px)` }}>
+          Ou a introdução sai e o <span style={{ color: C.red, fontStyle: "italic" }}>desenvolvimento não?</span>
+        </div>
+      ) : null}
     </AbsoluteFill>
   );
 };
@@ -198,7 +204,8 @@ export const MacetesRedacaoVideo: React.FC = () => (
     musica="trilha-macetes-redacao.wav"
     render={(id, frames) => {
       switch (id) {
-        case "h": return <Gancho />;
+        case "h1": return <Gancho parte={1} />;
+        case "h2": return <Gancho parte={2} />;
         case "m1": return <M1 />;
         case "m2": return <M2 />;
         case "m3": return <M3 />;
