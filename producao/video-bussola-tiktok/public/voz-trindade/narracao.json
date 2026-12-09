@@ -1,0 +1,475 @@
+{
+ "cenas": {
+  "v1": {
+   "arquivo": "voz-trindade/v1.mp3",
+   "texto": "Trindade, em Goiás, vai ter concurso pra Polícia Municipal! Quem confirmou foi o prefeito Marden Júnior.",
+   "velocidade": 1.15,
+   "duracao": 5.251,
+   "fala_fim": 5.201,
+   "palavras": [
+    {
+     "text": "Trindade,",
+     "start": 0.0,
+     "end": 0.464
+    },
+    {
+     "text": "em",
+     "start": 0.488,
+     "end": 0.546
+    },
+    {
+     "text": "Goiás,",
+     "start": 0.592,
+     "end": 0.964
+    },
+    {
+     "text": "vai",
+     "start": 0.987,
+     "end": 1.08
+    },
+    {
+     "text": "ter",
+     "start": 1.103,
+     "end": 1.196
+    },
+    {
+     "text": "concurso",
+     "start": 1.231,
+     "end": 1.533
+    },
+    {
+     "text": "pra",
+     "start": 1.556,
+     "end": 1.66
+    },
+    {
+     "text": "Polícia",
+     "start": 1.695,
+     "end": 1.939
+    },
+    {
+     "text": "Municipal!",
+     "start": 1.974,
+     "end": 2.496
+    },
+    {
+     "text": "Quem",
+     "start": 2.775,
+     "end": 2.902
+    },
+    {
+     "text": "confirmou",
+     "start": 2.949,
+     "end": 3.367
+    },
+    {
+     "text": "foi",
+     "start": 3.553,
+     "end": 3.704
+    },
+    {
+     "text": "o",
+     "start": 3.727,
+     "end": 3.75
+    },
+    {
+     "text": "prefeito",
+     "start": 3.785,
+     "end": 4.11
+    },
+    {
+     "text": "Marden",
+     "start": 4.145,
+     "end": 4.412
+    },
+    {
+     "text": "Júnior.",
+     "start": 4.481,
+     "end": 5.201
+    }
+   ]
+  },
+  "v2": {
+   "arquivo": "voz-trindade/v2.mp3",
+   "texto": "A cidade ainda não tem guarda. A estrutura já foi montada, e a previsão é o início de dois mil e vinte e sete.",
+   "velocidade": 1.15,
+   "duracao": 6.165,
+   "fala_fim": 6.13,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "cidade",
+     "start": 0.174,
+     "end": 0.464
+    },
+    {
+     "text": "ainda",
+     "start": 0.488,
+     "end": 0.685
+    },
+    {
+     "text": "não",
+     "start": 0.72,
+     "end": 0.824
+    },
+    {
+     "text": "tem",
+     "start": 0.859,
+     "end": 0.975
+    },
+    {
+     "text": "guarda.",
+     "start": 1.01,
+     "end": 1.451
+    },
+    {
+     "text": "A",
+     "start": 1.834,
+     "end": 1.892
+    },
+    {
+     "text": "estrutura",
+     "start": 1.927,
+     "end": 2.31
+    },
+    {
+     "text": "já",
+     "start": 2.345,
+     "end": 2.415
+    },
+    {
+     "text": "foi",
+     "start": 2.461,
+     "end": 2.566
+    },
+    {
+     "text": "montada,",
+     "start": 2.601,
+     "end": 3.111
+    },
+    {
+     "text": "e",
+     "start": 3.39,
+     "end": 3.495
+    },
+    {
+     "text": "a",
+     "start": 3.529,
+     "end": 3.553
+    },
+    {
+     "text": "previsão",
+     "start": 3.587,
+     "end": 3.971
+    },
+    {
+     "text": "é",
+     "start": 4.005,
+     "end": 4.04
+    },
+    {
+     "text": "o",
+     "start": 4.075,
+     "end": 4.11
+    },
+    {
+     "text": "início",
+     "start": 4.145,
+     "end": 4.447
+    },
+    {
+     "text": "de",
+     "start": 4.481,
+     "end": 4.54
+    },
+    {
+     "text": "dois",
+     "start": 4.586,
+     "end": 4.772
+    },
+    {
+     "text": "mil",
+     "start": 4.83,
+     "end": 4.946
+    },
+    {
+     "text": "e",
+     "start": 4.969,
+     "end": 4.992
+    },
+    {
+     "text": "vinte",
+     "start": 5.027,
+     "end": 5.213
+    },
+    {
+     "text": "e",
+     "start": 5.236,
+     "end": 5.259
+    },
+    {
+     "text": "sete.",
+     "start": 5.317,
+     "end": 6.13
+    }
+   ]
+  },
+  "v3": {
+   "arquivo": "voz-trindade/v3.mp3",
+   "texto": "Data, vagas e banca ainda não foram divulgadas. Mas quem começa agora sai na frente.",
+   "velocidade": 1.15,
+   "duracao": 4.728,
+   "fala_fim": 4.69,
+   "palavras": [
+    {
+     "text": "Data,",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "vagas",
+     "start": 0.522,
+     "end": 0.813
+    },
+    {
+     "text": "e",
+     "start": 0.859,
+     "end": 0.882
+    },
+    {
+     "text": "banca",
+     "start": 0.929,
+     "end": 1.219
+    },
+    {
+     "text": "ainda",
+     "start": 1.242,
+     "end": 1.474
+    },
+    {
+     "text": "não",
+     "start": 1.509,
+     "end": 1.591
+    },
+    {
+     "text": "foram",
+     "start": 1.637,
+     "end": 1.811
+    },
+    {
+     "text": "divulgadas.",
+     "start": 1.846,
+     "end": 2.496
+    },
+    {
+     "text": "Mas",
+     "start": 2.705,
+     "end": 2.833
+    },
+    {
+     "text": "quem",
+     "start": 2.868,
+     "end": 2.972
+    },
+    {
+     "text": "começa",
+     "start": 3.007,
+     "end": 3.286
+    },
+    {
+     "text": "agora",
+     "start": 3.309,
+     "end": 3.553
+    },
+    {
+     "text": "sai",
+     "start": 3.611,
+     "end": 3.75
+    },
+    {
+     "text": "na",
+     "start": 3.785,
+     "end": 3.855
+    },
+    {
+     "text": "frente.",
+     "start": 3.901,
+     "end": 4.69
+    }
+   ]
+  },
+  "v4": {
+   "arquivo": "voz-trindade/v4.mp3",
+   "texto": "No radar da Operação Aprovação, Trindade já tá na lista, e você já pode treinar com simulados. Link na bio.",
+   "velocidade": 1.15,
+   "duracao": 5.564,
+   "fala_fim": 5.526,
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "radar",
+     "start": 0.128,
+     "end": 0.337
+    },
+    {
+     "text": "da",
+     "start": 0.383,
+     "end": 0.43
+    },
+    {
+     "text": "Operação",
+     "start": 0.453,
+     "end": 0.755
+    },
+    {
+     "text": "Aprovação,",
+     "start": 0.789,
+     "end": 1.3
+    },
+    {
+     "text": "Trindade",
+     "start": 1.347,
+     "end": 1.788
+    },
+    {
+     "text": "já",
+     "start": 1.823,
+     "end": 1.904
+    },
+    {
+     "text": "tá",
+     "start": 1.95,
+     "end": 2.02
+    },
+    {
+     "text": "na",
+     "start": 2.067,
+     "end": 2.125
+    },
+    {
+     "text": "lista,",
+     "start": 2.159,
+     "end": 2.566
+    },
+    {
+     "text": "e",
+     "start": 2.775,
+     "end": 2.856
+    },
+    {
+     "text": "você",
+     "start": 2.891,
+     "end": 3.03
+    },
+    {
+     "text": "já",
+     "start": 3.077,
+     "end": 3.146
+    },
+    {
+     "text": "pode",
+     "start": 3.181,
+     "end": 3.344
+    },
+    {
+     "text": "treinar",
+     "start": 3.39,
+     "end": 3.646
+    },
+    {
+     "text": "com",
+     "start": 3.68,
+     "end": 3.762
+    },
+    {
+     "text": "simulados.",
+     "start": 3.796,
+     "end": 4.4
+    },
+    {
+     "text": "Link",
+     "start": 4.609,
+     "end": 4.772
+    },
+    {
+     "text": "na",
+     "start": 4.83,
+     "end": 4.899
+    },
+    {
+     "text": "bio.",
+     "start": 4.946,
+     "end": 5.526
+    }
+   ]
+  },
+  "v5": {
+   "arquivo": "voz-trindade/v5.mp3",
+   "texto": "Comenta EU VOU e manda pra quem mora em Trindade!",
+   "velocidade": 1.15,
+   "duracao": 2.691,
+   "fala_fim": 2.647,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "EU",
+     "start": 0.453,
+     "end": 0.522
+    },
+    {
+     "text": "VOU",
+     "start": 0.58,
+     "end": 0.778
+    },
+    {
+     "text": "e",
+     "start": 0.906,
+     "end": 1.01
+    },
+    {
+     "text": "manda",
+     "start": 1.068,
+     "end": 1.254
+    },
+    {
+     "text": "pra",
+     "start": 1.289,
+     "end": 1.382
+    },
+    {
+     "text": "quem",
+     "start": 1.416,
+     "end": 1.556
+    },
+    {
+     "text": "mora",
+     "start": 1.591,
+     "end": 1.811
+    },
+    {
+     "text": "em",
+     "start": 1.846,
+     "end": 1.892
+    },
+    {
+     "text": "Trindade!",
+     "start": 1.95,
+     "end": 2.647
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
