@@ -469,6 +469,120 @@
      "end": 2.647
     }
    ]
+  },
+  "v5g": {
+   "arquivo": "voz-trindade/v5g.mp3",
+   "texto": "Entra no grupo gratuito Missão Polícias Municipais de Goiás! O link tá na bio. E manda pra quem mora em Trindade!",
+   "velocidade": 1.15,
+   "duracao": 5.851,
+   "fala_fim": 5.805,
+   "palavras": [
+    {
+     "text": "Entra",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "no",
+     "start": 0.29,
+     "end": 0.348
+    },
+    {
+     "text": "grupo",
+     "start": 0.372,
+     "end": 0.557
+    },
+    {
+     "text": "gratuito",
+     "start": 0.592,
+     "end": 0.975
+    },
+    {
+     "text": "Missão",
+     "start": 1.01,
+     "end": 1.254
+    },
+    {
+     "text": "Polícias",
+     "start": 1.277,
+     "end": 1.567
+    },
+    {
+     "text": "Municipais",
+     "start": 1.625,
+     "end": 1.997
+    },
+    {
+     "text": "de",
+     "start": 2.02,
+     "end": 2.078
+    },
+    {
+     "text": "Goiás!",
+     "start": 2.113,
+     "end": 2.624
+    },
+    {
+     "text": "O",
+     "start": 2.961,
+     "end": 3.019
+    },
+    {
+     "text": "link",
+     "start": 3.088,
+     "end": 3.228
+    },
+    {
+     "text": "tá",
+     "start": 3.286,
+     "end": 3.355
+    },
+    {
+     "text": "na",
+     "start": 3.402,
+     "end": 3.46
+    },
+    {
+     "text": "bio.",
+     "start": 3.506,
+     "end": 3.808
+    },
+    {
+     "text": "E",
+     "start": 4.191,
+     "end": 4.272
+    },
+    {
+     "text": "manda",
+     "start": 4.377,
+     "end": 4.563
+    },
+    {
+     "text": "pra",
+     "start": 4.598,
+     "end": 4.702
+    },
+    {
+     "text": "quem",
+     "start": 4.737,
+     "end": 4.853
+    },
+    {
+     "text": "mora",
+     "start": 4.876,
+     "end": 5.039
+    },
+    {
+     "text": "em",
+     "start": 5.062,
+     "end": 5.108
+    },
+    {
+     "text": "Trindade!",
+     "start": 5.143,
+     "end": 5.805
+    }
+   ]
   }
  },
  "voz": "4J31DrhygVjvFsoj7BsM"

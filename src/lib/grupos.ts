@@ -32,7 +32,7 @@ export function getGrupos(destaque?: string, settings: Settings = CONFIG): Grupo
     { id: "pmsp", nome: "Missão PM São Paulo", desc: "Aluno-Soldado PM SP, padrão Vunesp.", tags: ["SÃO PAULO", "VUNESP"], icone: "/grupos/pmsp.webp", href: linkDeGrupo(settings.grupoPmspUrl) },
     { id: "pcmg", nome: "Missão Polícia Civil Minas", desc: "Para quem mira a PCMG, com foco em Investigador.", tags: ["MINAS GERAIS"], icone: "/grupos/pcmg.webp", href: linkDeGrupo(settings.grupoPcmgUrl) },
     { id: "pcto", nome: "Missão Polícia Civil Tocantins", desc: "Delegado, Oficial Investigador e Perito, estilo Cebraspe.", tags: ["TOCANTINS", "CEBRASPE"], icone: "/grupos/pcto.webp", href: linkDeGrupo(settings.grupoPctoUrl) },
-    { id: "gcm-goiania", nome: "Missão GCM Goiânia", desc: "Para quem mira a Guarda Civil Metropolitana de Goiânia.", tags: ["GOIÂNIA", "GUARDA"], icone: "/grupos/gcm-goiania.webp", href: linkDeGrupo(settings.grupoGcmGoianiaUrl) },
+    { id: "gcm-goiania", nome: "Missão Polícias Municipais GO", desc: "Goiânia, Trindade e outras cidades de Goiás.", tags: ["GOIÁS", "MUNICIPAL"], icone: "/grupos/gcm-goiania.webp", href: linkDeGrupo(settings.grupoGcmGoianiaUrl) },
   ];
   const ativos = grupos.filter((g) => g.href.length > 0);
   const i = ativos.findIndex((g) => g.id === destaque);

@@ -2,24 +2,24 @@ import { describe, expect, it } from "vitest";
 import { getBioLinks } from "@/lib/bio-links";
 import { CONFIG, getKitCheckoutHref } from "@/config";
 
-const base = { simuladosUrl: "https://xn--simuladosoperaoaprovao-q4bh5gi.com.br", missaoGoiasUrl: "https://chat.whatsapp.com/Cho0lxWH2BGLVDJr1qsLYY", whatsappNumber: "5562999999999", kitCheckoutUrl: "", kitPriceText: "R$ 47,00" };
+const base = { simuladosUrl: "https://xn--simuladosoperaoaprovao-q4bh5gi.com.br", missaoGoiasUrl: "https://chat.whatsapp.com/Cho0lxWH2BGLVDJr1qsLYY", grupoGcmGoianiaUrl: "https://chat.whatsapp.com/EC1LLOC8xpWK6QdRl1Rf6e", whatsappNumber: "5562999999999", kitCheckoutUrl: "", kitPriceText: "R$ 47,00" };
 
 describe("getBioLinks", () => {
   it("lists the live platform and study group first, plus both e-books while the kit has no checkout", () => {
     const links = getBioLinks(base);
     expect(links[0]).toMatchObject({ id: "simulados", highlight: true, external: true });
-    expect(links.map((l) => l.id)).toEqual(["simulados", "missao-goias", "cibernetico", "prompts", "explicar", "whatsapp"]);
+    expect(links.map((l) => l.id)).toEqual(["simulados", "missao-goias", "municipais-go", "cibernetico", "prompts", "explicar", "whatsapp"]);
     expect(links.find((l) => l.id === "whatsapp")?.href).toBe("https://wa.me/5562999999999");
   });
 
   it("shows the kit instead of the separate e-books once the kit checkout exists", () => {
     const links = getBioLinks({ ...base, kitCheckoutUrl: "https://pay.example/kit" });
-    expect(links.map((l) => l.id)).toEqual(["simulados", "missao-goias", "kit", "explicar", "whatsapp"]);
+    expect(links.map((l) => l.id)).toEqual(["simulados", "missao-goias", "municipais-go", "kit", "explicar", "whatsapp"]);
     expect(links.find((l) => l.id === "kit")).toMatchObject({ href: "/kit-concurseiro-policial", tag: "R$ 47" });
   });
 
   it("hides items whose link is not configured", () => {
-    const links = getBioLinks({ ...base, simuladosUrl: " ", missaoGoiasUrl: " ", whatsappNumber: "" });
+    const links = getBioLinks({ ...base, simuladosUrl: " ", missaoGoiasUrl: " ", grupoGcmGoianiaUrl: " ", whatsappNumber: "" });
     expect(links.map((l) => l.id)).toEqual(["cibernetico", "prompts", "explicar"]);
   });
   it("points simulados to the live platform rather than the retained waitlist", () => {
@@ -32,8 +32,9 @@ describe("getBioLinks", () => {
     expect(getBioLinks().find((l) => l.id === "missao-goias")).toMatchObject({ href: CONFIG.missaoGoiasUrl, external: true, highlight: true });
   });
   it("hides each unconfigured destination independently", () => {
-    expect(getBioLinks({ ...base, simuladosUrl: " " }).map((l) => l.id)).toEqual(["missao-goias", "cibernetico", "prompts", "explicar", "whatsapp"]);
-    expect(getBioLinks({ ...base, missaoGoiasUrl: " " }).map((l) => l.id)).toEqual(["simulados", "cibernetico", "prompts", "explicar", "whatsapp"]);
+    expect(getBioLinks({ ...base, simuladosUrl: " " }).map((l) => l.id)).toEqual(["missao-goias", "municipais-go", "cibernetico", "prompts", "explicar", "whatsapp"]);
+    expect(getBioLinks({ ...base, missaoGoiasUrl: " " }).map((l) => l.id)).toEqual(["simulados", "municipais-go", "cibernetico", "prompts", "explicar", "whatsapp"]);
+    expect(getBioLinks({ ...base, grupoGcmGoianiaUrl: " " }).map((l) => l.id)).toEqual(["simulados", "missao-goias", "cibernetico", "prompts", "explicar", "whatsapp"]);
   });
 });
 

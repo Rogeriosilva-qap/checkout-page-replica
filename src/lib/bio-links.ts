@@ -13,7 +13,7 @@ export type BioLink = {
   highlight?: boolean;
 };
 
-type Settings = Pick<typeof CONFIG, "simuladosUrl" | "missaoGoiasUrl" | "whatsappNumber" | "kitCheckoutUrl" | "kitPriceText">;
+type Settings = Pick<typeof CONFIG, "simuladosUrl" | "missaoGoiasUrl" | "grupoGcmGoianiaUrl" | "whatsappNumber" | "kitCheckoutUrl" | "kitPriceText">;
 
 /**
  * Links da página /links (bio do Instagram), na ordem de exibição.
@@ -38,6 +38,15 @@ export function getBioLinks(settings: Settings = CONFIG): BioLink[] {
       label: "Grupo Missão Goiás 2027 · PMGO e PCGO",
       desc: "Grupo gratuito e aberto de estudos para quem vai prestar PMGO e PCGO.",
       href: settings.missaoGoiasUrl.trim(),
+      tag: "GRÁTIS",
+      external: true,
+      highlight: true,
+    },
+    {
+      id: "municipais-go",
+      label: "Grupo Missão Polícias Municipais GO",
+      desc: "Grupo gratuito de estudos para Goiânia, Trindade e outras cidades de Goiás.",
+      href: settings.grupoGcmGoianiaUrl.trim(),
       tag: "GRÁTIS",
       external: true,
       highlight: true,

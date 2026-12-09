@@ -4,7 +4,7 @@ import { CONFIG, getSimuladosHref } from "@/config";
 import logo from "@/assets/logo-operacao-aprovacao.png.asset.json";
 
 const TITLE = "Grupos de estudo gratuitos | Operação Aprovação";
-const DESC = "Grupos de WhatsApp gratuitos para quem estuda para PMGO, PCGO, PM SP, PCMG, PC TO e GCM Goiânia.";
+const DESC = "Grupos de WhatsApp gratuitos para quem estuda para PMGO, PCGO, PM SP, PCMG, PC TO e Polícias Municipais de Goiás.";
 
 export const Route = createFileRoute("/grupos")({
   // Página de destino de anúncios e da bio: fora do sitemap e sem indexação.

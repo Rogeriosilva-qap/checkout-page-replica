@@ -10,6 +10,8 @@ const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SELO = "data:image/png;base64," + fs.readFileSync(path.join(ROOT, "assets/selo.png")).toString("base64");
 
 const GRUPOS = [
+  { pasta: "policias-municipais-go", l1: "Polícias", l2: "Municipais", sub: "GO · GOIÁS", tags: ["GOIÂNIA", "TRINDADE", "GOIÁS"], papo: "PAPO MUNICIPAIS",
+    rodape: "Notícias só com fonte oficial. Conteúdo educativo, sem vínculo com prefeituras, guardas ou polícias municipais, nem com bancas." },
   { pasta: "gcm-goiania", l1: "GCM", l2: "Goiânia", sub: "GUARDA CIVIL", tags: ["GCM", "GOIÂNIA", "GUARDA CIVIL"], papo: "PAPO GCM",
     rodape: "Conteúdo educativo, sem vínculo com a Prefeitura de Goiânia, a Guarda Civil Metropolitana ou bancas." },
   { pasta: "pcmg", l1: "Polícia Civil", l2: "Minas", sub: "PCMG · INVESTIGADOR", tags: ["PCMG", "INVESTIGADOR", "MINAS GERAIS"], papo: "PAPO PCMG",

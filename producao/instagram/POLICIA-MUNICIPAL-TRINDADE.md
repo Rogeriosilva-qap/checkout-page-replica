@@ -25,3 +25,32 @@ Mas quem começa agora sai na frente. Trindade já está no Radar de Editais da 
 ⚠️ Concurso anunciado pelo prefeito; edital ainda não publicado. Plataforma educacional independente, sem vínculo com a Prefeitura. Não garantimos aprovação.
 
 #trindade #trindadego #goias #policiamunicipal #guardamunicipal #concursogoias #concursopublico #concurso2027 #concurseiro #operacaoaprovacao
+
+---
+
+# Versão "grupo" (post do feed) + story + foto do grupo
+
+- Vídeo: `producao/video-bussola-tiktok/out/cidades/policia-municipal-trindade-grupo.mp4` (33,4 s). Composição `TrindadeGrupo`: igual ao original, mas o final chama para o grupo Missão Polícias Municipais GO (link na bio).
+- Story: `producao/instagram/stories-trindade/story-grupo-municipais.png`. Pôr a figurinha de link no retângulo tracejado, com o convite do grupo: https://chat.whatsapp.com/EC1LLOC8xpWK6QdRl1Rf6e (é o mesmo link do antigo grupo GCM Goiânia).
+- Foto do grupo: `producao/instagram/grupos/policias-municipais-go/icone-comunidade.png` (banner de boas-vindas na mesma pasta).
+- Site: a página /links agora mostra "Grupo Missão Polícias Municipais GO", e o card de /grupos foi renomeado (mesmo link).
+
+## Legenda (versão grupo)
+
+🚨 PRIMEIRA MÃO: TRINDADE (GO) VAI TER CONCURSO DA POLÍCIA MUNICIPAL!
+
+O prefeito Marden Júnior confirmou na Rádio Difusora Goiânia:
+✅ A cidade ainda não tem guarda
+✅ A estrutura já foi montada
+📅 Previsão: início de 2027
+
+❓ Data, vagas e banca ainda não foram divulgadas.
+
+📲 Pra não perder nenhuma novidade, entra no grupo gratuito MISSÃO POLÍCIAS MUNICIPAIS GO: Goiânia, Trindade e outras cidades de Goiás num lugar só, com questão do dia e notícias só com fonte oficial.
+👉 Link na bio.
+
+Manda pra quem mora em Trindade! 🫡
+
+⚠️ Concurso anunciado pelo prefeito; edital ainda não publicado. Plataforma educacional independente, sem vínculo com a Prefeitura. Não garantimos aprovação.
+
+#trindade #trindadego #goias #policiamunicipal #guardamunicipal #concursogoias #concursopublico #concurso2027 #concurseiro #operacaoaprovacao

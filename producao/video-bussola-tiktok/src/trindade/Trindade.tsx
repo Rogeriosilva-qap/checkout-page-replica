@@ -19,7 +19,10 @@ export const SCENES_TRINDADE: Scene[] = [
   { id: "v5", frames: 120, voz: "v5" },
 ];
 export const TOTAL_TRINDADE = total(SCENES_TRINDADE);
-const KEYS = ["trindade", "concurso", "policia", "municipal", "prefeito", "guarda", "2027", "data", "vagas", "banca", "frente", "radar", "simulados", "bio", "eu", "vou", "manda"];
+// versão que chama para o grupo de WhatsApp (link na bio)
+export const SCENES_TRINDADE_GRUPO: Scene[] = [...SCENES_TRINDADE.slice(0, 5), { id: "v5g", frames: 172, voz: "v5g" }];
+export const TOTAL_TRINDADE_GRUPO = total(SCENES_TRINDADE_GRUPO);
+const KEYS = ["grupo", "gratuito", "trindade", "concurso", "policia", "municipal", "prefeito", "guarda", "2027", "data", "vagas", "banca", "frente", "radar", "simulados", "bio", "eu", "vou", "manda"];
 
 /** recorte de cima do clipe (prefeito + faixa), sem a parte do estúdio */
 const Clipe: React.FC<{ som?: boolean; escuro?: number }> = ({ som, escuro = 0 }) => (
@@ -144,6 +147,46 @@ const Cta: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+const CtaGrupo: React.FC = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = useSpring(0);
+  const pulse = 1 + Math.sin((f / fps) * Math.PI * 3.2) * 0.03;
+  const bio = useSpring(wordAt(NARR, "v5g", "link", 60));
+  const m = useSpring(wordAt(NARR, "v5g", "manda", 110));
+  return (
+    <AbsoluteFill>
+      <Mono size={30} color={C.red} style={{ position: "absolute", left: 0, right: 0, top: 190, textAlign: "center", opacity: s }}>// GRUPO DE ESTUDOS GRATUITO</Mono>
+      <div style={{ position: "absolute", left: 290, top: 250, width: 500, height: 500, opacity: s, transform: `scale(${(0.8 + s * 0.2) * pulse})` }}>
+        <Img src={staticFile("trindade/grupo.png")} style={{ width: 500, height: 500, borderRadius: "50%" }} />
+      </div>
+      <div style={{ position: "absolute", left: 110, top: 800, width: 860, height: 140, background: C.red, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONT, fontWeight: 900, fontSize: 60, color: C.white, opacity: bio, transform: `scale(${0.9 + bio * 0.1})`, boxShadow: "0 0 50px rgba(227,25,43,.55)" }}>ENTRA · LINK NA BIO 👆</div>
+      <div style={{ position: "absolute", left: 80, top: 990, width: 920, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 50, lineHeight: 1.1, textTransform: "uppercase", color: C.white, opacity: m }}>📲 Manda pra quem mora em <span style={{ color: C.red, fontStyle: "italic" }}>Trindade</span></div>
+      <div style={{ position: "absolute", left: 80, top: 1450, width: 920, textAlign: "center", fontFamily: MONO, fontSize: 19, color: C.gray, lineHeight: 1.45 }}>Concurso anunciado pelo prefeito; edital ainda não publicado.<br />Plataforma educacional independente, sem vínculo com a Prefeitura.</div>
+    </AbsoluteFill>
+  );
+};
+
+export const TrindadeGrupoVideo: React.FC = () => (
+  <ShortVideo
+    scenes={SCENES_TRINDADE_GRUPO}
+    narr={NARR}
+    keys={KEYS}
+    musica="trilha-trindade-grupo.wav"
+    render={(id) => {
+      switch (id) {
+        case "fala": return <Fala />;
+        case "v1": return <Portal />;
+        case "v2": return <Fatos />;
+        case "v3": return <Indefinido />;
+        case "v4": return <Radar />;
+        case "v5g": return <CtaGrupo />;
+        default: return null;
+      }
+    }}
+  />
+);
 
 export const TrindadeVideo: React.FC = () => (
   <ShortVideo
