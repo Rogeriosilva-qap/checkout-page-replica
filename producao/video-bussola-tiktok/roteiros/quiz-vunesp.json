@@ -1,0 +1,66 @@
+[
+ [
+  "h",
+  "Você acertaria uma prova da Vunesp? Sete questões no estilo da banca, cinco segundos cada. E as três últimas são difíceis!"
+ ],
+ [
+  "q1",
+  "Faz dez anos ou fazem dez anos que eu estudo? Qual é o certo?"
+ ],
+ [
+  "r1",
+  "Faz dez anos! Indicando tempo, o verbo fazer não vai pro plural."
+ ],
+ [
+  "q2",
+  "Qual destas palavras está escrita corretamente?"
+ ],
+ [
+  "r2",
+  "Exceção! Com xis, cê e cedilha. Excessão, com dois esses, não existe."
+ ],
+ [
+  "q3",
+  "Um produto de oitenta reais subiu vinte e cinco por cento. Qual é o novo preço?"
+ ],
+ [
+  "r3",
+  "Cem reais! Vinte e cinco por cento de oitenta é vinte. Oitenta mais vinte, cem."
+ ],
+ [
+  "q4",
+  "No e-mail, pra que serve o campo cê cê ó?"
+ ],
+ [
+  "r4",
+  "Pra mandar cópia oculta! Quem está no cê cê ó recebe, mas os outros destinatários não veem."
+ ],
+ [
+  "q5",
+  "Agora as difíceis. Qual é a negação de: todo policial é disciplinado?"
+ ],
+ [
+  "r5",
+  "Algum policial não é disciplinado! Pra negar o todo, basta um que não seja. Nenhum é a pegadinha clássica."
+ ],
+ [
+  "q6",
+  "No sentido de ver, qual é o certo: assisti o filme, ou assisti ao filme?"
+ ],
+ [
+  "r6",
+  "Assisti ao filme! No sentido de ver, o verbo assistir pede a preposição a."
+ ],
+ [
+  "q7",
+  "Pela Constituição, qual é o prazo de validade de um concurso público?"
+ ],
+ [
+  "r7",
+  "Até dois anos, prorrogável uma vez, por igual período. Está no artigo trinta e sete, inciso três."
+ ],
+ [
+  "fim",
+  "Comenta quantas você acertou! E treina com simulados no padrão Vunesp, no link da bio."
+ ]
+]

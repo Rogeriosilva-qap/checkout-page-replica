@@ -1,0 +1,1284 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-quiz-vunesp/h.mp3",
+   "texto": "Você acertaria uma prova da Vunesp? Sete questões no estilo da banca, cinco segundos cada. E as três últimas são difíceis!",
+   "velocidade": 1.15,
+   "duracao": 6.818,
+   "fala_fim": 6.78,
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "acertaria",
+     "start": 0.255,
+     "end": 0.58
+    },
+    {
+     "text": "uma",
+     "start": 0.604,
+     "end": 0.708
+    },
+    {
+     "text": "prova",
+     "start": 0.755,
+     "end": 0.94
+    },
+    {
+     "text": "da",
+     "start": 0.964,
+     "end": 1.033
+    },
+    {
+     "text": "Vunesp?",
+     "start": 1.068,
+     "end": 1.579
+    },
+    {
+     "text": "Sete",
+     "start": 1.962,
+     "end": 2.194
+    },
+    {
+     "text": "questões",
+     "start": 2.229,
+     "end": 2.531
+    },
+    {
+     "text": "no",
+     "start": 2.566,
+     "end": 2.612
+    },
+    {
+     "text": "estilo",
+     "start": 2.635,
+     "end": 2.833
+    },
+    {
+     "text": "da",
+     "start": 2.868,
+     "end": 2.937
+    },
+    {
+     "text": "banca,",
+     "start": 2.972,
+     "end": 3.228
+    },
+    {
+     "text": "cinco",
+     "start": 3.251,
+     "end": 3.495
+    },
+    {
+     "text": "segundos",
+     "start": 3.529,
+     "end": 3.843
+    },
+    {
+     "text": "cada.",
+     "start": 3.889,
+     "end": 4.226
+    },
+    {
+     "text": "E",
+     "start": 4.505,
+     "end": 4.574
+    },
+    {
+     "text": "as",
+     "start": 4.621,
+     "end": 4.69
+    },
+    {
+     "text": "três",
+     "start": 4.772,
+     "end": 5.027
+    },
+    {
+     "text": "últimas",
+     "start": 5.108,
+     "end": 5.399
+    },
+    {
+     "text": "são",
+     "start": 5.55,
+     "end": 5.724
+    },
+    {
+     "text": "difíceis!",
+     "start": 5.759,
+     "end": 6.78
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-vunesp/q1.mp3",
+   "texto": "Faz dez anos ou fazem dez anos que eu estudo? Qual é o certo?",
+   "velocidade": 1.15,
+   "duracao": 3.788,
+   "fala_fim": 3.762,
+   "palavras": [
+    {
+     "text": "Faz",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "dez",
+     "start": 0.279,
+     "end": 0.464
+    },
+    {
+     "text": "anos",
+     "start": 0.569,
+     "end": 0.778
+    },
+    {
+     "text": "ou",
+     "start": 0.882,
+     "end": 0.94
+    },
+    {
+     "text": "fazem",
+     "start": 0.975,
+     "end": 1.173
+    },
+    {
+     "text": "dez",
+     "start": 1.219,
+     "end": 1.382
+    },
+    {
+     "text": "anos",
+     "start": 1.428,
+     "end": 1.556
+    },
+    {
+     "text": "que",
+     "start": 1.591,
+     "end": 1.66
+    },
+    {
+     "text": "eu",
+     "start": 1.683,
+     "end": 1.741
+    },
+    {
+     "text": "estudo?",
+     "start": 1.765,
+     "end": 2.229
+    },
+    {
+     "text": "Qual",
+     "start": 2.566,
+     "end": 2.717
+    },
+    {
+     "text": "é",
+     "start": 2.74,
+     "end": 2.798
+    },
+    {
+     "text": "o",
+     "start": 2.833,
+     "end": 2.868
+    },
+    {
+     "text": "certo?",
+     "start": 2.902,
+     "end": 3.762
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-vunesp/r1.mp3",
+   "texto": "Faz dez anos! Indicando tempo, o verbo fazer não vai pro plural.",
+   "velocidade": 1.15,
+   "duracao": 4.624,
+   "fala_fim": 4.598,
+   "palavras": [
+    {
+     "text": "Faz",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "dez",
+     "start": 0.29,
+     "end": 0.511
+    },
+    {
+     "text": "anos!",
+     "start": 0.592,
+     "end": 0.987
+    },
+    {
+     "text": "Indicando",
+     "start": 1.37,
+     "end": 1.811
+    },
+    {
+     "text": "tempo,",
+     "start": 1.846,
+     "end": 2.252
+    },
+    {
+     "text": "o",
+     "start": 2.694,
+     "end": 2.752
+    },
+    {
+     "text": "verbo",
+     "start": 2.798,
+     "end": 3.03
+    },
+    {
+     "text": "fazer",
+     "start": 3.065,
+     "end": 3.332
+    },
+    {
+     "text": "não",
+     "start": 3.379,
+     "end": 3.471
+    },
+    {
+     "text": "vai",
+     "start": 3.506,
+     "end": 3.622
+    },
+    {
+     "text": "pro",
+     "start": 3.657,
+     "end": 3.762
+    },
+    {
+     "text": "plural.",
+     "start": 3.785,
+     "end": 4.598
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-vunesp/q2.mp3",
+   "texto": "Qual destas palavras está escrita corretamente?",
+   "velocidade": 1.15,
+   "duracao": 2.038,
+   "fala_fim": 1.997,
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "destas",
+     "start": 0.197,
+     "end": 0.441
+    },
+    {
+     "text": "palavras",
+     "start": 0.476,
+     "end": 0.801
+    },
+    {
+     "text": "está",
+     "start": 0.848,
+     "end": 0.987
+    },
+    {
+     "text": "escrita",
+     "start": 1.022,
+     "end": 1.324
+    },
+    {
+     "text": "corretamente?",
+     "start": 1.358,
+     "end": 1.997
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-vunesp/r2.mp3",
+   "texto": "Exceção! Com xis, cê e cedilha. Excessão, com dois esses, não existe.",
+   "velocidade": 1.15,
+   "duracao": 6.087,
+   "fala_fim": 6.037,
+   "palavras": [
+    {
+     "text": "Exceção!",
+     "start": 0.0,
+     "end": 0.72
+    },
+    {
+     "text": "Com",
+     "start": 1.242,
+     "end": 1.405
+    },
+    {
+     "text": "xis,",
+     "start": 1.509,
+     "end": 1.985
+    },
+    {
+     "text": "cê",
+     "start": 2.113,
+     "end": 2.368
+    },
+    {
+     "text": "e",
+     "start": 2.647,
+     "end": 2.752
+    },
+    {
+     "text": "cedilha.",
+     "start": 2.775,
+     "end": 3.262
+    },
+    {
+     "text": "Excessão,",
+     "start": 3.785,
+     "end": 4.249
+    },
+    {
+     "text": "com",
+     "start": 4.272,
+     "end": 4.389
+    },
+    {
+     "text": "dois",
+     "start": 4.447,
+     "end": 4.644
+    },
+    {
+     "text": "esses,",
+     "start": 4.76,
+     "end": 5.027
+    },
+    {
+     "text": "não",
+     "start": 5.062,
+     "end": 5.166
+    },
+    {
+     "text": "existe.",
+     "start": 5.201,
+     "end": 6.037
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-vunesp/q3.mp3",
+   "texto": "Um produto de oitenta reais subiu vinte e cinco por cento. Qual é o novo preço?",
+   "velocidade": 1.15,
+   "duracao": 4.362,
+   "fala_fim": 4.319,
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "produto",
+     "start": 0.151,
+     "end": 0.441
+    },
+    {
+     "text": "de",
+     "start": 0.476,
+     "end": 0.522
+    },
+    {
+     "text": "oitenta",
+     "start": 0.546,
+     "end": 0.848
+    },
+    {
+     "text": "reais",
+     "start": 0.894,
+     "end": 1.161
+    },
+    {
+     "text": "subiu",
+     "start": 1.196,
+     "end": 1.486
+    },
+    {
+     "text": "vinte",
+     "start": 1.556,
+     "end": 1.753
+    },
+    {
+     "text": "e",
+     "start": 1.776,
+     "end": 1.8
+    },
+    {
+     "text": "cinco",
+     "start": 1.823,
+     "end": 2.032
+    },
+    {
+     "text": "por",
+     "start": 2.067,
+     "end": 2.171
+    },
+    {
+     "text": "cento.",
+     "start": 2.218,
+     "end": 2.566
+    },
+    {
+     "text": "Qual",
+     "start": 3.088,
+     "end": 3.228
+    },
+    {
+     "text": "é",
+     "start": 3.262,
+     "end": 3.309
+    },
+    {
+     "text": "o",
+     "start": 3.344,
+     "end": 3.367
+    },
+    {
+     "text": "novo",
+     "start": 3.402,
+     "end": 3.564
+    },
+    {
+     "text": "preço?",
+     "start": 3.599,
+     "end": 4.319
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-vunesp/r3.mp3",
+   "texto": "Cem reais! Vinte e cinco por cento de oitenta é vinte. Oitenta mais vinte, cem.",
+   "velocidade": 1.15,
+   "duracao": 4.963,
+   "fala_fim": 4.923,
+   "palavras": [
+    {
+     "text": "Cem",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "reais!",
+     "start": 0.279,
+     "end": 0.766
+    },
+    {
+     "text": "Vinte",
+     "start": 1.207,
+     "end": 1.44
+    },
+    {
+     "text": "e",
+     "start": 1.463,
+     "end": 1.486
+    },
+    {
+     "text": "cinco",
+     "start": 1.521,
+     "end": 1.718
+    },
+    {
+     "text": "por",
+     "start": 1.753,
+     "end": 1.858
+    },
+    {
+     "text": "cento",
+     "start": 1.904,
+     "end": 2.159
+    },
+    {
+     "text": "de",
+     "start": 2.194,
+     "end": 2.241
+    },
+    {
+     "text": "oitenta",
+     "start": 2.276,
+     "end": 2.647
+    },
+    {
+     "text": "é",
+     "start": 2.67,
+     "end": 2.694
+    },
+    {
+     "text": "vinte.",
+     "start": 2.752,
+     "end": 3.181
+    },
+    {
+     "text": "Oitenta",
+     "start": 3.286,
+     "end": 3.587
+    },
+    {
+     "text": "mais",
+     "start": 3.622,
+     "end": 3.75
+    },
+    {
+     "text": "vinte,",
+     "start": 3.82,
+     "end": 4.098
+    },
+    {
+     "text": "cem.",
+     "start": 4.122,
+     "end": 4.923
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-vunesp/q4.mp3",
+   "texto": "No e-mail, pra que serve o campo cê cê ó?",
+   "velocidade": 1.15,
+   "duracao": 2.403,
+   "fala_fim": 2.368,
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "e-mail,",
+     "start": 0.139,
+     "end": 0.488
+    },
+    {
+     "text": "pra",
+     "start": 0.673,
+     "end": 0.778
+    },
+    {
+     "text": "que",
+     "start": 0.813,
+     "end": 0.882
+    },
+    {
+     "text": "serve",
+     "start": 0.917,
+     "end": 1.126
+    },
+    {
+     "text": "o",
+     "start": 1.161,
+     "end": 1.184
+    },
+    {
+     "text": "campo",
+     "start": 1.242,
+     "end": 1.521
+    },
+    {
+     "text": "cê",
+     "start": 1.556,
+     "end": 1.625
+    },
+    {
+     "text": "cê",
+     "start": 1.73,
+     "end": 1.8
+    },
+    {
+     "text": "ó?",
+     "start": 1.904,
+     "end": 2.368
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-vunesp/r4.mp3",
+   "texto": "Pra mandar cópia oculta! Quem está no cê cê ó recebe, mas os outros destinatários não veem.",
+   "velocidade": 1.15,
+   "duracao": 4.545,
+   "fala_fim": 4.505,
+   "palavras": [
+    {
+     "text": "Pra",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "mandar",
+     "start": 0.186,
+     "end": 0.372
+    },
+    {
+     "text": "cópia",
+     "start": 0.406,
+     "end": 0.615
+    },
+    {
+     "text": "oculta!",
+     "start": 0.639,
+     "end": 1.138
+    },
+    {
+     "text": "Quem",
+     "start": 1.265,
+     "end": 1.416
+    },
+    {
+     "text": "está",
+     "start": 1.44,
+     "end": 1.567
+    },
+    {
+     "text": "no",
+     "start": 1.625,
+     "end": 1.695
+    },
+    {
+     "text": "cê",
+     "start": 1.73,
+     "end": 1.811
+    },
+    {
+     "text": "cê",
+     "start": 1.916,
+     "end": 1.997
+    },
+    {
+     "text": "ó",
+     "start": 2.067,
+     "end": 2.101
+    },
+    {
+     "text": "recebe,",
+     "start": 2.148,
+     "end": 2.635
+    },
+    {
+     "text": "mas",
+     "start": 2.659,
+     "end": 2.775
+    },
+    {
+     "text": "os",
+     "start": 2.821,
+     "end": 2.902
+    },
+    {
+     "text": "outros",
+     "start": 2.961,
+     "end": 3.193
+    },
+    {
+     "text": "destinatários",
+     "start": 3.251,
+     "end": 3.808
+    },
+    {
+     "text": "não",
+     "start": 3.843,
+     "end": 3.947
+    },
+    {
+     "text": "veem.",
+     "start": 3.982,
+     "end": 4.505
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-vunesp/q5.mp3",
+   "texto": "Agora as difíceis. Qual é a negação de: todo policial é disciplinado?",
+   "velocidade": 1.15,
+   "duracao": 4.127,
+   "fala_fim": 4.087,
+   "palavras": [
+    {
+     "text": "Agora",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "as",
+     "start": 0.279,
+     "end": 0.337
+    },
+    {
+     "text": "difíceis.",
+     "start": 0.372,
+     "end": 0.987
+    },
+    {
+     "text": "Qual",
+     "start": 1.231,
+     "end": 1.37
+    },
+    {
+     "text": "é",
+     "start": 1.405,
+     "end": 1.44
+    },
+    {
+     "text": "a",
+     "start": 1.463,
+     "end": 1.486
+    },
+    {
+     "text": "negação",
+     "start": 1.521,
+     "end": 1.892
+    },
+    {
+     "text": "de:",
+     "start": 1.927,
+     "end": 2.148
+    },
+    {
+     "text": "todo",
+     "start": 2.218,
+     "end": 2.415
+    },
+    {
+     "text": "policial",
+     "start": 2.45,
+     "end": 2.717
+    },
+    {
+     "text": "é",
+     "start": 2.763,
+     "end": 2.786
+    },
+    {
+     "text": "disciplinado?",
+     "start": 2.821,
+     "end": 4.087
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-vunesp/r5.mp3",
+   "texto": "Algum policial não é disciplinado! Pra negar o todo, basta um que não seja. Nenhum é a pegadinha clássica.",
+   "velocidade": 1.15,
+   "duracao": 5.851,
+   "fala_fim": 5.805,
+   "palavras": [
+    {
+     "text": "Algum",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "policial",
+     "start": 0.244,
+     "end": 0.534
+    },
+    {
+     "text": "não",
+     "start": 0.58,
+     "end": 0.685
+    },
+    {
+     "text": "é",
+     "start": 0.731,
+     "end": 0.766
+    },
+    {
+     "text": "disciplinado!",
+     "start": 0.801,
+     "end": 1.474
+    },
+    {
+     "text": "Pra",
+     "start": 1.811,
+     "end": 1.962
+    },
+    {
+     "text": "negar",
+     "start": 1.997,
+     "end": 2.194
+    },
+    {
+     "text": "o",
+     "start": 2.229,
+     "end": 2.252
+    },
+    {
+     "text": "todo,",
+     "start": 2.299,
+     "end": 2.728
+    },
+    {
+     "text": "basta",
+     "start": 2.833,
+     "end": 3.204
+    },
+    {
+     "text": "um",
+     "start": 3.274,
+     "end": 3.355
+    },
+    {
+     "text": "que",
+     "start": 3.413,
+     "end": 3.483
+    },
+    {
+     "text": "não",
+     "start": 3.518,
+     "end": 3.622
+    },
+    {
+     "text": "seja.",
+     "start": 3.669,
+     "end": 4.087
+    },
+    {
+     "text": "Nenhum",
+     "start": 4.365,
+     "end": 4.621
+    },
+    {
+     "text": "é",
+     "start": 4.656,
+     "end": 4.679
+    },
+    {
+     "text": "a",
+     "start": 4.714,
+     "end": 4.737
+    },
+    {
+     "text": "pegadinha",
+     "start": 4.772,
+     "end": 5.155
+    },
+    {
+     "text": "clássica.",
+     "start": 5.19,
+     "end": 5.805
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-vunesp/q6.mp3",
+   "texto": "No sentido de ver, qual é o certo: assisti o filme, ou assisti ao filme?",
+   "velocidade": 1.15,
+   "duracao": 3.527,
+   "fala_fim": 3.483,
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "sentido",
+     "start": 0.139,
+     "end": 0.43
+    },
+    {
+     "text": "de",
+     "start": 0.476,
+     "end": 0.534
+    },
+    {
+     "text": "ver,",
+     "start": 0.569,
+     "end": 0.72
+    },
+    {
+     "text": "qual",
+     "start": 0.743,
+     "end": 0.871
+    },
+    {
+     "text": "é",
+     "start": 0.906,
+     "end": 0.94
+    },
+    {
+     "text": "o",
+     "start": 0.975,
+     "end": 1.01
+    },
+    {
+     "text": "certo:",
+     "start": 1.045,
+     "end": 1.44
+    },
+    {
+     "text": "assisti",
+     "start": 1.544,
+     "end": 1.892
+    },
+    {
+     "text": "o",
+     "start": 1.927,
+     "end": 1.962
+    },
+    {
+     "text": "filme,",
+     "start": 2.009,
+     "end": 2.368
+    },
+    {
+     "text": "ou",
+     "start": 2.554,
+     "end": 2.624
+    },
+    {
+     "text": "assisti",
+     "start": 2.659,
+     "end": 2.902
+    },
+    {
+     "text": "ao",
+     "start": 2.937,
+     "end": 2.995
+    },
+    {
+     "text": "filme?",
+     "start": 3.042,
+     "end": 3.483
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-vunesp/r6.mp3",
+   "texto": "Assisti ao filme! No sentido de ver, o verbo assistir pede a preposição a.",
+   "velocidade": 1.15,
+   "duracao": 4.18,
+   "fala_fim": 4.133,
+   "palavras": [
+    {
+     "text": "Assisti",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "ao",
+     "start": 0.372,
+     "end": 0.441
+    },
+    {
+     "text": "filme!",
+     "start": 0.476,
+     "end": 0.789
+    },
+    {
+     "text": "No",
+     "start": 1.068,
+     "end": 1.173
+    },
+    {
+     "text": "sentido",
+     "start": 1.207,
+     "end": 1.463
+    },
+    {
+     "text": "de",
+     "start": 1.498,
+     "end": 1.567
+    },
+    {
+     "text": "ver,",
+     "start": 1.614,
+     "end": 1.858
+    },
+    {
+     "text": "o",
+     "start": 1.916,
+     "end": 1.962
+    },
+    {
+     "text": "verbo",
+     "start": 1.997,
+     "end": 2.194
+    },
+    {
+     "text": "assistir",
+     "start": 2.218,
+     "end": 2.612
+    },
+    {
+     "text": "pede",
+     "start": 2.694,
+     "end": 2.926
+    },
+    {
+     "text": "a",
+     "start": 2.949,
+     "end": 2.972
+    },
+    {
+     "text": "preposição",
+     "start": 3.007,
+     "end": 3.553
+    },
+    {
+     "text": "a.",
+     "start": 3.831,
+     "end": 4.133
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-vunesp/q7.mp3",
+   "texto": "Pela Constituição, qual é o prazo de validade de um concurso público?",
+   "velocidade": 1.15,
+   "duracao": 3.37,
+   "fala_fim": 3.344,
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "Constituição,",
+     "start": 0.221,
+     "end": 0.871
+    },
+    {
+     "text": "qual",
+     "start": 0.894,
+     "end": 1.022
+    },
+    {
+     "text": "é",
+     "start": 1.057,
+     "end": 1.103
+    },
+    {
+     "text": "o",
+     "start": 1.138,
+     "end": 1.161
+    },
+    {
+     "text": "prazo",
+     "start": 1.207,
+     "end": 1.486
+    },
+    {
+     "text": "de",
+     "start": 1.509,
+     "end": 1.567
+    },
+    {
+     "text": "validade",
+     "start": 1.602,
+     "end": 2.032
+    },
+    {
+     "text": "de",
+     "start": 2.067,
+     "end": 2.113
+    },
+    {
+     "text": "um",
+     "start": 2.136,
+     "end": 2.183
+    },
+    {
+     "text": "concurso",
+     "start": 2.218,
+     "end": 2.566
+    },
+    {
+     "text": "público?",
+     "start": 2.601,
+     "end": 3.344
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-vunesp/r7.mp3",
+   "texto": "Até dois anos, prorrogável uma vez, por igual período. Está no artigo trinta e sete, inciso três.",
+   "velocidade": 1.15,
+   "duracao": 5.982,
+   "fala_fim": 5.944,
+   "palavras": [
+    {
+     "text": "Até",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "dois",
+     "start": 0.313,
+     "end": 0.499
+    },
+    {
+     "text": "anos,",
+     "start": 0.58,
+     "end": 0.964
+    },
+    {
+     "text": "prorrogável",
+     "start": 1.115,
+     "end": 1.602
+    },
+    {
+     "text": "uma",
+     "start": 1.637,
+     "end": 1.869
+    },
+    {
+     "text": "vez,",
+     "start": 1.916,
+     "end": 2.334
+    },
+    {
+     "text": "por",
+     "start": 2.438,
+     "end": 2.566
+    },
+    {
+     "text": "igual",
+     "start": 2.601,
+     "end": 2.74
+    },
+    {
+     "text": "período.",
+     "start": 2.775,
+     "end": 3.193
+    },
+    {
+     "text": "Está",
+     "start": 3.471,
+     "end": 3.692
+    },
+    {
+     "text": "no",
+     "start": 3.738,
+     "end": 3.785
+    },
+    {
+     "text": "artigo",
+     "start": 3.808,
+     "end": 4.063
+    },
+    {
+     "text": "trinta",
+     "start": 4.098,
+     "end": 4.319
+    },
+    {
+     "text": "e",
+     "start": 4.354,
+     "end": 4.389
+    },
+    {
+     "text": "sete,",
+     "start": 4.435,
+     "end": 4.807
+    },
+    {
+     "text": "inciso",
+     "start": 4.957,
+     "end": 5.259
+    },
+    {
+     "text": "três.",
+     "start": 5.294,
+     "end": 5.944
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-quiz-vunesp/fim.mp3",
+   "texto": "Comenta quantas você acertou! E treina com simulados no padrão Vunesp, no link da bio.",
+   "velocidade": 1.15,
+   "duracao": 4.415,
+   "fala_fim": 4.365,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "quantas",
+     "start": 0.36,
+     "end": 0.627
+    },
+    {
+     "text": "você",
+     "start": 0.662,
+     "end": 0.824
+    },
+    {
+     "text": "acertou!",
+     "start": 0.859,
+     "end": 1.405
+    },
+    {
+     "text": "E",
+     "start": 1.533,
+     "end": 1.614
+    },
+    {
+     "text": "treina",
+     "start": 1.683,
+     "end": 1.892
+    },
+    {
+     "text": "com",
+     "start": 1.927,
+     "end": 2.02
+    },
+    {
+     "text": "simulados",
+     "start": 2.067,
+     "end": 2.508
+    },
+    {
+     "text": "no",
+     "start": 2.543,
+     "end": 2.612
+    },
+    {
+     "text": "padrão",
+     "start": 2.647,
+     "end": 2.891
+    },
+    {
+     "text": "Vunesp,",
+     "start": 2.926,
+     "end": 3.413
+    },
+    {
+     "text": "no",
+     "start": 3.518,
+     "end": 3.587
+    },
+    {
+     "text": "link",
+     "start": 3.634,
+     "end": 3.762
+    },
+    {
+     "text": "da",
+     "start": 3.82,
+     "end": 3.889
+    },
+    {
+     "text": "bio.",
+     "start": 3.936,
+     "end": 4.365
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
