@@ -1,0 +1,2089 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-goiania/final/fim.wav",
+   "duracao": 4.609,
+   "texto": "Comenta quantas você acertou! E pra treinar com simulado completo, o primeiro é grátis na Operação Aprovação.",
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "text": "quantas",
+     "start": 0.337,
+     "end": 0.604
+    },
+    {
+     "text": "você",
+     "start": 0.639,
+     "end": 0.813
+    },
+    {
+     "text": "acertou!",
+     "start": 0.848,
+     "end": 1.308
+    },
+    {
+     "text": "E",
+     "start": 1.346,
+     "end": 1.427
+    },
+    {
+     "text": "pra",
+     "start": 1.485,
+     "end": 1.578
+    },
+    {
+     "text": "treinar",
+     "start": 1.613,
+     "end": 1.868
+    },
+    {
+     "text": "com",
+     "start": 1.903,
+     "end": 1.996
+    },
+    {
+     "text": "simulado",
+     "start": 2.031,
+     "end": 2.321
+    },
+    {
+     "text": "completo,",
+     "start": 2.344,
+     "end": 2.797
+    },
+    {
+     "text": "o",
+     "start": 2.832,
+     "end": 2.866
+    },
+    {
+     "text": "primeiro",
+     "start": 2.901,
+     "end": 3.215
+    },
+    {
+     "text": "é",
+     "start": 3.238,
+     "end": 3.261
+    },
+    {
+     "text": "grátis",
+     "start": 3.308,
+     "end": 3.575
+    },
+    {
+     "text": "na",
+     "start": 3.644,
+     "end": 3.714
+    },
+    {
+     "text": "Operação",
+     "start": 3.737,
+     "end": 4.12
+    },
+    {
+     "text": "Aprovação.",
+     "start": 4.144,
+     "end": 4.609
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-goiania/final/h.wav",
+   "duracao": 7.074,
+   "texto": "Quiz da Polícia Municipal de Goiânia! Quinze questões de português, informática, legislação e Goiânia. Cinco segundos cada. Valendo!",
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "da",
+     "start": 0.255,
+     "end": 0.313
+    },
+    {
+     "text": "Polícia",
+     "start": 0.36,
+     "end": 0.662
+    },
+    {
+     "text": "Municipal",
+     "start": 0.697,
+     "end": 1.08
+    },
+    {
+     "text": "de",
+     "start": 1.115,
+     "end": 1.173
+    },
+    {
+     "text": "Goiânia!",
+     "start": 1.207,
+     "end": 1.66
+    },
+    {
+     "text": "Quinze",
+     "start": 1.764,
+     "end": 2.02
+    },
+    {
+     "text": "questões",
+     "start": 2.055,
+     "end": 2.391
+    },
+    {
+     "text": "de",
+     "start": 2.415,
+     "end": 2.461
+    },
+    {
+     "text": "português,",
+     "start": 2.507,
+     "end": 3.041
+    },
+    {
+     "text": "informática,",
+     "start": 3.076,
+     "end": 3.738
+    },
+    {
+     "text": "legislação",
+     "start": 3.924,
+     "end": 4.562
+    },
+    {
+     "text": "e",
+     "start": 4.586,
+     "end": 4.609
+    },
+    {
+     "text": "Goiânia.",
+     "start": 4.644,
+     "end": 5.113
+    },
+    {
+     "text": "Cinco",
+     "start": 5.479,
+     "end": 5.758
+    },
+    {
+     "text": "segundos",
+     "start": 5.793,
+     "end": 6.13
+    },
+    {
+     "text": "cada.",
+     "start": 6.165,
+     "end": 6.524
+    },
+    {
+     "text": "Valendo!",
+     "start": 6.623,
+     "end": 7.074
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-goiania/final/q1.wav",
+   "duracao": 1.339,
+   "texto": "Qual é o plural de guarda-civil?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "é",
+     "start": 0.186,
+     "end": 0.221
+    },
+    {
+     "text": "o",
+     "start": 0.255,
+     "end": 0.279
+    },
+    {
+     "text": "plural",
+     "start": 0.313,
+     "end": 0.615
+    },
+    {
+     "text": "de",
+     "start": 0.65,
+     "end": 0.708
+    },
+    {
+     "text": "guarda-civil?",
+     "start": 0.743,
+     "end": 1.339
+    }
+   ]
+  },
+  "q10": {
+   "arquivo": "voz-quiz-goiania/final/q10.wav",
+   "duracao": 3.022,
+   "texto": "Qual lei é o Estatuto Geral das Guardas Municipais?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "lei",
+     "start": 0.29,
+     "end": 0.534
+    },
+    {
+     "text": "é",
+     "start": 0.662,
+     "end": 0.72
+    },
+    {
+     "text": "o",
+     "start": 0.778,
+     "end": 0.824
+    },
+    {
+     "text": "Estatuto",
+     "start": 0.859,
+     "end": 1.358
+    },
+    {
+     "text": "Geral",
+     "start": 1.405,
+     "end": 1.66
+    },
+    {
+     "text": "das",
+     "start": 1.707,
+     "end": 1.846
+    },
+    {
+     "text": "Guardas",
+     "start": 1.916,
+     "end": 2.276
+    },
+    {
+     "text": "Municipais?",
+     "start": 2.322,
+     "end": 3.022
+    }
+   ]
+  },
+  "q11": {
+   "arquivo": "voz-quiz-goiania/final/q11.wav",
+   "duracao": 3.75,
+   "texto": "Qual destes não é princípio de atuação das guardas, na lei treze mil e vinte e dois?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "destes",
+     "start": 0.255,
+     "end": 0.58
+    },
+    {
+     "text": "não",
+     "start": 0.627,
+     "end": 0.72
+    },
+    {
+     "text": "é",
+     "start": 0.755,
+     "end": 0.778
+    },
+    {
+     "text": "princípio",
+     "start": 0.813,
+     "end": 1.161
+    },
+    {
+     "text": "de",
+     "start": 1.196,
+     "end": 1.242
+    },
+    {
+     "text": "atuação",
+     "start": 1.265,
+     "end": 1.544
+    },
+    {
+     "text": "das",
+     "start": 1.567,
+     "end": 1.683
+    },
+    {
+     "text": "guardas,",
+     "start": 1.73,
+     "end": 2.125
+    },
+    {
+     "text": "na",
+     "start": 2.148,
+     "end": 2.218
+    },
+    {
+     "text": "lei",
+     "start": 2.264,
+     "end": 2.392
+    },
+    {
+     "text": "treze",
+     "start": 2.426,
+     "end": 2.705
+    },
+    {
+     "text": "mil",
+     "start": 2.74,
+     "end": 2.856
+    },
+    {
+     "text": "e",
+     "start": 2.891,
+     "end": 2.926
+    },
+    {
+     "text": "vinte",
+     "start": 2.961,
+     "end": 3.158
+    },
+    {
+     "text": "e",
+     "start": 3.181,
+     "end": 3.204
+    },
+    {
+     "text": "dois?",
+     "start": 3.239,
+     "end": 3.75
+    }
+   ]
+  },
+  "q12": {
+   "arquivo": "voz-quiz-goiania/final/q12.wav",
+   "duracao": 1.819,
+   "texto": "Quem é considerado o fundador de Goiânia?",
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "é",
+     "start": 0.197,
+     "end": 0.221
+    },
+    {
+     "text": "considerado",
+     "start": 0.255,
+     "end": 0.708
+    },
+    {
+     "text": "o",
+     "start": 0.731,
+     "end": 0.755
+    },
+    {
+     "text": "fundador",
+     "start": 0.801,
+     "end": 1.219
+    },
+    {
+     "text": "de",
+     "start": 1.277,
+     "end": 1.335
+    },
+    {
+     "text": "Goiânia?",
+     "start": 1.382,
+     "end": 1.82
+    }
+   ]
+  },
+  "q13": {
+   "arquivo": "voz-quiz-goiania/final/q13.wav",
+   "duracao": 1.952,
+   "texto": "Em que dia se comemora o aniversário de Goiânia?",
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "que",
+     "start": 0.197,
+     "end": 0.279
+    },
+    {
+     "text": "dia",
+     "start": 0.348,
+     "end": 0.43
+    },
+    {
+     "text": "se",
+     "start": 0.464,
+     "end": 0.522
+    },
+    {
+     "text": "comemora",
+     "start": 0.546,
+     "end": 0.964
+    },
+    {
+     "text": "o",
+     "start": 0.998,
+     "end": 1.022
+    },
+    {
+     "text": "aniversário",
+     "start": 1.057,
+     "end": 1.509
+    },
+    {
+     "text": "de",
+     "start": 1.533,
+     "end": 1.579
+    },
+    {
+     "text": "Goiânia?",
+     "start": 1.614,
+     "end": 1.953
+    }
+   ]
+  },
+  "q14": {
+   "arquivo": "voz-quiz-goiania/final/q14.wav",
+   "duracao": 2.006,
+   "texto": "Antes de Goiânia, qual era a capital do estado?",
+   "palavras": [
+    {
+     "text": "Antes",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "de",
+     "start": 0.29,
+     "end": 0.337
+    },
+    {
+     "text": "Goiânia,",
+     "start": 0.383,
+     "end": 0.778
+    },
+    {
+     "text": "qual",
+     "start": 0.813,
+     "end": 0.929
+    },
+    {
+     "text": "era",
+     "start": 0.952,
+     "end": 1.057
+    },
+    {
+     "text": "a",
+     "start": 1.08,
+     "end": 1.149
+    },
+    {
+     "text": "capital",
+     "start": 1.219,
+     "end": 1.509
+    },
+    {
+     "text": "do",
+     "start": 1.544,
+     "end": 1.591
+    },
+    {
+     "text": "estado?",
+     "start": 1.625,
+     "end": 2.006
+    }
+   ]
+  },
+  "q15": {
+   "arquivo": "voz-quiz-goiania/final/q15.wav",
+   "duracao": 3.398,
+   "texto": "Em que ano aconteceu o acidente com o césio cento e trinta e sete, em Goiânia?",
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "que",
+     "start": 0.163,
+     "end": 0.244
+    },
+    {
+     "text": "ano",
+     "start": 0.267,
+     "end": 0.348
+    },
+    {
+     "text": "aconteceu",
+     "start": 0.372,
+     "end": 0.743
+    },
+    {
+     "text": "o",
+     "start": 0.766,
+     "end": 0.789
+    },
+    {
+     "text": "acidente",
+     "start": 0.824,
+     "end": 1.219
+    },
+    {
+     "text": "com",
+     "start": 1.254,
+     "end": 1.358
+    },
+    {
+     "text": "o",
+     "start": 1.393,
+     "end": 1.416
+    },
+    {
+     "text": "césio",
+     "start": 1.451,
+     "end": 1.788
+    },
+    {
+     "text": "cento",
+     "start": 1.931,
+     "end": 2.232
+    },
+    {
+     "text": "e",
+     "start": 2.267,
+     "end": 2.291
+    },
+    {
+     "text": "trinta",
+     "start": 2.325,
+     "end": 2.534
+    },
+    {
+     "text": "e",
+     "start": 2.558,
+     "end": 2.581
+    },
+    {
+     "text": "sete,",
+     "start": 2.639,
+     "end": 2.929
+    },
+    {
+     "text": "em",
+     "start": 2.952,
+     "end": 2.999
+    },
+    {
+     "text": "Goiânia?",
+     "start": 3.034,
+     "end": 3.398
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-goiania/final/q2.wav",
+   "duracao": 2.549,
+   "texto": "Pela regra atual, qual palavra está acentuada corretamente?",
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "regra",
+     "start": 0.267,
+     "end": 0.441
+    },
+    {
+     "text": "atual,",
+     "start": 0.464,
+     "end": 0.855
+    },
+    {
+     "text": "qual",
+     "start": 0.911,
+     "end": 1.038
+    },
+    {
+     "text": "palavra",
+     "start": 1.073,
+     "end": 1.329
+    },
+    {
+     "text": "está",
+     "start": 1.352,
+     "end": 1.514
+    },
+    {
+     "text": "acentuada",
+     "start": 1.549,
+     "end": 1.967
+    },
+    {
+     "text": "corretamente?",
+     "start": 2.002,
+     "end": 2.549
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-goiania/final/q3.wav",
+   "duracao": 3.564,
+   "texto": "Segue anexo ou seguem anexos os documentos? Qual está certo?",
+   "palavras": [
+    {
+     "text": "Segue",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "anexo",
+     "start": 0.348,
+     "end": 0.859
+    },
+    {
+     "text": "ou",
+     "start": 0.987,
+     "end": 1.126
+    },
+    {
+     "text": "seguem",
+     "start": 1.184,
+     "end": 1.451
+    },
+    {
+     "text": "anexos",
+     "start": 1.486,
+     "end": 1.869
+    },
+    {
+     "text": "os",
+     "start": 1.916,
+     "end": 1.974
+    },
+    {
+     "text": "documentos?",
+     "start": 2.009,
+     "end": 2.713
+    },
+    {
+     "text": "Qual",
+     "start": 2.802,
+     "end": 2.929
+    },
+    {
+     "text": "está",
+     "start": 2.952,
+     "end": 3.115
+    },
+    {
+     "text": "certo?",
+     "start": 3.185,
+     "end": 3.565
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-goiania/final/q4.wav",
+   "duracao": 3.479,
+   "texto": "Na frase: não sei por que ele faltou ao plantão. Como se escreve esse por que?",
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "frase:",
+     "start": 0.174,
+     "end": 0.627
+    },
+    {
+     "text": "não",
+     "start": 0.781,
+     "end": 0.908
+    },
+    {
+     "text": "sei",
+     "start": 0.943,
+     "end": 1.048
+    },
+    {
+     "text": "por",
+     "start": 1.083,
+     "end": 1.175
+    },
+    {
+     "text": "que",
+     "start": 1.222,
+     "end": 1.292
+    },
+    {
+     "text": "ele",
+     "start": 1.315,
+     "end": 1.384
+    },
+    {
+     "text": "faltou",
+     "start": 1.419,
+     "end": 1.651
+    },
+    {
+     "text": "ao",
+     "start": 1.686,
+     "end": 1.733
+    },
+    {
+     "text": "plantão.",
+     "start": 1.768,
+     "end": 2.224
+    },
+    {
+     "text": "Como",
+     "start": 2.309,
+     "end": 2.472
+    },
+    {
+     "text": "se",
+     "start": 2.507,
+     "end": 2.576
+    },
+    {
+     "text": "escreve",
+     "start": 2.6,
+     "end": 2.925
+    },
+    {
+     "text": "esse",
+     "start": 2.983,
+     "end": 3.11
+    },
+    {
+     "text": "por",
+     "start": 3.145,
+     "end": 3.273
+    },
+    {
+     "text": "que?",
+     "start": 3.319,
+     "end": 3.479
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-goiania/final/q5.wav",
+   "duracao": 3.131,
+   "texto": "O agente agiu com probidade. Pro, bi, da, de. O que significa?",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.058
+    },
+    {
+     "text": "agente",
+     "start": 0.104,
+     "end": 0.325
+    },
+    {
+     "text": "agiu",
+     "start": 0.348,
+     "end": 0.499
+    },
+    {
+     "text": "com",
+     "start": 0.534,
+     "end": 0.627
+    },
+    {
+     "text": "probidade.",
+     "start": 0.662,
+     "end": 1.207
+    },
+    {
+     "text": "Pro,",
+     "start": 1.263,
+     "end": 1.6
+    },
+    {
+     "text": "bi,",
+     "start": 1.635,
+     "end": 1.878
+    },
+    {
+     "text": "da,",
+     "start": 1.913,
+     "end": 2.099
+    },
+    {
+     "text": "de.",
+     "start": 2.134,
+     "end": 2.358
+    },
+    {
+     "text": "O",
+     "start": 2.408,
+     "end": 2.478
+    },
+    {
+     "text": "que",
+     "start": 2.536,
+     "end": 2.617
+    },
+    {
+     "text": "significa?",
+     "start": 2.652,
+     "end": 3.131
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-goiania/final/q6.wav",
+   "duracao": 1.774,
+   "texto": "Qual é a extensão de uma planilha do Excel?",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "é",
+     "start": 0.174,
+     "end": 0.209
+    },
+    {
+     "text": "a",
+     "start": 0.232,
+     "end": 0.267
+    },
+    {
+     "text": "extensão",
+     "start": 0.302,
+     "end": 0.731
+    },
+    {
+     "text": "de",
+     "start": 0.755,
+     "end": 0.801
+    },
+    {
+     "text": "uma",
+     "start": 0.824,
+     "end": 0.917
+    },
+    {
+     "text": "planilha",
+     "start": 0.952,
+     "end": 1.265
+    },
+    {
+     "text": "do",
+     "start": 1.3,
+     "end": 1.358
+    },
+    {
+     "text": "Excel?",
+     "start": 1.393,
+     "end": 1.775
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-goiania/final/q7.wav",
+   "duracao": 3.385,
+   "texto": "Mensagem falsa que imita um banco pra roubar sua senha. Como se chama esse golpe?",
+   "palavras": [
+    {
+     "text": "Mensagem",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "falsa",
+     "start": 0.418,
+     "end": 0.685
+    },
+    {
+     "text": "que",
+     "start": 0.72,
+     "end": 0.813
+    },
+    {
+     "text": "imita",
+     "start": 0.836,
+     "end": 1.068
+    },
+    {
+     "text": "um",
+     "start": 1.103,
+     "end": 1.149
+    },
+    {
+     "text": "banco",
+     "start": 1.207,
+     "end": 1.463
+    },
+    {
+     "text": "pra",
+     "start": 1.498,
+     "end": 1.602
+    },
+    {
+     "text": "roubar",
+     "start": 1.637,
+     "end": 1.846
+    },
+    {
+     "text": "sua",
+     "start": 1.881,
+     "end": 1.974
+    },
+    {
+     "text": "senha.",
+     "start": 2.02,
+     "end": 2.376
+    },
+    {
+     "text": "Como",
+     "start": 2.458,
+     "end": 2.621
+    },
+    {
+     "text": "se",
+     "start": 2.644,
+     "end": 2.702
+    },
+    {
+     "text": "chama",
+     "start": 2.737,
+     "end": 2.899
+    },
+    {
+     "text": "esse",
+     "start": 2.922,
+     "end": 3.039
+    },
+    {
+     "text": "golpe?",
+     "start": 3.073,
+     "end": 3.385
+    }
+   ]
+  },
+  "q8": {
+   "arquivo": "voz-quiz-goiania/final/q8.wav",
+   "duracao": 2.248,
+   "texto": "No Word e no navegador, pra que serve o control pê?",
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "Word",
+     "start": 0.163,
+     "end": 0.418
+    },
+    {
+     "text": "e",
+     "start": 0.488,
+     "end": 0.522
+    },
+    {
+     "text": "no",
+     "start": 0.569,
+     "end": 0.639
+    },
+    {
+     "text": "navegador,",
+     "start": 0.673,
+     "end": 1.149
+    },
+    {
+     "text": "pra",
+     "start": 1.184,
+     "end": 1.289
+    },
+    {
+     "text": "que",
+     "start": 1.324,
+     "end": 1.405
+    },
+    {
+     "text": "serve",
+     "start": 1.451,
+     "end": 1.649
+    },
+    {
+     "text": "o",
+     "start": 1.672,
+     "end": 1.695
+    },
+    {
+     "text": "control",
+     "start": 1.741,
+     "end": 2.02
+    },
+    {
+     "text": "pê?",
+     "start": 2.067,
+     "end": 2.249
+    }
+   ]
+  },
+  "q9": {
+   "arquivo": "voz-quiz-goiania/final/q9.wav",
+   "duracao": 3.046,
+   "texto": "Pela Constituição, as guardas municipais se destinam à proteção de quê?",
+   "palavras": [
+    {
+     "text": "Pela",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "Constituição,",
+     "start": 0.255,
+     "end": 0.917
+    },
+    {
+     "text": "as",
+     "start": 0.952,
+     "end": 1.022
+    },
+    {
+     "text": "guardas",
+     "start": 1.068,
+     "end": 1.312
+    },
+    {
+     "text": "municipais",
+     "start": 1.347,
+     "end": 1.8
+    },
+    {
+     "text": "se",
+     "start": 1.823,
+     "end": 1.881
+    },
+    {
+     "text": "destinam",
+     "start": 1.927,
+     "end": 2.264
+    },
+    {
+     "text": "à",
+     "start": 2.299,
+     "end": 2.322
+    },
+    {
+     "text": "proteção",
+     "start": 2.357,
+     "end": 2.717
+    },
+    {
+     "text": "de",
+     "start": 2.752,
+     "end": 2.81
+    },
+    {
+     "text": "quê?",
+     "start": 2.856,
+     "end": 3.046
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-goiania/final/r1.wav",
+   "duracao": 4.328,
+   "texto": "Guardas-civis! Substantivo mais adjetivo: as duas palavras vão pro plural.",
+   "palavras": [
+    {
+     "text": "Guardas-civis!",
+     "start": 0.0,
+     "end": 1.049
+    },
+    {
+     "text": "Substantivo",
+     "start": 1.149,
+     "end": 1.799
+    },
+    {
+     "text": "mais",
+     "start": 1.846,
+     "end": 1.997
+    },
+    {
+     "text": "adjetivo:",
+     "start": 2.043,
+     "end": 2.665
+    },
+    {
+     "text": "as",
+     "start": 2.759,
+     "end": 2.886
+    },
+    {
+     "text": "duas",
+     "start": 2.921,
+     "end": 3.084
+    },
+    {
+     "text": "palavras",
+     "start": 3.13,
+     "end": 3.537
+    },
+    {
+     "text": "vão",
+     "start": 3.571,
+     "end": 3.699
+    },
+    {
+     "text": "pro",
+     "start": 3.734,
+     "end": 3.838
+    },
+    {
+     "text": "plural.",
+     "start": 3.873,
+     "end": 4.328
+    }
+   ]
+  },
+  "r10": {
+   "arquivo": "voz-quiz-goiania/final/r10.wav",
+   "duracao": 2.375,
+   "texto": "Lei treze mil e vinte e dois, de dois mil e catorze!",
+   "palavras": [
+    {
+     "text": "Lei",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "treze",
+     "start": 0.232,
+     "end": 0.464
+    },
+    {
+     "text": "mil",
+     "start": 0.499,
+     "end": 0.604
+    },
+    {
+     "text": "e",
+     "start": 0.639,
+     "end": 0.662
+    },
+    {
+     "text": "vinte",
+     "start": 0.697,
+     "end": 0.871
+    },
+    {
+     "text": "e",
+     "start": 0.894,
+     "end": 0.917
+    },
+    {
+     "text": "dois,",
+     "start": 0.952,
+     "end": 1.335
+    },
+    {
+     "text": "de",
+     "start": 1.416,
+     "end": 1.486
+    },
+    {
+     "text": "dois",
+     "start": 1.533,
+     "end": 1.707
+    },
+    {
+     "text": "mil",
+     "start": 1.753,
+     "end": 1.846
+    },
+    {
+     "text": "e",
+     "start": 1.881,
+     "end": 1.904
+    },
+    {
+     "text": "catorze!",
+     "start": 1.939,
+     "end": 2.375
+    }
+   ]
+  },
+  "r11": {
+   "arquivo": "voz-quiz-goiania/final/r11.wav",
+   "duracao": 2.952,
+   "texto": "Policiamento de caráter militar! A guarda é uma instituição civil.",
+   "palavras": [
+    {
+     "text": "Policiamento",
+     "start": 0.0,
+     "end": 0.464
+    },
+    {
+     "text": "de",
+     "start": 0.499,
+     "end": 0.546
+    },
+    {
+     "text": "caráter",
+     "start": 0.58,
+     "end": 0.906
+    },
+    {
+     "text": "militar!",
+     "start": 0.952,
+     "end": 1.397
+    },
+    {
+     "text": "A",
+     "start": 1.451,
+     "end": 1.509
+    },
+    {
+     "text": "guarda",
+     "start": 1.578,
+     "end": 1.845
+    },
+    {
+     "text": "é",
+     "start": 1.915,
+     "end": 1.938
+    },
+    {
+     "text": "uma",
+     "start": 1.961,
+     "end": 2.054
+    },
+    {
+     "text": "instituição",
+     "start": 2.078,
+     "end": 2.577
+    },
+    {
+     "text": "civil.",
+     "start": 2.6,
+     "end": 2.952
+    }
+   ]
+  },
+  "r12": {
+   "arquivo": "voz-quiz-goiania/final/r12.wav",
+   "duracao": 2.794,
+   "texto": "Pedro Ludovico Teixeira! Ele liderou a mudança da capital.",
+   "palavras": [
+    {
+     "text": "Pedro",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "Ludovico",
+     "start": 0.36,
+     "end": 0.755
+    },
+    {
+     "text": "Teixeira!",
+     "start": 0.789,
+     "end": 1.289
+    },
+    {
+     "text": "Ele",
+     "start": 1.395,
+     "end": 1.581
+    },
+    {
+     "text": "liderou",
+     "start": 1.616,
+     "end": 1.929
+    },
+    {
+     "text": "a",
+     "start": 1.964,
+     "end": 1.987
+    },
+    {
+     "text": "mudança",
+     "start": 2.022,
+     "end": 2.313
+    },
+    {
+     "text": "da",
+     "start": 2.347,
+     "end": 2.405
+    },
+    {
+     "text": "capital.",
+     "start": 2.44,
+     "end": 2.794
+    }
+   ]
+  },
+  "r13": {
+   "arquivo": "voz-quiz-goiania/final/r13.wav",
+   "duracao": 4.03,
+   "texto": "Vinte e quatro de outubro! Data da pedra fundamental, em mil novecentos e trinta e três.",
+   "palavras": [
+    {
+     "text": "Vinte",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "e",
+     "start": 0.302,
+     "end": 0.325
+    },
+    {
+     "text": "quatro",
+     "start": 0.395,
+     "end": 0.697
+    },
+    {
+     "text": "de",
+     "start": 0.731,
+     "end": 0.789
+    },
+    {
+     "text": "outubro!",
+     "start": 0.824,
+     "end": 1.289
+    },
+    {
+     "text": "Data",
+     "start": 1.388,
+     "end": 1.621
+    },
+    {
+     "text": "da",
+     "start": 1.655,
+     "end": 1.725
+    },
+    {
+     "text": "pedra",
+     "start": 1.76,
+     "end": 1.969
+    },
+    {
+     "text": "fundamental,",
+     "start": 2.004,
+     "end": 2.48
+    },
+    {
+     "text": "em",
+     "start": 2.515,
+     "end": 2.584
+    },
+    {
+     "text": "mil",
+     "start": 2.631,
+     "end": 2.77
+    },
+    {
+     "text": "novecentos",
+     "start": 2.805,
+     "end": 3.292
+    },
+    {
+     "text": "e",
+     "start": 3.339,
+     "end": 3.362
+    },
+    {
+     "text": "trinta",
+     "start": 3.397,
+     "end": 3.606
+    },
+    {
+     "text": "e",
+     "start": 3.629,
+     "end": 3.652
+    },
+    {
+     "text": "três.",
+     "start": 3.687,
+     "end": 4.03
+    }
+   ]
+  },
+  "r14": {
+   "arquivo": "voz-quiz-goiania/final/r14.wav",
+   "duracao": 1.819,
+   "texto": "A Cidade de Goiás, a antiga Vila Boa!",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "Cidade",
+     "start": 0.139,
+     "end": 0.383
+    },
+    {
+     "text": "de",
+     "start": 0.406,
+     "end": 0.453
+    },
+    {
+     "text": "Goiás,",
+     "start": 0.488,
+     "end": 0.929
+    },
+    {
+     "text": "a",
+     "start": 0.964,
+     "end": 0.998
+    },
+    {
+     "text": "antiga",
+     "start": 1.022,
+     "end": 1.312
+    },
+    {
+     "text": "Vila",
+     "start": 1.347,
+     "end": 1.509
+    },
+    {
+     "text": "Boa!",
+     "start": 1.556,
+     "end": 1.819
+    }
+   ]
+  },
+  "r15": {
+   "arquivo": "voz-quiz-goiania/final/r15.wav",
+   "duracao": 3.171,
+   "texto": "Mil novecentos e oitenta e sete! O maior acidente radiológico do Brasil.",
+   "palavras": [
+    {
+     "text": "Mil",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "novecentos",
+     "start": 0.209,
+     "end": 0.662
+    },
+    {
+     "text": "e",
+     "start": 0.685,
+     "end": 0.708
+    },
+    {
+     "text": "oitenta",
+     "start": 0.731,
+     "end": 1.045
+    },
+    {
+     "text": "e",
+     "start": 1.068,
+     "end": 1.091
+    },
+    {
+     "text": "sete!",
+     "start": 1.126,
+     "end": 1.509
+    },
+    {
+     "text": "O",
+     "start": 1.556,
+     "end": 1.591
+    },
+    {
+     "text": "maior",
+     "start": 1.649,
+     "end": 1.846
+    },
+    {
+     "text": "acidente",
+     "start": 1.881,
+     "end": 2.218
+    },
+    {
+     "text": "radiológico",
+     "start": 2.253,
+     "end": 2.705
+    },
+    {
+     "text": "do",
+     "start": 2.74,
+     "end": 2.787
+    },
+    {
+     "text": "Brasil.",
+     "start": 2.821,
+     "end": 3.172
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-goiania/final/r2.wav",
+   "duracao": 4.13,
+   "texto": "Herói! Oxítona mantém o acento. Ideia, heroico e joia perderam o acento.",
+   "palavras": [
+    {
+     "text": "Herói!",
+     "start": 0.0,
+     "end": 0.519
+    },
+    {
+     "text": "Oxítona",
+     "start": 0.612,
+     "end": 1.03
+    },
+    {
+     "text": "mantém",
+     "start": 1.065,
+     "end": 1.309
+    },
+    {
+     "text": "o",
+     "start": 1.344,
+     "end": 1.367
+    },
+    {
+     "text": "acento.",
+     "start": 1.402,
+     "end": 1.808
+    },
+    {
+     "text": "Ideia,",
+     "start": 1.855,
+     "end": 2.377
+    },
+    {
+     "text": "heroico",
+     "start": 2.424,
+     "end": 2.795
+    },
+    {
+     "text": "e",
+     "start": 2.818,
+     "end": 2.853
+    },
+    {
+     "text": "joia",
+     "start": 2.888,
+     "end": 3.132
+    },
+    {
+     "text": "perderam",
+     "start": 3.167,
+     "end": 3.515
+    },
+    {
+     "text": "o",
+     "start": 3.538,
+     "end": 3.561
+    },
+    {
+     "text": "acento.",
+     "start": 3.608,
+     "end": 4.13
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-goiania/final/r3.wav",
+   "duracao": 2.948,
+   "texto": "Seguem anexos os documentos! Anexo concorda com o substantivo.",
+   "palavras": [
+    {
+     "text": "Seguem",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "anexos",
+     "start": 0.348,
+     "end": 0.697
+    },
+    {
+     "text": "os",
+     "start": 0.731,
+     "end": 0.789
+    },
+    {
+     "text": "documentos!",
+     "start": 0.824,
+     "end": 1.37
+    },
+    {
+     "text": "Anexo",
+     "start": 1.467,
+     "end": 1.803
+    },
+    {
+     "text": "concorda",
+     "start": 1.838,
+     "end": 2.14
+    },
+    {
+     "text": "com",
+     "start": 2.175,
+     "end": 2.279
+    },
+    {
+     "text": "o",
+     "start": 2.314,
+     "end": 2.337
+    },
+    {
+     "text": "substantivo.",
+     "start": 2.372,
+     "end": 2.948
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-goiania/final/r4.wav",
+   "duracao": 2.739,
+   "texto": "Separado e sem acento! Dá pra trocar por: o motivo pelo qual.",
+   "palavras": [
+    {
+     "text": "Separado",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "e",
+     "start": 0.43,
+     "end": 0.453
+    },
+    {
+     "text": "sem",
+     "start": 0.488,
+     "end": 0.615
+    },
+    {
+     "text": "acento!",
+     "start": 0.662,
+     "end": 1.091
+    },
+    {
+     "text": "Dá",
+     "start": 1.22,
+     "end": 1.324
+    },
+    {
+     "text": "pra",
+     "start": 1.359,
+     "end": 1.441
+    },
+    {
+     "text": "trocar",
+     "start": 1.475,
+     "end": 1.708
+    },
+    {
+     "text": "por:",
+     "start": 1.754,
+     "end": 1.905
+    },
+    {
+     "text": "o",
+     "start": 1.963,
+     "end": 1.998
+    },
+    {
+     "text": "motivo",
+     "start": 2.033,
+     "end": 2.358
+    },
+    {
+     "text": "pelo",
+     "start": 2.381,
+     "end": 2.52
+    },
+    {
+     "text": "qual.",
+     "start": 2.555,
+     "end": 2.739
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-goiania/final/r5.wav",
+   "duracao": 3.012,
+   "texto": "Honestidade! Ter probidade é ser íntegro, é agir com retidão.",
+   "palavras": [
+    {
+     "text": "Honestidade!",
+     "start": 0.0,
+     "end": 0.753
+    },
+    {
+     "text": "Ter",
+     "start": 0.805,
+     "end": 0.956
+    },
+    {
+     "text": "probidade",
+     "start": 1.002,
+     "end": 1.432
+    },
+    {
+     "text": "é",
+     "start": 1.455,
+     "end": 1.478
+    },
+    {
+     "text": "ser",
+     "start": 1.513,
+     "end": 1.664
+    },
+    {
+     "text": "íntegro,",
+     "start": 1.711,
+     "end": 2.082
+    },
+    {
+     "text": "é",
+     "start": 2.187,
+     "end": 2.221
+    },
+    {
+     "text": "agir",
+     "start": 2.268,
+     "end": 2.465
+    },
+    {
+     "text": "com",
+     "start": 2.5,
+     "end": 2.604
+    },
+    {
+     "text": "retidão.",
+     "start": 2.639,
+     "end": 3.012
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-goiania/final/r6.wav",
+   "duracao": 6.289,
+   "texto": "Ponto xis, éle, esse, xis! O docx é do Word, e o pptx é do PowerPoint.",
+   "palavras": [
+    {
+     "text": "Ponto",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "text": "xis,",
+     "start": 0.348,
+     "end": 0.58
+    },
+    {
+     "text": "éle,",
+     "start": 0.65,
+     "end": 0.952
+    },
+    {
+     "text": "esse,",
+     "start": 1.049,
+     "end": 1.316
+    },
+    {
+     "text": "xis!",
+     "start": 1.351,
+     "end": 1.713
+    },
+    {
+     "text": "O",
+     "start": 1.748,
+     "end": 1.806
+    },
+    {
+     "text": "docx",
+     "start": 1.911,
+     "end": 2.607
+    },
+    {
+     "text": "é",
+     "start": 3.13,
+     "end": 3.49
+    },
+    {
+     "text": "do",
+     "start": 3.559,
+     "end": 3.617
+    },
+    {
+     "text": "Word,",
+     "start": 3.664,
+     "end": 4.076
+    },
+    {
+     "text": "e",
+     "start": 4.131,
+     "end": 4.2
+    },
+    {
+     "text": "o",
+     "start": 4.235,
+     "end": 4.27
+    },
+    {
+     "text": "pptx",
+     "start": 4.328,
+     "end": 5.152
+    },
+    {
+     "text": "é",
+     "start": 5.371,
+     "end": 5.475
+    },
+    {
+     "text": "do",
+     "start": 5.557,
+     "end": 5.626
+    },
+    {
+     "text": "PowerPoint.",
+     "start": 5.673,
+     "end": 6.29
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-goiania/final/r7.wav",
+   "duracao": 3.221,
+   "texto": "Phishing! Vem de pescar, em inglês: o golpista pesca os seus dados.",
+   "palavras": [
+    {
+     "text": "Phishing!",
+     "start": 0.0,
+     "end": 0.505
+    },
+    {
+     "text": "Vem",
+     "start": 0.6,
+     "end": 0.75
+    },
+    {
+     "text": "de",
+     "start": 0.774,
+     "end": 0.832
+    },
+    {
+     "text": "pescar,",
+     "start": 0.867,
+     "end": 1.273
+    },
+    {
+     "text": "em",
+     "start": 1.296,
+     "end": 1.343
+    },
+    {
+     "text": "inglês:",
+     "start": 1.377,
+     "end": 1.795
+    },
+    {
+     "text": "o",
+     "start": 1.819,
+     "end": 1.865
+    },
+    {
+     "text": "golpista",
+     "start": 1.9,
+     "end": 2.26
+    },
+    {
+     "text": "pesca",
+     "start": 2.306,
+     "end": 2.527
+    },
+    {
+     "text": "os",
+     "start": 2.55,
+     "end": 2.596
+    },
+    {
+     "text": "seus",
+     "start": 2.62,
+     "end": 2.771
+    },
+    {
+     "text": "dados.",
+     "start": 2.817,
+     "end": 3.221
+    }
+   ]
+  },
+  "r8": {
+   "arquivo": "voz-quiz-goiania/final/r8.wav",
+   "duracao": 2.52,
+   "texto": "Imprimir! O pê vem de print, imprimir em inglês.",
+   "palavras": [
+    {
+     "text": "Imprimir!",
+     "start": 0.0,
+     "end": 0.614
+    },
+    {
+     "text": "O",
+     "start": 0.639,
+     "end": 0.721
+    },
+    {
+     "text": "pê",
+     "start": 0.79,
+     "end": 0.883
+    },
+    {
+     "text": "vem",
+     "start": 0.918,
+     "end": 1.011
+    },
+    {
+     "text": "de",
+     "start": 1.046,
+     "end": 1.104
+    },
+    {
+     "text": "print,",
+     "start": 1.15,
+     "end": 1.533
+    },
+    {
+     "text": "imprimir",
+     "start": 1.568,
+     "end": 1.951
+    },
+    {
+     "text": "em",
+     "start": 1.986,
+     "end": 2.032
+    },
+    {
+     "text": "inglês.",
+     "start": 2.114,
+     "end": 2.52
+    }
+   ]
+  },
+  "r9": {
+   "arquivo": "voz-quiz-goiania/final/r9.wav",
+   "duracao": 4.84,
+   "texto": "Dos bens, serviços e instalações do município! Artigo cento e quarenta e quatro, parágrafo oitavo.",
+   "palavras": [
+    {
+     "text": "Dos",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "bens,",
+     "start": 0.244,
+     "end": 0.592
+    },
+    {
+     "text": "serviços",
+     "start": 0.673,
+     "end": 1.207
+    },
+    {
+     "text": "e",
+     "start": 1.242,
+     "end": 1.265
+    },
+    {
+     "text": "instalações",
+     "start": 1.3,
+     "end": 1.834
+    },
+    {
+     "text": "do",
+     "start": 1.869,
+     "end": 1.916
+    },
+    {
+     "text": "município!",
+     "start": 1.95,
+     "end": 2.531
+    },
+    {
+     "text": "Artigo",
+     "start": 2.628,
+     "end": 2.965
+    },
+    {
+     "text": "cento",
+     "start": 3.0,
+     "end": 3.185
+    },
+    {
+     "text": "e",
+     "start": 3.209,
+     "end": 3.232
+    },
+    {
+     "text": "quarenta",
+     "start": 3.267,
+     "end": 3.534
+    },
+    {
+     "text": "e",
+     "start": 3.557,
+     "end": 3.58
+    },
+    {
+     "text": "quatro,",
+     "start": 3.615,
+     "end": 4.019
+    },
+    {
+     "text": "parágrafo",
+     "start": 4.075,
+     "end": 4.458
+    },
+    {
+     "text": "oitavo.",
+     "start": 4.481,
+     "end": 4.84
+    }
+   ]
+  }
+ }
+}
