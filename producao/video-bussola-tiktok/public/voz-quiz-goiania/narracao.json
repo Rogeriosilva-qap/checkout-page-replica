@@ -2147,6 +2147,662 @@
      "end": 5.294
     }
    ]
+  },
+  "h1": {
+   "arquivo": "voz-quiz-goiania/h1.mp3",
+   "texto": "Quiz da Polícia Municipal de Goiânia, parte um! Oito questões de português e informática. Cinco segundos cada. Valendo!",
+   "velocidade": 1.15,
+   "duracao": 7.184,
+   "fala_fim": 7.152,
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "da",
+     "start": 0.302,
+     "end": 0.36
+    },
+    {
+     "text": "Polícia",
+     "start": 0.395,
+     "end": 0.662
+    },
+    {
+     "text": "Municipal",
+     "start": 0.697,
+     "end": 1.068
+    },
+    {
+     "text": "de",
+     "start": 1.103,
+     "end": 1.149
+    },
+    {
+     "text": "Goiânia,",
+     "start": 1.184,
+     "end": 1.544
+    },
+    {
+     "text": "parte",
+     "start": 1.625,
+     "end": 1.892
+    },
+    {
+     "text": "um!",
+     "start": 1.939,
+     "end": 2.148
+    },
+    {
+     "text": "Oito",
+     "start": 2.67,
+     "end": 2.891
+    },
+    {
+     "text": "questões",
+     "start": 2.914,
+     "end": 3.262
+    },
+    {
+     "text": "de",
+     "start": 3.286,
+     "end": 3.332
+    },
+    {
+     "text": "português",
+     "start": 3.379,
+     "end": 3.762
+    },
+    {
+     "text": "e",
+     "start": 3.796,
+     "end": 3.82
+    },
+    {
+     "text": "informática.",
+     "start": 3.855,
+     "end": 4.516
+    },
+    {
+     "text": "Cinco",
+     "start": 4.76,
+     "end": 5.039
+    },
+    {
+     "text": "segundos",
+     "start": 5.062,
+     "end": 5.352
+    },
+    {
+     "text": "cada.",
+     "start": 5.399,
+     "end": 5.805
+    },
+    {
+     "text": "Valendo!",
+     "start": 6.188,
+     "end": 7.152
+    }
+   ]
+  },
+  "h2": {
+   "arquivo": "voz-quiz-goiania/h2.mp3",
+   "texto": "Quiz da Polícia Municipal de Goiânia, parte dois! Sete questões de legislação e de Goiânia. Cinco segundos cada. Valendo!",
+   "velocidade": 1.15,
+   "duracao": 7.602,
+   "fala_fim": 7.57,
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "da",
+     "start": 0.29,
+     "end": 0.36
+    },
+    {
+     "text": "Polícia",
+     "start": 0.395,
+     "end": 0.639
+    },
+    {
+     "text": "Municipal",
+     "start": 0.673,
+     "end": 0.964
+    },
+    {
+     "text": "de",
+     "start": 0.998,
+     "end": 1.045
+    },
+    {
+     "text": "Goiânia,",
+     "start": 1.08,
+     "end": 1.672
+    },
+    {
+     "text": "parte",
+     "start": 2.276,
+     "end": 2.554
+    },
+    {
+     "text": "dois!",
+     "start": 2.601,
+     "end": 3.065
+    },
+    {
+     "text": "Sete",
+     "start": 3.251,
+     "end": 3.506
+    },
+    {
+     "text": "questões",
+     "start": 3.541,
+     "end": 3.889
+    },
+    {
+     "text": "de",
+     "start": 3.913,
+     "end": 3.971
+    },
+    {
+     "text": "legislação",
+     "start": 4.005,
+     "end": 4.609
+    },
+    {
+     "text": "e",
+     "start": 4.632,
+     "end": 4.656
+    },
+    {
+     "text": "de",
+     "start": 4.69,
+     "end": 4.737
+    },
+    {
+     "text": "Goiânia.",
+     "start": 4.772,
+     "end": 5.259
+    },
+    {
+     "text": "Cinco",
+     "start": 5.445,
+     "end": 5.677
+    },
+    {
+     "text": "segundos",
+     "start": 5.7,
+     "end": 5.991
+    },
+    {
+     "text": "cada.",
+     "start": 6.037,
+     "end": 6.467
+    },
+    {
+     "text": "Valendo!",
+     "start": 6.745,
+     "end": 7.57
+    }
+   ]
+  },
+  "fim1": {
+   "arquivo": "voz-quiz-goiania/fim1.mp3",
+   "texto": "Comenta quantas você acertou, e segue pra ver a parte dois! Entra no grupo de estudos gratuito Missão Polícias Municipais de Goiás! É pra Polícia Municipal de Goiânia e pras outras de Goiás, com concursos em estudo em Caiapônia, Trindade e Itumbiara. O link tá na bio!",
+   "velocidade": 1.15,
+   "duracao": 14.237,
+   "fala_fim": 14.211,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "quantas",
+     "start": 0.441,
+     "end": 0.708
+    },
+    {
+     "text": "você",
+     "start": 0.743,
+     "end": 0.894
+    },
+    {
+     "text": "acertou,",
+     "start": 0.929,
+     "end": 1.347
+    },
+    {
+     "text": "e",
+     "start": 1.382,
+     "end": 1.428
+    },
+    {
+     "text": "segue",
+     "start": 1.486,
+     "end": 1.741
+    },
+    {
+     "text": "pra",
+     "start": 1.776,
+     "end": 1.881
+    },
+    {
+     "text": "ver",
+     "start": 1.916,
+     "end": 2.032
+    },
+    {
+     "text": "a",
+     "start": 2.067,
+     "end": 2.09
+    },
+    {
+     "text": "parte",
+     "start": 2.125,
+     "end": 2.322
+    },
+    {
+     "text": "dois!",
+     "start": 2.357,
+     "end": 2.81
+    },
+    {
+     "text": "Entra",
+     "start": 3.193,
+     "end": 3.425
+    },
+    {
+     "text": "no",
+     "start": 3.46,
+     "end": 3.529
+    },
+    {
+     "text": "grupo",
+     "start": 3.564,
+     "end": 3.75
+    },
+    {
+     "text": "de",
+     "start": 3.773,
+     "end": 3.831
+    },
+    {
+     "text": "estudos",
+     "start": 3.855,
+     "end": 4.18
+    },
+    {
+     "text": "gratuito",
+     "start": 4.214,
+     "end": 4.632
+    },
+    {
+     "text": "Missão",
+     "start": 4.679,
+     "end": 4.992
+    },
+    {
+     "text": "Polícias",
+     "start": 5.016,
+     "end": 5.352
+    },
+    {
+     "text": "Municipais",
+     "start": 5.399,
+     "end": 5.805
+    },
+    {
+     "text": "de",
+     "start": 5.84,
+     "end": 5.886
+    },
+    {
+     "text": "Goiás!",
+     "start": 5.933,
+     "end": 6.455
+    },
+    {
+     "text": "É",
+     "start": 6.838,
+     "end": 6.896
+    },
+    {
+     "text": "pra",
+     "start": 6.954,
+     "end": 7.059
+    },
+    {
+     "text": "Polícia",
+     "start": 7.094,
+     "end": 7.361
+    },
+    {
+     "text": "Municipal",
+     "start": 7.396,
+     "end": 7.767
+    },
+    {
+     "text": "de",
+     "start": 7.802,
+     "end": 7.86
+    },
+    {
+     "text": "Goiânia",
+     "start": 7.895,
+     "end": 8.22
+    },
+    {
+     "text": "e",
+     "start": 8.266,
+     "end": 8.336
+    },
+    {
+     "text": "pras",
+     "start": 8.382,
+     "end": 8.545
+    },
+    {
+     "text": "outras",
+     "start": 8.603,
+     "end": 8.824
+    },
+    {
+     "text": "de",
+     "start": 8.847,
+     "end": 8.893
+    },
+    {
+     "text": "Goiás,",
+     "start": 8.94,
+     "end": 9.439
+    },
+    {
+     "text": "com",
+     "start": 9.718,
+     "end": 9.822
+    },
+    {
+     "text": "concursos",
+     "start": 9.857,
+     "end": 10.298
+    },
+    {
+     "text": "em",
+     "start": 10.368,
+     "end": 10.426
+    },
+    {
+     "text": "estudo",
+     "start": 10.461,
+     "end": 10.762
+    },
+    {
+     "text": "em",
+     "start": 10.786,
+     "end": 10.844
+    },
+    {
+     "text": "Caiapônia,",
+     "start": 10.89,
+     "end": 11.447
+    },
+    {
+     "text": "Trindade",
+     "start": 11.482,
+     "end": 11.877
+    },
+    {
+     "text": "e",
+     "start": 11.9,
+     "end": 11.935
+    },
+    {
+     "text": "Itumbiara.",
+     "start": 11.958,
+     "end": 12.585
+    },
+    {
+     "text": "O",
+     "start": 13.108,
+     "end": 13.166
+    },
+    {
+     "text": "link",
+     "start": 13.224,
+     "end": 13.363
+    },
+    {
+     "text": "tá",
+     "start": 13.41,
+     "end": 13.479
+    },
+    {
+     "text": "na",
+     "start": 13.526,
+     "end": 13.584
+    },
+    {
+     "text": "bio!",
+     "start": 13.63,
+     "end": 14.211
+    }
+   ]
+  },
+  "fim2": {
+   "arquivo": "voz-quiz-goiania/fim2.mp3",
+   "texto": "Comenta quantas você acertou! Entra no grupo de estudos gratuito Missão Polícias Municipais de Goiás! É pra Polícia Municipal de Goiânia e pras outras de Goiás, com concursos em estudo em Caiapônia, Trindade e Itumbiara. O link tá na bio!",
+   "velocidade": 1.15,
+   "duracao": 13.819,
+   "fala_fim": 13.793,
+   "palavras": [
+    {
+     "text": "Comenta",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "quantas",
+     "start": 0.43,
+     "end": 0.673
+    },
+    {
+     "text": "você",
+     "start": 0.708,
+     "end": 0.871
+    },
+    {
+     "text": "acertou!",
+     "start": 0.929,
+     "end": 1.451
+    },
+    {
+     "text": "Entra",
+     "start": 1.73,
+     "end": 2.009
+    },
+    {
+     "text": "no",
+     "start": 2.043,
+     "end": 2.113
+    },
+    {
+     "text": "grupo",
+     "start": 2.148,
+     "end": 2.345
+    },
+    {
+     "text": "de",
+     "start": 2.38,
+     "end": 2.438
+    },
+    {
+     "text": "estudos",
+     "start": 2.461,
+     "end": 2.821
+    },
+    {
+     "text": "gratuito",
+     "start": 2.856,
+     "end": 3.355
+    },
+    {
+     "text": "Missão",
+     "start": 3.39,
+     "end": 3.715
+    },
+    {
+     "text": "Polícias",
+     "start": 3.75,
+     "end": 4.133
+    },
+    {
+     "text": "Municipais",
+     "start": 4.18,
+     "end": 4.598
+    },
+    {
+     "text": "de",
+     "start": 4.621,
+     "end": 4.667
+    },
+    {
+     "text": "Goiás!",
+     "start": 4.702,
+     "end": 5.259
+    },
+    {
+     "text": "É",
+     "start": 5.782,
+     "end": 5.828
+    },
+    {
+     "text": "pra",
+     "start": 5.909,
+     "end": 6.014
+    },
+    {
+     "text": "Polícia",
+     "start": 6.049,
+     "end": 6.316
+    },
+    {
+     "text": "Municipal",
+     "start": 6.351,
+     "end": 6.734
+    },
+    {
+     "text": "de",
+     "start": 6.769,
+     "end": 6.827
+    },
+    {
+     "text": "Goiânia",
+     "start": 6.873,
+     "end": 7.268
+    },
+    {
+     "text": "e",
+     "start": 7.314,
+     "end": 7.349
+    },
+    {
+     "text": "pras",
+     "start": 7.384,
+     "end": 7.558
+    },
+    {
+     "text": "outras",
+     "start": 7.628,
+     "end": 7.86
+    },
+    {
+     "text": "de",
+     "start": 7.883,
+     "end": 7.941
+    },
+    {
+     "text": "Goiás,",
+     "start": 7.999,
+     "end": 8.533
+    },
+    {
+     "text": "com",
+     "start": 8.777,
+     "end": 8.893
+    },
+    {
+     "text": "concursos",
+     "start": 8.928,
+     "end": 9.404
+    },
+    {
+     "text": "em",
+     "start": 9.451,
+     "end": 9.509
+    },
+    {
+     "text": "estudo",
+     "start": 9.543,
+     "end": 9.903
+    },
+    {
+     "text": "em",
+     "start": 9.927,
+     "end": 9.973
+    },
+    {
+     "text": "Caiapônia,",
+     "start": 10.008,
+     "end": 10.716
+    },
+    {
+     "text": "Trindade",
+     "start": 10.925,
+     "end": 11.459
+    },
+    {
+     "text": "e",
+     "start": 11.587,
+     "end": 11.714
+    },
+    {
+     "text": "Itumbiara.",
+     "start": 11.738,
+     "end": 12.376
+    },
+    {
+     "text": "O",
+     "start": 12.713,
+     "end": 12.794
+    },
+    {
+     "text": "link",
+     "start": 12.875,
+     "end": 13.038
+    },
+    {
+     "text": "tá",
+     "start": 13.096,
+     "end": 13.166
+    },
+    {
+     "text": "na",
+     "start": 13.212,
+     "end": 13.27
+    },
+    {
+     "text": "bio!",
+     "start": 13.317,
+     "end": 13.793
+    }
+   ]
   }
  },
  "voz": "4J31DrhygVjvFsoj7BsM"
