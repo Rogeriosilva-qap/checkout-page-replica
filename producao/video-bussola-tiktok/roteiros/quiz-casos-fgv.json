@@ -1,0 +1,50 @@
+[
+ [
+  "h",
+  "No estilo FGV, a banca monta um caso e cobra a lei. Cinco casos práticos, cinco segundos pra responder. Você resolve?"
+ ],
+ [
+  "q1",
+  "Caso um. Durante um incêndio no prédio, Ana arromba a porta do apartamento vizinho, que estava vazio, pra fugir das chamas com a filha. A conduta de Ana está amparada por qual excludente?"
+ ],
+ [
+  "r1",
+  "Estado de necessidade! Ninguém agrediu a Ana: o perigo era o fogo. Por isso não é legítima defesa."
+ ],
+ [
+  "q2",
+  "Caso dois. Logo depois de furtar uma loja, Lucas foge. Um guarda municipal persegue Lucas sem perder ele de vista e detém Lucas vinte minutos depois. Que tipo de flagrante é esse?"
+ ],
+ [
+  "r2",
+  "Flagrante impróprio, o quase-flagrante! Perseguição logo após o crime: artigo trezentos e dois, inciso três, do Código de Processo Penal. E qualquer pessoa pode prender em flagrante."
+ ],
+ [
+  "q3",
+  "Caso três. Tiago aponta uma arma de brinquedo pra vítima, que acredita que a arma é de verdade, e leva o celular dela. Que crime Tiago cometeu?"
+ ],
+ [
+  "r3",
+  "Roubo simples! A arma de brinquedo intimida, então houve grave ameaça. Mas não aumenta a pena, porque não é arma de fogo."
+ ],
+ [
+  "q4",
+  "Caso quatro. Numa abordagem, a polícia encontra com Rafael uma pequena quantidade de cocaína, que ele diz ser pra consumo próprio, e nada indica tráfico. Qual é o procedimento correto?"
+ ],
+ [
+  "r4",
+  "Termo circunstanciado, sem prisão em flagrante! Pela Lei de Drogas, quem porta droga pra consumo pessoal não é preso em flagrante."
+ ],
+ [
+  "q5",
+  "Caso cinco. Um fiscal da prefeitura encontra alimentos estragados à venda e apreende tudo na hora, sem ordem judicial. Qual atributo do poder de polícia permite isso?"
+ ],
+ [
+  "r5",
+  "Autoexecutoriedade! A administração executa a própria decisão, sem precisar do Judiciário."
+ ],
+ [
+  "fim",
+  "Comenta quantos casos você acertou! E treina com simulados no padrão de prova, no link da bio."
+ ]
+]

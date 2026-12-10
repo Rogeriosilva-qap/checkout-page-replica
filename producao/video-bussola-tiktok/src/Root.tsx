@@ -33,6 +33,7 @@ import { CapaQuizConstFolha, QuizConstFolhaVideo, TOTAL_QUIZ_CONST } from "./qui
 import { CapaQuizPmspFolha, QuizPmspFolhaVideo, TOTAL_QUIZ_PMSP } from "./quiz/QuizPmspFolha";
 import { CapaQuizVunespFolha, QuizVunespFolhaVideo, TOTAL_QUIZ_VUNESP } from "./quiz/QuizVunespFolha";
 import { CapaQuizGoianiaFolha, QuizGoianiaFolhaVideo, TOTAL_QUIZ_GOIANIA } from "./quiz/QuizGoianiaFolha";
+import { CapaQuizCasosFolha, QuizCasosFolhaVideo, TOTAL_QUIZ_CASOS } from "./quiz/QuizCasosFolha";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
 import { CapaTrindade, TOTAL_TRINDADE, TOTAL_TRINDADE_GRUPO, TrindadeGrupoVideo, TrindadeVideo } from "./trindade/Trindade";
 import { CapaTudoEmUm, TOTAL_TUDO, TudoEmUmVideo } from "./tudo/TudoEmUm";
@@ -107,6 +108,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaQuizVunesp" component={CapaQuizVunespFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="QuizGoiania" component={QuizGoianiaFolhaVideo} durationInFrames={TOTAL_QUIZ_GOIANIA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaQuizGoiania" component={CapaQuizGoianiaFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="QuizCasos" component={QuizCasosFolhaVideo} durationInFrames={TOTAL_QUIZ_CASOS} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaQuizCasos" component={CapaQuizCasosFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="MacetesRedacao" component={MacetesRedacaoVideo} durationInFrames={TOTAL_MACETES_RED} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaMacetesRedacao" component={CapaMacetesRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="Trindade" component={TrindadeVideo} durationInFrames={TOTAL_TRINDADE} fps={FPS} width={WIDTH} height={HEIGHT} />
