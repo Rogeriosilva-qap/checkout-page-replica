@@ -1,0 +1,931 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "ap": {
+   "arquivo": "voz-remedios/final/ap.wav",
+   "duracao": 6.795,
+   "texto": "Ação popular: o povo defende o que é de todos. Qualquer cidadão pode anular ato que lesa o patrimônio público, a moralidade ou o meio ambiente.",
+   "palavras": [
+    {
+     "text": "Ação",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "popular:",
+     "start": 0.302,
+     "end": 0.763
+    },
+    {
+     "text": "o",
+     "start": 0.823,
+     "end": 0.881
+    },
+    {
+     "text": "povo",
+     "start": 0.927,
+     "end": 1.113
+    },
+    {
+     "text": "defende",
+     "start": 1.148,
+     "end": 1.508
+    },
+    {
+     "text": "o",
+     "start": 1.531,
+     "end": 1.554
+    },
+    {
+     "text": "que",
+     "start": 1.589,
+     "end": 1.659
+    },
+    {
+     "text": "é",
+     "start": 1.694,
+     "end": 1.717
+    },
+    {
+     "text": "de",
+     "start": 1.752,
+     "end": 1.821
+    },
+    {
+     "text": "todos.",
+     "start": 1.868,
+     "end": 2.379
+    },
+    {
+     "text": "Qualquer",
+     "start": 2.489,
+     "end": 2.756
+    },
+    {
+     "text": "cidadão",
+     "start": 2.803,
+     "end": 3.163
+    },
+    {
+     "text": "pode",
+     "start": 3.198,
+     "end": 3.348
+    },
+    {
+     "text": "anular",
+     "start": 3.372,
+     "end": 3.674
+    },
+    {
+     "text": "ato",
+     "start": 3.732,
+     "end": 3.871
+    },
+    {
+     "text": "que",
+     "start": 3.906,
+     "end": 3.999
+    },
+    {
+     "text": "lesa",
+     "start": 4.045,
+     "end": 4.277
+    },
+    {
+     "text": "o",
+     "start": 4.3,
+     "end": 4.324
+    },
+    {
+     "text": "patrimônio",
+     "start": 4.359,
+     "end": 4.707
+    },
+    {
+     "text": "público,",
+     "start": 4.742,
+     "end": 5.049
+    },
+    {
+     "text": "a",
+     "start": 5.109,
+     "end": 5.155
+    },
+    {
+     "text": "moralidade",
+     "start": 5.213,
+     "end": 5.817
+    },
+    {
+     "text": "ou",
+     "start": 5.933,
+     "end": 6.072
+    },
+    {
+     "text": "o",
+     "start": 6.119,
+     "end": 6.142
+    },
+    {
+     "text": "meio",
+     "start": 6.188,
+     "end": 6.363
+    },
+    {
+     "text": "ambiente.",
+     "start": 6.397,
+     "end": 6.795
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-remedios/final/fim.wav",
+   "duracao": 4.406,
+   "texto": "Salva esse vídeo pra revisar antes da prova. E pra treinar com questões no padrão da banca, o link tá na bio.",
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "esse",
+     "start": 0.29,
+     "end": 0.418
+    },
+    {
+     "text": "vídeo",
+     "start": 0.464,
+     "end": 0.65
+    },
+    {
+     "text": "pra",
+     "start": 0.685,
+     "end": 0.789
+    },
+    {
+     "text": "revisar",
+     "start": 0.824,
+     "end": 1.115
+    },
+    {
+     "text": "antes",
+     "start": 1.149,
+     "end": 1.289
+    },
+    {
+     "text": "da",
+     "start": 1.312,
+     "end": 1.382
+    },
+    {
+     "text": "prova.",
+     "start": 1.416,
+     "end": 1.726
+    },
+    {
+     "text": "E",
+     "start": 1.772,
+     "end": 1.841
+    },
+    {
+     "text": "pra",
+     "start": 1.899,
+     "end": 1.981
+    },
+    {
+     "text": "treinar",
+     "start": 2.016,
+     "end": 2.283
+    },
+    {
+     "text": "com",
+     "start": 2.317,
+     "end": 2.41
+    },
+    {
+     "text": "questões",
+     "start": 2.445,
+     "end": 2.77
+    },
+    {
+     "text": "no",
+     "start": 2.805,
+     "end": 2.863
+    },
+    {
+     "text": "padrão",
+     "start": 2.898,
+     "end": 3.13
+    },
+    {
+     "text": "da",
+     "start": 3.165,
+     "end": 3.223
+    },
+    {
+     "text": "banca,",
+     "start": 3.258,
+     "end": 3.575
+    },
+    {
+     "text": "o",
+     "start": 3.761,
+     "end": 3.819
+    },
+    {
+     "text": "link",
+     "start": 3.854,
+     "end": 3.993
+    },
+    {
+     "text": "tá",
+     "start": 4.051,
+     "end": 4.121
+    },
+    {
+     "text": "na",
+     "start": 4.156,
+     "end": 4.214
+    },
+    {
+     "text": "bio.",
+     "start": 4.249,
+     "end": 4.407
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-remedios/final/h.wav",
+   "duracao": 3.69,
+   "texto": "Cinco remédios constitucionais, um macete pra cada. Nunca mais confunde na prova.",
+   "palavras": [
+    {
+     "text": "Cinco",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "remédios",
+     "start": 0.313,
+     "end": 0.604
+    },
+    {
+     "text": "constitucionais,",
+     "start": 0.639,
+     "end": 1.347
+    },
+    {
+     "text": "um",
+     "start": 1.451,
+     "end": 1.579
+    },
+    {
+     "text": "macete",
+     "start": 1.602,
+     "end": 1.95
+    },
+    {
+     "text": "pra",
+     "start": 1.985,
+     "end": 2.101
+    },
+    {
+     "text": "cada.",
+     "start": 2.136,
+     "end": 2.466
+    },
+    {
+     "text": "Nunca",
+     "start": 2.56,
+     "end": 2.769
+    },
+    {
+     "text": "mais",
+     "start": 2.804,
+     "end": 2.932
+    },
+    {
+     "text": "confunde",
+     "start": 2.966,
+     "end": 3.303
+    },
+    {
+     "text": "na",
+     "start": 3.338,
+     "end": 3.408
+    },
+    {
+     "text": "prova.",
+     "start": 3.454,
+     "end": 3.69
+    }
+   ]
+  },
+  "hc": {
+   "arquivo": "voz-remedios/final/hc.wav",
+   "duracao": 4.806,
+   "texto": "Hábeas córpus: pensa no corpo. Prisão ou ameaça à liberdade de ir e vir? É hábeas córpus.",
+   "palavras": [
+    {
+     "text": "Hábeas",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "córpus:",
+     "start": 0.418,
+     "end": 0.964
+    },
+    {
+     "text": "pensa",
+     "start": 1.036,
+     "end": 1.245
+    },
+    {
+     "text": "no",
+     "start": 1.28,
+     "end": 1.35
+    },
+    {
+     "text": "corpo.",
+     "start": 1.384,
+     "end": 1.756
+    },
+    {
+     "text": "Prisão",
+     "start": 1.813,
+     "end": 2.254
+    },
+    {
+     "text": "ou",
+     "start": 2.379,
+     "end": 2.484
+    },
+    {
+     "text": "ameaça",
+     "start": 2.507,
+     "end": 2.832
+    },
+    {
+     "text": "à",
+     "start": 2.855,
+     "end": 2.878
+    },
+    {
+     "text": "liberdade",
+     "start": 2.902,
+     "end": 3.273
+    },
+    {
+     "text": "de",
+     "start": 3.308,
+     "end": 3.378
+    },
+    {
+     "text": "ir",
+     "start": 3.401,
+     "end": 3.471
+    },
+    {
+     "text": "e",
+     "start": 3.505,
+     "end": 3.529
+    },
+    {
+     "text": "vir?",
+     "start": 3.563,
+     "end": 3.837
+    },
+    {
+     "text": "É",
+     "start": 3.885,
+     "end": 3.967
+    },
+    {
+     "text": "hábeas",
+     "start": 4.013,
+     "end": 4.28
+    },
+    {
+     "text": "córpus.",
+     "start": 4.35,
+     "end": 4.806
+    }
+   ]
+  },
+  "hd": {
+   "arquivo": "voz-remedios/final/hd.wav",
+   "duracao": 6.29,
+   "texto": "Hábeas data: dados sobre você. Pra conhecer ou corrigir informações suas em banco de dados do governo ou de caráter público.",
+   "palavras": [
+    {
+     "text": "Hábeas",
+     "start": 0.0,
+     "end": 0.464
+    },
+    {
+     "text": "data:",
+     "start": 0.511,
+     "end": 0.854
+    },
+    {
+     "text": "dados",
+     "start": 0.981,
+     "end": 1.294
+    },
+    {
+     "text": "sobre",
+     "start": 1.317,
+     "end": 1.549
+    },
+    {
+     "text": "você.",
+     "start": 1.584,
+     "end": 1.98
+    },
+    {
+     "text": "Pra",
+     "start": 2.042,
+     "end": 2.158
+    },
+    {
+     "text": "conhecer",
+     "start": 2.193,
+     "end": 2.565
+    },
+    {
+     "text": "ou",
+     "start": 2.611,
+     "end": 2.657
+    },
+    {
+     "text": "corrigir",
+     "start": 2.704,
+     "end": 3.064
+    },
+    {
+     "text": "informações",
+     "start": 3.099,
+     "end": 3.598
+    },
+    {
+     "text": "suas",
+     "start": 3.621,
+     "end": 3.911
+    },
+    {
+     "text": "em",
+     "start": 3.958,
+     "end": 4.016
+    },
+    {
+     "text": "banco",
+     "start": 4.062,
+     "end": 4.283
+    },
+    {
+     "text": "de",
+     "start": 4.318,
+     "end": 4.387
+    },
+    {
+     "text": "dados",
+     "start": 4.422,
+     "end": 4.643
+    },
+    {
+     "text": "do",
+     "start": 4.689,
+     "end": 4.759
+    },
+    {
+     "text": "governo",
+     "start": 4.794,
+     "end": 5.293
+    },
+    {
+     "text": "ou",
+     "start": 5.354,
+     "end": 5.504
+    },
+    {
+     "text": "de",
+     "start": 5.539,
+     "end": 5.597
+    },
+    {
+     "text": "caráter",
+     "start": 5.632,
+     "end": 5.922
+    },
+    {
+     "text": "público.",
+     "start": 5.98,
+     "end": 6.291
+    }
+   ]
+  },
+  "mi": {
+   "arquivo": "voz-remedios/final/mi.wav",
+   "duracao": 6.064,
+   "texto": "Mandado de injunção: falta a lei. A Constituição garante o direito, mas a norma que regulamenta não existe, e você não consegue exercer.",
+   "palavras": [
+    {
+     "text": "Mandado",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "de",
+     "start": 0.337,
+     "end": 0.395
+    },
+    {
+     "text": "injunção:",
+     "start": 0.43,
+     "end": 0.961
+    },
+    {
+     "text": "falta",
+     "start": 1.056,
+     "end": 1.358
+    },
+    {
+     "text": "a",
+     "start": 1.393,
+     "end": 1.416
+    },
+    {
+     "text": "lei.",
+     "start": 1.451,
+     "end": 1.664
+    },
+    {
+     "text": "A",
+     "start": 1.712,
+     "end": 1.77
+    },
+    {
+     "text": "Constituição",
+     "start": 1.828,
+     "end": 2.281
+    },
+    {
+     "text": "garante",
+     "start": 2.304,
+     "end": 2.571
+    },
+    {
+     "text": "o",
+     "start": 2.594,
+     "end": 2.617
+    },
+    {
+     "text": "direito,",
+     "start": 2.652,
+     "end": 3.058
+    },
+    {
+     "text": "mas",
+     "start": 3.138,
+     "end": 3.266
+    },
+    {
+     "text": "a",
+     "start": 3.313,
+     "end": 3.337
+    },
+    {
+     "text": "norma",
+     "start": 3.382,
+     "end": 3.638
+    },
+    {
+     "text": "que",
+     "start": 3.684,
+     "end": 3.765
+    },
+    {
+     "text": "regulamenta",
+     "start": 3.8,
+     "end": 4.311
+    },
+    {
+     "text": "não",
+     "start": 4.346,
+     "end": 4.45
+    },
+    {
+     "text": "existe,",
+     "start": 4.485,
+     "end": 4.834
+    },
+    {
+     "text": "e",
+     "start": 4.857,
+     "end": 4.892
+    },
+    {
+     "text": "você",
+     "start": 4.938,
+     "end": 5.112
+    },
+    {
+     "text": "não",
+     "start": 5.182,
+     "end": 5.298
+    },
+    {
+     "text": "consegue",
+     "start": 5.333,
+     "end": 5.658
+    },
+    {
+     "text": "exercer.",
+     "start": 5.681,
+     "end": 6.064
+    }
+   ]
+  },
+  "ms": {
+   "arquivo": "voz-remedios/final/ms.wav",
+   "duracao": 7.141,
+   "texto": "E o mandado de segurança é o que sobra. Direito líquido e certo que não cabe em hábeas córpus nem em hábeas data? Mandado de segurança.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "o",
+     "start": 0.163,
+     "end": 0.186
+    },
+    {
+     "text": "mandado",
+     "start": 0.221,
+     "end": 0.534
+    },
+    {
+     "text": "de",
+     "start": 0.557,
+     "end": 0.604
+    },
+    {
+     "text": "segurança",
+     "start": 0.639,
+     "end": 1.161
+    },
+    {
+     "text": "é",
+     "start": 1.231,
+     "end": 1.277
+    },
+    {
+     "text": "o",
+     "start": 1.324,
+     "end": 1.347
+    },
+    {
+     "text": "que",
+     "start": 1.382,
+     "end": 1.463
+    },
+    {
+     "text": "sobra.",
+     "start": 1.498,
+     "end": 1.904
+    },
+    {
+     "text": "Direito",
+     "start": 2.287,
+     "end": 2.612
+    },
+    {
+     "text": "líquido",
+     "start": 2.647,
+     "end": 2.961
+    },
+    {
+     "text": "e",
+     "start": 3.007,
+     "end": 3.042
+    },
+    {
+     "text": "certo",
+     "start": 3.077,
+     "end": 3.425
+    },
+    {
+     "text": "que",
+     "start": 3.471,
+     "end": 3.541
+    },
+    {
+     "text": "não",
+     "start": 3.576,
+     "end": 3.692
+    },
+    {
+     "text": "cabe",
+     "start": 3.727,
+     "end": 3.947
+    },
+    {
+     "text": "em",
+     "start": 3.971,
+     "end": 4.017
+    },
+    {
+     "text": "hábeas",
+     "start": 4.052,
+     "end": 4.307
+    },
+    {
+     "text": "córpus",
+     "start": 4.377,
+     "end": 4.818
+    },
+    {
+     "text": "nem",
+     "start": 5.001,
+     "end": 5.257
+    },
+    {
+     "text": "em",
+     "start": 5.378,
+     "end": 5.529
+    },
+    {
+     "text": "hábeas",
+     "start": 5.563,
+     "end": 5.796
+    },
+    {
+     "text": "data?",
+     "start": 5.83,
+     "end": 6.232
+    },
+    {
+     "text": "Mandado",
+     "start": 6.335,
+     "end": 6.625
+    },
+    {
+     "text": "de",
+     "start": 6.648,
+     "end": 6.694
+    },
+    {
+     "text": "segurança.",
+     "start": 6.729,
+     "end": 7.141
+    }
+   ]
+  },
+  "pg": {
+   "arquivo": "voz-remedios/final/pg.wav",
+   "duracao": 8.11,
+   "texto": "Pegadinha clássica: hábeas data pra pegar informação de outra pessoa? Errado! Hábeas data é só sobre você. E ação popular, empresa não pode propor: só o cidadão.",
+   "palavras": [
+    {
+     "text": "Pegadinha",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "clássica:",
+     "start": 0.441,
+     "end": 0.886
+    },
+    {
+     "text": "hábeas",
+     "start": 0.972,
+     "end": 1.239
+    },
+    {
+     "text": "data",
+     "start": 1.286,
+     "end": 1.53
+    },
+    {
+     "text": "pra",
+     "start": 1.564,
+     "end": 1.657
+    },
+    {
+     "text": "pegar",
+     "start": 1.692,
+     "end": 1.901
+    },
+    {
+     "text": "informação",
+     "start": 1.936,
+     "end": 2.377
+    },
+    {
+     "text": "de",
+     "start": 2.412,
+     "end": 2.458
+    },
+    {
+     "text": "outra",
+     "start": 2.493,
+     "end": 2.691
+    },
+    {
+     "text": "pessoa?",
+     "start": 2.714,
+     "end": 3.171
+    },
+    {
+     "text": "Errado!",
+     "start": 3.252,
+     "end": 3.78
+    },
+    {
+     "text": "Hábeas",
+     "start": 3.858,
+     "end": 4.136
+    },
+    {
+     "text": "data",
+     "start": 4.171,
+     "end": 4.392
+    },
+    {
+     "text": "é",
+     "start": 4.427,
+     "end": 4.45
+    },
+    {
+     "text": "só",
+     "start": 4.508,
+     "end": 4.636
+    },
+    {
+     "text": "sobre",
+     "start": 4.694,
+     "end": 4.868
+    },
+    {
+     "text": "você.",
+     "start": 4.903,
+     "end": 5.228
+    },
+    {
+     "text": "E",
+     "start": 5.269,
+     "end": 5.351
+    },
+    {
+     "text": "ação",
+     "start": 5.409,
+     "end": 5.583
+    },
+    {
+     "text": "popular,",
+     "start": 5.606,
+     "end": 6.128
+    },
+    {
+     "text": "empresa",
+     "start": 6.201,
+     "end": 6.503
+    },
+    {
+     "text": "não",
+     "start": 6.537,
+     "end": 6.642
+    },
+    {
+     "text": "pode",
+     "start": 6.677,
+     "end": 6.851
+    },
+    {
+     "text": "propor:",
+     "start": 6.886,
+     "end": 7.299
+    },
+    {
+     "text": "só",
+     "start": 7.444,
+     "end": 7.63
+    },
+    {
+     "text": "o",
+     "start": 7.676,
+     "end": 7.699
+    },
+    {
+     "text": "cidadão.",
+     "start": 7.734,
+     "end": 8.11
+    }
+   ]
+  }
+ }
+}
