@@ -47,7 +47,8 @@ const story = (inner) => `<!doctype html><html><head><meta charset="utf-8"><styl
 <body><div class="sun"></div><div class="top"></div>${inner}<div style="position:absolute;left:0;right:0;bottom:150px;text-align:center"><span class="mono" style="font-size:26px;color:rgba(255,255,255,.62)">@operacaoaprovacaoconcursos</span></div></body></html>`;
 const BD = (n) => `<div class="w mono red" style="top:280px;font-size:32px">// ${n}</div>`;
 const C = (inner) => `<div class="w" style="top:360px;display:flex;flex-direction:column;gap:60px">${inner}</div>`;
-const SPACE = (t, h = 230) => `<div style="height:${h}px;border:4px dashed rgba(255,255,255,.3);border-radius:22px;display:flex;align-items:center;justify-content:center" class="mono"><span style="font-size:24px;color:rgba(255,255,255,.4)">${t}</span></div>`;
+// espaço livre (sem moldura) para a figurinha do Instagram: cada figurinha tem tamanho próprio
+const SPACE = (t, h = 230) => `<div style="height:${Math.max(h, 420)}px"></div>`;
 const T = (n) => `<div class="pg">${n}/9</div>`;
 const K = (n) => `<div class="w mono red" style="top:110px;font-size:26px">// ${n}</div>`;
 const DEG = ["Tabuada + 4 operações", "Frações", "Porcentagem", "Razão e proporção", "Regra de três", "Equação do 1º grau"];
