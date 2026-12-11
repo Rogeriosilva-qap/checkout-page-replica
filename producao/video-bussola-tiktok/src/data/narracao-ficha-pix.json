@@ -1,0 +1,814 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "e": {
+   "arquivo": "voz-ficha-pix/final/e.wav",
+   "duracao": 7.651,
+   "texto": "No roubo, o criminoso pega a coisa. Na extorsão, ele obriga a vítima a colaborar: entregar a senha, fazer o PIX. Sem a vítima agir, o dinheiro não sai.",
+   "palavras": [
+    {
+     "text": "No",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "roubo,",
+     "start": 0.174,
+     "end": 0.522
+    },
+    {
+     "text": "o",
+     "start": 0.604,
+     "end": 0.662
+    },
+    {
+     "text": "criminoso",
+     "start": 0.697,
+     "end": 1.057
+    },
+    {
+     "text": "pega",
+     "start": 1.091,
+     "end": 1.265
+    },
+    {
+     "text": "a",
+     "start": 1.289,
+     "end": 1.312
+    },
+    {
+     "text": "coisa.",
+     "start": 1.347,
+     "end": 1.692
+    },
+    {
+     "text": "Na",
+     "start": 1.784,
+     "end": 1.888
+    },
+    {
+     "text": "extorsão,",
+     "start": 1.923,
+     "end": 2.508
+    },
+    {
+     "text": "ele",
+     "start": 2.582,
+     "end": 2.721
+    },
+    {
+     "text": "obriga",
+     "start": 2.756,
+     "end": 3.023
+    },
+    {
+     "text": "a",
+     "start": 3.046,
+     "end": 3.069
+    },
+    {
+     "text": "vítima",
+     "start": 3.104,
+     "end": 3.371
+    },
+    {
+     "text": "a",
+     "start": 3.394,
+     "end": 3.418
+    },
+    {
+     "text": "colaborar:",
+     "start": 3.453,
+     "end": 4.017
+    },
+    {
+     "text": "entregar",
+     "start": 4.075,
+     "end": 4.459
+    },
+    {
+     "text": "a",
+     "start": 4.493,
+     "end": 4.517
+    },
+    {
+     "text": "senha,",
+     "start": 4.563,
+     "end": 4.939
+    },
+    {
+     "text": "fazer",
+     "start": 5.001,
+     "end": 5.233
+    },
+    {
+     "text": "o",
+     "start": 5.268,
+     "end": 5.292
+    },
+    {
+     "text": "PIX.",
+     "start": 5.326,
+     "end": 5.73
+    },
+    {
+     "text": "Sem",
+     "start": 5.838,
+     "end": 6.024
+    },
+    {
+     "text": "a",
+     "start": 6.07,
+     "end": 6.094
+    },
+    {
+     "text": "vítima",
+     "start": 6.128,
+     "end": 6.384
+    },
+    {
+     "text": "agir,",
+     "start": 6.407,
+     "end": 6.793
+    },
+    {
+     "text": "o",
+     "start": 6.857,
+     "end": 6.927
+    },
+    {
+     "text": "dinheiro",
+     "start": 6.961,
+     "end": 7.228
+    },
+    {
+     "text": "não",
+     "start": 7.263,
+     "end": 7.379
+    },
+    {
+     "text": "sai.",
+     "start": 7.414,
+     "end": 7.651
+    }
+   ]
+  },
+  "fc": {
+   "arquivo": "voz-ficha-pix/final/fc.wav",
+   "duracao": 7.477,
+   "texto": "Se você tivesse revisado a ficha tática de crimes contra o patrimônio, não errava essa. Tá aqui: roubo e extorsão lado a lado, com a diferença destacada.",
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "você",
+     "start": 0.093,
+     "end": 0.232
+    },
+    {
+     "text": "tivesse",
+     "start": 0.279,
+     "end": 0.569
+    },
+    {
+     "text": "revisado",
+     "start": 0.604,
+     "end": 0.94
+    },
+    {
+     "text": "a",
+     "start": 0.964,
+     "end": 0.987
+    },
+    {
+     "text": "ficha",
+     "start": 1.022,
+     "end": 1.265
+    },
+    {
+     "text": "tática",
+     "start": 1.324,
+     "end": 1.649
+    },
+    {
+     "text": "de",
+     "start": 1.683,
+     "end": 1.741
+    },
+    {
+     "text": "crimes",
+     "start": 1.776,
+     "end": 2.09
+    },
+    {
+     "text": "contra",
+     "start": 2.206,
+     "end": 2.554
+    },
+    {
+     "text": "o",
+     "start": 2.589,
+     "end": 2.612
+    },
+    {
+     "text": "patrimônio,",
+     "start": 2.647,
+     "end": 3.215
+    },
+    {
+     "text": "não",
+     "start": 3.284,
+     "end": 3.4
+    },
+    {
+     "text": "errava",
+     "start": 3.435,
+     "end": 3.702
+    },
+    {
+     "text": "essa.",
+     "start": 3.748,
+     "end": 4.01
+    },
+    {
+     "text": "Tá",
+     "start": 4.063,
+     "end": 4.191
+    },
+    {
+     "text": "aqui:",
+     "start": 4.214,
+     "end": 4.577
+    },
+    {
+     "text": "roubo",
+     "start": 4.681,
+     "end": 4.995
+    },
+    {
+     "text": "e",
+     "start": 5.041,
+     "end": 5.157
+    },
+    {
+     "text": "extorsão",
+     "start": 5.192,
+     "end": 5.668
+    },
+    {
+     "text": "lado",
+     "start": 5.703,
+     "end": 5.912
+    },
+    {
+     "text": "a",
+     "start": 5.935,
+     "end": 5.958
+    },
+    {
+     "text": "lado,",
+     "start": 5.993,
+     "end": 6.35
+    },
+    {
+     "text": "com",
+     "start": 6.409,
+     "end": 6.513
+    },
+    {
+     "text": "a",
+     "start": 6.56,
+     "end": 6.583
+    },
+    {
+     "text": "diferença",
+     "start": 6.618,
+     "end": 6.966
+    },
+    {
+     "text": "destacada.",
+     "start": 7.001,
+     "end": 7.477
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-ficha-pix/final/fim.wav",
+   "duracao": 5.311,
+   "texto": "Tem ficha tática de cada assunto que cai em concurso policial: mais de cento e setenta. Pra conhecer, o link tá na bio.",
+   "palavras": [
+    {
+     "text": "Tem",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "ficha",
+     "start": 0.174,
+     "end": 0.372
+    },
+    {
+     "text": "tática",
+     "start": 0.43,
+     "end": 0.708
+    },
+    {
+     "text": "de",
+     "start": 0.743,
+     "end": 0.801
+    },
+    {
+     "text": "cada",
+     "start": 0.836,
+     "end": 1.022
+    },
+    {
+     "text": "assunto",
+     "start": 1.045,
+     "end": 1.405
+    },
+    {
+     "text": "que",
+     "start": 1.44,
+     "end": 1.521
+    },
+    {
+     "text": "cai",
+     "start": 1.556,
+     "end": 1.672
+    },
+    {
+     "text": "em",
+     "start": 1.695,
+     "end": 1.741
+    },
+    {
+     "text": "concurso",
+     "start": 1.776,
+     "end": 2.055
+    },
+    {
+     "text": "policial:",
+     "start": 2.09,
+     "end": 2.555
+    },
+    {
+     "text": "mais",
+     "start": 2.652,
+     "end": 2.815
+    },
+    {
+     "text": "de",
+     "start": 2.838,
+     "end": 2.896
+    },
+    {
+     "text": "cento",
+     "start": 2.942,
+     "end": 3.198
+    },
+    {
+     "text": "e",
+     "start": 3.221,
+     "end": 3.244
+    },
+    {
+     "text": "setenta.",
+     "start": 3.279,
+     "end": 3.712
+    },
+    {
+     "text": "Pra",
+     "start": 3.77,
+     "end": 3.909
+    },
+    {
+     "text": "conhecer,",
+     "start": 3.944,
+     "end": 4.49
+    },
+    {
+     "text": "o",
+     "start": 4.603,
+     "end": 4.673
+    },
+    {
+     "text": "link",
+     "start": 4.719,
+     "end": 4.859
+    },
+    {
+     "text": "tá",
+     "start": 4.917,
+     "end": 4.986
+    },
+    {
+     "text": "na",
+     "start": 5.021,
+     "end": 5.079
+    },
+    {
+     "text": "bio.",
+     "start": 5.126,
+     "end": 5.312
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-ficha-pix/final/h.wav",
+   "duracao": 2.807,
+   "texto": "Questão de prova policial que derruba muita gente. Você acertaria?",
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "de",
+     "start": 0.313,
+     "end": 0.372
+    },
+    {
+     "text": "prova",
+     "start": 0.418,
+     "end": 0.615
+    },
+    {
+     "text": "policial",
+     "start": 0.65,
+     "end": 0.94
+    },
+    {
+     "text": "que",
+     "start": 0.975,
+     "end": 1.045
+    },
+    {
+     "text": "derruba",
+     "start": 1.068,
+     "end": 1.324
+    },
+    {
+     "text": "muita",
+     "start": 1.358,
+     "end": 1.579
+    },
+    {
+     "text": "gente.",
+     "start": 1.614,
+     "end": 1.974
+    },
+    {
+     "text": "Você",
+     "start": 2.11,
+     "end": 2.295
+    },
+    {
+     "text": "acertaria?",
+     "start": 2.319,
+     "end": 2.807
+    }
+   ]
+  },
+  "q": {
+   "arquivo": "voz-ficha-pix/final/q.wav",
+   "duracao": 8.31,
+   "texto": "Um homem aborda uma mulher na rua, com uma faca, e obriga ela a fazer um PIX de mil reais pra conta dele. Qual crime ele cometeu? Furto, roubo, extorsão ou estelionato?",
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "homem",
+     "start": 0.197,
+     "end": 0.348
+    },
+    {
+     "text": "aborda",
+     "start": 0.383,
+     "end": 0.627
+    },
+    {
+     "text": "uma",
+     "start": 0.65,
+     "end": 0.743
+    },
+    {
+     "text": "mulher",
+     "start": 0.778,
+     "end": 0.998
+    },
+    {
+     "text": "na",
+     "start": 1.057,
+     "end": 1.126
+    },
+    {
+     "text": "rua,",
+     "start": 1.173,
+     "end": 1.486
+    },
+    {
+     "text": "com",
+     "start": 1.55,
+     "end": 1.678
+    },
+    {
+     "text": "uma",
+     "start": 1.713,
+     "end": 1.829
+    },
+    {
+     "text": "faca,",
+     "start": 1.887,
+     "end": 2.237
+    },
+    {
+     "text": "e",
+     "start": 2.242,
+     "end": 2.323
+    },
+    {
+     "text": "obriga",
+     "start": 2.358,
+     "end": 2.602
+    },
+    {
+     "text": "ela",
+     "start": 2.625,
+     "end": 2.73
+    },
+    {
+     "text": "a",
+     "start": 2.753,
+     "end": 2.857
+    },
+    {
+     "text": "fazer",
+     "start": 2.915,
+     "end": 3.101
+    },
+    {
+     "text": "um",
+     "start": 3.136,
+     "end": 3.182
+    },
+    {
+     "text": "PIX",
+     "start": 3.252,
+     "end": 3.473
+    },
+    {
+     "text": "de",
+     "start": 3.589,
+     "end": 3.658
+    },
+    {
+     "text": "mil",
+     "start": 3.705,
+     "end": 3.821
+    },
+    {
+     "text": "reais",
+     "start": 3.856,
+     "end": 4.076
+    },
+    {
+     "text": "pra",
+     "start": 4.111,
+     "end": 4.204
+    },
+    {
+     "text": "conta",
+     "start": 4.239,
+     "end": 4.436
+    },
+    {
+     "text": "dele.",
+     "start": 4.483,
+     "end": 4.751
+    },
+    {
+     "text": "Qual",
+     "start": 4.834,
+     "end": 4.974
+    },
+    {
+     "text": "crime",
+     "start": 5.008,
+     "end": 5.183
+    },
+    {
+     "text": "ele",
+     "start": 5.206,
+     "end": 5.287
+    },
+    {
+     "text": "cometeu?",
+     "start": 5.31,
+     "end": 5.783
+    },
+    {
+     "text": "Furto,",
+     "start": 5.888,
+     "end": 6.387
+    },
+    {
+     "text": "roubo,",
+     "start": 6.457,
+     "end": 6.909
+    },
+    {
+     "text": "extorsão",
+     "start": 6.944,
+     "end": 7.583
+    },
+    {
+     "text": "ou",
+     "start": 7.671,
+     "end": 7.788
+    },
+    {
+     "text": "estelionato?",
+     "start": 7.822,
+     "end": 8.31
+    }
+   ]
+  },
+  "r": {
+   "arquivo": "voz-ficha-pix/final/r.wav",
+   "duracao": 2.85,
+   "texto": "Se você marcou roubo, caiu na pegadinha. A resposta é extorsão.",
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "você",
+     "start": 0.104,
+     "end": 0.244
+    },
+    {
+     "text": "marcou",
+     "start": 0.29,
+     "end": 0.511
+    },
+    {
+     "text": "roubo,",
+     "start": 0.546,
+     "end": 0.889
+    },
+    {
+     "text": "caiu",
+     "start": 0.935,
+     "end": 1.133
+    },
+    {
+     "text": "na",
+     "start": 1.167,
+     "end": 1.225
+    },
+    {
+     "text": "pegadinha.",
+     "start": 1.26,
+     "end": 1.678
+    },
+    {
+     "text": "A",
+     "start": 1.725,
+     "end": 1.783
+    },
+    {
+     "text": "resposta",
+     "start": 1.818,
+     "end": 2.259
+    },
+    {
+     "text": "é",
+     "start": 2.294,
+     "end": 2.328
+    },
+    {
+     "text": "extorsão.",
+     "start": 2.398,
+     "end": 2.85
+    }
+   ]
+  },
+  "s": {
+   "arquivo": "voz-ficha-pix/final/s.wav",
+   "duracao": 5.511,
+   "texto": "E mais: a extorsão se consuma mesmo se o dinheiro nem cair na conta. Súmula noventa e seis do STJ.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "mais:",
+     "start": 0.163,
+     "end": 0.571
+    },
+    {
+     "text": "a",
+     "start": 0.646,
+     "end": 0.681
+    },
+    {
+     "text": "extorsão",
+     "start": 0.716,
+     "end": 1.134
+    },
+    {
+     "text": "se",
+     "start": 1.157,
+     "end": 1.215
+    },
+    {
+     "text": "consuma",
+     "start": 1.25,
+     "end": 1.714
+    },
+    {
+     "text": "mesmo",
+     "start": 1.761,
+     "end": 2.063
+    },
+    {
+     "text": "se",
+     "start": 2.097,
+     "end": 2.167
+    },
+    {
+     "text": "o",
+     "start": 2.202,
+     "end": 2.225
+    },
+    {
+     "text": "dinheiro",
+     "start": 2.26,
+     "end": 2.515
+    },
+    {
+     "text": "nem",
+     "start": 2.55,
+     "end": 2.678
+    },
+    {
+     "text": "cair",
+     "start": 2.713,
+     "end": 2.922
+    },
+    {
+     "text": "na",
+     "start": 2.968,
+     "end": 3.038
+    },
+    {
+     "text": "conta.",
+     "start": 3.084,
+     "end": 3.439
+    },
+    {
+     "text": "Súmula",
+     "start": 3.535,
+     "end": 3.86
+    },
+    {
+     "text": "noventa",
+     "start": 3.894,
+     "end": 4.301
+    },
+    {
+     "text": "e",
+     "start": 4.336,
+     "end": 4.359
+    },
+    {
+     "text": "seis",
+     "start": 4.405,
+     "end": 4.684
+    },
+    {
+     "text": "do",
+     "start": 4.73,
+     "end": 4.823
+    },
+    {
+     "text": "STJ.",
+     "start": 4.858,
+     "end": 5.511
+    }
+   ]
+  }
+ }
+}
