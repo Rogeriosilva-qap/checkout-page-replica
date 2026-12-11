@@ -1,0 +1,912 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-base-matematica/h.mp3",
+   "texto": "Você trava em matemática? O problema quase nunca é você. É a base que ficou pra trás.",
+   "velocidade": 1.15,
+   "duracao": 4.415,
+   "fala_fim": 4.365,
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "trava",
+     "start": 0.255,
+     "end": 0.43
+    },
+    {
+     "text": "em",
+     "start": 0.453,
+     "end": 0.499
+    },
+    {
+     "text": "matemática?",
+     "start": 0.522,
+     "end": 1.184
+    },
+    {
+     "text": "O",
+     "start": 1.335,
+     "end": 1.37
+    },
+    {
+     "text": "problema",
+     "start": 1.428,
+     "end": 1.73
+    },
+    {
+     "text": "quase",
+     "start": 1.765,
+     "end": 1.962
+    },
+    {
+     "text": "nunca",
+     "start": 1.997,
+     "end": 2.159
+    },
+    {
+     "text": "é",
+     "start": 2.183,
+     "end": 2.206
+    },
+    {
+     "text": "você.",
+     "start": 2.241,
+     "end": 2.647
+    },
+    {
+     "text": "É",
+     "start": 3.03,
+     "end": 3.088
+    },
+    {
+     "text": "a",
+     "start": 3.146,
+     "end": 3.17
+    },
+    {
+     "text": "base",
+     "start": 3.216,
+     "end": 3.425
+    },
+    {
+     "text": "que",
+     "start": 3.46,
+     "end": 3.529
+    },
+    {
+     "text": "ficou",
+     "start": 3.564,
+     "end": 3.738
+    },
+    {
+     "text": "pra",
+     "start": 3.773,
+     "end": 3.889
+    },
+    {
+     "text": "trás.",
+     "start": 3.924,
+     "end": 4.365
+    }
+   ]
+  },
+  "b1": {
+   "arquivo": "voz-base-matematica/b1.mp3",
+   "texto": "Então, antes de abrir o edital, sobe essa escada: tabuada e as quatro operações, depois frações, porcentagem, razão e proporção, regra de três e equação do primeiro grau.",
+   "velocidade": 1.15,
+   "duracao": 11.128,
+   "fala_fim": 11.099,
+   "palavras": [
+    {
+     "text": "Então,",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "antes",
+     "start": 0.476,
+     "end": 0.72
+    },
+    {
+     "text": "de",
+     "start": 0.755,
+     "end": 0.813
+    },
+    {
+     "text": "abrir",
+     "start": 0.848,
+     "end": 1.068
+    },
+    {
+     "text": "o",
+     "start": 1.103,
+     "end": 1.138
+    },
+    {
+     "text": "edital,",
+     "start": 1.173,
+     "end": 1.73
+    },
+    {
+     "text": "sobe",
+     "start": 1.974,
+     "end": 2.241
+    },
+    {
+     "text": "essa",
+     "start": 2.264,
+     "end": 2.38
+    },
+    {
+     "text": "escada:",
+     "start": 2.403,
+     "end": 2.891
+    },
+    {
+     "text": "tabuada",
+     "start": 3.228,
+     "end": 3.692
+    },
+    {
+     "text": "e",
+     "start": 3.82,
+     "end": 3.936
+    },
+    {
+     "text": "as",
+     "start": 3.982,
+     "end": 4.052
+    },
+    {
+     "text": "quatro",
+     "start": 4.11,
+     "end": 4.354
+    },
+    {
+     "text": "operações,",
+     "start": 4.377,
+     "end": 5.062
+    },
+    {
+     "text": "depois",
+     "start": 5.143,
+     "end": 5.41
+    },
+    {
+     "text": "frações,",
+     "start": 5.468,
+     "end": 6.084
+    },
+    {
+     "text": "porcentagem,",
+     "start": 6.362,
+     "end": 7.14
+    },
+    {
+     "text": "razão",
+     "start": 7.175,
+     "end": 7.546
+    },
+    {
+     "text": "e",
+     "start": 7.593,
+     "end": 7.616
+    },
+    {
+     "text": "proporção,",
+     "start": 7.651,
+     "end": 8.371
+    },
+    {
+     "text": "regra",
+     "start": 8.649,
+     "end": 8.905
+    },
+    {
+     "text": "de",
+     "start": 8.94,
+     "end": 9.009
+    },
+    {
+     "text": "três",
+     "start": 9.056,
+     "end": 9.404
+    },
+    {
+     "text": "e",
+     "start": 9.509,
+     "end": 9.636
+    },
+    {
+     "text": "equação",
+     "start": 9.671,
+     "end": 9.996
+    },
+    {
+     "text": "do",
+     "start": 10.019,
+     "end": 10.066
+    },
+    {
+     "text": "primeiro",
+     "start": 10.101,
+     "end": 10.368
+    },
+    {
+     "text": "grau.",
+     "start": 10.403,
+     "end": 11.099
+    }
+   ]
+  },
+  "b2": {
+   "arquivo": "voz-base-matematica/b2.mp3",
+   "texto": "Um degrau depende do outro: porcentagem é fração, e regra de três é proporção. Pulou degrau, trava.",
+   "velocidade": 1.15,
+   "duracao": 6.87,
+   "fala_fim": 6.827,
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "degrau",
+     "start": 0.128,
+     "end": 0.348
+    },
+    {
+     "text": "depende",
+     "start": 0.383,
+     "end": 0.639
+    },
+    {
+     "text": "do",
+     "start": 0.673,
+     "end": 0.731
+    },
+    {
+     "text": "outro:",
+     "start": 0.813,
+     "end": 1.115
+    },
+    {
+     "text": "porcentagem",
+     "start": 1.498,
+     "end": 2.078
+    },
+    {
+     "text": "é",
+     "start": 2.183,
+     "end": 2.241
+    },
+    {
+     "text": "fração,",
+     "start": 2.299,
+     "end": 2.81
+    },
+    {
+     "text": "e",
+     "start": 3.251,
+     "end": 3.355
+    },
+    {
+     "text": "regra",
+     "start": 3.413,
+     "end": 3.634
+    },
+    {
+     "text": "de",
+     "start": 3.669,
+     "end": 3.738
+    },
+    {
+     "text": "três",
+     "start": 3.785,
+     "end": 4.133
+    },
+    {
+     "text": "é",
+     "start": 4.284,
+     "end": 4.354
+    },
+    {
+     "text": "proporção.",
+     "start": 4.4,
+     "end": 4.969
+    },
+    {
+     "text": "Pulou",
+     "start": 5.248,
+     "end": 5.445
+    },
+    {
+     "text": "degrau,",
+     "start": 5.48,
+     "end": 5.933
+    },
+    {
+     "text": "trava.",
+     "start": 6.084,
+     "end": 6.827
+    }
+   ]
+  },
+  "m1": {
+   "arquivo": "voz-base-matematica/m1.mp3",
+   "texto": "Agora, como estudar. Primeiro, acompanha um exemplo resolvido passo a passo. Depois, fecha e resolve um parecido sem olhar.",
+   "velocidade": 1.15,
+   "duracao": 7.471,
+   "fala_fim": 7.43,
+   "palavras": [
+    {
+     "text": "Agora,",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "como",
+     "start": 0.441,
+     "end": 0.627
+    },
+    {
+     "text": "estudar.",
+     "start": 0.65,
+     "end": 1.126
+    },
+    {
+     "text": "Primeiro,",
+     "start": 1.567,
+     "end": 2.055
+    },
+    {
+     "text": "acompanha",
+     "start": 2.101,
+     "end": 2.612
+    },
+    {
+     "text": "um",
+     "start": 2.635,
+     "end": 2.682
+    },
+    {
+     "text": "exemplo",
+     "start": 2.74,
+     "end": 3.03
+    },
+    {
+     "text": "resolvido",
+     "start": 3.065,
+     "end": 3.518
+    },
+    {
+     "text": "passo",
+     "start": 3.576,
+     "end": 3.82
+    },
+    {
+     "text": "a",
+     "start": 3.855,
+     "end": 3.878
+    },
+    {
+     "text": "passo.",
+     "start": 3.913,
+     "end": 4.342
+    },
+    {
+     "text": "Depois,",
+     "start": 4.679,
+     "end": 5.143
+    },
+    {
+     "text": "fecha",
+     "start": 5.19,
+     "end": 5.492
+    },
+    {
+     "text": "e",
+     "start": 5.515,
+     "end": 5.538
+    },
+    {
+     "text": "resolve",
+     "start": 5.573,
+     "end": 5.851
+    },
+    {
+     "text": "um",
+     "start": 5.875,
+     "end": 5.921
+    },
+    {
+     "text": "parecido",
+     "start": 5.956,
+     "end": 6.42
+    },
+    {
+     "text": "sem",
+     "start": 6.478,
+     "end": 6.653
+    },
+    {
+     "text": "olhar.",
+     "start": 6.711,
+     "end": 7.43
+    }
+   ]
+  },
+  "m2": {
+   "arquivo": "voz-base-matematica/m2.mp3",
+   "texto": "Estuda pouco, mas todo dia: vinte minutos por dia rendem mais que três horas só no domingo.",
+   "velocidade": 1.15,
+   "duracao": 5.747,
+   "fala_fim": 5.712,
+   "palavras": [
+    {
+     "text": "Estuda",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "pouco,",
+     "start": 0.43,
+     "end": 0.708
+    },
+    {
+     "text": "mas",
+     "start": 0.731,
+     "end": 0.848
+    },
+    {
+     "text": "todo",
+     "start": 0.894,
+     "end": 1.08
+    },
+    {
+     "text": "dia:",
+     "start": 1.115,
+     "end": 1.416
+    },
+    {
+     "text": "vinte",
+     "start": 1.8,
+     "end": 2.02
+    },
+    {
+     "text": "minutos",
+     "start": 2.055,
+     "end": 2.31
+    },
+    {
+     "text": "por",
+     "start": 2.357,
+     "end": 2.473
+    },
+    {
+     "text": "dia",
+     "start": 2.519,
+     "end": 2.81
+    },
+    {
+     "text": "rendem",
+     "start": 3.146,
+     "end": 3.402
+    },
+    {
+     "text": "mais",
+     "start": 3.46,
+     "end": 3.646
+    },
+    {
+     "text": "que",
+     "start": 3.68,
+     "end": 3.773
+    },
+    {
+     "text": "três",
+     "start": 3.82,
+     "end": 4.017
+    },
+    {
+     "text": "horas",
+     "start": 4.075,
+     "end": 4.377
+    },
+    {
+     "text": "só",
+     "start": 4.505,
+     "end": 4.679
+    },
+    {
+     "text": "no",
+     "start": 4.725,
+     "end": 4.783
+    },
+    {
+     "text": "domingo.",
+     "start": 4.818,
+     "end": 5.712
+    }
+   ]
+  },
+  "m3": {
+   "arquivo": "voz-base-matematica/m3.mp3",
+   "texto": "Quando já conhecer os tipos de questão, mistura. Estudos com alunos mostram que misturar ajuda a escolher o método certo na hora da prova.",
+   "velocidade": 1.15,
+   "duracao": 7.706,
+   "fala_fim": 7.663,
+   "palavras": [
+    {
+     "text": "Quando",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "já",
+     "start": 0.255,
+     "end": 0.325
+    },
+    {
+     "text": "conhecer",
+     "start": 0.36,
+     "end": 0.65
+    },
+    {
+     "text": "os",
+     "start": 0.685,
+     "end": 0.731
+    },
+    {
+     "text": "tipos",
+     "start": 0.766,
+     "end": 0.998
+    },
+    {
+     "text": "de",
+     "start": 1.022,
+     "end": 1.068
+    },
+    {
+     "text": "questão,",
+     "start": 1.103,
+     "end": 1.625
+    },
+    {
+     "text": "mistura.",
+     "start": 1.904,
+     "end": 2.415
+    },
+    {
+     "text": "Estudos",
+     "start": 2.937,
+     "end": 3.297
+    },
+    {
+     "text": "com",
+     "start": 3.332,
+     "end": 3.425
+    },
+    {
+     "text": "alunos",
+     "start": 3.46,
+     "end": 3.808
+    },
+    {
+     "text": "mostram",
+     "start": 3.878,
+     "end": 4.249
+    },
+    {
+     "text": "que",
+     "start": 4.284,
+     "end": 4.354
+    },
+    {
+     "text": "misturar",
+     "start": 4.389,
+     "end": 4.818
+    },
+    {
+     "text": "ajuda",
+     "start": 4.865,
+     "end": 5.213
+    },
+    {
+     "text": "a",
+     "start": 5.236,
+     "end": 5.271
+    },
+    {
+     "text": "escolher",
+     "start": 5.306,
+     "end": 5.654
+    },
+    {
+     "text": "o",
+     "start": 5.7,
+     "end": 5.724
+    },
+    {
+     "text": "método",
+     "start": 5.759,
+     "end": 6.049
+    },
+    {
+     "text": "certo",
+     "start": 6.095,
+     "end": 6.409
+    },
+    {
+     "text": "na",
+     "start": 6.444,
+     "end": 6.502
+    },
+    {
+     "text": "hora",
+     "start": 6.536,
+     "end": 6.676
+    },
+    {
+     "text": "da",
+     "start": 6.711,
+     "end": 6.769
+    },
+    {
+     "text": "prova.",
+     "start": 6.803,
+     "end": 7.663
+    }
+   ]
+  },
+  "m4": {
+   "arquivo": "voz-base-matematica/m4.mp3",
+   "texto": "E se o nervoso dá branco: antes do simulado, escreve dois minutos sobre o que te preocupa. Numa pesquisa, isso ajudou alunos ansiosos.",
+   "velocidade": 1.15,
+   "duracao": 8.176,
+   "fala_fim": 8.127,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "se",
+     "start": 0.139,
+     "end": 0.197
+    },
+    {
+     "text": "o",
+     "start": 0.221,
+     "end": 0.244
+    },
+    {
+     "text": "nervoso",
+     "start": 0.279,
+     "end": 0.592
+    },
+    {
+     "text": "dá",
+     "start": 0.627,
+     "end": 0.697
+    },
+    {
+     "text": "branco:",
+     "start": 0.743,
+     "end": 1.173
+    },
+    {
+     "text": "antes",
+     "start": 1.509,
+     "end": 1.695
+    },
+    {
+     "text": "do",
+     "start": 1.753,
+     "end": 1.823
+    },
+    {
+     "text": "simulado,",
+     "start": 1.858,
+     "end": 2.485
+    },
+    {
+     "text": "escreve",
+     "start": 2.635,
+     "end": 3.123
+    },
+    {
+     "text": "dois",
+     "start": 3.181,
+     "end": 3.379
+    },
+    {
+     "text": "minutos",
+     "start": 3.425,
+     "end": 3.831
+    },
+    {
+     "text": "sobre",
+     "start": 3.982,
+     "end": 4.238
+    },
+    {
+     "text": "o",
+     "start": 4.261,
+     "end": 4.284
+    },
+    {
+     "text": "que",
+     "start": 4.331,
+     "end": 4.423
+    },
+    {
+     "text": "te",
+     "start": 4.458,
+     "end": 4.528
+    },
+    {
+     "text": "preocupa.",
+     "start": 4.563,
+     "end": 5.05
+    },
+    {
+     "text": "Numa",
+     "start": 5.573,
+     "end": 5.735
+    },
+    {
+     "text": "pesquisa,",
+     "start": 5.77,
+     "end": 6.339
+    },
+    {
+     "text": "isso",
+     "start": 6.49,
+     "end": 6.653
+    },
+    {
+     "text": "ajudou",
+     "start": 6.687,
+     "end": 6.92
+    },
+    {
+     "text": "alunos",
+     "start": 6.954,
+     "end": 7.198
+    },
+    {
+     "text": "ansiosos.",
+     "start": 7.245,
+     "end": 8.127
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-base-matematica/fim.mp3",
+   "texto": "Salva esse vídeo e começa hoje pelo primeiro degrau. Pra treinar com questões no padrão da prova, o link tá na bio.",
+   "velocidade": 1.15,
+   "duracao": 5.695,
+   "fala_fim": 5.666,
+   "palavras": [
+    {
+     "text": "Salva",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "text": "esse",
+     "start": 0.325,
+     "end": 0.453
+    },
+    {
+     "text": "vídeo",
+     "start": 0.511,
+     "end": 0.801
+    },
+    {
+     "text": "e",
+     "start": 0.871,
+     "end": 0.894
+    },
+    {
+     "text": "começa",
+     "start": 0.929,
+     "end": 1.231
+    },
+    {
+     "text": "hoje",
+     "start": 1.265,
+     "end": 1.416
+    },
+    {
+     "text": "pelo",
+     "start": 1.451,
+     "end": 1.591
+    },
+    {
+     "text": "primeiro",
+     "start": 1.625,
+     "end": 1.892
+    },
+    {
+     "text": "degrau.",
+     "start": 1.927,
+     "end": 2.334
+    },
+    {
+     "text": "Pra",
+     "start": 2.717,
+     "end": 2.821
+    },
+    {
+     "text": "treinar",
+     "start": 2.856,
+     "end": 3.1
+    },
+    {
+     "text": "com",
+     "start": 3.135,
+     "end": 3.228
+    },
+    {
+     "text": "questões",
+     "start": 3.262,
+     "end": 3.587
+    },
+    {
+     "text": "no",
+     "start": 3.622,
+     "end": 3.669
+    },
+    {
+     "text": "padrão",
+     "start": 3.704,
+     "end": 3.947
+    },
+    {
+     "text": "da",
+     "start": 3.982,
+     "end": 4.04
+    },
+    {
+     "text": "prova,",
+     "start": 4.087,
+     "end": 4.493
+    },
+    {
+     "text": "o",
+     "start": 4.679,
+     "end": 4.737
+    },
+    {
+     "text": "link",
+     "start": 4.772,
+     "end": 4.911
+    },
+    {
+     "text": "tá",
+     "start": 4.957,
+     "end": 5.027
+    },
+    {
+     "text": "na",
+     "start": 5.062,
+     "end": 5.12
+    },
+    {
+     "text": "bio.",
+     "start": 5.166,
+     "end": 5.666
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
