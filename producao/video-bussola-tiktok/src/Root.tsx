@@ -37,6 +37,7 @@ import { CapaQuizGoianiaP1, QuizGoianiaP1Video, TOTAL_QUIZ_GOIANIA_P1 } from "./
 import { CapaQuizGoianiaP2, QuizGoianiaP2Video, TOTAL_QUIZ_GOIANIA_P2 } from "./quiz/QuizGoianiaP2";
 import { CapaQuizCasosFolha, QuizCasosFolhaVideo, TOTAL_QUIZ_CASOS } from "./quiz/QuizCasosFolha";
 import { BaseMatematicaVideo, CapaBaseMatematica, TOTAL_BASE_MAT } from "./matematica/BaseMatematica";
+import { POVS, povComponent } from "./pov/PovConcurseiro";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
 import { CapaTrindade, TOTAL_TRINDADE, TOTAL_TRINDADE_GRUPO, TrindadeGrupoVideo, TrindadeVideo } from "./trindade/Trindade";
 import { CapaTudoEmUm, TOTAL_TUDO, TudoEmUmVideo } from "./tudo/TudoEmUm";
@@ -119,6 +120,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaQuizCasos" component={CapaQuizCasosFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="BaseMatematica" component={BaseMatematicaVideo} durationInFrames={TOTAL_BASE_MAT} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaBaseMatematica" component={CapaBaseMatematica} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      {POVS.map((p) => <Composition key={p.id} id={p.id} component={povComponent(p.id)} durationInFrames={p.frames} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="MacetesRedacao" component={MacetesRedacaoVideo} durationInFrames={TOTAL_MACETES_RED} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaMacetesRedacao" component={CapaMacetesRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="Trindade" component={TrindadeVideo} durationInFrames={TOTAL_TRINDADE} fps={FPS} width={WIDTH} height={HEIGHT} />
