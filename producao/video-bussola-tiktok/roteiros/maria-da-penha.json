@@ -1,0 +1,16 @@
+[
+ ["h", "Lei Maria da Penha: cinco questões que derrubam muita gente. Conta quantas você acerta."],
+ ["q1", "Primeira. Ana namorou Pedro por dois anos, mas eles nunca moraram juntos. Depois do término, Pedro agride Ana. Aplica a Lei Maria da Penha? A: não, precisa morar junto. B: sim, independe de morar junto. C: só se tiverem filhos. D: só se forem casados."],
+ ["r1", "Letra B! A lei vale pra qualquer relação íntima de afeto, mesmo sem morar junto. É a Súmula seiscentos do STJ."],
+ ["rap", "Agora, certo ou errado. Rapidinho!"],
+ ["q2", "Na Lei Maria da Penha, o agressor tem que ser homem. Certo ou errado?"],
+ ["r2", "Errado! A vítima é sempre mulher, mas o agressor pode ser homem ou mulher. Uma filha que agride a mãe, por exemplo."],
+ ["q3", "Em cidade que não é sede de comarca, e sem delegado disponível, o policial pode afastar o agressor do lar. Certo ou errado?"],
+ ["r3", "Certo! E o juiz tem que ser comunicado em até vinte e quatro horas."],
+ ["q4", "Preso em flagrante por descumprir medida protetiva, o delegado pode dar fiança. Certo ou errado?"],
+ ["r4", "Errado! Nesse caso, só o juiz pode conceder fiança."],
+ ["q5", "Lesão corporal leve contra a mulher, no ambiente doméstico, admite transação penal. Certo ou errado?"],
+ ["r5", "Errado! Nos crimes da Maria da Penha não se aplica a Lei nove mil e noventa e nove: nada de transação penal, nem suspensão do processo."],
+ ["fc", "Tudo isso tá na ficha tática de Lei Maria da Penha. Revisou ela, não erra nenhuma dessas."],
+ ["fim", "Quantas você acertou? Comenta aí. Segue o perfil pra mais questões. E pra conhecer as fichas táticas, o link tá na bio."]
+]

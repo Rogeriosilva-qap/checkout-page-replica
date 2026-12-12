@@ -1,0 +1,1441 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-maria-da-penha/h.mp3",
+   "texto": "Lei Maria da Penha: cinco questões que derrubam muita gente. Conta quantas você acerta.",
+   "velocidade": 1.15,
+   "duracao": 5.016,
+   "fala_fim": 4.969,
+   "palavras": [
+    {
+     "text": "Lei",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "Maria",
+     "start": 0.221,
+     "end": 0.406
+    },
+    {
+     "text": "da",
+     "start": 0.441,
+     "end": 0.511
+    },
+    {
+     "text": "Penha:",
+     "start": 0.569,
+     "end": 0.917
+    },
+    {
+     "text": "cinco",
+     "start": 1.068,
+     "end": 1.3
+    },
+    {
+     "text": "questões",
+     "start": 1.335,
+     "end": 1.66
+    },
+    {
+     "text": "que",
+     "start": 1.695,
+     "end": 1.765
+    },
+    {
+     "text": "derrubam",
+     "start": 1.8,
+     "end": 2.09
+    },
+    {
+     "text": "muita",
+     "start": 2.136,
+     "end": 2.403
+    },
+    {
+     "text": "gente.",
+     "start": 2.438,
+     "end": 2.81
+    },
+    {
+     "text": "Conta",
+     "start": 3.088,
+     "end": 3.332
+    },
+    {
+     "text": "quantas",
+     "start": 3.367,
+     "end": 3.599
+    },
+    {
+     "text": "você",
+     "start": 3.634,
+     "end": 3.773
+    },
+    {
+     "text": "acerta.",
+     "start": 3.82,
+     "end": 4.969
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-maria-da-penha/q1.mp3",
+   "texto": "Primeira. Ana namorou Pedro por dois anos, mas eles nunca moraram juntos. Depois do término, Pedro agride Ana. Aplica a Lei Maria da Penha? A: não, precisa morar junto. B: sim, independe de morar junto. C: só se tiverem filhos. D: só se forem casados.",
+   "velocidade": 1.15,
+   "duracao": 17.032,
+   "fala_fim": 16.997,
+   "palavras": [
+    {
+     "text": "Primeira.",
+     "start": 0.0,
+     "end": 0.511
+    },
+    {
+     "text": "Ana",
+     "start": 0.662,
+     "end": 0.848
+    },
+    {
+     "text": "namorou",
+     "start": 0.882,
+     "end": 1.126
+    },
+    {
+     "text": "Pedro",
+     "start": 1.184,
+     "end": 1.405
+    },
+    {
+     "text": "por",
+     "start": 1.44,
+     "end": 1.544
+    },
+    {
+     "text": "dois",
+     "start": 1.591,
+     "end": 1.776
+    },
+    {
+     "text": "anos,",
+     "start": 1.834,
+     "end": 2.02
+    },
+    {
+     "text": "mas",
+     "start": 2.055,
+     "end": 2.171
+    },
+    {
+     "text": "eles",
+     "start": 2.218,
+     "end": 2.345
+    },
+    {
+     "text": "nunca",
+     "start": 2.392,
+     "end": 2.577
+    },
+    {
+     "text": "moraram",
+     "start": 2.612,
+     "end": 2.891
+    },
+    {
+     "text": "juntos.",
+     "start": 2.926,
+     "end": 3.379
+    },
+    {
+     "text": "Depois",
+     "start": 3.715,
+     "end": 3.959
+    },
+    {
+     "text": "do",
+     "start": 3.982,
+     "end": 4.04
+    },
+    {
+     "text": "término,",
+     "start": 4.087,
+     "end": 4.551
+    },
+    {
+     "text": "Pedro",
+     "start": 4.737,
+     "end": 5.016
+    },
+    {
+     "text": "agride",
+     "start": 5.039,
+     "end": 5.317
+    },
+    {
+     "text": "Ana.",
+     "start": 5.352,
+     "end": 5.654
+    },
+    {
+     "text": "Aplica",
+     "start": 6.478,
+     "end": 6.838
+    },
+    {
+     "text": "a",
+     "start": 6.861,
+     "end": 6.885
+    },
+    {
+     "text": "Lei",
+     "start": 6.92,
+     "end": 7.024
+    },
+    {
+     "text": "Maria",
+     "start": 7.059,
+     "end": 7.233
+    },
+    {
+     "text": "da",
+     "start": 7.268,
+     "end": 7.338
+    },
+    {
+     "text": "Penha?",
+     "start": 7.372,
+     "end": 7.802
+    },
+    {
+     "text": "A:",
+     "start": 8.766,
+     "end": 9.102
+    },
+    {
+     "text": "não,",
+     "start": 9.346,
+     "end": 9.636
+    },
+    {
+     "text": "precisa",
+     "start": 9.718,
+     "end": 10.008
+    },
+    {
+     "text": "morar",
+     "start": 10.043,
+     "end": 10.217
+    },
+    {
+     "text": "junto.",
+     "start": 10.275,
+     "end": 10.67
+    },
+    {
+     "text": "B:",
+     "start": 10.948,
+     "end": 11.215
+    },
+    {
+     "text": "sim,",
+     "start": 11.366,
+     "end": 11.691
+    },
+    {
+     "text": "independe",
+     "start": 11.749,
+     "end": 12.121
+    },
+    {
+     "text": "de",
+     "start": 12.156,
+     "end": 12.202
+    },
+    {
+     "text": "morar",
+     "start": 12.237,
+     "end": 12.411
+    },
+    {
+     "text": "junto.",
+     "start": 12.458,
+     "end": 12.829
+    },
+    {
+     "text": "C:",
+     "start": 13.433,
+     "end": 13.862
+    },
+    {
+     "text": "só",
+     "start": 14.048,
+     "end": 14.164
+    },
+    {
+     "text": "se",
+     "start": 14.199,
+     "end": 14.257
+    },
+    {
+     "text": "tiverem",
+     "start": 14.292,
+     "end": 14.536
+    },
+    {
+     "text": "filhos.",
+     "start": 14.582,
+     "end": 15.012
+    },
+    {
+     "text": "D:",
+     "start": 15.453,
+     "end": 15.743
+    },
+    {
+     "text": "só",
+     "start": 16.08,
+     "end": 16.184
+    },
+    {
+     "text": "se",
+     "start": 16.219,
+     "end": 16.277
+    },
+    {
+     "text": "forem",
+     "start": 16.312,
+     "end": 16.463
+    },
+    {
+     "text": "casados.",
+     "start": 16.498,
+     "end": 16.997
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-maria-da-penha/r1.mp3",
+   "texto": "Letra B! A lei vale pra qualquer relação íntima de afeto, mesmo sem morar junto. É a Súmula seiscentos do STJ.",
+   "velocidade": 1.15,
+   "duracao": 7.367,
+   "fala_fim": 7.338,
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "B!",
+     "start": 0.302,
+     "end": 0.557
+    },
+    {
+     "text": "A",
+     "start": 1.161,
+     "end": 1.219
+    },
+    {
+     "text": "lei",
+     "start": 1.289,
+     "end": 1.405
+    },
+    {
+     "text": "vale",
+     "start": 1.463,
+     "end": 1.683
+    },
+    {
+     "text": "pra",
+     "start": 1.718,
+     "end": 1.823
+    },
+    {
+     "text": "qualquer",
+     "start": 1.858,
+     "end": 2.125
+    },
+    {
+     "text": "relação",
+     "start": 2.171,
+     "end": 2.496
+    },
+    {
+     "text": "íntima",
+     "start": 2.543,
+     "end": 2.786
+    },
+    {
+     "text": "de",
+     "start": 2.821,
+     "end": 2.879
+    },
+    {
+     "text": "afeto,",
+     "start": 2.914,
+     "end": 3.274
+    },
+    {
+     "text": "mesmo",
+     "start": 3.309,
+     "end": 3.611
+    },
+    {
+     "text": "sem",
+     "start": 3.634,
+     "end": 3.762
+    },
+    {
+     "text": "morar",
+     "start": 3.785,
+     "end": 3.971
+    },
+    {
+     "text": "junto.",
+     "start": 4.029,
+     "end": 4.47
+    },
+    {
+     "text": "É",
+     "start": 4.748,
+     "end": 4.795
+    },
+    {
+     "text": "a",
+     "start": 4.853,
+     "end": 4.876
+    },
+    {
+     "text": "Súmula",
+     "start": 4.934,
+     "end": 5.294
+    },
+    {
+     "text": "seiscentos",
+     "start": 5.341,
+     "end": 5.851
+    },
+    {
+     "text": "do",
+     "start": 5.898,
+     "end": 5.991
+    },
+    {
+     "text": "STJ.",
+     "start": 6.095,
+     "end": 7.338
+    }
+   ]
+  },
+  "rap": {
+   "arquivo": "voz-maria-da-penha/rap.mp3",
+   "texto": "Agora, certo ou errado. Rapidinho!",
+   "velocidade": 1.15,
+   "duracao": 2.168,
+   "fala_fim": 2.136,
+   "palavras": [
+    {
+     "text": "Agora,",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "certo",
+     "start": 0.29,
+     "end": 0.569
+    },
+    {
+     "text": "ou",
+     "start": 0.592,
+     "end": 0.65
+    },
+    {
+     "text": "errado.",
+     "start": 0.697,
+     "end": 1.057
+    },
+    {
+     "text": "Rapidinho!",
+     "start": 1.161,
+     "end": 2.136
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-maria-da-penha/q2.mp3",
+   "texto": "Na Lei Maria da Penha, o agressor tem que ser homem. Certo ou errado?",
+   "velocidade": 1.15,
+   "duracao": 4.206,
+   "fala_fim": 4.18,
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "Lei",
+     "start": 0.139,
+     "end": 0.221
+    },
+    {
+     "text": "Maria",
+     "start": 0.255,
+     "end": 0.43
+    },
+    {
+     "text": "da",
+     "start": 0.464,
+     "end": 0.534
+    },
+    {
+     "text": "Penha,",
+     "start": 0.569,
+     "end": 0.906
+    },
+    {
+     "text": "o",
+     "start": 1.01,
+     "end": 1.057
+    },
+    {
+     "text": "agressor",
+     "start": 1.08,
+     "end": 1.358
+    },
+    {
+     "text": "tem",
+     "start": 1.393,
+     "end": 1.486
+    },
+    {
+     "text": "que",
+     "start": 1.509,
+     "end": 1.579
+    },
+    {
+     "text": "ser",
+     "start": 1.614,
+     "end": 1.753
+    },
+    {
+     "text": "homem.",
+     "start": 1.788,
+     "end": 2.067
+    },
+    {
+     "text": "Certo",
+     "start": 2.508,
+     "end": 2.798
+    },
+    {
+     "text": "ou",
+     "start": 2.821,
+     "end": 2.879
+    },
+    {
+     "text": "errado?",
+     "start": 2.914,
+     "end": 4.18
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-maria-da-penha/r2.mp3",
+   "texto": "Errado! A vítima é sempre mulher, mas o agressor pode ser homem ou mulher. Uma filha que agride a mãe, por exemplo.",
+   "velocidade": 1.15,
+   "duracao": 5.982,
+   "fala_fim": 5.944,
+   "palavras": [
+    {
+     "text": "Errado!",
+     "start": 0.0,
+     "end": 0.557
+    },
+    {
+     "text": "A",
+     "start": 0.94,
+     "end": 0.998
+    },
+    {
+     "text": "vítima",
+     "start": 1.068,
+     "end": 1.312
+    },
+    {
+     "text": "é",
+     "start": 1.335,
+     "end": 1.358
+    },
+    {
+     "text": "sempre",
+     "start": 1.405,
+     "end": 1.637
+    },
+    {
+     "text": "mulher,",
+     "start": 1.672,
+     "end": 1.974
+    },
+    {
+     "text": "mas",
+     "start": 1.997,
+     "end": 2.125
+    },
+    {
+     "text": "o",
+     "start": 2.183,
+     "end": 2.206
+    },
+    {
+     "text": "agressor",
+     "start": 2.241,
+     "end": 2.554
+    },
+    {
+     "text": "pode",
+     "start": 2.601,
+     "end": 2.763
+    },
+    {
+     "text": "ser",
+     "start": 2.786,
+     "end": 2.937
+    },
+    {
+     "text": "homem",
+     "start": 2.972,
+     "end": 3.216
+    },
+    {
+     "text": "ou",
+     "start": 3.32,
+     "end": 3.413
+    },
+    {
+     "text": "mulher.",
+     "start": 3.448,
+     "end": 3.808
+    },
+    {
+     "text": "Uma",
+     "start": 4.145,
+     "end": 4.272
+    },
+    {
+     "text": "filha",
+     "start": 4.307,
+     "end": 4.481
+    },
+    {
+     "text": "que",
+     "start": 4.516,
+     "end": 4.586
+    },
+    {
+     "text": "agride",
+     "start": 4.609,
+     "end": 4.841
+    },
+    {
+     "text": "a",
+     "start": 4.865,
+     "end": 4.888
+    },
+    {
+     "text": "mãe,",
+     "start": 4.923,
+     "end": 5.108
+    },
+    {
+     "text": "por",
+     "start": 5.132,
+     "end": 5.236
+    },
+    {
+     "text": "exemplo.",
+     "start": 5.271,
+     "end": 5.944
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-maria-da-penha/q3.mp3",
+   "texto": "Em cidade que não é sede de comarca, e sem delegado disponível, o policial pode afastar o agressor do lar. Certo ou errado?",
+   "velocidade": 1.15,
+   "duracao": 7.34,
+   "fala_fim": 7.291,
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "cidade",
+     "start": 0.128,
+     "end": 0.464
+    },
+    {
+     "text": "que",
+     "start": 0.499,
+     "end": 0.569
+    },
+    {
+     "text": "não",
+     "start": 0.604,
+     "end": 0.708
+    },
+    {
+     "text": "é",
+     "start": 0.743,
+     "end": 0.766
+    },
+    {
+     "text": "sede",
+     "start": 0.824,
+     "end": 1.022
+    },
+    {
+     "text": "de",
+     "start": 1.057,
+     "end": 1.115
+    },
+    {
+     "text": "comarca,",
+     "start": 1.149,
+     "end": 1.683
+    },
+    {
+     "text": "e",
+     "start": 1.707,
+     "end": 1.811
+    },
+    {
+     "text": "sem",
+     "start": 1.858,
+     "end": 1.997
+    },
+    {
+     "text": "delegado",
+     "start": 2.032,
+     "end": 2.334
+    },
+    {
+     "text": "disponível,",
+     "start": 2.357,
+     "end": 2.984
+    },
+    {
+     "text": "o",
+     "start": 3.193,
+     "end": 3.251
+    },
+    {
+     "text": "policial",
+     "start": 3.297,
+     "end": 3.599
+    },
+    {
+     "text": "pode",
+     "start": 3.646,
+     "end": 3.843
+    },
+    {
+     "text": "afastar",
+     "start": 3.866,
+     "end": 4.203
+    },
+    {
+     "text": "o",
+     "start": 4.238,
+     "end": 4.272
+    },
+    {
+     "text": "agressor",
+     "start": 4.307,
+     "end": 4.609
+    },
+    {
+     "text": "do",
+     "start": 4.656,
+     "end": 4.714
+    },
+    {
+     "text": "lar.",
+     "start": 4.748,
+     "end": 5.074
+    },
+    {
+     "text": "Certo",
+     "start": 5.41,
+     "end": 5.735
+    },
+    {
+     "text": "ou",
+     "start": 5.77,
+     "end": 5.817
+    },
+    {
+     "text": "errado?",
+     "start": 5.851,
+     "end": 7.291
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-maria-da-penha/r3.mp3",
+   "texto": "Certo! E o juiz tem que ser comunicado em até vinte e quatro horas.",
+   "velocidade": 1.15,
+   "duracao": 3.84,
+   "fala_fim": 3.808,
+   "palavras": [
+    {
+     "text": "Certo!",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "E",
+     "start": 0.743,
+     "end": 0.813
+    },
+    {
+     "text": "o",
+     "start": 0.859,
+     "end": 0.882
+    },
+    {
+     "text": "juiz",
+     "start": 0.906,
+     "end": 1.196
+    },
+    {
+     "text": "tem",
+     "start": 1.254,
+     "end": 1.358
+    },
+    {
+     "text": "que",
+     "start": 1.382,
+     "end": 1.451
+    },
+    {
+     "text": "ser",
+     "start": 1.486,
+     "end": 1.649
+    },
+    {
+     "text": "comunicado",
+     "start": 1.695,
+     "end": 2.171
+    },
+    {
+     "text": "em",
+     "start": 2.194,
+     "end": 2.241
+    },
+    {
+     "text": "até",
+     "start": 2.276,
+     "end": 2.415
+    },
+    {
+     "text": "vinte",
+     "start": 2.485,
+     "end": 2.682
+    },
+    {
+     "text": "e",
+     "start": 2.705,
+     "end": 2.728
+    },
+    {
+     "text": "quatro",
+     "start": 2.763,
+     "end": 3.019
+    },
+    {
+     "text": "horas.",
+     "start": 3.053,
+     "end": 3.808
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-maria-da-penha/q4.mp3",
+   "texto": "Preso em flagrante por descumprir medida protetiva, o delegado pode dar fiança. Certo ou errado?",
+   "velocidade": 1.15,
+   "duracao": 6.034,
+   "fala_fim": 5.991,
+   "palavras": [
+    {
+     "text": "Preso",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "em",
+     "start": 0.337,
+     "end": 0.383
+    },
+    {
+     "text": "flagrante",
+     "start": 0.43,
+     "end": 0.836
+    },
+    {
+     "text": "por",
+     "start": 0.871,
+     "end": 0.975
+    },
+    {
+     "text": "descumprir",
+     "start": 1.01,
+     "end": 1.509
+    },
+    {
+     "text": "medida",
+     "start": 1.556,
+     "end": 1.811
+    },
+    {
+     "text": "protetiva,",
+     "start": 1.846,
+     "end": 2.496
+    },
+    {
+     "text": "o",
+     "start": 2.705,
+     "end": 2.74
+    },
+    {
+     "text": "delegado",
+     "start": 2.786,
+     "end": 3.111
+    },
+    {
+     "text": "pode",
+     "start": 3.158,
+     "end": 3.367
+    },
+    {
+     "text": "dar",
+     "start": 3.413,
+     "end": 3.553
+    },
+    {
+     "text": "fiança.",
+     "start": 3.611,
+     "end": 4.063
+    },
+    {
+     "text": "Certo",
+     "start": 4.667,
+     "end": 5.016
+    },
+    {
+     "text": "ou",
+     "start": 5.039,
+     "end": 5.097
+    },
+    {
+     "text": "errado?",
+     "start": 5.132,
+     "end": 5.991
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-maria-da-penha/r4.mp3",
+   "texto": "Errado! Nesse caso, só o juiz pode conceder fiança.",
+   "velocidade": 1.15,
+   "duracao": 3.37,
+   "fala_fim": 3.344,
+   "palavras": [
+    {
+     "text": "Errado!",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "Nesse",
+     "start": 0.639,
+     "end": 0.836
+    },
+    {
+     "text": "caso,",
+     "start": 0.871,
+     "end": 1.3
+    },
+    {
+     "text": "só",
+     "start": 1.544,
+     "end": 1.707
+    },
+    {
+     "text": "o",
+     "start": 1.73,
+     "end": 1.753
+    },
+    {
+     "text": "juiz",
+     "start": 1.788,
+     "end": 1.974
+    },
+    {
+     "text": "pode",
+     "start": 2.02,
+     "end": 2.171
+    },
+    {
+     "text": "conceder",
+     "start": 2.206,
+     "end": 2.485
+    },
+    {
+     "text": "fiança.",
+     "start": 2.519,
+     "end": 3.344
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-maria-da-penha/q5.mp3",
+   "texto": "Lesão corporal leve contra a mulher, no ambiente doméstico, admite transação penal. Certo ou errado?",
+   "velocidade": 1.15,
+   "duracao": 4.911,
+   "fala_fim": 4.876,
+   "palavras": [
+    {
+     "text": "Lesão",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "corporal",
+     "start": 0.267,
+     "end": 0.615
+    },
+    {
+     "text": "leve",
+     "start": 0.65,
+     "end": 0.871
+    },
+    {
+     "text": "contra",
+     "start": 0.894,
+     "end": 1.103
+    },
+    {
+     "text": "a",
+     "start": 1.126,
+     "end": 1.161
+    },
+    {
+     "text": "mulher,",
+     "start": 1.196,
+     "end": 1.614
+    },
+    {
+     "text": "no",
+     "start": 1.858,
+     "end": 1.95
+    },
+    {
+     "text": "ambiente",
+     "start": 1.974,
+     "end": 2.252
+    },
+    {
+     "text": "doméstico,",
+     "start": 2.287,
+     "end": 2.705
+    },
+    {
+     "text": "admite",
+     "start": 2.728,
+     "end": 3.019
+    },
+    {
+     "text": "transação",
+     "start": 3.053,
+     "end": 3.402
+    },
+    {
+     "text": "penal.",
+     "start": 3.425,
+     "end": 3.82
+    },
+    {
+     "text": "Certo",
+     "start": 4.029,
+     "end": 4.342
+    },
+    {
+     "text": "ou",
+     "start": 4.365,
+     "end": 4.423
+    },
+    {
+     "text": "errado?",
+     "start": 4.458,
+     "end": 4.876
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-maria-da-penha/r5.mp3",
+   "texto": "Errado! Nos crimes da Maria da Penha não se aplica a Lei nove mil e noventa e nove: nada de transação penal, nem suspensão do processo.",
+   "velocidade": 1.15,
+   "duracao": 6.922,
+   "fala_fim": 6.873,
+   "palavras": [
+    {
+     "text": "Errado!",
+     "start": 0.0,
+     "end": 0.557
+    },
+    {
+     "text": "Nos",
+     "start": 0.766,
+     "end": 0.917
+    },
+    {
+     "text": "crimes",
+     "start": 0.952,
+     "end": 1.149
+    },
+    {
+     "text": "da",
+     "start": 1.173,
+     "end": 1.231
+    },
+    {
+     "text": "Maria",
+     "start": 1.265,
+     "end": 1.428
+    },
+    {
+     "text": "da",
+     "start": 1.463,
+     "end": 1.533
+    },
+    {
+     "text": "Penha",
+     "start": 1.579,
+     "end": 1.776
+    },
+    {
+     "text": "não",
+     "start": 1.811,
+     "end": 1.892
+    },
+    {
+     "text": "se",
+     "start": 1.927,
+     "end": 1.985
+    },
+    {
+     "text": "aplica",
+     "start": 2.009,
+     "end": 2.287
+    },
+    {
+     "text": "a",
+     "start": 2.322,
+     "end": 2.345
+    },
+    {
+     "text": "Lei",
+     "start": 2.392,
+     "end": 2.519
+    },
+    {
+     "text": "nove",
+     "start": 2.577,
+     "end": 2.798
+    },
+    {
+     "text": "mil",
+     "start": 2.833,
+     "end": 2.961
+    },
+    {
+     "text": "e",
+     "start": 2.995,
+     "end": 3.019
+    },
+    {
+     "text": "noventa",
+     "start": 3.053,
+     "end": 3.332
+    },
+    {
+     "text": "e",
+     "start": 3.355,
+     "end": 3.379
+    },
+    {
+     "text": "nove:",
+     "start": 3.413,
+     "end": 3.773
+    },
+    {
+     "text": "nada",
+     "start": 4.214,
+     "end": 4.435
+    },
+    {
+     "text": "de",
+     "start": 4.47,
+     "end": 4.528
+    },
+    {
+     "text": "transação",
+     "start": 4.563,
+     "end": 4.923
+    },
+    {
+     "text": "penal,",
+     "start": 4.946,
+     "end": 5.283
+    },
+    {
+     "text": "nem",
+     "start": 5.317,
+     "end": 5.433
+    },
+    {
+     "text": "suspensão",
+     "start": 5.468,
+     "end": 5.851
+    },
+    {
+     "text": "do",
+     "start": 5.886,
+     "end": 5.933
+    },
+    {
+     "text": "processo.",
+     "start": 5.968,
+     "end": 6.873
+    }
+   ]
+  },
+  "fc": {
+   "arquivo": "voz-maria-da-penha/fc.mp3",
+   "texto": "Tudo isso tá na ficha tática de Lei Maria da Penha. Revisou ela, não erra nenhuma dessas.",
+   "velocidade": 1.15,
+   "duracao": 4.075,
+   "fala_fim": 4.04,
+   "palavras": [
+    {
+     "text": "Tudo",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "isso",
+     "start": 0.232,
+     "end": 0.337
+    },
+    {
+     "text": "tá",
+     "start": 0.372,
+     "end": 0.441
+    },
+    {
+     "text": "na",
+     "start": 0.476,
+     "end": 0.534
+    },
+    {
+     "text": "ficha",
+     "start": 0.569,
+     "end": 0.766
+    },
+    {
+     "text": "tática",
+     "start": 0.813,
+     "end": 1.057
+    },
+    {
+     "text": "de",
+     "start": 1.091,
+     "end": 1.138
+    },
+    {
+     "text": "Lei",
+     "start": 1.173,
+     "end": 1.265
+    },
+    {
+     "text": "Maria",
+     "start": 1.3,
+     "end": 1.463
+    },
+    {
+     "text": "da",
+     "start": 1.498,
+     "end": 1.567
+    },
+    {
+     "text": "Penha.",
+     "start": 1.602,
+     "end": 1.892
+    },
+    {
+     "text": "Revisou",
+     "start": 2.078,
+     "end": 2.368
+    },
+    {
+     "text": "ela,",
+     "start": 2.403,
+     "end": 2.659
+    },
+    {
+     "text": "não",
+     "start": 2.763,
+     "end": 2.879
+    },
+    {
+     "text": "erra",
+     "start": 2.902,
+     "end": 3.042
+    },
+    {
+     "text": "nenhuma",
+     "start": 3.077,
+     "end": 3.32
+    },
+    {
+     "text": "dessas.",
+     "start": 3.355,
+     "end": 4.04
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-maria-da-penha/fim.mp3",
+   "texto": "Quantas você acertou? Comenta aí. Segue o perfil pra mais questões. E pra conhecer as fichas táticas, o link tá na bio.",
+   "velocidade": 1.15,
+   "duracao": 6.296,
+   "fala_fim": 6.269,
+   "palavras": [
+    {
+     "text": "Quantas",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "você",
+     "start": 0.325,
+     "end": 0.464
+    },
+    {
+     "text": "acertou?",
+     "start": 0.499,
+     "end": 0.975
+    },
+    {
+     "text": "Comenta",
+     "start": 1.683,
+     "end": 2.02
+    },
+    {
+     "text": "aí.",
+     "start": 2.043,
+     "end": 2.229
+    },
+    {
+     "text": "Segue",
+     "start": 2.334,
+     "end": 2.566
+    },
+    {
+     "text": "o",
+     "start": 2.589,
+     "end": 2.612
+    },
+    {
+     "text": "perfil",
+     "start": 2.647,
+     "end": 2.879
+    },
+    {
+     "text": "pra",
+     "start": 2.914,
+     "end": 3.007
+    },
+    {
+     "text": "mais",
+     "start": 3.042,
+     "end": 3.158
+    },
+    {
+     "text": "questões.",
+     "start": 3.193,
+     "end": 3.715
+    },
+    {
+     "text": "E",
+     "start": 3.959,
+     "end": 4.017
+    },
+    {
+     "text": "pra",
+     "start": 4.087,
+     "end": 4.18
+    },
+    {
+     "text": "conhecer",
+     "start": 4.214,
+     "end": 4.481
+    },
+    {
+     "text": "as",
+     "start": 4.516,
+     "end": 4.563
+    },
+    {
+     "text": "fichas",
+     "start": 4.598,
+     "end": 4.807
+    },
+    {
+     "text": "táticas,",
+     "start": 4.853,
+     "end": 5.248
+    },
+    {
+     "text": "o",
+     "start": 5.306,
+     "end": 5.364
+    },
+    {
+     "text": "link",
+     "start": 5.399,
+     "end": 5.538
+    },
+    {
+     "text": "tá",
+     "start": 5.584,
+     "end": 5.642
+    },
+    {
+     "text": "na",
+     "start": 5.677,
+     "end": 5.735
+    },
+    {
+     "text": "bio.",
+     "start": 5.77,
+     "end": 6.269
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
