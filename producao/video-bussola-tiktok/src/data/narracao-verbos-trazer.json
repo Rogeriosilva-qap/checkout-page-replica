@@ -1,0 +1,1006 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "dica": {
+   "arquivo": "voz-verbos-trazer/final/dica.wav",
+   "duracao": 7.992,
+   "texto": "Dica de prova: trazer vira trouxe no passado e no subjuntivo: trouxe, trouxer, trouxesse. E vira traga no presente do subjuntivo. Já trague, com u, é sempre de tragar.",
+   "palavras": [
+    {
+     "text": "Dica",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "de",
+     "start": 0.244,
+     "end": 0.29
+    },
+    {
+     "text": "prova:",
+     "start": 0.337,
+     "end": 0.652
+    },
+    {
+     "text": "trazer",
+     "start": 0.728,
+     "end": 1.007
+    },
+    {
+     "text": "vira",
+     "start": 1.065,
+     "end": 1.262
+    },
+    {
+     "text": "trouxe",
+     "start": 1.309,
+     "end": 1.517
+    },
+    {
+     "text": "no",
+     "start": 1.552,
+     "end": 1.622
+    },
+    {
+     "text": "passado",
+     "start": 1.657,
+     "end": 1.982
+    },
+    {
+     "text": "e",
+     "start": 2.005,
+     "end": 2.028
+    },
+    {
+     "text": "no",
+     "start": 2.063,
+     "end": 2.133
+    },
+    {
+     "text": "subjuntivo:",
+     "start": 2.168,
+     "end": 2.82
+    },
+    {
+     "text": "trouxe,",
+     "start": 2.888,
+     "end": 3.349
+    },
+    {
+     "text": "trouxer,",
+     "start": 3.411,
+     "end": 3.943
+    },
+    {
+     "text": "trouxesse.",
+     "start": 3.985,
+     "end": 4.581
+    },
+    {
+     "text": "E",
+     "start": 4.628,
+     "end": 4.698
+    },
+    {
+     "text": "vira",
+     "start": 4.744,
+     "end": 4.895
+    },
+    {
+     "text": "traga",
+     "start": 4.93,
+     "end": 5.104
+    },
+    {
+     "text": "no",
+     "start": 5.127,
+     "end": 5.197
+    },
+    {
+     "text": "presente",
+     "start": 5.232,
+     "end": 5.533
+    },
+    {
+     "text": "do",
+     "start": 5.557,
+     "end": 5.615
+    },
+    {
+     "text": "subjuntivo.",
+     "start": 5.638,
+     "end": 6.222
+    },
+    {
+     "text": "Já",
+     "start": 6.323,
+     "end": 6.427
+    },
+    {
+     "text": "trague,",
+     "start": 6.474,
+     "end": 6.706
+    },
+    {
+     "text": "com",
+     "start": 6.729,
+     "end": 6.845
+    },
+    {
+     "text": "u,",
+     "start": 6.891,
+     "end": 7.11
+    },
+    {
+     "text": "é",
+     "start": 7.201,
+     "end": 7.236
+    },
+    {
+     "text": "sempre",
+     "start": 7.294,
+     "end": 7.503
+    },
+    {
+     "text": "de",
+     "start": 7.538,
+     "end": 7.596
+    },
+    {
+     "text": "tragar.",
+     "start": 7.631,
+     "end": 7.993
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-verbos-trazer/final/fim.wav",
+   "duracao": 6.033,
+   "texto": "Acertou? Comenta aí qual letra você marcou. Segue o perfil pra mais questões. E pra treinar no padrão da prova, o link tá na bio.",
+   "palavras": [
+    {
+     "text": "Acertou?",
+     "start": 0.0,
+     "end": 0.664
+    },
+    {
+     "text": "Comenta",
+     "start": 0.734,
+     "end": 1.082
+    },
+    {
+     "text": "aí",
+     "start": 1.105,
+     "end": 1.186
+    },
+    {
+     "text": "qual",
+     "start": 1.221,
+     "end": 1.349
+    },
+    {
+     "text": "letra",
+     "start": 1.384,
+     "end": 1.593
+    },
+    {
+     "text": "você",
+     "start": 1.628,
+     "end": 1.755
+    },
+    {
+     "text": "marcou.",
+     "start": 1.813,
+     "end": 2.241
+    },
+    {
+     "text": "Segue",
+     "start": 2.349,
+     "end": 2.628
+    },
+    {
+     "text": "o",
+     "start": 2.651,
+     "end": 2.674
+    },
+    {
+     "text": "perfil",
+     "start": 2.709,
+     "end": 2.999
+    },
+    {
+     "text": "pra",
+     "start": 3.034,
+     "end": 3.127
+    },
+    {
+     "text": "mais",
+     "start": 3.162,
+     "end": 3.301
+    },
+    {
+     "text": "questões.",
+     "start": 3.336,
+     "end": 3.824
+    },
+    {
+     "text": "E",
+     "start": 3.859,
+     "end": 3.94
+    },
+    {
+     "text": "pra",
+     "start": 3.998,
+     "end": 4.102
+    },
+    {
+     "text": "treinar",
+     "start": 4.137,
+     "end": 4.393
+    },
+    {
+     "text": "no",
+     "start": 4.427,
+     "end": 4.485
+    },
+    {
+     "text": "padrão",
+     "start": 4.52,
+     "end": 4.753
+    },
+    {
+     "text": "da",
+     "start": 4.787,
+     "end": 4.857
+    },
+    {
+     "text": "prova,",
+     "start": 4.892,
+     "end": 5.287
+    },
+    {
+     "text": "o",
+     "start": 5.368,
+     "end": 5.426
+    },
+    {
+     "text": "link",
+     "start": 5.461,
+     "end": 5.6
+    },
+    {
+     "text": "tá",
+     "start": 5.646,
+     "end": 5.716
+    },
+    {
+     "text": "na",
+     "start": 5.751,
+     "end": 5.809
+    },
+    {
+     "text": "bio.",
+     "start": 5.855,
+     "end": 6.033
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-verbos-trazer/final/h.wav",
+   "duracao": 3.872,
+   "texto": "Questão de português que derruba muita gente em prova policial. Presta atenção nos verbos.",
+   "palavras": [
+    {
+     "text": "Questão",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "de",
+     "start": 0.313,
+     "end": 0.372
+    },
+    {
+     "text": "português",
+     "start": 0.406,
+     "end": 0.778
+    },
+    {
+     "text": "que",
+     "start": 0.813,
+     "end": 0.882
+    },
+    {
+     "text": "derruba",
+     "start": 0.917,
+     "end": 1.207
+    },
+    {
+     "text": "muita",
+     "start": 1.242,
+     "end": 1.498
+    },
+    {
+     "text": "gente",
+     "start": 1.544,
+     "end": 1.788
+    },
+    {
+     "text": "em",
+     "start": 1.811,
+     "end": 1.869
+    },
+    {
+     "text": "prova",
+     "start": 1.904,
+     "end": 2.101
+    },
+    {
+     "text": "policial.",
+     "start": 2.136,
+     "end": 2.624
+    },
+    {
+     "text": "Presta",
+     "start": 2.707,
+     "end": 2.939
+    },
+    {
+     "text": "atenção",
+     "start": 2.962,
+     "end": 3.276
+    },
+    {
+     "text": "nos",
+     "start": 3.311,
+     "end": 3.438
+    },
+    {
+     "text": "verbos.",
+     "start": 3.485,
+     "end": 3.873
+    }
+   ]
+  },
+  "q": {
+   "arquivo": "voz-verbos-trazer/final/q.wav",
+   "duracao": 12.87,
+   "texto": "Qual alternativa usa os verbos do jeito certo? A: quando o soldado trazer o relatório. B: o detido tragou a fumaça e pediu que lhe trouxessem um copo d'água. C: o sargento espera que o cabo trague as viaturas. D: se o candidato trazesse o documento original.",
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "alternativa",
+     "start": 0.232,
+     "end": 0.894
+    },
+    {
+     "text": "usa",
+     "start": 0.94,
+     "end": 1.126
+    },
+    {
+     "text": "os",
+     "start": 1.149,
+     "end": 1.219
+    },
+    {
+     "text": "verbos",
+     "start": 1.289,
+     "end": 1.556
+    },
+    {
+     "text": "do",
+     "start": 1.591,
+     "end": 1.637
+    },
+    {
+     "text": "jeito",
+     "start": 1.672,
+     "end": 1.858
+    },
+    {
+     "text": "certo?",
+     "start": 1.881,
+     "end": 2.286
+    },
+    {
+     "text": "A:",
+     "start": 2.41,
+     "end": 2.676
+    },
+    {
+     "text": "quando",
+     "start": 2.76,
+     "end": 2.945
+    },
+    {
+     "text": "o",
+     "start": 2.969,
+     "end": 3.003
+    },
+    {
+     "text": "soldado",
+     "start": 3.038,
+     "end": 3.363
+    },
+    {
+     "text": "trazer",
+     "start": 3.398,
+     "end": 3.63
+    },
+    {
+     "text": "o",
+     "start": 3.665,
+     "end": 3.688
+    },
+    {
+     "text": "relatório.",
+     "start": 3.712,
+     "end": 4.206
+    },
+    {
+     "text": "B:",
+     "start": 4.349,
+     "end": 4.662
+    },
+    {
+     "text": "o",
+     "start": 4.766,
+     "end": 4.848
+    },
+    {
+     "text": "detido",
+     "start": 4.894,
+     "end": 5.219
+    },
+    {
+     "text": "tragou",
+     "start": 5.254,
+     "end": 5.498
+    },
+    {
+     "text": "a",
+     "start": 5.533,
+     "end": 5.556
+    },
+    {
+     "text": "fumaça",
+     "start": 5.591,
+     "end": 6.02
+    },
+    {
+     "text": "e",
+     "start": 6.044,
+     "end": 6.067
+    },
+    {
+     "text": "pediu",
+     "start": 6.102,
+     "end": 6.322
+    },
+    {
+     "text": "que",
+     "start": 6.369,
+     "end": 6.438
+    },
+    {
+     "text": "lhe",
+     "start": 6.473,
+     "end": 6.543
+    },
+    {
+     "text": "trouxessem",
+     "start": 6.578,
+     "end": 7.019
+    },
+    {
+     "text": "um",
+     "start": 7.065,
+     "end": 7.112
+    },
+    {
+     "text": "copo",
+     "start": 7.158,
+     "end": 7.379
+    },
+    {
+     "text": "d'água.",
+     "start": 7.414,
+     "end": 7.789
+    },
+    {
+     "text": "C:",
+     "start": 8.151,
+     "end": 8.46
+    },
+    {
+     "text": "o",
+     "start": 8.524,
+     "end": 8.57
+    },
+    {
+     "text": "sargento",
+     "start": 8.605,
+     "end": 8.93
+    },
+    {
+     "text": "espera",
+     "start": 8.953,
+     "end": 9.267
+    },
+    {
+     "text": "que",
+     "start": 9.302,
+     "end": 9.371
+    },
+    {
+     "text": "o",
+     "start": 9.395,
+     "end": 9.418
+    },
+    {
+     "text": "cabo",
+     "start": 9.453,
+     "end": 9.685
+    },
+    {
+     "text": "trague",
+     "start": 9.72,
+     "end": 9.929
+    },
+    {
+     "text": "as",
+     "start": 9.952,
+     "end": 10.01
+    },
+    {
+     "text": "viaturas.",
+     "start": 10.045,
+     "end": 10.653
+    },
+    {
+     "text": "D:",
+     "start": 10.773,
+     "end": 11.087
+    },
+    {
+     "text": "se",
+     "start": 11.272,
+     "end": 11.341
+    },
+    {
+     "text": "o",
+     "start": 11.376,
+     "end": 11.399
+    },
+    {
+     "text": "candidato",
+     "start": 11.423,
+     "end": 11.759
+    },
+    {
+     "text": "trazesse",
+     "start": 11.794,
+     "end": 12.096
+    },
+    {
+     "text": "o",
+     "start": 12.131,
+     "end": 12.154
+    },
+    {
+     "text": "documento",
+     "start": 12.189,
+     "end": 12.526
+    },
+    {
+     "text": "original.",
+     "start": 12.549,
+     "end": 12.87
+    }
+   ]
+  },
+  "ra": {
+   "arquivo": "voz-verbos-trazer/final/ra.wav",
+   "duracao": 4.827,
+   "texto": "Letra A, errada. No futuro do subjuntivo é quando ele trouxer. Quando ele trazer é erro clássico.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "A,",
+     "start": 0.325,
+     "end": 0.509
+    },
+    {
+     "text": "errada.",
+     "start": 0.571,
+     "end": 0.984
+    },
+    {
+     "text": "No",
+     "start": 1.03,
+     "end": 1.123
+    },
+    {
+     "text": "futuro",
+     "start": 1.158,
+     "end": 1.437
+    },
+    {
+     "text": "do",
+     "start": 1.472,
+     "end": 1.541
+    },
+    {
+     "text": "subjuntivo",
+     "start": 1.588,
+     "end": 2.25
+    },
+    {
+     "text": "é",
+     "start": 2.331,
+     "end": 2.389
+    },
+    {
+     "text": "quando",
+     "start": 2.424,
+     "end": 2.598
+    },
+    {
+     "text": "ele",
+     "start": 2.621,
+     "end": 2.691
+    },
+    {
+     "text": "trouxer.",
+     "start": 2.714,
+     "end": 3.202
+    },
+    {
+     "text": "Quando",
+     "start": 3.281,
+     "end": 3.478
+    },
+    {
+     "text": "ele",
+     "start": 3.502,
+     "end": 3.594
+    },
+    {
+     "text": "trazer",
+     "start": 3.629,
+     "end": 4.012
+    },
+    {
+     "text": "é",
+     "start": 4.134,
+     "end": 4.239
+    },
+    {
+     "text": "erro",
+     "start": 4.285,
+     "end": 4.436
+    },
+    {
+     "text": "clássico.",
+     "start": 4.471,
+     "end": 4.827
+    }
+   ]
+  },
+  "rb": {
+   "arquivo": "voz-verbos-trazer/final/rb.wav",
+   "duracao": 5.143,
+   "texto": "Letra B, correta! Tragou vem de tragar, aspirar a fumaça. E trouxessem vem de trazer. As duas certinhas.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "B,",
+     "start": 0.279,
+     "end": 0.464
+    },
+    {
+     "text": "correta!",
+     "start": 0.522,
+     "end": 0.989
+    },
+    {
+     "text": "Tragou",
+     "start": 1.055,
+     "end": 1.287
+    },
+    {
+     "text": "vem",
+     "start": 1.322,
+     "end": 1.438
+    },
+    {
+     "text": "de",
+     "start": 1.472,
+     "end": 1.531
+    },
+    {
+     "text": "tragar,",
+     "start": 1.565,
+     "end": 1.972
+    },
+    {
+     "text": "aspirar",
+     "start": 2.007,
+     "end": 2.39
+    },
+    {
+     "text": "a",
+     "start": 2.425,
+     "end": 2.448
+    },
+    {
+     "text": "fumaça.",
+     "start": 2.483,
+     "end": 2.924
+    },
+    {
+     "text": "E",
+     "start": 2.955,
+     "end": 3.036
+    },
+    {
+     "text": "trouxessem",
+     "start": 3.094,
+     "end": 3.512
+    },
+    {
+     "text": "vem",
+     "start": 3.558,
+     "end": 3.663
+    },
+    {
+     "text": "de",
+     "start": 3.698,
+     "end": 3.756
+    },
+    {
+     "text": "trazer.",
+     "start": 3.791,
+     "end": 4.209
+    },
+    {
+     "text": "As",
+     "start": 4.313,
+     "end": 4.429
+    },
+    {
+     "text": "duas",
+     "start": 4.476,
+     "end": 4.65
+    },
+    {
+     "text": "certinhas.",
+     "start": 4.673,
+     "end": 5.143
+    }
+   ]
+  },
+  "rc": {
+   "arquivo": "voz-verbos-trazer/final/rc.wav",
+   "duracao": 6.525,
+   "texto": "Letra C, a pegadinha. Trague, com u, existe, mas é do verbo tragar. Pra quem traz as viaturas, o certo é que o cabo traga, com a.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "C,",
+     "start": 0.279,
+     "end": 0.534
+    },
+    {
+     "text": "a",
+     "start": 0.639,
+     "end": 0.697
+    },
+    {
+     "text": "pegadinha.",
+     "start": 0.743,
+     "end": 1.278
+    },
+    {
+     "text": "Trague,",
+     "start": 1.335,
+     "end": 1.625
+    },
+    {
+     "text": "com",
+     "start": 1.649,
+     "end": 1.765
+    },
+    {
+     "text": "u,",
+     "start": 1.869,
+     "end": 2.129
+    },
+    {
+     "text": "existe,",
+     "start": 2.198,
+     "end": 2.558
+    },
+    {
+     "text": "mas",
+     "start": 2.582,
+     "end": 2.698
+    },
+    {
+     "text": "é",
+     "start": 2.744,
+     "end": 2.767
+    },
+    {
+     "text": "do",
+     "start": 2.814,
+     "end": 2.883
+    },
+    {
+     "text": "verbo",
+     "start": 2.918,
+     "end": 3.104
+    },
+    {
+     "text": "tragar.",
+     "start": 3.139,
+     "end": 3.623
+    },
+    {
+     "text": "Pra",
+     "start": 3.68,
+     "end": 3.796
+    },
+    {
+     "text": "quem",
+     "start": 3.831,
+     "end": 3.935
+    },
+    {
+     "text": "traz",
+     "start": 3.97,
+     "end": 4.109
+    },
+    {
+     "text": "as",
+     "start": 4.156,
+     "end": 4.202
+    },
+    {
+     "text": "viaturas,",
+     "start": 4.237,
+     "end": 4.876
+    },
+    {
+     "text": "o",
+     "start": 4.922,
+     "end": 5.003
+    },
+    {
+     "text": "certo",
+     "start": 5.038,
+     "end": 5.329
+    },
+    {
+     "text": "é",
+     "start": 5.352,
+     "end": 5.375
+    },
+    {
+     "text": "que",
+     "start": 5.41,
+     "end": 5.479
+    },
+    {
+     "text": "o",
+     "start": 5.503,
+     "end": 5.526
+    },
+    {
+     "text": "cabo",
+     "start": 5.561,
+     "end": 5.746
+    },
+    {
+     "text": "traga,",
+     "start": 5.781,
+     "end": 6.141
+    },
+    {
+     "text": "com",
+     "start": 6.192,
+     "end": 6.342
+    },
+    {
+     "text": "a.",
+     "start": 6.412,
+     "end": 6.525
+    }
+   ]
+  },
+  "rd": {
+   "arquivo": "voz-verbos-trazer/final/rd.wav",
+   "duracao": 3.299,
+   "texto": "Letra D, errada. O certo é se ele trouxesse. Trazesse não existe.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "D,",
+     "start": 0.313,
+     "end": 0.536
+    },
+    {
+     "text": "errada.",
+     "start": 0.617,
+     "end": 1.031
+    },
+    {
+     "text": "O",
+     "start": 1.053,
+     "end": 1.158
+    },
+    {
+     "text": "certo",
+     "start": 1.216,
+     "end": 1.495
+    },
+    {
+     "text": "é",
+     "start": 1.518,
+     "end": 1.541
+    },
+    {
+     "text": "se",
+     "start": 1.576,
+     "end": 1.646
+    },
+    {
+     "text": "ele",
+     "start": 1.669,
+     "end": 1.762
+    },
+    {
+     "text": "trouxesse.",
+     "start": 1.796,
+     "end": 2.284
+    },
+    {
+     "text": "Trazesse",
+     "start": 2.389,
+     "end": 2.783
+    },
+    {
+     "text": "não",
+     "start": 2.83,
+     "end": 2.923
+    },
+    {
+     "text": "existe.",
+     "start": 2.957,
+     "end": 3.299
+    }
+   ]
+  }
+ }
+}

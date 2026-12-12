@@ -41,6 +41,7 @@ import { RemediosVideo, CapaRemedios, TOTAL_REMEDIOS } from "./remedios/Remedios
 import { FichaPixVideo, CapaFichaPix, TOTAL_FICHA_PIX } from "./fichas/FichaPix";
 import { RaioXCaldasVideo, CapaRaioXCaldas, TOTAL_RAIOX_CALDAS } from "./raiox/RaioXCaldas";
 import { FichaDrogasVideo, CapaFichaDrogas, TOTAL_FICHA_DROGAS } from "./fichas/FichaDrogas";
+import { VerbosTrazerVideo, CapaVerbosTrazer, TOTAL_VERBOS_TRAZER } from "./portugues/VerbosTrazer";
 import { POVS, povComponent } from "./pov/PovConcurseiro";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
 import { CapaTrindade, TOTAL_TRINDADE, TOTAL_TRINDADE_GRUPO, TrindadeGrupoVideo, TrindadeVideo } from "./trindade/Trindade";
@@ -132,6 +133,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaRaioXCaldas" component={CapaRaioXCaldas} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="FichaDrogas" component={FichaDrogasVideo} durationInFrames={TOTAL_FICHA_DROGAS} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaFichaDrogas" component={CapaFichaDrogas} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="VerbosTrazer" component={VerbosTrazerVideo} durationInFrames={TOTAL_VERBOS_TRAZER} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaVerbosTrazer" component={CapaVerbosTrazer} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       {POVS.map((p) => <Composition key={p.id} id={p.id} component={povComponent(p.id)} durationInFrames={p.frames} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="MacetesRedacao" component={MacetesRedacaoVideo} durationInFrames={TOTAL_MACETES_RED} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaMacetesRedacao" component={CapaMacetesRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
