@@ -1,7 +1,8 @@
 // Raio-X GCM Caldas Novas (prova de 06/12/2026, Instituto Avalia), refeito na paleta do perfil e mais rápido.
 // Prova real: texto das questões 48 e 31 copiado da prova redigitada (PDF enviado pelo usuário).
 // Plataforma: questões reais do banco (questoes_banco 010cc4d8…, criada em 17/11; 53f468f9…, criada em 03/12).
-// Números 16/60, 39/60 e 60/60 conferidos pelo usuário. Dourado só nos cards da plataforma. CTA: grupo Missão Polícias Municipais GO.
+// Números 16/60, 39/60 e 60/60 conferidos pelo usuário. Caldas Novas nunca teve GCM: o simulado se baseou nos últimos editais de GCM do
+// Instituto Avalia, em fontes reais e leis/história locais. Simulado ranqueado do grupo: recurso da plataforma informado pelo usuário. Dourado só nos cards da plataforma. CTA: grupo Missão Polícias Municipais GO.
 import React from "react";
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import narrJson from "../data/narracao-raiox-caldas.json";
@@ -12,13 +13,14 @@ import { Narr, Scene, ShortVideo, total, wordAt } from "../kit";
 const NARR = narrJson as Narr;
 export const SCENES_RAIOX_CALDAS: Scene[] = [
   { id: "h", frames: 130, voz: "h" },
-  { id: "q48", frames: 185, voz: "q48" },
-  { id: "q31", frames: 135, voz: "q31" },
-  { id: "n", frames: 195, voz: "n" },
-  { id: "cta", frames: 190, voz: "cta" },
+  { id: "q48", frames: 178, voz: "q48" },
+  { id: "q31", frames: 128, voz: "q31" },
+  { id: "n", frames: 190, voz: "n" },
+  { id: "x", frames: 272, voz: "x" },
+  { id: "cta", frames: 335, voz: "cta" },
 ];
 export const TOTAL_RAIOX_CALDAS = total(SCENES_RAIOX_CALDAS);
-const KEYS = ["caldas", "novas", "dezesseis", "iguais", "plataforma", "consorcio", "publico", "treinou", "novembro", "historia", "ouro", "termais", "trinta", "exato", "gabarito", "oficial", "sessenta", "goias", "grupo", "gratuito", "bio"];
+const KEYS = ["caldas", "novas", "dezesseis", "iguais", "plataforma", "consorcio", "publico", "treinou", "novembro", "historia", "ouro", "termais", "trinta", "exato", "gabarito", "oficial", "sessenta", "sorte", "avalia", "editais", "fontes", "reais", "seca", "locais", "goias", "grupo", "gratuito", "ranqueado", "primeiro", "bio"];
 const GOLD = "#E2B53E";
 const pop = (f: number, at: number, fps: number) => spring({ frame: f - at, fps, config: { damping: 13, stiffness: 230 } });
 
@@ -123,27 +125,68 @@ const Numeros: React.FC = () => {
   );
 };
 
+const NaoESorte: React.FC = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = useSpring(0);
+  const itens: [string, string, string][] = [
+    ["avalia", "🎯", "Banca Avalia · últimos editais de guarda"],
+    ["fontes", "📚", "Fontes reais · lei seca"],
+    ["locais", "📍", "História e leis locais da cidade"],
+  ];
+  return (
+    <AbsoluteFill>
+      <Title size={110} parts={[{ t: "Não é", br: true }, { t: "sorte.", hit: true }]} style={{ position: "absolute", left: 80, top: 220, width: 940, opacity: s, transform: `scale(${0.85 + s * 0.15})`, transformOrigin: "left" }} />
+      <div style={{ position: "absolute", left: 60, top: 500, width: 960, display: "flex", flexDirection: "column", gap: 22 }}>
+        {itens.map(([k, e, txt], i) => {
+          const a = pop(f, wordAt(NARR, "x", k, 60 + i * 60) - 3, fps);
+          return (
+            <div key={k} style={{ display: "flex", alignItems: "center", gap: 26, background: C.box, border: `3px solid ${C.red}`, borderRadius: 16, padding: "22px 30px", opacity: a, transform: `translateX(${(1 - a) * -80}px)` }}>
+              <div style={{ fontSize: 70 }}>{e}</div>
+              <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 46, lineHeight: 1.08, textTransform: "uppercase", color: C.white }}>{txt}</div>
+            </div>
+          );
+        })}
+      </div>
+      {["avalia", "fontes", "locais"].map((k, i) => <Sequence key={k} from={Math.max(0, wordAt(NARR, "x", k, 60 + i * 60) - 3)} layout="none"><Audio src={staticFile("sfx/memes/pop.mp3")} volume={0.4} /></Sequence>)}
+    </AbsoluteFill>
+  );
+};
+
 const Cta: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = useSpring(0);
   const g = pop(f, wordAt(NARR, "cta", "grupo", 50), fps);
-  const bio = pop(f, wordAt(NARR, "cta", "Link", 140), fps);
+  const tr = wordAt(NARR, "cta", "ranqueado", 150);
+  const r = pop(f, tr - 8, fps);
+  const bio = pop(f, wordAt(NARR, "cta", "Link", 280), fps);
   const pulse = 1 + Math.sin((f / fps) * Math.PI * 3.2) * 0.035;
+  const pos: [string, number][] = [["🥇 1º", 0.92], ["🥈 2º", 0.84], ["🥉 3º", 0.77]];
   return (
     <AbsoluteFill>
-      <Title size={88} parts={[{ t: "Prova de guarda", br: true }, { t: "em Goiás?", hit: true }]} style={{ position: "absolute", left: 80, top: 210, width: 940, opacity: s }} />
-      <div style={{ position: "absolute", left: 80, top: 450, width: 920, display: "flex", alignItems: "center", gap: 34, opacity: g, transform: `scale(${0.8 + g * 0.2})`, transformOrigin: "left" }}>
-        <Img src={staticFile("trindade/grupo.png")} style={{ width: 230, height: 230, borderRadius: 115, border: `5px solid ${C.red}`, objectFit: "cover" }} />
+      <Title size={84} parts={[{ t: "Prova de guarda", br: true }, { t: "em Goiás?", hit: true }]} style={{ position: "absolute", left: 80, top: 200, width: 940, opacity: s }} />
+      <div style={{ position: "absolute", left: 80, top: 410, width: 920, display: "flex", alignItems: "center", gap: 30, opacity: g, transform: `scale(${0.8 + g * 0.2})`, transformOrigin: "left" }}>
+        <Img src={staticFile("trindade/grupo.png")} style={{ width: 190, height: 190, borderRadius: 95, border: `5px solid ${C.red}`, objectFit: "cover" }} />
         <div>
           <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, color: "#22B35E" }}>GRUPO GRATUITO · WHATSAPP</div>
-          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 56, lineHeight: 1, textTransform: "uppercase", color: C.white, marginTop: 8 }}>Missão Polícias<br /><span style={{ color: C.red, fontStyle: "italic" }}>Municipais GO</span></div>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 52, lineHeight: 1, textTransform: "uppercase", color: C.white, marginTop: 8 }}>Missão Polícias<br /><span style={{ color: C.red, fontStyle: "italic" }}>Municipais GO</span></div>
         </div>
       </div>
-      <div style={{ position: "absolute", left: 80, top: 740, width: 920, display: "flex", flexWrap: "wrap", gap: 14, opacity: g }}>
-        {["GOIÂNIA", "TRINDADE", "ITUMBIARA", "CAIAPÔNIA"].map((c) => <span key={c} style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: C.white, border: "3px solid rgba(255,255,255,.3)", borderRadius: 10, padding: "6px 16px" }}>{c}</span>)}
+      <div style={{ position: "absolute", left: 80, top: 650, width: 920, background: C.box, border: "3px solid rgba(255,255,255,.18)", borderRadius: 18, padding: "20px 28px", opacity: r, transform: `translateY(${(1 - r) * 40}px)` }}>
+        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, color: C.red, letterSpacing: 1 }}>🏆 SIMULADO RANQUEADO · RANKING DO GRUPO</div>
+        {pos.map(([l, w], i) => {
+          const b = interpolate(f, [tr + i * 8, tr + 30 + i * 8], [0, w], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          return (
+            <div key={l} style={{ display: "flex", alignItems: "center", gap: 18, marginTop: 14 }}>
+              <div style={{ width: 120, fontFamily: FONT, fontWeight: 900, fontSize: 38, color: C.white }}>{l}</div>
+              <div style={{ flex: 1, height: 34, borderRadius: 8, background: "rgba(255,255,255,.08)", overflow: "hidden" }}><div style={{ width: `${b * 100}%`, height: "100%", background: i === 0 ? C.red : "rgba(255,255,255,.35)" }} /></div>
+            </div>
+          );
+        })}
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 40, color: C.white, marginTop: 14, textTransform: "uppercase" }}>E você, fica em qual? 👀</div>
       </div>
-      <div style={{ position: "absolute", left: 140, top: 900, width: 800, height: 140, background: C.red, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONT, fontWeight: 900, fontSize: 56, color: C.white, opacity: bio, transform: `scale(${pulse})`, boxShadow: "0 0 50px rgba(227,25,43,.55)" }}>ENTRA · LINK NA BIO 👆</div>
+      <div style={{ position: "absolute", left: 140, top: 1060, width: 800, height: 130, background: C.red, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONT, fontWeight: 900, fontSize: 54, color: C.white, opacity: bio, transform: `scale(${pulse})`, boxShadow: "0 0 50px rgba(227,25,43,.55)" }}>ENTRA · LINK NA BIO 👆</div>
     </AbsoluteFill>
   );
 };
@@ -160,6 +203,7 @@ export const RaioXCaldasVideo: React.FC = () => (
         case "q48": return <Q48 />;
         case "q31": return <Q31 />;
         case "n": return <Numeros />;
+        case "x": return <NaoESorte />;
         case "cta": return <Cta />;
         default: return null;
       }

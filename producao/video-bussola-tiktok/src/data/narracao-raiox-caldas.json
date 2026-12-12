@@ -3,98 +3,178 @@
  "cenas": {
   "cta": {
    "arquivo": "voz-raiox-caldas/final/cta.wav",
-   "duracao": 5.292,
-   "texto": "Vai fazer prova de guarda em Goiás? Entra no grupo gratuito Missão Polícias Municipais GO. Link na bio.",
+   "duracao": 9.923,
+   "texto": "Vai fazer prova de guarda em Goiás? Entra no grupo gratuito Missão Polícias Municipais GO. Lá tem simulado ranqueado: você se compara com a galera e vê quem tá em primeiro. Link na bio.",
    "palavras": [
     {
      "text": "Vai",
      "start": 0.0,
-     "end": 0.151
+     "end": 0.104
     },
     {
      "text": "fazer",
-     "start": 0.186,
-     "end": 0.395
+     "start": 0.139,
+     "end": 0.337
     },
     {
      "text": "prova",
-     "start": 0.441,
-     "end": 0.615
+     "start": 0.383,
+     "end": 0.569
     },
     {
      "text": "de",
-     "start": 0.639,
-     "end": 0.697
+     "start": 0.604,
+     "end": 0.673
     },
     {
      "text": "guarda",
-     "start": 0.731,
-     "end": 0.906
+     "start": 0.72,
+     "end": 0.94
     },
     {
      "text": "em",
-     "start": 0.929,
-     "end": 0.975
+     "start": 0.964,
+     "end": 1.01
     },
     {
      "text": "Goiás?",
-     "start": 1.01,
-     "end": 1.509
+     "start": 1.045,
+     "end": 1.583
     },
     {
      "text": "Entra",
-     "start": 1.604,
-     "end": 1.871
+     "start": 1.706,
+     "end": 1.939
     },
     {
      "text": "no",
-     "start": 1.906,
-     "end": 1.964
+     "start": 1.973,
+     "end": 2.031
     },
     {
      "text": "grupo",
-     "start": 1.999,
-     "end": 2.185
+     "start": 2.066,
+     "end": 2.252
     },
     {
      "text": "gratuito",
-     "start": 2.208,
-     "end": 2.649
+     "start": 2.275,
+     "end": 2.809
     },
     {
      "text": "Missão",
-     "start": 2.707,
-     "end": 3.056
+     "start": 2.902,
+     "end": 3.355
     },
     {
      "text": "Polícias",
-     "start": 3.091,
-     "end": 3.416
+     "start": 3.39,
+     "end": 3.761
     },
     {
      "text": "Municipais",
-     "start": 3.45,
-     "end": 3.926
+     "start": 3.819,
+     "end": 4.423
     },
     {
      "text": "GO.",
-     "start": 3.961,
-     "end": 4.577
+     "start": 4.574,
+     "end": 5.364
+    },
+    {
+     "text": "Lá",
+     "start": 5.488,
+     "end": 5.673
+    },
+    {
+     "text": "tem",
+     "start": 5.72,
+     "end": 5.836
+    },
+    {
+     "text": "simulado",
+     "start": 5.882,
+     "end": 6.277
+    },
+    {
+     "text": "ranqueado:",
+     "start": 6.312,
+     "end": 6.835
+    },
+    {
+     "text": "você",
+     "start": 6.911,
+     "end": 7.074
+    },
+    {
+     "text": "se",
+     "start": 7.12,
+     "end": 7.179
+    },
+    {
+     "text": "compara",
+     "start": 7.213,
+     "end": 7.538
+    },
+    {
+     "text": "com",
+     "start": 7.573,
+     "end": 7.666
+    },
+    {
+     "text": "a",
+     "start": 7.701,
+     "end": 7.724
+    },
+    {
+     "text": "galera",
+     "start": 7.759,
+     "end": 8.131
+    },
+    {
+     "text": "e",
+     "start": 8.235,
+     "end": 8.34
+    },
+    {
+     "text": "vê",
+     "start": 8.386,
+     "end": 8.467
+    },
+    {
+     "text": "quem",
+     "start": 8.502,
+     "end": 8.607
+    },
+    {
+     "text": "tá",
+     "start": 8.641,
+     "end": 8.711
+    },
+    {
+     "text": "em",
+     "start": 8.746,
+     "end": 8.792
+    },
+    {
+     "text": "primeiro.",
+     "start": 8.827,
+     "end": 9.243
     },
     {
      "text": "Link",
-     "start": 4.681,
-     "end": 4.902
+     "start": 9.364,
+     "end": 9.573
     },
     {
      "text": "na",
-     "start": 4.96,
-     "end": 5.029
+     "start": 9.631,
+     "end": 9.7
     },
     {
      "text": "bio.",
-     "start": 5.076,
-     "end": 5.292
+     "start": 9.747,
+     "end": 9.922
     }
    ]
   },
@@ -473,6 +553,178 @@
      "text": "novembro.",
      "start": 4.82,
      "end": 5.356
+    }
+   ]
+  },
+  "x": {
+   "arquivo": "voz-raiox-caldas/final/x.wav",
+   "duracao": 8.599,
+   "texto": "Não é sorte. A gente estudou a fundo os últimos editais de guarda da banca Avalia. E o simulado é todo baseado em fontes reais: lei seca, história e leis locais da cidade.",
+   "palavras": [
+    {
+     "text": "Não",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "é",
+     "start": 0.186,
+     "end": 0.209
+    },
+    {
+     "text": "sorte.",
+     "start": 0.244,
+     "end": 0.604
+    },
+    {
+     "text": "A",
+     "start": 0.931,
+     "end": 0.977
+    },
+    {
+     "text": "gente",
+     "start": 1.024,
+     "end": 1.175
+    },
+    {
+     "text": "estudou",
+     "start": 1.198,
+     "end": 1.477
+    },
+    {
+     "text": "a",
+     "start": 1.523,
+     "end": 1.546
+    },
+    {
+     "text": "fundo",
+     "start": 1.604,
+     "end": 1.894
+    },
+    {
+     "text": "os",
+     "start": 1.918,
+     "end": 1.976
+    },
+    {
+     "text": "últimos",
+     "start": 2.08,
+     "end": 2.336
+    },
+    {
+     "text": "editais",
+     "start": 2.37,
+     "end": 2.696
+    },
+    {
+     "text": "de",
+     "start": 2.73,
+     "end": 2.788
+    },
+    {
+     "text": "guarda",
+     "start": 2.835,
+     "end": 3.114
+    },
+    {
+     "text": "da",
+     "start": 3.148,
+     "end": 3.218
+    },
+    {
+     "text": "banca",
+     "start": 3.253,
+     "end": 3.462
+    },
+    {
+     "text": "Avalia.",
+     "start": 3.485,
+     "end": 3.899
+    },
+    {
+     "text": "E",
+     "start": 3.916,
+     "end": 3.986
+    },
+    {
+     "text": "o",
+     "start": 4.032,
+     "end": 4.055
+    },
+    {
+     "text": "simulado",
+     "start": 4.09,
+     "end": 4.485
+    },
+    {
+     "text": "é",
+     "start": 4.508,
+     "end": 4.531
+    },
+    {
+     "text": "todo",
+     "start": 4.578,
+     "end": 4.787
+    },
+    {
+     "text": "baseado",
+     "start": 4.822,
+     "end": 5.205
+    },
+    {
+     "text": "em",
+     "start": 5.228,
+     "end": 5.274
+    },
+    {
+     "text": "fontes",
+     "start": 5.321,
+     "end": 5.565
+    },
+    {
+     "text": "reais:",
+     "start": 5.588,
+     "end": 6.07
+    },
+    {
+     "text": "lei",
+     "start": 6.189,
+     "end": 6.34
+    },
+    {
+     "text": "seca,",
+     "start": 6.386,
+     "end": 6.758
+    },
+    {
+     "text": "história",
+     "start": 6.828,
+     "end": 7.339
+    },
+    {
+     "text": "e",
+     "start": 7.408,
+     "end": 7.513
+    },
+    {
+     "text": "leis",
+     "start": 7.559,
+     "end": 7.71
+    },
+    {
+     "text": "locais",
+     "start": 7.757,
+     "end": 8.035
+    },
+    {
+     "text": "da",
+     "start": 8.07,
+     "end": 8.14
+    },
+    {
+     "text": "cidade.",
+     "start": 8.175,
+     "end": 8.599
     }
    ]
   }
