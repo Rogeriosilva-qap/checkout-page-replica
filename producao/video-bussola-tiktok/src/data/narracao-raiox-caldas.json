@@ -1,0 +1,480 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "cta": {
+   "arquivo": "voz-raiox-caldas/final/cta.wav",
+   "duracao": 5.292,
+   "texto": "Vai fazer prova de guarda em Goiás? Entra no grupo gratuito Missão Polícias Municipais GO. Link na bio.",
+   "palavras": [
+    {
+     "text": "Vai",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "fazer",
+     "start": 0.186,
+     "end": 0.395
+    },
+    {
+     "text": "prova",
+     "start": 0.441,
+     "end": 0.615
+    },
+    {
+     "text": "de",
+     "start": 0.639,
+     "end": 0.697
+    },
+    {
+     "text": "guarda",
+     "start": 0.731,
+     "end": 0.906
+    },
+    {
+     "text": "em",
+     "start": 0.929,
+     "end": 0.975
+    },
+    {
+     "text": "Goiás?",
+     "start": 1.01,
+     "end": 1.509
+    },
+    {
+     "text": "Entra",
+     "start": 1.604,
+     "end": 1.871
+    },
+    {
+     "text": "no",
+     "start": 1.906,
+     "end": 1.964
+    },
+    {
+     "text": "grupo",
+     "start": 1.999,
+     "end": 2.185
+    },
+    {
+     "text": "gratuito",
+     "start": 2.208,
+     "end": 2.649
+    },
+    {
+     "text": "Missão",
+     "start": 2.707,
+     "end": 3.056
+    },
+    {
+     "text": "Polícias",
+     "start": 3.091,
+     "end": 3.416
+    },
+    {
+     "text": "Municipais",
+     "start": 3.45,
+     "end": 3.926
+    },
+    {
+     "text": "GO.",
+     "start": 3.961,
+     "end": 4.577
+    },
+    {
+     "text": "Link",
+     "start": 4.681,
+     "end": 4.902
+    },
+    {
+     "text": "na",
+     "start": 4.96,
+     "end": 5.029
+    },
+    {
+     "text": "bio.",
+     "start": 5.076,
+     "end": 5.292
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-raiox-caldas/final/h.wav",
+   "duracao": 3.999,
+   "texto": "Prova da guarda de Caldas Novas: dezesseis questões praticamente iguais às da nossa plataforma.",
+   "palavras": [
+    {
+     "text": "Prova",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "da",
+     "start": 0.29,
+     "end": 0.348
+    },
+    {
+     "text": "guarda",
+     "start": 0.383,
+     "end": 0.592
+    },
+    {
+     "text": "de",
+     "start": 0.627,
+     "end": 0.673
+    },
+    {
+     "text": "Caldas",
+     "start": 0.708,
+     "end": 0.94
+    },
+    {
+     "text": "Novas:",
+     "start": 0.987,
+     "end": 1.347
+    },
+    {
+     "text": "dezesseis",
+     "start": 1.474,
+     "end": 1.846
+    },
+    {
+     "text": "questões",
+     "start": 1.881,
+     "end": 2.218
+    },
+    {
+     "text": "praticamente",
+     "start": 2.276,
+     "end": 2.763
+    },
+    {
+     "text": "iguais",
+     "start": 2.786,
+     "end": 3.065
+    },
+    {
+     "text": "às",
+     "start": 3.111,
+     "end": 3.17
+    },
+    {
+     "text": "da",
+     "start": 3.204,
+     "end": 3.274
+    },
+    {
+     "text": "nossa",
+     "start": 3.309,
+     "end": 3.483
+    },
+    {
+     "text": "plataforma.",
+     "start": 3.518,
+     "end": 4.0
+    }
+   ]
+  },
+  "n": {
+   "arquivo": "voz-raiox-caldas/final/n.wav",
+   "duracao": 5.87,
+   "texto": "Trinta e nove questões com o ponto exato já treinado. E o nosso gabarito bateu com o oficial: sessenta de sessenta.",
+   "palavras": [
+    {
+     "text": "Trinta",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "e",
+     "start": 0.337,
+     "end": 0.36
+    },
+    {
+     "text": "nove",
+     "start": 0.395,
+     "end": 0.58
+    },
+    {
+     "text": "questões",
+     "start": 0.604,
+     "end": 1.091
+    },
+    {
+     "text": "com",
+     "start": 1.149,
+     "end": 1.289
+    },
+    {
+     "text": "o",
+     "start": 1.324,
+     "end": 1.347
+    },
+    {
+     "text": "ponto",
+     "start": 1.382,
+     "end": 1.625
+    },
+    {
+     "text": "exato",
+     "start": 1.66,
+     "end": 2.009
+    },
+    {
+     "text": "já",
+     "start": 2.043,
+     "end": 2.136
+    },
+    {
+     "text": "treinado.",
+     "start": 2.194,
+     "end": 2.63
+    },
+    {
+     "text": "E",
+     "start": 2.652,
+     "end": 2.722
+    },
+    {
+     "text": "o",
+     "start": 2.768,
+     "end": 2.791
+    },
+    {
+     "text": "nosso",
+     "start": 2.826,
+     "end": 3.0
+    },
+    {
+     "text": "gabarito",
+     "start": 3.023,
+     "end": 3.488
+    },
+    {
+     "text": "bateu",
+     "start": 3.534,
+     "end": 3.813
+    },
+    {
+     "text": "com",
+     "start": 3.848,
+     "end": 3.952
+    },
+    {
+     "text": "o",
+     "start": 3.987,
+     "end": 4.022
+    },
+    {
+     "text": "oficial:",
+     "start": 4.15,
+     "end": 4.732
+    },
+    {
+     "text": "sessenta",
+     "start": 4.86,
+     "end": 5.301
+    },
+    {
+     "text": "de",
+     "start": 5.336,
+     "end": 5.382
+    },
+    {
+     "text": "sessenta.",
+     "start": 5.417,
+     "end": 5.87
+    }
+   ]
+  },
+  "q31": {
+   "arquivo": "voz-raiox-caldas/final/q31.wav",
+   "duracao": 3.525,
+   "texto": "Até a história de Caldas Novas, com o ouro e as águas termais, já tava lá.",
+   "palavras": [
+    {
+     "text": "Até",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "a",
+     "start": 0.221,
+     "end": 0.244
+    },
+    {
+     "text": "história",
+     "start": 0.267,
+     "end": 0.569
+    },
+    {
+     "text": "de",
+     "start": 0.592,
+     "end": 0.65
+    },
+    {
+     "text": "Caldas",
+     "start": 0.685,
+     "end": 0.906
+    },
+    {
+     "text": "Novas,",
+     "start": 0.952,
+     "end": 1.277
+    },
+    {
+     "text": "com",
+     "start": 1.335,
+     "end": 1.509
+    },
+    {
+     "text": "o",
+     "start": 1.614,
+     "end": 1.637
+    },
+    {
+     "text": "ouro",
+     "start": 1.695,
+     "end": 1.892
+    },
+    {
+     "text": "e",
+     "start": 1.965,
+     "end": 2.1
+    },
+    {
+     "text": "as",
+     "start": 2.135,
+     "end": 2.216
+    },
+    {
+     "text": "águas",
+     "start": 2.274,
+     "end": 2.448
+    },
+    {
+     "text": "termais,",
+     "start": 2.483,
+     "end": 2.962
+    },
+    {
+     "text": "já",
+     "start": 3.042,
+     "end": 3.134
+    },
+    {
+     "text": "tava",
+     "start": 3.169,
+     "end": 3.343
+    },
+    {
+     "text": "lá.",
+     "start": 3.378,
+     "end": 3.525
+    }
+   ]
+  },
+  "q48": {
+   "arquivo": "voz-raiox-caldas/final/q48.wav",
+   "duracao": 5.356,
+   "texto": "A questão quarenta e oito, sobre consórcio público entre municípios vizinhos? A gente treinou no dia dezessete de novembro.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "questão",
+     "start": 0.139,
+     "end": 0.372
+    },
+    {
+     "text": "quarenta",
+     "start": 0.395,
+     "end": 0.685
+    },
+    {
+     "text": "e",
+     "start": 0.708,
+     "end": 0.743
+    },
+    {
+     "text": "oito,",
+     "start": 0.778,
+     "end": 1.091
+    },
+    {
+     "text": "sobre",
+     "start": 1.196,
+     "end": 1.428
+    },
+    {
+     "text": "consórcio",
+     "start": 1.451,
+     "end": 1.823
+    },
+    {
+     "text": "público",
+     "start": 1.858,
+     "end": 2.206
+    },
+    {
+     "text": "entre",
+     "start": 2.229,
+     "end": 2.403
+    },
+    {
+     "text": "municípios",
+     "start": 2.426,
+     "end": 2.891
+    },
+    {
+     "text": "vizinhos?",
+     "start": 2.926,
+     "end": 3.431
+    },
+    {
+     "text": "A",
+     "start": 3.484,
+     "end": 3.531
+    },
+    {
+     "text": "gente",
+     "start": 3.577,
+     "end": 3.74
+    },
+    {
+     "text": "treinou",
+     "start": 3.775,
+     "end": 4.03
+    },
+    {
+     "text": "no",
+     "start": 4.065,
+     "end": 4.135
+    },
+    {
+     "text": "dia",
+     "start": 4.169,
+     "end": 4.286
+    },
+    {
+     "text": "dezessete",
+     "start": 4.309,
+     "end": 4.692
+    },
+    {
+     "text": "de",
+     "start": 4.727,
+     "end": 4.785
+    },
+    {
+     "text": "novembro.",
+     "start": 4.82,
+     "end": 5.356
+    }
+   ]
+  }
+ }
+}
