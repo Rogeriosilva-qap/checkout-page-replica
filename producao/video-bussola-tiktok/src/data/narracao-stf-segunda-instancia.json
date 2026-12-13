@@ -1,0 +1,1124 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "e": {
+   "arquivo": "voz-stf-segunda-instancia/final/e.wav",
+   "duracao": 7.193,
+   "texto": "E a letra C também tá errada: antes do trânsito em julgado ele pode ser preso, sim, mas de forma cautelar, como a preventiva, com decisão fundamentada.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "a",
+     "start": 0.116,
+     "end": 0.139
+    },
+    {
+     "text": "letra",
+     "start": 0.174,
+     "end": 0.383
+    },
+    {
+     "text": "C",
+     "start": 0.43,
+     "end": 0.476
+    },
+    {
+     "text": "também",
+     "start": 0.58,
+     "end": 0.801
+    },
+    {
+     "text": "tá",
+     "start": 0.836,
+     "end": 0.906
+    },
+    {
+     "text": "errada:",
+     "start": 0.952,
+     "end": 1.324
+    },
+    {
+     "text": "antes",
+     "start": 1.419,
+     "end": 1.639
+    },
+    {
+     "text": "do",
+     "start": 1.674,
+     "end": 1.744
+    },
+    {
+     "text": "trânsito",
+     "start": 1.79,
+     "end": 2.092
+    },
+    {
+     "text": "em",
+     "start": 2.139,
+     "end": 2.197
+    },
+    {
+     "text": "julgado",
+     "start": 2.231,
+     "end": 2.591
+    },
+    {
+     "text": "ele",
+     "start": 2.615,
+     "end": 2.719
+    },
+    {
+     "text": "pode",
+     "start": 2.754,
+     "end": 2.916
+    },
+    {
+     "text": "ser",
+     "start": 2.94,
+     "end": 3.067
+    },
+    {
+     "text": "preso,",
+     "start": 3.125,
+     "end": 3.477
+    },
+    {
+     "text": "sim,",
+     "start": 3.598,
+     "end": 3.982
+    },
+    {
+     "text": "mas",
+     "start": 4.045,
+     "end": 4.184
+    },
+    {
+     "text": "de",
+     "start": 4.219,
+     "end": 4.266
+    },
+    {
+     "text": "forma",
+     "start": 4.324,
+     "end": 4.544
+    },
+    {
+     "text": "cautelar,",
+     "start": 4.579,
+     "end": 5.102
+    },
+    {
+     "text": "como",
+     "start": 5.136,
+     "end": 5.322
+    },
+    {
+     "text": "a",
+     "start": 5.345,
+     "end": 5.369
+    },
+    {
+     "text": "preventiva,",
+     "start": 5.403,
+     "end": 6.044
+    },
+    {
+     "text": "com",
+     "start": 6.098,
+     "end": 6.202
+    },
+    {
+     "text": "decisão",
+     "start": 6.249,
+     "end": 6.609
+    },
+    {
+     "text": "fundamentada.",
+     "start": 6.643,
+     "end": 7.193
+    }
+   ]
+  },
+  "fc": {
+   "arquivo": "voz-stf-segunda-instancia/final/fc.wav",
+   "duracao": 7.72,
+   "texto": "Tá tudo nas fichas táticas: a decisão do STF na ficha do artigo quinto, e a exceção do júri na ficha de processo penal. Revisou, não erra.",
+   "palavras": [
+    {
+     "text": "Tá",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "tudo",
+     "start": 0.186,
+     "end": 0.348
+    },
+    {
+     "text": "nas",
+     "start": 0.383,
+     "end": 0.499
+    },
+    {
+     "text": "fichas",
+     "start": 0.546,
+     "end": 0.778
+    },
+    {
+     "text": "táticas:",
+     "start": 0.824,
+     "end": 1.383
+    },
+    {
+     "text": "a",
+     "start": 1.53,
+     "end": 1.577
+    },
+    {
+     "text": "decisão",
+     "start": 1.623,
+     "end": 2.087
+    },
+    {
+     "text": "do",
+     "start": 2.122,
+     "end": 2.215
+    },
+    {
+     "text": "STF",
+     "start": 2.273,
+     "end": 2.947
+    },
+    {
+     "text": "na",
+     "start": 3.131,
+     "end": 3.235
+    },
+    {
+     "text": "ficha",
+     "start": 3.305,
+     "end": 3.56
+    },
+    {
+     "text": "do",
+     "start": 3.595,
+     "end": 3.665
+    },
+    {
+     "text": "artigo",
+     "start": 3.7,
+     "end": 3.955
+    },
+    {
+     "text": "quinto,",
+     "start": 3.99,
+     "end": 4.366
+    },
+    {
+     "text": "e",
+     "start": 4.389,
+     "end": 4.494
+    },
+    {
+     "text": "a",
+     "start": 4.529,
+     "end": 4.552
+    },
+    {
+     "text": "exceção",
+     "start": 4.61,
+     "end": 5.005
+    },
+    {
+     "text": "do",
+     "start": 5.039,
+     "end": 5.109
+    },
+    {
+     "text": "júri",
+     "start": 5.156,
+     "end": 5.423
+    },
+    {
+     "text": "na",
+     "start": 5.457,
+     "end": 5.527
+    },
+    {
+     "text": "ficha",
+     "start": 5.585,
+     "end": 5.806
+    },
+    {
+     "text": "de",
+     "start": 5.829,
+     "end": 5.887
+    },
+    {
+     "text": "processo",
+     "start": 5.922,
+     "end": 6.259
+    },
+    {
+     "text": "penal.",
+     "start": 6.293,
+     "end": 6.642
+    },
+    {
+     "text": "Revisou,",
+     "start": 6.73,
+     "end": 7.219
+    },
+    {
+     "text": "não",
+     "start": 7.324,
+     "end": 7.475
+    },
+    {
+     "text": "erra.",
+     "start": 7.51,
+     "end": 7.72
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-stf-segunda-instancia/final/fim.wav",
+   "duracao": 5.317,
+   "texto": "Acertou? Comenta a letra. Segue o perfil pra mais questões. E pra conhecer as fichas táticas, o link tá na bio.",
+   "palavras": [
+    {
+     "text": "Acertou?",
+     "start": 0.0,
+     "end": 0.639
+    },
+    {
+     "text": "Comenta",
+     "start": 0.699,
+     "end": 1.001
+    },
+    {
+     "text": "a",
+     "start": 1.024,
+     "end": 1.048
+    },
+    {
+     "text": "letra.",
+     "start": 1.082,
+     "end": 1.442
+    },
+    {
+     "text": "Segue",
+     "start": 1.575,
+     "end": 1.831
+    },
+    {
+     "text": "o",
+     "start": 1.854,
+     "end": 1.889
+    },
+    {
+     "text": "perfil",
+     "start": 1.924,
+     "end": 2.202
+    },
+    {
+     "text": "pra",
+     "start": 2.237,
+     "end": 2.353
+    },
+    {
+     "text": "mais",
+     "start": 2.388,
+     "end": 2.539
+    },
+    {
+     "text": "questões.",
+     "start": 2.574,
+     "end": 3.11
+    },
+    {
+     "text": "E",
+     "start": 3.136,
+     "end": 3.206
+    },
+    {
+     "text": "pra",
+     "start": 3.253,
+     "end": 3.357
+    },
+    {
+     "text": "conhecer",
+     "start": 3.38,
+     "end": 3.659
+    },
+    {
+     "text": "as",
+     "start": 3.694,
+     "end": 3.74
+    },
+    {
+     "text": "fichas",
+     "start": 3.787,
+     "end": 4.019
+    },
+    {
+     "text": "táticas,",
+     "start": 4.077,
+     "end": 4.472
+    },
+    {
+     "text": "o",
+     "start": 4.541,
+     "end": 4.622
+    },
+    {
+     "text": "link",
+     "start": 4.669,
+     "end": 4.866
+    },
+    {
+     "text": "tá",
+     "start": 4.924,
+     "end": 4.994
+    },
+    {
+     "text": "na",
+     "start": 5.04,
+     "end": 5.099
+    },
+    {
+     "text": "bio.",
+     "start": 5.133,
+     "end": 5.317
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-stf-segunda-instancia/final/h.wav",
+   "duracao": 4.894,
+   "texto": "Condenado em segunda instância já pode ser preso? Essa decisão do STF derruba muita gente na prova.",
+   "palavras": [
+    {
+     "text": "Condenado",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "em",
+     "start": 0.43,
+     "end": 0.476
+    },
+    {
+     "text": "segunda",
+     "start": 0.522,
+     "end": 0.755
+    },
+    {
+     "text": "instância",
+     "start": 0.778,
+     "end": 1.138
+    },
+    {
+     "text": "já",
+     "start": 1.184,
+     "end": 1.265
+    },
+    {
+     "text": "pode",
+     "start": 1.312,
+     "end": 1.474
+    },
+    {
+     "text": "ser",
+     "start": 1.498,
+     "end": 1.614
+    },
+    {
+     "text": "preso?",
+     "start": 1.672,
+     "end": 2.101
+    },
+    {
+     "text": "Essa",
+     "start": 2.359,
+     "end": 2.556
+    },
+    {
+     "text": "decisão",
+     "start": 2.591,
+     "end": 2.87
+    },
+    {
+     "text": "do",
+     "start": 2.905,
+     "end": 2.974
+    },
+    {
+     "text": "STF",
+     "start": 3.009,
+     "end": 3.508
+    },
+    {
+     "text": "derruba",
+     "start": 3.625,
+     "end": 3.88
+    },
+    {
+     "text": "muita",
+     "start": 3.915,
+     "end": 4.124
+    },
+    {
+     "text": "gente",
+     "start": 4.159,
+     "end": 4.333
+    },
+    {
+     "text": "na",
+     "start": 4.368,
+     "end": 4.437
+    },
+    {
+     "text": "prova.",
+     "start": 4.484,
+     "end": 4.894
+    }
+   ]
+  },
+  "q": {
+   "arquivo": "voz-stf-segunda-instancia/final/q.wav",
+   "duracao": 16.694,
+   "texto": "João foi condenado por roubo no Tribunal de Justiça, e a defesa recorreu ao STJ. Pelo entendimento do STF, ele já começa a cumprir a pena? A: sim, na hora. B: só depois do trânsito em julgado, mas pode ter prisão cautelar. C: não pode ser preso de jeito nenhum. D: sim, automaticamente, porque a segunda instância encerra os fatos.",
+   "palavras": [
+    {
+     "text": "João",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "foi",
+     "start": 0.255,
+     "end": 0.348
+    },
+    {
+     "text": "condenado",
+     "start": 0.383,
+     "end": 0.697
+    },
+    {
+     "text": "por",
+     "start": 0.731,
+     "end": 0.824
+    },
+    {
+     "text": "roubo",
+     "start": 0.859,
+     "end": 1.033
+    },
+    {
+     "text": "no",
+     "start": 1.057,
+     "end": 1.115
+    },
+    {
+     "text": "Tribunal",
+     "start": 1.149,
+     "end": 1.416
+    },
+    {
+     "text": "de",
+     "start": 1.44,
+     "end": 1.486
+    },
+    {
+     "text": "Justiça,",
+     "start": 1.521,
+     "end": 1.927
+    },
+    {
+     "text": "e",
+     "start": 1.95,
+     "end": 1.974
+    },
+    {
+     "text": "a",
+     "start": 1.997,
+     "end": 2.02
+    },
+    {
+     "text": "defesa",
+     "start": 2.055,
+     "end": 2.31
+    },
+    {
+     "text": "recorreu",
+     "start": 2.345,
+     "end": 2.659
+    },
+    {
+     "text": "ao",
+     "start": 2.705,
+     "end": 2.798
+    },
+    {
+     "text": "STJ.",
+     "start": 2.856,
+     "end": 3.553
+    },
+    {
+     "text": "Pelo",
+     "start": 3.903,
+     "end": 4.065
+    },
+    {
+     "text": "entendimento",
+     "start": 4.089,
+     "end": 4.507
+    },
+    {
+     "text": "do",
+     "start": 4.541,
+     "end": 4.588
+    },
+    {
+     "text": "STF,",
+     "start": 4.634,
+     "end": 5.25
+    },
+    {
+     "text": "ele",
+     "start": 5.321,
+     "end": 5.461
+    },
+    {
+     "text": "já",
+     "start": 5.484,
+     "end": 5.553
+    },
+    {
+     "text": "começa",
+     "start": 5.6,
+     "end": 5.855
+    },
+    {
+     "text": "a",
+     "start": 5.879,
+     "end": 5.913
+    },
+    {
+     "text": "cumprir",
+     "start": 6.018,
+     "end": 6.296
+    },
+    {
+     "text": "a",
+     "start": 6.331,
+     "end": 6.355
+    },
+    {
+     "text": "pena?",
+     "start": 6.389,
+     "end": 6.738
+    },
+    {
+     "text": "A:",
+     "start": 6.892,
+     "end": 7.182
+    },
+    {
+     "text": "sim,",
+     "start": 7.31,
+     "end": 7.623
+    },
+    {
+     "text": "na",
+     "start": 7.713,
+     "end": 7.806
+    },
+    {
+     "text": "hora.",
+     "start": 7.864,
+     "end": 8.155
+    },
+    {
+     "text": "B:",
+     "start": 8.286,
+     "end": 8.611
+    },
+    {
+     "text": "só",
+     "start": 8.753,
+     "end": 8.869
+    },
+    {
+     "text": "depois",
+     "start": 8.915,
+     "end": 9.136
+    },
+    {
+     "text": "do",
+     "start": 9.159,
+     "end": 9.217
+    },
+    {
+     "text": "trânsito",
+     "start": 9.252,
+     "end": 9.53
+    },
+    {
+     "text": "em",
+     "start": 9.554,
+     "end": 9.6
+    },
+    {
+     "text": "julgado,",
+     "start": 9.635,
+     "end": 10.006
+    },
+    {
+     "text": "mas",
+     "start": 10.03,
+     "end": 10.146
+    },
+    {
+     "text": "pode",
+     "start": 10.204,
+     "end": 10.366
+    },
+    {
+     "text": "ter",
+     "start": 10.401,
+     "end": 10.506
+    },
+    {
+     "text": "prisão",
+     "start": 10.54,
+     "end": 10.761
+    },
+    {
+     "text": "cautelar.",
+     "start": 10.796,
+     "end": 11.252
+    },
+    {
+     "text": "C:",
+     "start": 11.389,
+     "end": 11.748
+    },
+    {
+     "text": "não",
+     "start": 11.868,
+     "end": 12.007
+    },
+    {
+     "text": "pode",
+     "start": 12.042,
+     "end": 12.204
+    },
+    {
+     "text": "ser",
+     "start": 12.228,
+     "end": 12.332
+    },
+    {
+     "text": "preso",
+     "start": 12.378,
+     "end": 12.564
+    },
+    {
+     "text": "de",
+     "start": 12.599,
+     "end": 12.669
+    },
+    {
+     "text": "jeito",
+     "start": 12.704,
+     "end": 12.901
+    },
+    {
+     "text": "nenhum.",
+     "start": 12.936,
+     "end": 13.247
+    },
+    {
+     "text": "D:",
+     "start": 13.364,
+     "end": 13.7
+    },
+    {
+     "text": "sim,",
+     "start": 13.892,
+     "end": 14.233
+    },
+    {
+     "text": "automaticamente,",
+     "start": 14.314,
+     "end": 14.964
+    },
+    {
+     "text": "porque",
+     "start": 14.999,
+     "end": 15.196
+    },
+    {
+     "text": "a",
+     "start": 15.219,
+     "end": 15.243
+    },
+    {
+     "text": "segunda",
+     "start": 15.277,
+     "end": 15.533
+    },
+    {
+     "text": "instância",
+     "start": 15.556,
+     "end": 15.916
+    },
+    {
+     "text": "encerra",
+     "start": 15.939,
+     "end": 16.229
+    },
+    {
+     "text": "os",
+     "start": 16.264,
+     "end": 16.322
+    },
+    {
+     "text": "fatos.",
+     "start": 16.369,
+     "end": 16.694
+    }
+   ]
+  },
+  "r": {
+   "arquivo": "voz-stf-segunda-instancia/final/r.wav",
+   "duracao": 8.447,
+   "texto": "Letra B! Quem marcou A ou D caiu na regra antiga. Desde dois mil e dezenove, o STF não permite prender pra cumprir pena depois da segunda instância.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "B!",
+     "start": 0.279,
+     "end": 0.522
+    },
+    {
+     "text": "Quem",
+     "start": 0.616,
+     "end": 0.79
+    },
+    {
+     "text": "marcou",
+     "start": 0.814,
+     "end": 1.127
+    },
+    {
+     "text": "A",
+     "start": 1.232,
+     "end": 1.348
+    },
+    {
+     "text": "ou",
+     "start": 1.464,
+     "end": 1.591
+    },
+    {
+     "text": "D",
+     "start": 1.673,
+     "end": 1.742
+    },
+    {
+     "text": "caiu",
+     "start": 2.005,
+     "end": 2.272
+    },
+    {
+     "text": "na",
+     "start": 2.307,
+     "end": 2.365
+    },
+    {
+     "text": "regra",
+     "start": 2.411,
+     "end": 2.632
+    },
+    {
+     "text": "antiga.",
+     "start": 2.655,
+     "end": 3.108
+    },
+    {
+     "text": "Desde",
+     "start": 3.211,
+     "end": 3.443
+    },
+    {
+     "text": "dois",
+     "start": 3.49,
+     "end": 3.687
+    },
+    {
+     "text": "mil",
+     "start": 3.734,
+     "end": 3.861
+    },
+    {
+     "text": "e",
+     "start": 3.885,
+     "end": 3.908
+    },
+    {
+     "text": "dezenove,",
+     "start": 3.943,
+     "end": 4.57
+    },
+    {
+     "text": "o",
+     "start": 4.628,
+     "end": 4.813
+    },
+    {
+     "text": "STF",
+     "start": 4.848,
+     "end": 5.661
+    },
+    {
+     "text": "não",
+     "start": 5.847,
+     "end": 5.998
+    },
+    {
+     "text": "permite",
+     "start": 6.032,
+     "end": 6.357
+    },
+    {
+     "text": "prender",
+     "start": 6.392,
+     "end": 6.683
+    },
+    {
+     "text": "pra",
+     "start": 6.741,
+     "end": 6.845
+    },
+    {
+     "text": "cumprir",
+     "start": 6.88,
+     "end": 7.17
+    },
+    {
+     "text": "pena",
+     "start": 7.217,
+     "end": 7.449
+    },
+    {
+     "text": "depois",
+     "start": 7.484,
+     "end": 7.693
+    },
+    {
+     "text": "da",
+     "start": 7.716,
+     "end": 7.774
+    },
+    {
+     "text": "segunda",
+     "start": 7.809,
+     "end": 8.041
+    },
+    {
+     "text": "instância.",
+     "start": 8.064,
+     "end": 8.447
+    }
+   ]
+  },
+  "s": {
+   "arquivo": "voz-stf-segunda-instancia/final/s.wav",
+   "duracao": 9.474,
+   "texto": "E tem uma exceção que cai muito: condenado pelo Tribunal do Júri começa a cumprir a pena na hora. O STF decidiu isso em dois mil e vinte e quatro, pela soberania dos veredictos.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "tem",
+     "start": 0.163,
+     "end": 0.29
+    },
+    {
+     "text": "uma",
+     "start": 0.313,
+     "end": 0.418
+    },
+    {
+     "text": "exceção",
+     "start": 0.441,
+     "end": 0.836
+    },
+    {
+     "text": "que",
+     "start": 0.871,
+     "end": 0.94
+    },
+    {
+     "text": "cai",
+     "start": 0.975,
+     "end": 1.115
+    },
+    {
+     "text": "muito:",
+     "start": 1.149,
+     "end": 1.556
+    },
+    {
+     "text": "condenado",
+     "start": 1.667,
+     "end": 2.062
+    },
+    {
+     "text": "pelo",
+     "start": 2.096,
+     "end": 2.236
+    },
+    {
+     "text": "Tribunal",
+     "start": 2.271,
+     "end": 2.584
+    },
+    {
+     "text": "do",
+     "start": 2.619,
+     "end": 2.689
+    },
+    {
+     "text": "Júri",
+     "start": 2.735,
+     "end": 3.049
+    },
+    {
+     "text": "começa",
+     "start": 3.108,
+     "end": 3.422
+    },
+    {
+     "text": "a",
+     "start": 3.445,
+     "end": 3.468
+    },
+    {
+     "text": "cumprir",
+     "start": 3.515,
+     "end": 3.851
+    },
+    {
+     "text": "a",
+     "start": 3.898,
+     "end": 3.921
+    },
+    {
+     "text": "pena",
+     "start": 3.979,
+     "end": 4.304
+    },
+    {
+     "text": "na",
+     "start": 4.455,
+     "end": 4.606
+    },
+    {
+     "text": "hora.",
+     "start": 4.652,
+     "end": 4.954
+    },
+    {
+     "text": "O",
+     "start": 5.079,
+     "end": 5.149
+    },
+    {
+     "text": "STF",
+     "start": 5.254,
+     "end": 5.811
+    },
+    {
+     "text": "decidiu",
+     "start": 6.007,
+     "end": 6.355
+    },
+    {
+     "text": "isso",
+     "start": 6.413,
+     "end": 6.564
+    },
+    {
+     "text": "em",
+     "start": 6.599,
+     "end": 6.657
+    },
+    {
+     "text": "dois",
+     "start": 6.715,
+     "end": 6.947
+    },
+    {
+     "text": "mil",
+     "start": 7.017,
+     "end": 7.168
+    },
+    {
+     "text": "e",
+     "start": 7.203,
+     "end": 7.238
+    },
+    {
+     "text": "vinte",
+     "start": 7.272,
+     "end": 7.481
+    },
+    {
+     "text": "e",
+     "start": 7.505,
+     "end": 7.528
+    },
+    {
+     "text": "quatro,",
+     "start": 7.563,
+     "end": 7.923
+    },
+    {
+     "text": "pela",
+     "start": 7.974,
+     "end": 8.16
+    },
+    {
+     "text": "soberania",
+     "start": 8.206,
+     "end": 8.659
+    },
+    {
+     "text": "dos",
+     "start": 8.694,
+     "end": 8.81
+    },
+    {
+     "text": "veredictos.",
+     "start": 8.845,
+     "end": 9.474
+    }
+   ]
+  }
+ }
+}
