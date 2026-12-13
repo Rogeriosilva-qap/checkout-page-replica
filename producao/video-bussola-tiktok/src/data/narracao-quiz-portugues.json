@@ -1,0 +1,1680 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-portugues/final/fim.wav",
+   "duracao": 3.281,
+   "texto": "Quantas você acertou das sete? Comenta aí. E o link da plataforma tá na bio.",
+   "palavras": [
+    {
+     "text": "Quantas",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "você",
+     "start": 0.395,
+     "end": 0.569
+    },
+    {
+     "text": "acertou",
+     "start": 0.604,
+     "end": 0.871
+    },
+    {
+     "text": "das",
+     "start": 0.906,
+     "end": 1.022
+    },
+    {
+     "text": "sete?",
+     "start": 1.045,
+     "end": 1.358
+    },
+    {
+     "text": "Comenta",
+     "start": 1.428,
+     "end": 1.718
+    },
+    {
+     "text": "aí.",
+     "start": 1.741,
+     "end": 2.009
+    },
+    {
+     "text": "E",
+     "start": 2.034,
+     "end": 2.115
+    },
+    {
+     "text": "o",
+     "start": 2.15,
+     "end": 2.173
+    },
+    {
+     "text": "link",
+     "start": 2.208,
+     "end": 2.336
+    },
+    {
+     "text": "da",
+     "start": 2.382,
+     "end": 2.44
+    },
+    {
+     "text": "plataforma",
+     "start": 2.475,
+     "end": 2.835
+    },
+    {
+     "text": "tá",
+     "start": 2.87,
+     "end": 2.916
+    },
+    {
+     "text": "na",
+     "start": 2.951,
+     "end": 3.009
+    },
+    {
+     "text": "bio.",
+     "start": 3.044,
+     "end": 3.281
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-portugues/final/h.wav",
+   "duracao": 7.926,
+   "texto": "Quiz de português de prova policial: sete questões, cinco de nível médio e duas nível caveira. Você tem cinco segundos pra cada. Pausa se precisar.",
+   "palavras": [
+    {
+     "text": "Quiz",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "de",
+     "start": 0.267,
+     "end": 0.325
+    },
+    {
+     "text": "português",
+     "start": 0.36,
+     "end": 0.743
+    },
+    {
+     "text": "de",
+     "start": 0.778,
+     "end": 0.848
+    },
+    {
+     "text": "prova",
+     "start": 0.894,
+     "end": 1.091
+    },
+    {
+     "text": "policial:",
+     "start": 1.126,
+     "end": 1.636
+    },
+    {
+     "text": "sete",
+     "start": 1.797,
+     "end": 2.041
+    },
+    {
+     "text": "questões,",
+     "start": 2.076,
+     "end": 2.692
+    },
+    {
+     "text": "cinco",
+     "start": 2.788,
+     "end": 3.079
+    },
+    {
+     "text": "de",
+     "start": 3.114,
+     "end": 3.172
+    },
+    {
+     "text": "nível",
+     "start": 3.218,
+     "end": 3.415
+    },
+    {
+     "text": "médio",
+     "start": 3.45,
+     "end": 3.81
+    },
+    {
+     "text": "e",
+     "start": 3.884,
+     "end": 4.012
+    },
+    {
+     "text": "duas",
+     "start": 4.059,
+     "end": 4.244
+    },
+    {
+     "text": "nível",
+     "start": 4.291,
+     "end": 4.465
+    },
+    {
+     "text": "caveira.",
+     "start": 4.5,
+     "end": 4.939
+    },
+    {
+     "text": "Você",
+     "start": 5.242,
+     "end": 5.393
+    },
+    {
+     "text": "tem",
+     "start": 5.44,
+     "end": 5.556
+    },
+    {
+     "text": "cinco",
+     "start": 5.602,
+     "end": 5.834
+    },
+    {
+     "text": "segundos",
+     "start": 5.858,
+     "end": 6.136
+    },
+    {
+     "text": "pra",
+     "start": 6.171,
+     "end": 6.287
+    },
+    {
+     "text": "cada.",
+     "start": 6.322,
+     "end": 6.693
+    },
+    {
+     "text": "Pausa",
+     "start": 7.009,
+     "end": 7.358
+    },
+    {
+     "text": "se",
+     "start": 7.392,
+     "end": 7.439
+    },
+    {
+     "text": "precisar.",
+     "start": 7.474,
+     "end": 7.926
+    }
+   ]
+  },
+  "pl1": {
+   "arquivo": "voz-quiz-portugues/final/pl1.wav",
+   "duracao": 5.326,
+   "texto": "Essas questões saíram do banco da Operação Aprovação. Lá, você responde e vê na hora o comentário e a pegadinha da banca.",
+   "palavras": [
+    {
+     "text": "Essas",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "questões",
+     "start": 0.255,
+     "end": 0.557
+    },
+    {
+     "text": "saíram",
+     "start": 0.58,
+     "end": 0.894
+    },
+    {
+     "text": "do",
+     "start": 0.94,
+     "end": 1.01
+    },
+    {
+     "text": "banco",
+     "start": 1.045,
+     "end": 1.242
+    },
+    {
+     "text": "da",
+     "start": 1.265,
+     "end": 1.324
+    },
+    {
+     "text": "Operação",
+     "start": 1.347,
+     "end": 1.683
+    },
+    {
+     "text": "Aprovação.",
+     "start": 1.707,
+     "end": 2.22
+    },
+    {
+     "text": "Lá,",
+     "start": 2.557,
+     "end": 2.731
+    },
+    {
+     "text": "você",
+     "start": 2.755,
+     "end": 2.917
+    },
+    {
+     "text": "responde",
+     "start": 2.964,
+     "end": 3.358
+    },
+    {
+     "text": "e",
+     "start": 3.382,
+     "end": 3.405
+    },
+    {
+     "text": "vê",
+     "start": 3.451,
+     "end": 3.544
+    },
+    {
+     "text": "na",
+     "start": 3.579,
+     "end": 3.649
+    },
+    {
+     "text": "hora",
+     "start": 3.695,
+     "end": 3.892
+    },
+    {
+     "text": "o",
+     "start": 3.916,
+     "end": 3.939
+    },
+    {
+     "text": "comentário",
+     "start": 3.974,
+     "end": 4.438
+    },
+    {
+     "text": "e",
+     "start": 4.473,
+     "end": 4.508
+    },
+    {
+     "text": "a",
+     "start": 4.543,
+     "end": 4.566
+    },
+    {
+     "text": "pegadinha",
+     "start": 4.601,
+     "end": 4.961
+    },
+    {
+     "text": "da",
+     "start": 4.995,
+     "end": 5.065
+    },
+    {
+     "text": "banca.",
+     "start": 5.1,
+     "end": 5.326
+    }
+   ]
+  },
+  "pl2": {
+   "arquivo": "voz-quiz-portugues/final/pl2.wav",
+   "duracao": 3.753,
+   "texto": "Errou? Vai direto pro caderno de erros. Pra você errar no simulado, e não na prova.",
+   "palavras": [
+    {
+     "text": "Errou?",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "Vai",
+     "start": 0.475,
+     "end": 0.626
+    },
+    {
+     "text": "direto",
+     "start": 0.661,
+     "end": 0.928
+    },
+    {
+     "text": "pro",
+     "start": 0.951,
+     "end": 1.056
+    },
+    {
+     "text": "caderno",
+     "start": 1.079,
+     "end": 1.381
+    },
+    {
+     "text": "de",
+     "start": 1.416,
+     "end": 1.485
+    },
+    {
+     "text": "erros.",
+     "start": 1.52,
+     "end": 1.857
+    },
+    {
+     "text": "Pra",
+     "start": 1.941,
+     "end": 2.057
+    },
+    {
+     "text": "você",
+     "start": 2.092,
+     "end": 2.231
+    },
+    {
+     "text": "errar",
+     "start": 2.266,
+     "end": 2.428
+    },
+    {
+     "text": "no",
+     "start": 2.463,
+     "end": 2.51
+    },
+    {
+     "text": "simulado,",
+     "start": 2.544,
+     "end": 3.09
+    },
+    {
+     "text": "e",
+     "start": 3.125,
+     "end": 3.206
+    },
+    {
+     "text": "não",
+     "start": 3.241,
+     "end": 3.334
+    },
+    {
+     "text": "na",
+     "start": 3.357,
+     "end": 3.427
+    },
+    {
+     "text": "prova.",
+     "start": 3.462,
+     "end": 3.753
+    }
+   ]
+  },
+  "pl3": {
+   "arquivo": "voz-quiz-portugues/final/pl3.wav",
+   "duracao": 2.823,
+   "texto": "E cada assunto tem a sua ficha tática, pra revisar em minutos.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "cada",
+     "start": 0.151,
+     "end": 0.325
+    },
+    {
+     "text": "assunto",
+     "start": 0.348,
+     "end": 0.697
+    },
+    {
+     "text": "tem",
+     "start": 0.743,
+     "end": 0.848
+    },
+    {
+     "text": "a",
+     "start": 0.882,
+     "end": 0.906
+    },
+    {
+     "text": "sua",
+     "start": 0.94,
+     "end": 1.08
+    },
+    {
+     "text": "ficha",
+     "start": 1.115,
+     "end": 1.312
+    },
+    {
+     "text": "tática,",
+     "start": 1.358,
+     "end": 1.66
+    },
+    {
+     "text": "pra",
+     "start": 1.683,
+     "end": 1.788
+    },
+    {
+     "text": "revisar",
+     "start": 1.823,
+     "end": 2.125
+    },
+    {
+     "text": "em",
+     "start": 2.159,
+     "end": 2.206
+    },
+    {
+     "text": "minutos.",
+     "start": 2.229,
+     "end": 2.823
+    }
+   ]
+  },
+  "pl4": {
+   "arquivo": "voz-quiz-portugues/final/pl4.wav",
+   "duracao": 8.392,
+   "texto": "Simulados por banca e por edital, questões comentadas, mais de cento e noventa fichas táticas, dossiê tático, flashcards e ranking. Uma plataforma de simulados completa!",
+   "palavras": [
+    {
+     "text": "Simulados",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "por",
+     "start": 0.488,
+     "end": 0.604
+    },
+    {
+     "text": "banca",
+     "start": 0.673,
+     "end": 0.906
+    },
+    {
+     "text": "e",
+     "start": 0.94,
+     "end": 0.975
+    },
+    {
+     "text": "por",
+     "start": 1.01,
+     "end": 1.115
+    },
+    {
+     "text": "edital,",
+     "start": 1.149,
+     "end": 1.625
+    },
+    {
+     "text": "questões",
+     "start": 1.695,
+     "end": 2.055
+    },
+    {
+     "text": "comentadas,",
+     "start": 2.09,
+     "end": 2.708
+    },
+    {
+     "text": "mais",
+     "start": 2.778,
+     "end": 2.975
+    },
+    {
+     "text": "de",
+     "start": 3.01,
+     "end": 3.091
+    },
+    {
+     "text": "cento",
+     "start": 3.138,
+     "end": 3.393
+    },
+    {
+     "text": "e",
+     "start": 3.416,
+     "end": 3.44
+    },
+    {
+     "text": "noventa",
+     "start": 3.463,
+     "end": 3.765
+    },
+    {
+     "text": "fichas",
+     "start": 3.823,
+     "end": 4.125
+    },
+    {
+     "text": "táticas,",
+     "start": 4.159,
+     "end": 4.653
+    },
+    {
+     "text": "dossiê",
+     "start": 4.715,
+     "end": 5.016
+    },
+    {
+     "text": "tático,",
+     "start": 5.063,
+     "end": 5.485
+    },
+    {
+     "text": "flashcards",
+     "start": 5.542,
+     "end": 6.181
+    },
+    {
+     "text": "e",
+     "start": 6.308,
+     "end": 6.413
+    },
+    {
+     "text": "ranking.",
+     "start": 6.459,
+     "end": 6.784
+    },
+    {
+     "text": "Uma",
+     "start": 6.856,
+     "end": 6.972
+    },
+    {
+     "text": "plataforma",
+     "start": 7.007,
+     "end": 7.437
+    },
+    {
+     "text": "de",
+     "start": 7.472,
+     "end": 7.53
+    },
+    {
+     "text": "simulados",
+     "start": 7.553,
+     "end": 7.994
+    },
+    {
+     "text": "completa!",
+     "start": 8.04,
+     "end": 8.392
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-portugues/final/q1.wav",
+   "duracao": 2.075,
+   "texto": "Primeira. Qual dessas palavras tá escrita certo?",
+   "palavras": [
+    {
+     "text": "Primeira.",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "Qual",
+     "start": 0.553,
+     "end": 0.692
+    },
+    {
+     "text": "dessas",
+     "start": 0.727,
+     "end": 0.936
+    },
+    {
+     "text": "palavras",
+     "start": 0.971,
+     "end": 1.319
+    },
+    {
+     "text": "tá",
+     "start": 1.354,
+     "end": 1.4
+    },
+    {
+     "text": "escrita",
+     "start": 1.435,
+     "end": 1.702
+    },
+    {
+     "text": "certo?",
+     "start": 1.737,
+     "end": 2.075
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-portugues/final/q2.wav",
+   "duracao": 2.908,
+   "texto": "Certo ou errado: Fazem dois anos que a Guarda iniciou o treinamento.",
+   "palavras": [
+    {
+     "text": "Certo",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "ou",
+     "start": 0.325,
+     "end": 0.383
+    },
+    {
+     "text": "errado:",
+     "start": 0.43,
+     "end": 0.787
+    },
+    {
+     "text": "Fazem",
+     "start": 0.865,
+     "end": 1.097
+    },
+    {
+     "text": "dois",
+     "start": 1.132,
+     "end": 1.306
+    },
+    {
+     "text": "anos",
+     "start": 1.353,
+     "end": 1.48
+    },
+    {
+     "text": "que",
+     "start": 1.515,
+     "end": 1.585
+    },
+    {
+     "text": "a",
+     "start": 1.608,
+     "end": 1.631
+    },
+    {
+     "text": "Guarda",
+     "start": 1.678,
+     "end": 1.956
+    },
+    {
+     "text": "iniciou",
+     "start": 1.991,
+     "end": 2.305
+    },
+    {
+     "text": "o",
+     "start": 2.328,
+     "end": 2.351
+    },
+    {
+     "text": "treinamento.",
+     "start": 2.386,
+     "end": 2.908
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-portugues/final/q3.wav",
+   "duracao": 2.351,
+   "texto": "Mal com L ou mau com U: em qual frase tá certo?",
+   "palavras": [
+    {
+     "text": "Mal",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "com",
+     "start": 0.197,
+     "end": 0.325
+    },
+    {
+     "text": "L",
+     "start": 0.406,
+     "end": 0.453
+    },
+    {
+     "text": "ou",
+     "start": 0.604,
+     "end": 0.743
+    },
+    {
+     "text": "mau",
+     "start": 0.778,
+     "end": 0.906
+    },
+    {
+     "text": "com",
+     "start": 0.94,
+     "end": 1.08
+    },
+    {
+     "text": "U:",
+     "start": 1.115,
+     "end": 1.365
+    },
+    {
+     "text": "em",
+     "start": 1.442,
+     "end": 1.547
+    },
+    {
+     "text": "qual",
+     "start": 1.581,
+     "end": 1.698
+    },
+    {
+     "text": "frase",
+     "start": 1.732,
+     "end": 1.907
+    },
+    {
+     "text": "tá",
+     "start": 1.93,
+     "end": 1.999
+    },
+    {
+     "text": "certo?",
+     "start": 2.046,
+     "end": 2.351
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-portugues/final/q4.wav",
+   "duracao": 2.211,
+   "texto": "Onde vai o pronome? Qual frase tá na norma padrão?",
+   "palavras": [
+    {
+     "text": "Onde",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "vai",
+     "start": 0.209,
+     "end": 0.313
+    },
+    {
+     "text": "o",
+     "start": 0.337,
+     "end": 0.36
+    },
+    {
+     "text": "pronome?",
+     "start": 0.395,
+     "end": 0.859
+    },
+    {
+     "text": "Qual",
+     "start": 0.942,
+     "end": 1.104
+    },
+    {
+     "text": "frase",
+     "start": 1.162,
+     "end": 1.395
+    },
+    {
+     "text": "tá",
+     "start": 1.43,
+     "end": 1.499
+    },
+    {
+     "text": "na",
+     "start": 1.534,
+     "end": 1.604
+    },
+    {
+     "text": "norma",
+     "start": 1.638,
+     "end": 1.847
+    },
+    {
+     "text": "padrão?",
+     "start": 1.882,
+     "end": 2.211
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-portugues/final/q5.wav",
+   "duracao": 2.766,
+   "texto": "Agora os porquês. Em qual frase o por que separado tá certo?",
+   "palavras": [
+    {
+     "text": "Agora",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "os",
+     "start": 0.279,
+     "end": 0.325
+    },
+    {
+     "text": "porquês.",
+     "start": 0.372,
+     "end": 0.917
+    },
+    {
+     "text": "Em",
+     "start": 0.992,
+     "end": 1.097
+    },
+    {
+     "text": "qual",
+     "start": 1.132,
+     "end": 1.271
+    },
+    {
+     "text": "frase",
+     "start": 1.317,
+     "end": 1.55
+    },
+    {
+     "text": "o",
+     "start": 1.573,
+     "end": 1.596
+    },
+    {
+     "text": "por",
+     "start": 1.643,
+     "end": 1.747
+    },
+    {
+     "text": "que",
+     "start": 1.805,
+     "end": 1.886
+    },
+    {
+     "text": "separado",
+     "start": 1.933,
+     "end": 2.304
+    },
+    {
+     "text": "tá",
+     "start": 2.328,
+     "end": 2.409
+    },
+    {
+     "text": "certo?",
+     "start": 2.455,
+     "end": 2.766
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-portugues/final/q6.wav",
+   "duracao": 3.926,
+   "texto": "Agora as difíceis, nível caveira. Mais de um candidato foi aprovado, ou foram aprovados?",
+   "palavras": [
+    {
+     "text": "Agora",
+     "start": 0.0,
+     "end": 0.232
+    },
+    {
+     "text": "as",
+     "start": 0.255,
+     "end": 0.313
+    },
+    {
+     "text": "difíceis,",
+     "start": 0.348,
+     "end": 0.929
+    },
+    {
+     "text": "nível",
+     "start": 0.998,
+     "end": 1.219
+    },
+    {
+     "text": "caveira.",
+     "start": 1.242,
+     "end": 1.614
+    },
+    {
+     "text": "Mais",
+     "start": 1.717,
+     "end": 1.879
+    },
+    {
+     "text": "de",
+     "start": 1.903,
+     "end": 1.949
+    },
+    {
+     "text": "um",
+     "start": 1.984,
+     "end": 2.03
+    },
+    {
+     "text": "candidato",
+     "start": 2.065,
+     "end": 2.402
+    },
+    {
+     "text": "foi",
+     "start": 2.425,
+     "end": 2.506
+    },
+    {
+     "text": "aprovado,",
+     "start": 2.53,
+     "end": 3.008
+    },
+    {
+     "text": "ou",
+     "start": 3.096,
+     "end": 3.178
+    },
+    {
+     "text": "foram",
+     "start": 3.236,
+     "end": 3.421
+    },
+    {
+     "text": "aprovados?",
+     "start": 3.456,
+     "end": 3.926
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-portugues/final/q7.wav",
+   "duracao": 3.493,
+   "texto": "Última. Porquanto pode ser trocado por qual conector, sem mudar o sentido?",
+   "palavras": [
+    {
+     "text": "Última.",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "Porquanto",
+     "start": 0.506,
+     "end": 0.854
+    },
+    {
+     "text": "pode",
+     "start": 0.889,
+     "end": 1.052
+    },
+    {
+     "text": "ser",
+     "start": 1.087,
+     "end": 1.214
+    },
+    {
+     "text": "trocado",
+     "start": 1.272,
+     "end": 1.586
+    },
+    {
+     "text": "por",
+     "start": 1.621,
+     "end": 1.714
+    },
+    {
+     "text": "qual",
+     "start": 1.748,
+     "end": 1.853
+    },
+    {
+     "text": "conector,",
+     "start": 1.888,
+     "end": 2.456
+    },
+    {
+     "text": "sem",
+     "start": 2.603,
+     "end": 2.789
+    },
+    {
+     "text": "mudar",
+     "start": 2.812,
+     "end": 3.01
+    },
+    {
+     "text": "o",
+     "start": 3.033,
+     "end": 3.056
+    },
+    {
+     "text": "sentido?",
+     "start": 3.079,
+     "end": 3.493
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-portugues/final/r1.wav",
+   "duracao": 5.845,
+   "texto": "Letra C: enxergar, com X. O certo nas outras é exceção, paralisar com S, adivinhar e estereótipo.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "C:",
+     "start": 0.29,
+     "end": 0.557
+    },
+    {
+     "text": "enxergar,",
+     "start": 0.667,
+     "end": 1.319
+    },
+    {
+     "text": "com",
+     "start": 1.375,
+     "end": 1.549
+    },
+    {
+     "text": "X.",
+     "start": 1.607,
+     "end": 2.029
+    },
+    {
+     "text": "O",
+     "start": 2.051,
+     "end": 2.155
+    },
+    {
+     "text": "certo",
+     "start": 2.213,
+     "end": 2.446
+    },
+    {
+     "text": "nas",
+     "start": 2.48,
+     "end": 2.62
+    },
+    {
+     "text": "outras",
+     "start": 2.724,
+     "end": 2.945
+    },
+    {
+     "text": "é",
+     "start": 3.003,
+     "end": 3.026
+    },
+    {
+     "text": "exceção,",
+     "start": 3.049,
+     "end": 3.58
+    },
+    {
+     "text": "paralisar",
+     "start": 3.611,
+     "end": 4.029
+    },
+    {
+     "text": "com",
+     "start": 4.075,
+     "end": 4.215
+    },
+    {
+     "text": "S,",
+     "start": 4.273,
+     "end": 4.651
+    },
+    {
+     "text": "adivinhar",
+     "start": 4.734,
+     "end": 5.245
+    },
+    {
+     "text": "e",
+     "start": 5.28,
+     "end": 5.315
+    },
+    {
+     "text": "estereótipo.",
+     "start": 5.35,
+     "end": 5.845
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-portugues/final/r2.wav",
+   "duracao": 4.134,
+   "texto": "Errado! Fazer indicando tempo não vai pro plural. O certo é: faz dois anos.",
+   "palavras": [
+    {
+     "text": "Errado!",
+     "start": 0.0,
+     "end": 0.649
+    },
+    {
+     "text": "Fazer",
+     "start": 0.714,
+     "end": 0.981
+    },
+    {
+     "text": "indicando",
+     "start": 1.016,
+     "end": 1.376
+    },
+    {
+     "text": "tempo",
+     "start": 1.423,
+     "end": 1.724
+    },
+    {
+     "text": "não",
+     "start": 1.782,
+     "end": 1.899
+    },
+    {
+     "text": "vai",
+     "start": 1.945,
+     "end": 2.061
+    },
+    {
+     "text": "pro",
+     "start": 2.096,
+     "end": 2.2
+    },
+    {
+     "text": "plural.",
+     "start": 2.235,
+     "end": 2.637
+    },
+    {
+     "text": "O",
+     "start": 2.677,
+     "end": 2.759
+    },
+    {
+     "text": "certo",
+     "start": 2.817,
+     "end": 3.072
+    },
+    {
+     "text": "é:",
+     "start": 3.13,
+     "end": 3.315
+    },
+    {
+     "text": "faz",
+     "start": 3.414,
+     "end": 3.588
+    },
+    {
+     "text": "dois",
+     "start": 3.635,
+     "end": 3.821
+    },
+    {
+     "text": "anos.",
+     "start": 3.879,
+     "end": 4.134
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-portugues/final/r3.wav",
+   "duracao": 3.901,
+   "texto": "Letra B: estacionou mal, o contrário de bem. Mau, com U, é o contrário de bom.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "B:",
+     "start": 0.302,
+     "end": 0.499
+    },
+    {
+     "text": "estacionou",
+     "start": 0.557,
+     "end": 0.998
+    },
+    {
+     "text": "mal,",
+     "start": 1.033,
+     "end": 1.343
+    },
+    {
+     "text": "o",
+     "start": 1.404,
+     "end": 1.486
+    },
+    {
+     "text": "contrário",
+     "start": 1.532,
+     "end": 1.822
+    },
+    {
+     "text": "de",
+     "start": 1.857,
+     "end": 1.915
+    },
+    {
+     "text": "bem.",
+     "start": 1.95,
+     "end": 2.171
+    },
+    {
+     "text": "Mau,",
+     "start": 2.278,
+     "end": 2.604
+    },
+    {
+     "text": "com",
+     "start": 2.662,
+     "end": 2.801
+    },
+    {
+     "text": "U,",
+     "start": 2.847,
+     "end": 3.086
+    },
+    {
+     "text": "é",
+     "start": 3.158,
+     "end": 3.205
+    },
+    {
+     "text": "o",
+     "start": 3.251,
+     "end": 3.275
+    },
+    {
+     "text": "contrário",
+     "start": 3.309,
+     "end": 3.611
+    },
+    {
+     "text": "de",
+     "start": 3.646,
+     "end": 3.704
+    },
+    {
+     "text": "bom.",
+     "start": 3.739,
+     "end": 3.901
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-portugues/final/r4.wav",
+   "duracao": 3.078,
+   "texto": "Letra C: Não me informaram. O não puxa o pronome pra antes do verbo.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "C:",
+     "start": 0.325,
+     "end": 0.58
+    },
+    {
+     "text": "Não",
+     "start": 0.662,
+     "end": 0.789
+    },
+    {
+     "text": "me",
+     "start": 0.824,
+     "end": 0.871
+    },
+    {
+     "text": "informaram.",
+     "start": 0.894,
+     "end": 1.486
+    },
+    {
+     "text": "O",
+     "start": 1.548,
+     "end": 1.594
+    },
+    {
+     "text": "não",
+     "start": 1.664,
+     "end": 1.768
+    },
+    {
+     "text": "puxa",
+     "start": 1.815,
+     "end": 2.001
+    },
+    {
+     "text": "o",
+     "start": 2.024,
+     "end": 2.047
+    },
+    {
+     "text": "pronome",
+     "start": 2.082,
+     "end": 2.36
+    },
+    {
+     "text": "pra",
+     "start": 2.395,
+     "end": 2.488
+    },
+    {
+     "text": "antes",
+     "start": 2.511,
+     "end": 2.651
+    },
+    {
+     "text": "do",
+     "start": 2.674,
+     "end": 2.732
+    },
+    {
+     "text": "verbo.",
+     "start": 2.778,
+     "end": 3.078
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-portugues/final/r5.wav",
+   "duracao": 4.761,
+   "texto": "Letra D: Não sei por que ele faltou. É pergunta indireta: dá pra trocar por, por qual motivo.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "D:",
+     "start": 0.337,
+     "end": 0.571
+    },
+    {
+     "text": "Não",
+     "start": 0.893,
+     "end": 1.044
+    },
+    {
+     "text": "sei",
+     "start": 1.079,
+     "end": 1.195
+    },
+    {
+     "text": "por",
+     "start": 1.23,
+     "end": 1.323
+    },
+    {
+     "text": "que",
+     "start": 1.358,
+     "end": 1.427
+    },
+    {
+     "text": "ele",
+     "start": 1.45,
+     "end": 1.543
+    },
+    {
+     "text": "faltou.",
+     "start": 1.578,
+     "end": 1.973
+    },
+    {
+     "text": "É",
+     "start": 2.034,
+     "end": 2.08
+    },
+    {
+     "text": "pergunta",
+     "start": 2.138,
+     "end": 2.406
+    },
+    {
+     "text": "indireta:",
+     "start": 2.429,
+     "end": 2.882
+    },
+    {
+     "text": "dá",
+     "start": 3.009,
+     "end": 3.091
+    },
+    {
+     "text": "pra",
+     "start": 3.125,
+     "end": 3.195
+    },
+    {
+     "text": "trocar",
+     "start": 3.23,
+     "end": 3.45
+    },
+    {
+     "text": "por,",
+     "start": 3.497,
+     "end": 3.694
+    },
+    {
+     "text": "por",
+     "start": 3.788,
+     "end": 3.904
+    },
+    {
+     "text": "qual",
+     "start": 3.939,
+     "end": 4.044
+    },
+    {
+     "text": "motivo.",
+     "start": 4.079,
+     "end": 4.761
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-portugues/final/r6.wav",
+   "duracao": 4.765,
+   "texto": "Foi! Letra B. Com mais de um, o verbo fica no singular. Parece plural, mas a banca cobra o singular.",
+   "palavras": [
+    {
+     "text": "Foi!",
+     "start": 0.0,
+     "end": 0.372
+    },
+    {
+     "text": "Letra",
+     "start": 0.46,
+     "end": 0.704
+    },
+    {
+     "text": "B.",
+     "start": 0.739,
+     "end": 0.959
+    },
+    {
+     "text": "Com",
+     "start": 1.046,
+     "end": 1.162
+    },
+    {
+     "text": "mais",
+     "start": 1.197,
+     "end": 1.325
+    },
+    {
+     "text": "de",
+     "start": 1.348,
+     "end": 1.394
+    },
+    {
+     "text": "um,",
+     "start": 1.476,
+     "end": 1.696
+    },
+    {
+     "text": "o",
+     "start": 1.771,
+     "end": 1.829
+    },
+    {
+     "text": "verbo",
+     "start": 1.864,
+     "end": 2.049
+    },
+    {
+     "text": "fica",
+     "start": 2.084,
+     "end": 2.247
+    },
+    {
+     "text": "no",
+     "start": 2.282,
+     "end": 2.351
+    },
+    {
+     "text": "singular.",
+     "start": 2.386,
+     "end": 2.796
+    },
+    {
+     "text": "Parece",
+     "start": 2.851,
+     "end": 3.095
+    },
+    {
+     "text": "plural,",
+     "start": 3.129,
+     "end": 3.554
+    },
+    {
+     "text": "mas",
+     "start": 3.625,
+     "end": 3.741
+    },
+    {
+     "text": "a",
+     "start": 3.787,
+     "end": 3.811
+    },
+    {
+     "text": "banca",
+     "start": 3.857,
+     "end": 4.089
+    },
+    {
+     "text": "cobra",
+     "start": 4.136,
+     "end": 4.356
+    },
+    {
+     "text": "o",
+     "start": 4.379,
+     "end": 4.403
+    },
+    {
+     "text": "singular.",
+     "start": 4.438,
+     "end": 4.765
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-portugues/final/r7.wav",
+   "duracao": 3.969,
+   "texto": "Letra B: visto que. Porquanto indica causa. Quem confunde com portanto cai na pegadinha.",
+   "palavras": [
+    {
+     "text": "Letra",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "B:",
+     "start": 0.325,
+     "end": 0.546
+    },
+    {
+     "text": "visto",
+     "start": 0.687,
+     "end": 0.943
+    },
+    {
+     "text": "que.",
+     "start": 0.989,
+     "end": 1.234
+    },
+    {
+     "text": "Porquanto",
+     "start": 1.293,
+     "end": 1.665
+    },
+    {
+     "text": "indica",
+     "start": 1.699,
+     "end": 1.943
+    },
+    {
+     "text": "causa.",
+     "start": 1.978,
+     "end": 2.327
+    },
+    {
+     "text": "Quem",
+     "start": 2.411,
+     "end": 2.55
+    },
+    {
+     "text": "confunde",
+     "start": 2.585,
+     "end": 2.875
+    },
+    {
+     "text": "com",
+     "start": 2.91,
+     "end": 3.003
+    },
+    {
+     "text": "portanto",
+     "start": 3.038,
+     "end": 3.316
+    },
+    {
+     "text": "cai",
+     "start": 3.351,
+     "end": 3.444
+    },
+    {
+     "text": "na",
+     "start": 3.479,
+     "end": 3.537
+    },
+    {
+     "text": "pegadinha.",
+     "start": 3.572,
+     "end": 3.969
+    }
+   ]
+  }
+ }
+}
