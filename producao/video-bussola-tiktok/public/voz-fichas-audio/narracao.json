@@ -1,0 +1,103 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-fichas-audio/h.mp3",
+   "texto": "Sem tempo pra ler? Então ouve.",
+   "velocidade": 1.15,
+   "duracao": 2.168,
+   "fala_fim": 2.136,
+   "palavras": [
+    {
+     "text": "Sem",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "tempo",
+     "start": 0.221,
+     "end": 0.383
+    },
+    {
+     "text": "pra",
+     "start": 0.406,
+     "end": 0.522
+    },
+    {
+     "text": "ler?",
+     "start": 0.569,
+     "end": 0.859
+    },
+    {
+     "text": "Então",
+     "start": 1.103,
+     "end": 1.358
+    },
+    {
+     "text": "ouve.",
+     "start": 1.416,
+     "end": 2.136
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-fichas-audio/fim.mp3",
+   "texto": "Fichas táticas em áudio. Simulados Operação Aprovação. Link na bio.",
+   "velocidade": 1.15,
+   "duracao": 4.127,
+   "fala_fim": 4.087,
+   "palavras": [
+    {
+     "text": "Fichas",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "táticas",
+     "start": 0.337,
+     "end": 0.639
+    },
+    {
+     "text": "em",
+     "start": 0.673,
+     "end": 0.731
+    },
+    {
+     "text": "áudio.",
+     "start": 0.778,
+     "end": 1.045
+    },
+    {
+     "text": "Simulados",
+     "start": 1.382,
+     "end": 1.916
+    },
+    {
+     "text": "Operação",
+     "start": 2.067,
+     "end": 2.473
+    },
+    {
+     "text": "Aprovação.",
+     "start": 2.496,
+     "end": 3.053
+    },
+    {
+     "text": "Link",
+     "start": 3.239,
+     "end": 3.46
+    },
+    {
+     "text": "na",
+     "start": 3.518,
+     "end": 3.587
+    },
+    {
+     "text": "bio.",
+     "start": 3.622,
+     "end": 4.087
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

@@ -45,6 +45,7 @@ import { VerbosTrazerVideo, CapaVerbosTrazer, TOTAL_VERBOS_TRAZER } from "./port
 import { MariaDaPenhaVideo, CapaMariaDaPenha, TOTAL_MARIA_DA_PENHA } from "./fichas/MariaDaPenha";
 import { QuizPortuguesVideo, CapaQuizPortugues, TOTAL_QUIZ_PORTUGUES } from "./portugues/QuizPortugues";
 import { StfSegundaInstanciaVideo, CapaStfSegundaInstancia, TOTAL_STF_SEGUNDA } from "./fichas/StfSegundaInstancia";
+import { FichasAudioVideo, CapaFichasAudio, TOTAL_FICHAS_AUDIO } from "./promo/FichasAudio";
 import { POVS, povComponent } from "./pov/PovConcurseiro";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
 import { CapaTrindade, TOTAL_TRINDADE, TOTAL_TRINDADE_GRUPO, TrindadeGrupoVideo, TrindadeVideo } from "./trindade/Trindade";
@@ -144,6 +145,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaQuizPortugues" component={CapaQuizPortugues} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StfSegundaInstancia" component={StfSegundaInstanciaVideo} durationInFrames={TOTAL_STF_SEGUNDA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaStfSegundaInstancia" component={CapaStfSegundaInstancia} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="FichasAudio" component={FichasAudioVideo} durationInFrames={TOTAL_FICHAS_AUDIO} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaFichasAudio" component={CapaFichasAudio} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       {POVS.map((p) => <Composition key={p.id} id={p.id} component={povComponent(p.id)} durationInFrames={p.frames} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="MacetesRedacao" component={MacetesRedacaoVideo} durationInFrames={TOTAL_MACETES_RED} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaMacetesRedacao" component={CapaMacetesRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
