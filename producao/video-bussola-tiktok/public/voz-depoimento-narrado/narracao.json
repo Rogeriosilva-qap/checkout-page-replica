@@ -1,0 +1,608 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-depoimento-narrado/h.mp3",
+   "texto": "Vocês pediram.",
+   "velocidade": 1.15,
+   "duracao": 0.967,
+   "fala_fim": 0.929,
+   "palavras": [
+    {
+     "text": "Vocês",
+     "start": 0.0,
+     "end": 0.29
+    },
+    {
+     "text": "pediram.",
+     "start": 0.325,
+     "end": 0.929
+    }
+   ]
+  },
+  "dep": {
+   "arquivo": "voz-depoimento-narrado/dep.mp3",
+   "texto": "Olha a mensagem que o Tiago mandou no nosso Direct: Gostaria de parabenizar e agradecer pela iniciativa e pela dedicação na construção dessa plataforma. É muito bom ver um projeto que busca ajudar os candidatos a se prepararem melhor. Sucesso no projeto e obrigado pelo excelente trabalho!",
+   "velocidade": 1.15,
+   "duracao": 14.106,
+   "fala_fim": 14.071,
+   "palavras": [
+    {
+     "text": "Olha",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "a",
+     "start": 0.244,
+     "end": 0.279
+    },
+    {
+     "text": "mensagem",
+     "start": 0.313,
+     "end": 0.685
+    },
+    {
+     "text": "que",
+     "start": 0.72,
+     "end": 0.789
+    },
+    {
+     "text": "o",
+     "start": 0.824,
+     "end": 0.859
+    },
+    {
+     "text": "Tiago",
+     "start": 0.894,
+     "end": 1.115
+    },
+    {
+     "text": "mandou",
+     "start": 1.149,
+     "end": 1.393
+    },
+    {
+     "text": "no",
+     "start": 1.463,
+     "end": 1.533
+    },
+    {
+     "text": "nosso",
+     "start": 1.567,
+     "end": 1.765
+    },
+    {
+     "text": "Direct:",
+     "start": 1.788,
+     "end": 2.276
+    },
+    {
+     "text": "Gostaria",
+     "start": 2.461,
+     "end": 2.891
+    },
+    {
+     "text": "de",
+     "start": 2.926,
+     "end": 2.995
+    },
+    {
+     "text": "parabenizar",
+     "start": 3.042,
+     "end": 3.587
+    },
+    {
+     "text": "e",
+     "start": 3.622,
+     "end": 3.646
+    },
+    {
+     "text": "agradecer",
+     "start": 3.68,
+     "end": 4.133
+    },
+    {
+     "text": "pela",
+     "start": 4.18,
+     "end": 4.331
+    },
+    {
+     "text": "iniciativa",
+     "start": 4.354,
+     "end": 4.876
+    },
+    {
+     "text": "e",
+     "start": 4.899,
+     "end": 4.923
+    },
+    {
+     "text": "pela",
+     "start": 4.957,
+     "end": 5.12
+    },
+    {
+     "text": "dedicação",
+     "start": 5.155,
+     "end": 5.619
+    },
+    {
+     "text": "na",
+     "start": 5.642,
+     "end": 5.712
+    },
+    {
+     "text": "construção",
+     "start": 5.747,
+     "end": 6.153
+    },
+    {
+     "text": "dessa",
+     "start": 6.188,
+     "end": 6.362
+    },
+    {
+     "text": "plataforma.",
+     "start": 6.397,
+     "end": 6.966
+    },
+    {
+     "text": "É",
+     "start": 7.407,
+     "end": 7.454
+    },
+    {
+     "text": "muito",
+     "start": 7.5,
+     "end": 7.663
+    },
+    {
+     "text": "bom",
+     "start": 7.697,
+     "end": 7.825
+    },
+    {
+     "text": "ver",
+     "start": 7.883,
+     "end": 7.988
+    },
+    {
+     "text": "um",
+     "start": 8.022,
+     "end": 8.069
+    },
+    {
+     "text": "projeto",
+     "start": 8.104,
+     "end": 8.487
+    },
+    {
+     "text": "que",
+     "start": 8.522,
+     "end": 8.591
+    },
+    {
+     "text": "busca",
+     "start": 8.626,
+     "end": 8.905
+    },
+    {
+     "text": "ajudar",
+     "start": 8.928,
+     "end": 9.242
+    },
+    {
+     "text": "os",
+     "start": 9.276,
+     "end": 9.323
+    },
+    {
+     "text": "candidatos",
+     "start": 9.358,
+     "end": 9.799
+    },
+    {
+     "text": "a",
+     "start": 9.845,
+     "end": 9.868
+    },
+    {
+     "text": "se",
+     "start": 9.903,
+     "end": 9.961
+    },
+    {
+     "text": "prepararem",
+     "start": 9.996,
+     "end": 10.414
+    },
+    {
+     "text": "melhor.",
+     "start": 10.437,
+     "end": 10.855
+    },
+    {
+     "text": "Sucesso",
+     "start": 11.296,
+     "end": 11.737
+    },
+    {
+     "text": "no",
+     "start": 11.772,
+     "end": 11.83
+    },
+    {
+     "text": "projeto",
+     "start": 11.865,
+     "end": 12.271
+    },
+    {
+     "text": "e",
+     "start": 12.295,
+     "end": 12.33
+    },
+    {
+     "text": "obrigado",
+     "start": 12.353,
+     "end": 12.643
+    },
+    {
+     "text": "pelo",
+     "start": 12.666,
+     "end": 12.794
+    },
+    {
+     "text": "excelente",
+     "start": 12.829,
+     "end": 13.131
+    },
+    {
+     "text": "trabalho!",
+     "start": 13.165,
+     "end": 14.071
+    }
+   ]
+  },
+  "ped": {
+   "arquivo": "voz-depoimento-narrado/ped.mp3",
+   "texto": "E ele pediu: PRF e Polícia Federal.",
+   "velocidade": 1.15,
+   "duracao": 3.161,
+   "fala_fim": 3.111,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "ele",
+     "start": 0.151,
+     "end": 0.255
+    },
+    {
+     "text": "pediu:",
+     "start": 0.29,
+     "end": 0.639
+    },
+    {
+     "text": "PRF",
+     "start": 0.708,
+     "end": 1.463
+    },
+    {
+     "text": "e",
+     "start": 1.846,
+     "end": 1.95
+    },
+    {
+     "text": "Polícia",
+     "start": 1.997,
+     "end": 2.264
+    },
+    {
+     "text": "Federal.",
+     "start": 2.299,
+     "end": 3.111
+    }
+   ]
+  },
+  "o": {
+   "arquivo": "voz-depoimento-narrado/o.mp3",
+   "texto": "A gente ouviu.",
+   "velocidade": 1.15,
+   "duracao": 0.784,
+   "fala_fim": 0.743,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.058
+    },
+    {
+     "text": "gente",
+     "start": 0.116,
+     "end": 0.29
+    },
+    {
+     "text": "ouviu.",
+     "start": 0.325,
+     "end": 0.743
+    }
+   ]
+  },
+  "prf": {
+   "arquivo": "voz-depoimento-narrado/prf.mp3",
+   "texto": "Na PRF, tem ficha em cem por cento do edital. E mais de duzentas questões novas no estilo Cebraspe, de certo ou errado.",
+   "velocidade": 1.15,
+   "duracao": 7.131,
+   "fala_fim": 7.105,
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "PRF,",
+     "start": 0.151,
+     "end": 0.778
+    },
+    {
+     "text": "tem",
+     "start": 0.964,
+     "end": 1.103
+    },
+    {
+     "text": "ficha",
+     "start": 1.184,
+     "end": 1.44
+    },
+    {
+     "text": "em",
+     "start": 1.474,
+     "end": 1.533
+    },
+    {
+     "text": "cem",
+     "start": 1.591,
+     "end": 1.776
+    },
+    {
+     "text": "por",
+     "start": 1.811,
+     "end": 1.916
+    },
+    {
+     "text": "cento",
+     "start": 1.95,
+     "end": 2.206
+    },
+    {
+     "text": "do",
+     "start": 2.241,
+     "end": 2.299
+    },
+    {
+     "text": "edital.",
+     "start": 2.334,
+     "end": 2.844
+    },
+    {
+     "text": "E",
+     "start": 3.123,
+     "end": 3.204
+    },
+    {
+     "text": "mais",
+     "start": 3.274,
+     "end": 3.437
+    },
+    {
+     "text": "de",
+     "start": 3.46,
+     "end": 3.518
+    },
+    {
+     "text": "duzentas",
+     "start": 3.564,
+     "end": 3.959
+    },
+    {
+     "text": "questões",
+     "start": 3.994,
+     "end": 4.365
+    },
+    {
+     "text": "novas",
+     "start": 4.423,
+     "end": 4.748
+    },
+    {
+     "text": "no",
+     "start": 4.783,
+     "end": 4.83
+    },
+    {
+     "text": "estilo",
+     "start": 4.865,
+     "end": 5.19
+    },
+    {
+     "text": "Cebraspe,",
+     "start": 5.224,
+     "end": 5.793
+    },
+    {
+     "text": "de",
+     "start": 5.828,
+     "end": 5.898
+    },
+    {
+     "text": "certo",
+     "start": 5.933,
+     "end": 6.235
+    },
+    {
+     "text": "ou",
+     "start": 6.293,
+     "end": 6.397
+    },
+    {
+     "text": "errado.",
+     "start": 6.432,
+     "end": 7.105
+    }
+   ]
+  },
+  "pf": {
+   "arquivo": "voz-depoimento-narrado/pf.mp3",
+   "texto": "E a Polícia Federal já está na plataforma: agente, escrivão e delegado.",
+   "velocidade": 1.15,
+   "duracao": 4.415,
+   "fala_fim": 4.365,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "a",
+     "start": 0.116,
+     "end": 0.139
+    },
+    {
+     "text": "Polícia",
+     "start": 0.174,
+     "end": 0.406
+    },
+    {
+     "text": "Federal",
+     "start": 0.441,
+     "end": 0.743
+    },
+    {
+     "text": "já",
+     "start": 0.801,
+     "end": 0.871
+    },
+    {
+     "text": "está",
+     "start": 0.917,
+     "end": 1.057
+    },
+    {
+     "text": "na",
+     "start": 1.091,
+     "end": 1.149
+    },
+    {
+     "text": "plataforma:",
+     "start": 1.184,
+     "end": 1.718
+    },
+    {
+     "text": "agente,",
+     "start": 2.101,
+     "end": 2.577
+    },
+    {
+     "text": "escrivão",
+     "start": 2.635,
+     "end": 3.228
+    },
+    {
+     "text": "e",
+     "start": 3.309,
+     "end": 3.413
+    },
+    {
+     "text": "delegado.",
+     "start": 3.46,
+     "end": 4.365
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-depoimento-narrado/fim.mp3",
+   "texto": "Qual concurso você quer ver aqui? Manda seu pedido no Direct. Link na bio.",
+   "velocidade": 1.15,
+   "duracao": 3.762,
+   "fala_fim": 3.715,
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "concurso",
+     "start": 0.186,
+     "end": 0.511
+    },
+    {
+     "text": "você",
+     "start": 0.534,
+     "end": 0.685
+    },
+    {
+     "text": "quer",
+     "start": 0.743,
+     "end": 0.848
+    },
+    {
+     "text": "ver",
+     "start": 0.906,
+     "end": 0.998
+    },
+    {
+     "text": "aqui?",
+     "start": 1.033,
+     "end": 1.37
+    },
+    {
+     "text": "Manda",
+     "start": 1.614,
+     "end": 1.8
+    },
+    {
+     "text": "seu",
+     "start": 1.834,
+     "end": 1.927
+    },
+    {
+     "text": "pedido",
+     "start": 1.962,
+     "end": 2.218
+    },
+    {
+     "text": "no",
+     "start": 2.252,
+     "end": 2.322
+    },
+    {
+     "text": "Direct.",
+     "start": 2.368,
+     "end": 2.763
+    },
+    {
+     "text": "Link",
+     "start": 2.914,
+     "end": 3.088
+    },
+    {
+     "text": "na",
+     "start": 3.123,
+     "end": 3.193
+    },
+    {
+     "text": "bio.",
+     "start": 3.228,
+     "end": 3.715
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

@@ -47,6 +47,7 @@ import { QuizPortuguesVideo, CapaQuizPortugues, TOTAL_QUIZ_PORTUGUES } from "./p
 import { StfSegundaInstanciaVideo, CapaStfSegundaInstancia, TOTAL_STF_SEGUNDA } from "./fichas/StfSegundaInstancia";
 import { FichasAudioVideo, CapaFichasAudio, TOTAL_FICHAS_AUDIO } from "./promo/FichasAudio";
 import { DepoimentoTiagoVideo, CapaDepoimentoTiago, TOTAL_DEPOIMENTO } from "./promo/DepoimentoTiago";
+import { DepoimentoTiagoNarradoVideo, TOTAL_DEPOIMENTO_NARRADO } from "./promo/DepoimentoTiagoNarrado";
 import { POVS, povComponent } from "./pov/PovConcurseiro";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
 import { CapaTrindade, TOTAL_TRINDADE, TOTAL_TRINDADE_GRUPO, TrindadeGrupoVideo, TrindadeVideo } from "./trindade/Trindade";
@@ -150,6 +151,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaFichasAudio" component={CapaFichasAudio} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="DepoimentoTiago" component={DepoimentoTiagoVideo} durationInFrames={TOTAL_DEPOIMENTO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaDepoimentoTiago" component={CapaDepoimentoTiago} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="DepoimentoTiagoNarrado" component={DepoimentoTiagoNarradoVideo} durationInFrames={TOTAL_DEPOIMENTO_NARRADO} fps={FPS} width={WIDTH} height={HEIGHT} />
       {POVS.map((p) => <Composition key={p.id} id={p.id} component={povComponent(p.id)} durationInFrames={p.frames} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="MacetesRedacao" component={MacetesRedacaoVideo} durationInFrames={TOTAL_MACETES_RED} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaMacetesRedacao" component={CapaMacetesRedacao} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />

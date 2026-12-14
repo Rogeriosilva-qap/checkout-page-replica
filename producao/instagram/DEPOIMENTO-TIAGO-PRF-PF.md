@@ -7,6 +7,12 @@
 - **Legendas:** `video-bussola-tiktok/out/promo/depoimento-tiago-prf-pf.srt`
 - **Composição Remotion:** `DepoimentoTiago` / `CapaDepoimentoTiago` (`src/promo/DepoimentoTiago.tsx`)
 
+## Versão toda narrada (recomendada)
+- **Vídeo:** `video-bussola-tiktok/out/promo/depoimento-tiago-prf-pf-narrado.mp4` (35,5 s, 1080x1920, 30 fps). Usa a mesma capa e a mesma legenda do post.
+- **Legendas:** `video-bussola-tiktok/out/promo/depoimento-tiago-prf-pf-narrado.srt`, que segue a fala.
+- **Composição:** `DepoimentoTiagoNarrado` (`src/promo/DepoimentoTiagoNarrado.tsx`).
+- **Texto narrado:** "Vocês pediram. Olha a mensagem que o Tiago mandou no nosso Direct: Gostaria de parabenizar e agradecer pela iniciativa e pela dedicação na construção dessa plataforma. É muito bom ver um projeto que busca ajudar os candidatos a se prepararem melhor. Sucesso no projeto e obrigado pelo excelente trabalho! E ele pediu: PRF e Polícia Federal. A gente ouviu. Na PRF, tem ficha em cem por cento do edital. E mais de duzentas questões novas no estilo Cebraspe, de certo ou errado. E a Polícia Federal já está na plataforma: agente, escrivão e delegado. Qual concurso você quer ver aqui? Manda seu pedido no Direct. Link na bio."
+
 ## Privacidade
 - O print original do Instagram **não** foi usado. A mensagem foi recriada como card de chat.
 - Aparece só "Tiago" e "Aluno – concurseiro". Não aparece @, foto nem sobrenome.
