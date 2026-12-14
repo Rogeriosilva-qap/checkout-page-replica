@@ -1,0 +1,97 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-depoimento-tiago/h.mp3",
+   "texto": "Vocês pediram.",
+   "velocidade": 1.1,
+   "duracao": 0.862,
+   "fala_fim": 0.836,
+   "palavras": [
+    {
+     "text": "Vocês",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "pediram.",
+     "start": 0.372,
+     "end": 0.836
+    }
+   ]
+  },
+  "o": {
+   "arquivo": "voz-depoimento-tiago/o.mp3",
+   "texto": "A gente ouviu.",
+   "velocidade": 1.1,
+   "duracao": 1.332,
+   "fala_fim": 1.3,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "gente",
+     "start": 0.163,
+     "end": 0.348
+    },
+    {
+     "text": "ouviu.",
+     "start": 0.383,
+     "end": 1.3
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-depoimento-tiago/fim.mp3",
+   "texto": "Manda seu pedido no Direct. Link na bio.",
+   "velocidade": 1.1,
+   "duracao": 2.534,
+   "fala_fim": 2.508,
+   "palavras": [
+    {
+     "text": "Manda",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "seu",
+     "start": 0.29,
+     "end": 0.383
+    },
+    {
+     "text": "pedido",
+     "start": 0.418,
+     "end": 0.662
+    },
+    {
+     "text": "no",
+     "start": 0.697,
+     "end": 0.778
+    },
+    {
+     "text": "Direct.",
+     "start": 0.836,
+     "end": 1.3
+    },
+    {
+     "text": "Link",
+     "start": 1.591,
+     "end": 1.8
+    },
+    {
+     "text": "na",
+     "start": 1.846,
+     "end": 1.916
+    },
+    {
+     "text": "bio.",
+     "start": 1.974,
+     "end": 2.508
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
