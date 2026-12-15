@@ -1,5 +1,5 @@
 // Carrossel "Prova e confiança": QUEM TREINA COM ESTRATÉGIA, EVOLUI. 1080x1350, paleta do perfil.
-// Depoimentos: só reais e autorizados, só primeiro nome. O slide 4 entra quando DEPOIMENTO_1 for preenchido.
+// Depoimentos: só prints reais já publicados no site (números borrados), só primeiro nome.
 // Uso: node tools/carrossel-prova-confianca.mjs → carrossel-prova-confianca/NN-*.png
 import { createRequire } from "module";
 import fs from "fs";
@@ -14,14 +14,15 @@ const SELO = b64("selo.png");
 const DESEMPENHO = b64("plataforma-desempenho.png"); // conta de teste, painel "Meu desempenho" em /questoes
 const HANDLE = "@operacaoaprovacaoconcursos";
 
-// Depoimento real 1: preencher com o texto fiel (pode cortar com […]) e o primeiro nome, só depois da autorização.
-const DEPOIMENTO_1 = null; // ex.: { nome: "Fulano", rotulo: "Aluno – concurseiro", texto: "…", destaque: "trecho" }
-// Depoimento real 2 (Direct): Tiago. Publicar só depois da autorização dele.
-const DEPOIMENTO_2 = {
-  nome: "Tiago",
-  rotulo: "Aluno – concurseiro",
-  texto: "Gostaria de **parabenizar e agradecer** a vocês pela iniciativa, pelo trabalho e pela dedicação na construção dessa plataforma. É muito bom ver um projeto que busca **ajudar os candidatos a se prepararem melhor** para os concursos públicos. […] Sucesso no projeto e obrigado pelo excelente trabalho!",
-};
+// Depoimentos reais: os mesmos prints publicados no site (números borrados), usados também no vídeo ProvaConfianca.
+// inteiro = print completo sem caixa de destaque; W = largura do print; crop = faixa vertical do print (0–1) que contém o depoimento.
+const DEPS = [
+  { id: "carlos", img: "dep-carlos.png", w: 554, h: 326, W: 760, destaque: "Achei **muito semelhantes às questões de uma banca real**.", legenda: "Carlos · grupo de estudos GCM" },
+  { id: "aline", img: "dep-aline.png", w: 554, h: 202, destaque: "**Ótimo simulado, direto ao ponto**… tá no caminho certo.", legenda: "Aline · grupo de estudos GCM" },
+  { id: "pmpe", img: "dep-pmpe.png", w: 554, h: 554, crop: [0.62, 1], destaque: "Simulado **extremamente importante e bom para testar conhecimento**.", legenda: "Aluno · grupo de estudos PM-PE" },
+  { id: "aluna", img: "dep-aluna.png", w: 598, h: 580, W: 750, inteiro: true, destaque: "Um material **mais dinâmico… que otimize nosso tempo** faz muita diferença.", legenda: "Aluna da plataforma" },
+  { id: "gcm", img: "dep-gcm-2.png", w: 598, h: 149, destaque: "**Material excelente, me ajudou muito.**", legenda: "Aluno · GCM" },
+];
 
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}
 body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;
@@ -55,14 +56,18 @@ const page = (inner, pg, { arrasta = true } = {}) => `<!doctype html><html><head
 ${arrasta ? `<div class="arr">arrasta ➡️</div>` : ""}<div class="foot mono gray" style="font-size:24px">${HANDLE}</div></body></html>`;
 
 const destaca = (t) => t.replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span>');
-const depo = (d, pg, tag) => page(`
-<div class="mono red" style="position:absolute;left:200px;top:118px;font-size:26px">// ${tag}</div>
+const print = (d, W = 880) => {
+  const [c0, c1] = d.crop ?? [0, 1];
+  const hFull = (d.h * W) / d.w;
+  return `<div style="width:${W}px;height:${Math.round(hFull * (c1 - c0))}px;overflow:hidden;border:4px solid #2A2A32;border-radius:18px;box-shadow:0 0 0 2px rgba(227,25,43,.4),0 30px 80px rgba(0,0,0,.7)"><img src="${b64("depoimentos/" + d.img)}" style="display:block;width:${W}px;margin-top:${-Math.round(hFull * c0)}px"></div>`;
+};
+const depo = (d, pg) => page(`
+<div class="mono red" style="position:absolute;left:200px;top:118px;font-size:26px">// DEPOIMENTO REAL</div>
 <div class="w" style="top:250px"><h1 style="font-size:84px">Quem usa, <span class="hit">fala</span> 💬</h1></div>
-<div class="w chat" style="top:400px">
-  <div class="cab"><div class="av">${d.nome[0]}</div><div><div style="font-weight:800;font-size:42px">${d.nome}</div>
-  <div class="mono gray" style="font-size:22px;letter-spacing:2px;text-transform:uppercase">${d.rotulo}</div></div>
-  <div class="mono gray" style="margin-left:auto;font-size:22px">📩 DIRECT</div></div>
-  <div class="balao">${destaca(d.texto)}</div>
+${d.inteiro ? "" : `<div class="w box" style="top:390px;padding:28px 32px;font-size:44px;font-weight:700;line-height:1.4">“${destaca(d.destaque)}”</div>`}
+<div class="w" style="top:${d.inteiro ? 380 : 640}px;height:${d.inteiro ? 820 : 560}px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px">
+  ${print(d, d.W)}
+  <div class="mono gray" style="font-size:24px">✅ ${d.legenda} · print real</div>
 </div>`, pg);
 
 const SLIDES = [
@@ -85,8 +90,7 @@ const SLIDES = [
 <div class="w" style="top:440px;font-size:36px;font-weight:600;line-height:1.4">Você enxerga <b>seu desempenho por matéria</b>, <b>seu ranking</b> e <span class="red" style="font-weight:800">exatamente onde perde ponto.</span></div>
 <div class="w" style="top:700px;display:flex;justify-content:center"><div style="border:4px solid #2A2A32;border-radius:18px;overflow:hidden;box-shadow:0 0 0 2px rgba(227,25,43,.4),0 30px 80px rgba(0,0,0,.7)"><img src="${DESEMPENHO}" style="display:block;width:860px"></div></div>
 <div class="w mono gray" style="top:1150px;font-size:20px;text-align:center">Tela real da plataforma (conta de demonstração)</div>`, pg)],
-  ...(DEPOIMENTO_1 ? [["04-depoimento-1", (pg) => depo(DEPOIMENTO_1, pg, "DEPOIMENTO REAL")]] : []),
-  ["05-depoimento-tiago", (pg) => depo(DEPOIMENTO_2, pg, "DEPOIMENTO REAL")],
+  ...DEPS.map((d, i) => [`04${"abcde"[i]}-depoimento-${d.id}`, (pg) => depo(d, pg)]),
   ["06-como-funciona", (pg) => page(`
 <div class="mono red" style="position:absolute;left:200px;top:118px;font-size:26px">// COMO FUNCIONA</div>
 <div class="w" style="top:250px"><h1 style="font-size:84px">Em <span class="hit">4 passos</span> 🪖</h1></div>
