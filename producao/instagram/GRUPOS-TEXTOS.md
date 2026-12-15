@@ -413,3 +413,58 @@ Acertou 70 e tirou nota 20? 😳 Na prova do Cebraspe, 1 errada anula 1 certa. A
 ```
 Depende! Se você tem uma boa noção do assunto, marcar costuma valer a pena. O chute "no escuro" é que, na média, não soma nada e ainda arrisca. Treinar com essa regra ajuda a saber quando marcar 😉
 ```
+
+---
+
+# Missão PRF & PF
+
+Imagens em `grupos/prf-pf/`. Neste grupo **os participantes podem mandar opiniões, comentários e materiais**: as regras abaixo liberam material próprio ou gratuito e mantêm a proibição de pirataria.
+
+**Nome da comunidade:** `Missão PRF & PF · Operação Aprovação`
+
+**Descrição:**
+
+```
+Grupo de estudos GRATUITO para quem mira a PRF e a Polícia Federal (Agente, Escrivão e Delegado). Banca de referência: Cebraspe (Certo/Errado).
+
+✅ Questão do Dia estilo Cebraspe + gabarito comentado
+✅ Notícias de concurso só com fonte oficial
+✅ Espaço aberto: mande sua opinião, dúvida, comentário e materiais que ajudem a turma
+
+📎 Pode compartilhar: resumos e mapas mentais seus, lei seca, edital, provas anteriores e materiais gratuitos/oficiais.
+🚫 Não pode: PDF pirata, material pago de cursinho, venda ou divulgação sem autorização.
+
+Conteúdo educativo, sem vínculo com a PRF, a Polícia Federal ou o Cebraspe. Datas e regras: sempre no edital oficial.
+```
+
+**Regras (fixar nos dois grupos):**
+
+```
+📌 REGRAS DA MISSÃO PRF & PF
+
+1. Respeito sempre. Sem ofensa, política partidária ou discussão pessoal.
+2. Opinião, comentário e dúvida são bem-vindos. Debata a ideia, não a pessoa.
+3. Materiais: pode mandar resumo, mapa mental e anotação sua, lei seca, edital, provas anteriores e links gratuitos/oficiais. Diga o que é e de onde veio.
+4. Proibido PDF pirata, material pago de cursinho ou qualquer conteúdo com direito autoral de terceiros.
+5. Proibido divulgar cursos, grupos, links de venda ou sorteios sem autorização da administração.
+6. Notícia de concurso só com fonte (site oficial, Diário Oficial ou Cebraspe). Boato é removido.
+7. Sem correntes, figurinhas em excesso ou áudio longo. O foco é estudo.
+
+Quem descumprir é removido. Bora pra missão! 👊
+```
+
+**Boas-vindas (fixar no Avisos, junto com o banner):**
+
+```
+Bem-vindo(a) à Missão PRF & PF! 🎯
+
+Aqui a turma estuda junto para a PRF e a Polícia Federal, no ritmo do Cebraspe: julgar item por item, Certo ou Errado.
+
+Este grupo é aberto: mande sua opinião, sua dúvida e o material que te ajudou (resumo, mapa mental, lei seca, prova anterior). Só não vale pirataria nem divulgação.
+
+🗓️ Rotina do grupo:
+• Seg a sex 12h: Questão do Dia estilo Cebraspe
+• 19h: gabarito comentado + pegadinha da banca
+
+Apresente-se no bate-papo: nome, cidade, se mira PRF ou PF e há quanto tempo estuda 👇
+```
