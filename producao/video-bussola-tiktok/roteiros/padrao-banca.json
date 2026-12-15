@@ -1,0 +1,13 @@
+[
+ ["g", "Você estuda todo dia, mas sabe se está pronto pra prova de verdade?"],
+ ["e1", "Na Operação Aprovação, você escolhe seu concurso, seu cargo e sua banca."],
+ ["e2", "A plataforma monta o simulado no padrão do seu edital."],
+ ["r1", "Você resolve como na prova: online, com cronômetro,"],
+ ["r2", "ou em PDF para imprimir."],
+ ["c1", "Terminou? A correção é na hora."],
+ ["c2", "Gabarito comentado, questão por questão,"],
+ ["c3", "e o raio-xis de onde você perde ponto, matéria por matéria."],
+ ["x1", "E seus erros viram treino: caderno de erros"],
+ ["x2", "e flashcards daquilo que você mais erra!"],
+ ["cta", "Comece seu simulado no plano grátis. Link na bio, ou comenta SIMULADO, que eu te mando."]
+]

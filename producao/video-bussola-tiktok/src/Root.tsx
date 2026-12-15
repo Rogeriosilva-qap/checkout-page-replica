@@ -48,6 +48,7 @@ import { StfSegundaInstanciaVideo, CapaStfSegundaInstancia, TOTAL_STF_SEGUNDA } 
 import { FichasAudioVideo, CapaFichasAudio, TOTAL_FICHAS_AUDIO } from "./promo/FichasAudio";
 import { DepoimentoTiagoVideo, CapaDepoimentoTiago, TOTAL_DEPOIMENTO } from "./promo/DepoimentoTiago";
 import { DepoimentoTiagoNarradoVideo, TOTAL_DEPOIMENTO_NARRADO } from "./promo/DepoimentoTiagoNarrado";
+import { PadraoBancaVideo, CapaPadraoBanca, TOTAL_PADRAO_BANCA } from "./promo/PadraoBanca";
 import { ProvaConfiancaVideo, CapaProvaConfianca, TOTAL_PROVA_CONFIANCA } from "./promo/ProvaConfianca";
 import { POVS, povComponent } from "./pov/PovConcurseiro";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
@@ -154,6 +155,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaDepoimentoTiago" component={CapaDepoimentoTiago} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="DepoimentoTiagoNarrado" component={DepoimentoTiagoNarradoVideo} durationInFrames={TOTAL_DEPOIMENTO_NARRADO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="ProvaConfianca" component={ProvaConfiancaVideo} durationInFrames={TOTAL_PROVA_CONFIANCA} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="PadraoBanca" component={PadraoBancaVideo} durationInFrames={TOTAL_PADRAO_BANCA} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaPadraoBanca" component={CapaPadraoBanca} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaProvaConfianca" component={CapaProvaConfianca} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       {POVS.map((p) => <Composition key={p.id} id={p.id} component={povComponent(p.id)} durationInFrames={p.frames} fps={FPS} width={WIDTH} height={HEIGHT} />)}
       <Composition id="MacetesRedacao" component={MacetesRedacaoVideo} durationInFrames={TOTAL_MACETES_RED} fps={FPS} width={WIDTH} height={HEIGHT} />

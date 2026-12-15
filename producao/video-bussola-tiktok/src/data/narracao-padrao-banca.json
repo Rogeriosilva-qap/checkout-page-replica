@@ -1,0 +1,587 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "c1": {
+   "arquivo": "voz-padrao-banca/final/c1.wav",
+   "duracao": 1.646,
+   "texto": "Terminou? A correção é na hora.",
+   "palavras": [
+    {
+     "text": "Terminou?",
+     "start": 0.0,
+     "end": 0.511
+    },
+    {
+     "text": "A",
+     "start": 0.586,
+     "end": 0.632
+    },
+    {
+     "text": "correção",
+     "start": 0.69,
+     "end": 1.015
+    },
+    {
+     "text": "é",
+     "start": 1.038,
+     "end": 1.062
+    },
+    {
+     "text": "na",
+     "start": 1.096,
+     "end": 1.178
+    },
+    {
+     "text": "hora.",
+     "start": 1.224,
+     "end": 1.646
+    }
+   ]
+  },
+  "c2": {
+   "arquivo": "voz-padrao-banca/final/c2.wav",
+   "duracao": 1.858,
+   "texto": "Gabarito comentado, questão por questão,",
+   "palavras": [
+    {
+     "text": "Gabarito",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "comentado,",
+     "start": 0.43,
+     "end": 0.929
+    },
+    {
+     "text": "questão",
+     "start": 0.952,
+     "end": 1.242
+    },
+    {
+     "text": "por",
+     "start": 1.277,
+     "end": 1.37
+    },
+    {
+     "text": "questão,",
+     "start": 1.416,
+     "end": 1.858
+    }
+   ]
+  },
+  "c3": {
+   "arquivo": "voz-padrao-banca/final/c3.wav",
+   "duracao": 2.514,
+   "texto": "e o raio-xis de onde você perde ponto, matéria por matéria.",
+   "palavras": [
+    {
+     "text": "e",
+     "start": 0.0,
+     "end": 0.095
+    },
+    {
+     "text": "o",
+     "start": 0.13,
+     "end": 0.165
+    },
+    {
+     "text": "raio-xis",
+     "start": 0.211,
+     "end": 0.618
+    },
+    {
+     "text": "de",
+     "start": 0.664,
+     "end": 0.711
+    },
+    {
+     "text": "onde",
+     "start": 0.745,
+     "end": 0.873
+    },
+    {
+     "text": "você",
+     "start": 0.908,
+     "end": 1.059
+    },
+    {
+     "text": "perde",
+     "start": 1.117,
+     "end": 1.314
+    },
+    {
+     "text": "ponto,",
+     "start": 1.372,
+     "end": 1.663
+    },
+    {
+     "text": "matéria",
+     "start": 1.697,
+     "end": 1.976
+    },
+    {
+     "text": "por",
+     "start": 2.011,
+     "end": 2.104
+    },
+    {
+     "text": "matéria.",
+     "start": 2.15,
+     "end": 2.514
+    }
+   ]
+  },
+  "cta": {
+   "arquivo": "voz-padrao-banca/final/cta.wav",
+   "duracao": 4.029,
+   "texto": "Comece seu simulado no plano grátis. Link na bio, ou comenta SIMULADO, que eu te mando.",
+   "palavras": [
+    {
+     "text": "Comece",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "seu",
+     "start": 0.337,
+     "end": 0.464
+    },
+    {
+     "text": "simulado",
+     "start": 0.499,
+     "end": 0.871
+    },
+    {
+     "text": "no",
+     "start": 0.894,
+     "end": 0.952
+    },
+    {
+     "text": "plano",
+     "start": 0.987,
+     "end": 1.196
+    },
+    {
+     "text": "grátis.",
+     "start": 1.231,
+     "end": 1.695
+    },
+    {
+     "text": "Link",
+     "start": 1.809,
+     "end": 1.995
+    },
+    {
+     "text": "na",
+     "start": 2.053,
+     "end": 2.134
+    },
+    {
+     "text": "bio,",
+     "start": 2.181,
+     "end": 2.459
+    },
+    {
+     "text": "ou",
+     "start": 2.529,
+     "end": 2.634
+    },
+    {
+     "text": "comenta",
+     "start": 2.68,
+     "end": 2.982
+    },
+    {
+     "text": "SIMULADO,",
+     "start": 3.028,
+     "end": 3.478
+    },
+    {
+     "text": "que",
+     "start": 3.546,
+     "end": 3.627
+    },
+    {
+     "text": "eu",
+     "start": 3.65,
+     "end": 3.708
+    },
+    {
+     "text": "te",
+     "start": 3.743,
+     "end": 3.813
+    },
+    {
+     "text": "mando.",
+     "start": 3.859,
+     "end": 4.029
+    }
+   ]
+  },
+  "e1": {
+   "arquivo": "voz-padrao-banca/final/e1.wav",
+   "duracao": 3.346,
+   "texto": "Na Operação Aprovação, você escolhe seu concurso, seu cargo e sua banca.",
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "Operação",
+     "start": 0.128,
+     "end": 0.476
+    },
+    {
+     "text": "Aprovação,",
+     "start": 0.499,
+     "end": 1.149
+    },
+    {
+     "text": "você",
+     "start": 1.215,
+     "end": 1.378
+    },
+    {
+     "text": "escolhe",
+     "start": 1.424,
+     "end": 1.668
+    },
+    {
+     "text": "seu",
+     "start": 1.691,
+     "end": 1.784
+    },
+    {
+     "text": "concurso,",
+     "start": 1.83,
+     "end": 2.272
+    },
+    {
+     "text": "seu",
+     "start": 2.295,
+     "end": 2.423
+    },
+    {
+     "text": "cargo",
+     "start": 2.469,
+     "end": 2.794
+    },
+    {
+     "text": "e",
+     "start": 2.841,
+     "end": 2.864
+    },
+    {
+     "text": "sua",
+     "start": 2.899,
+     "end": 3.05
+    },
+    {
+     "text": "banca.",
+     "start": 3.096,
+     "end": 3.346
+    }
+   ]
+  },
+  "e2": {
+   "arquivo": "voz-padrao-banca/final/e2.wav",
+   "duracao": 2.637,
+   "texto": "A plataforma monta o simulado no padrão do seu edital.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "plataforma",
+     "start": 0.139,
+     "end": 0.569
+    },
+    {
+     "text": "monta",
+     "start": 0.615,
+     "end": 0.813
+    },
+    {
+     "text": "o",
+     "start": 0.836,
+     "end": 0.859
+    },
+    {
+     "text": "simulado",
+     "start": 0.906,
+     "end": 1.358
+    },
+    {
+     "text": "no",
+     "start": 1.405,
+     "end": 1.463
+    },
+    {
+     "text": "padrão",
+     "start": 1.509,
+     "end": 1.823
+    },
+    {
+     "text": "do",
+     "start": 1.858,
+     "end": 1.916
+    },
+    {
+     "text": "seu",
+     "start": 1.962,
+     "end": 2.101
+    },
+    {
+     "text": "edital.",
+     "start": 2.125,
+     "end": 2.637
+    }
+   ]
+  },
+  "g": {
+   "arquivo": "voz-padrao-banca/final/g.wav",
+   "duracao": 3.068,
+   "texto": "Você estuda todo dia, mas sabe se está pronto pra prova de verdade?",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "estuda",
+     "start": 0.255,
+     "end": 0.499
+    },
+    {
+     "text": "todo",
+     "start": 0.546,
+     "end": 0.72
+    },
+    {
+     "text": "dia,",
+     "start": 0.766,
+     "end": 0.952
+    },
+    {
+     "text": "mas",
+     "start": 0.987,
+     "end": 1.126
+    },
+    {
+     "text": "sabe",
+     "start": 1.149,
+     "end": 1.44
+    },
+    {
+     "text": "se",
+     "start": 1.463,
+     "end": 1.533
+    },
+    {
+     "text": "está",
+     "start": 1.556,
+     "end": 1.718
+    },
+    {
+     "text": "pronto",
+     "start": 1.765,
+     "end": 1.974
+    },
+    {
+     "text": "pra",
+     "start": 1.997,
+     "end": 2.113
+    },
+    {
+     "text": "prova",
+     "start": 2.148,
+     "end": 2.334
+    },
+    {
+     "text": "de",
+     "start": 2.357,
+     "end": 2.403
+    },
+    {
+     "text": "verdade?",
+     "start": 2.438,
+     "end": 3.068
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-padrao-banca/final/r1.wav",
+   "duracao": 2.721,
+   "texto": "Você resolve como na prova: online, com cronômetro,",
+   "palavras": [
+    {
+     "text": "Você",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "resolve",
+     "start": 0.244,
+     "end": 0.546
+    },
+    {
+     "text": "como",
+     "start": 0.569,
+     "end": 0.72
+    },
+    {
+     "text": "na",
+     "start": 0.743,
+     "end": 0.813
+    },
+    {
+     "text": "prova:",
+     "start": 0.859,
+     "end": 1.289
+    },
+    {
+     "text": "online,",
+     "start": 1.358,
+     "end": 1.904
+    },
+    {
+     "text": "com",
+     "start": 2.003,
+     "end": 2.153
+    },
+    {
+     "text": "cronômetro,",
+     "start": 2.2,
+     "end": 2.721
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-padrao-banca/final/r2.wav",
+   "duracao": 1.68,
+   "texto": "ou em PDF para imprimir.",
+   "palavras": [
+    {
+     "text": "ou",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "em",
+     "start": 0.209,
+     "end": 0.279
+    },
+    {
+     "text": "PDF",
+     "start": 0.383,
+     "end": 0.952
+    },
+    {
+     "text": "para",
+     "start": 1.057,
+     "end": 1.207
+    },
+    {
+     "text": "imprimir.",
+     "start": 1.231,
+     "end": 1.68
+    }
+   ]
+  },
+  "x1": {
+   "arquivo": "voz-padrao-banca/final/x1.wav",
+   "duracao": 2.136,
+   "texto": "E seus erros viram treino: caderno de erros",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "seus",
+     "start": 0.151,
+     "end": 0.29
+    },
+    {
+     "text": "erros",
+     "start": 0.337,
+     "end": 0.557
+    },
+    {
+     "text": "viram",
+     "start": 0.604,
+     "end": 0.813
+    },
+    {
+     "text": "treino:",
+     "start": 0.859,
+     "end": 1.207
+    },
+    {
+     "text": "caderno",
+     "start": 1.358,
+     "end": 1.73
+    },
+    {
+     "text": "de",
+     "start": 1.765,
+     "end": 1.858
+    },
+    {
+     "text": "erros",
+     "start": 1.881,
+     "end": 2.136
+    }
+   ]
+  },
+  "x2": {
+   "arquivo": "voz-padrao-banca/final/x2.wav",
+   "duracao": 1.975,
+   "texto": "e flashcards daquilo que você mais erra!",
+   "palavras": [
+    {
+     "text": "e",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "flashcards",
+     "start": 0.104,
+     "end": 0.65
+    },
+    {
+     "text": "daquilo",
+     "start": 0.697,
+     "end": 0.964
+    },
+    {
+     "text": "que",
+     "start": 0.987,
+     "end": 1.057
+    },
+    {
+     "text": "você",
+     "start": 1.08,
+     "end": 1.231
+    },
+    {
+     "text": "mais",
+     "start": 1.3,
+     "end": 1.474
+    },
+    {
+     "text": "erra!",
+     "start": 1.533,
+     "end": 1.975
+    }
+   ]
+  }
+ }
+}
