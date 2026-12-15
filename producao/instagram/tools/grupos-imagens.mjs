@@ -20,6 +20,8 @@ const GRUPOS = [
     rodape: "Edital DP-4/321/26: confira prazos no site da Vunesp. Sem vínculo com a PM SP ou a Vunesp." },
   { pasta: "pcto", l1: "Polícia Civil", l2: "Tocantins", sub: "PC TO · CEBRASPE", tags: ["PC TO", "CEBRASPE", "TOCANTINS"], papo: "PAPO PC TO",
     rodape: "Banca contratada: Cebraspe. Edital ainda não publicado: acompanhe o site do Cebraspe. Sem vínculo com a PC TO, o Governo do Tocantins ou a banca." },
+  { pasta: "prf-pf", l1: "PRF", l2: "& PF", sub: "FEDERAIS · CEBRASPE", tags: ["PRF", "POLÍCIA FEDERAL", "CEBRASPE"], papo: "PAPO PRF & PF",
+    rodape: "Conteúdo educativo, sem vínculo com a PRF, a Polícia Federal ou o Cebraspe. Datas e regras: sempre no edital oficial." },
 ];
 
 const BG = `radial-gradient(ellipse 60% 55% at 50% 50%,rgba(227,25,43,.22),rgba(227,25,43,0) 70%),
