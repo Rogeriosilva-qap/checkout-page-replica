@@ -13,6 +13,7 @@ import argparse
 _ap = argparse.ArgumentParser()
 _ap.add_argument("--pasta", default="voz", help="subpasta de public/ com a narração gerada")
 _ap.add_argument("--saida", default="src/data/narracao.json", help="JSON com tempos por palavra")
+_ap.add_argument("--pausas-naturais", action="store_true", help="só encurta pausas muito longas (fala corrida, sem emendas)")
 ARGS = _ap.parse_args()
 VOZ = os.path.join(ROOT, "public", ARGS.pasta)
 FINAL = os.path.join(VOZ, "final")
@@ -20,6 +21,8 @@ SR = 48000
 PAUSA_MAX = 0.18      # pausa de vírgula
 PAUSA_PONTO = 0.24    # pausa de fim de frase
 LIMIAR = "-40dB"
+if ARGS.pausas_naturais:
+    PAUSA_MAX, PAUSA_PONTO = 0.42, 0.55
 
 
 def decode(path):

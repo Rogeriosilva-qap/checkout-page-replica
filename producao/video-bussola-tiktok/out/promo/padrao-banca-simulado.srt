@@ -1,47 +1,47 @@
 1
-00:00:00,300 --> 00:00:03,700
-Você estuda todo dia, mas sabe se está pronto pra prova de verdade?
+00:00:00,300 --> 00:00:03,600
+Você estuda todo dia… mas sabe se está pronto pra prova de verdade?
 
 2
-00:00:03,700 --> 00:00:07,350
+00:00:03,900 --> 00:00:07,800
 Na Operação Aprovação, você escolhe seu concurso, seu cargo e sua banca.
 
 3
-00:00:07,350 --> 00:00:10,500
-A plataforma monta o simulado no padrão do seu edital.
+00:00:07,800 --> 00:00:11,200
+E a plataforma monta o simulado no padrão do seu edital.
 
 4
-00:00:10,500 --> 00:00:15,200
-Você resolve como na prova: online, com cronômetro,
+00:00:11,200 --> 00:00:14,500
+Você resolve como na prova: online, com cronômetro…
 
 5
-00:00:15,200 --> 00:00:20,300
-ou em PDF para imprimir.
+00:00:14,500 --> 00:00:18,600
+ou em PDF, para imprimir.
 
 6
-00:00:20,300 --> 00:00:26,000
+00:00:18,600 --> 00:00:23,300
 Terminou? A correção é na hora.
 
 7
-00:00:26,000 --> 00:00:30,600
+00:00:23,300 --> 00:00:26,100
 Gabarito comentado, questão por questão,
 
 8
-00:00:30,600 --> 00:00:35,400
+00:00:26,100 --> 00:00:30,700
 e o raio-x de onde você perde ponto, matéria por matéria.
 
 9
-00:00:35,400 --> 00:00:38,600
-E seus erros viram treino: caderno de erros
+00:00:30,700 --> 00:00:33,200
+E os seus erros viram treino: caderno de erros
 
 10
-00:00:38,600 --> 00:00:44,900
+00:00:33,200 --> 00:00:38,200
 e flashcards daquilo que você mais erra.
 
 11
-00:00:44,900 --> 00:00:46,900
+00:00:38,200 --> 00:00:40,300
 Comece seu simulado no plano grátis.
 
 12
-00:00:46,900 --> 00:00:49,600
+00:00:40,300 --> 00:00:45,000
 Link na bio, ou comenta SIMULADO, que eu te mando.

@@ -1,4 +1,4 @@
-# Vídeo: Seu simulado no padrão da banca (49,6 s)
+# Vídeo: Seu simulado no padrão da banca (45 s)
 
 Objetivo: quem chega frio entender o produto em menos de 1 minuto.
 
@@ -7,6 +7,11 @@ Objetivo: quem chega frio entender o produto em menos de 1 minuto.
 - Capa: `video-bussola-tiktok/out/promo/padrao-banca-simulado-capa.png`, com o texto "SEU SIMULADO NO PADRÃO DA BANCA"
 - Legenda fechada: `video-bussola-tiktok/out/promo/padrao-banca-simulado.srt`
 - Composição: `video-bussola-tiktok/src/promo/PadraoBanca.tsx` (ids `PadraoBanca` e `CapaPadraoBanca`)
+
+## Narração
+São 6 falas inteiras, uma por bloco, com as pausas naturais e velocidade 1.06. Assim a entonação não quebra no meio da frase.
+- A fala da correção é dividida só nos silêncios entre frases, para as telas acompanharem.
+- O processamento usa `processa_voz.py --pausas-naturais`, que só encurta pausas muito longas.
 
 ## Telas
 Todas são gravações reais da plataforma, feitas na conta de demonstração com um simulado PRF · Cebraspe de 15 questões:
