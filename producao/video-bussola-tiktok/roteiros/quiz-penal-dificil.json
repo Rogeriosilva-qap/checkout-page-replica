@@ -1,0 +1,18 @@
+[
+ ["h", "Disseram que o último quiz de penal tava fácil? Então agora é nível difícil! Seis segundos cada."],
+ ["q1", "Coação moral irresistível exclui o quê?"],
+ ["r1", "A culpabilidade! E só o coator é punido."],
+ ["q2", "Qual destes crimes não admite tentativa?"],
+ ["r2", "O crime omissivo próprio: ou o agente se omite e o crime já se consuma, ou age e não há crime."],
+ ["q3", "Embriaguez voluntária e completa: qual é o efeito?"],
+ ["r3", "Não exclui a imputabilidade! Só isenta de pena a que vem de caso fortuito ou força maior."],
+ ["q4", "A prescrição cai pela metade se, na data do crime, o agente era menor de quantos anos?"],
+ ["r4", "Vinte e um anos! Ou se ele tiver mais de setenta na data da sentença."],
+ ["q5", "O agente de segurança que repele agressão a uma vítima mantida refém age em quê?"],
+ ["r5", "Legítima defesa! Artigo vinte e cinco, parágrafo único. Quem marcou estrito cumprimento do dever legal caiu na pegadinha."],
+ ["q6", "Furto: o autor devolve tudo, por vontade própria, antes do recebimento da denúncia. Que instituto é esse?"],
+ ["r6", "Arrependimento posterior! A pena é reduzida de um a dois terços."],
+ ["q7", "Ele quer matar o próprio pai, mas por engano mata um desconhecido. Incide a agravante de crime contra ascendente?"],
+ ["r7", "Incide! No erro sobre a pessoa, valem as condições da vítima que ele queria atingir."],
+ ["fim", "E aí, ainda tá fácil? Comenta quantas você acertou, e segue pra mais!"]
+]

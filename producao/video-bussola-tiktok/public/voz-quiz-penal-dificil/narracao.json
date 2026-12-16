@@ -1,0 +1,1264 @@
+{
+ "cenas": {
+  "h": {
+   "arquivo": "voz-quiz-penal-dificil/h.mp3",
+   "texto": "Disseram que o último quiz de penal tava fácil? Então agora é nível difícil! Seis segundos cada.",
+   "velocidade": 1.1,
+   "duracao": 5.695,
+   "fala_fim": 5.666,
+   "palavras": [
+    {
+     "text": "Disseram",
+     "start": 0.0,
+     "end": 0.395
+    },
+    {
+     "text": "que",
+     "start": 0.441,
+     "end": 0.511
+    },
+    {
+     "text": "o",
+     "start": 0.546,
+     "end": 0.592
+    },
+    {
+     "text": "último",
+     "start": 0.662,
+     "end": 0.94
+    },
+    {
+     "text": "quiz",
+     "start": 0.987,
+     "end": 1.184
+    },
+    {
+     "text": "de",
+     "start": 1.207,
+     "end": 1.265
+    },
+    {
+     "text": "penal",
+     "start": 1.324,
+     "end": 1.533
+    },
+    {
+     "text": "tava",
+     "start": 1.579,
+     "end": 1.765
+    },
+    {
+     "text": "fácil?",
+     "start": 1.823,
+     "end": 2.218
+    },
+    {
+     "text": "Então",
+     "start": 2.322,
+     "end": 2.624
+    },
+    {
+     "text": "agora",
+     "start": 2.659,
+     "end": 2.914
+    },
+    {
+     "text": "é",
+     "start": 2.937,
+     "end": 2.961
+    },
+    {
+     "text": "nível",
+     "start": 3.007,
+     "end": 3.228
+    },
+    {
+     "text": "difícil!",
+     "start": 3.262,
+     "end": 3.762
+    },
+    {
+     "text": "Seis",
+     "start": 4.4,
+     "end": 4.632
+    },
+    {
+     "text": "segundos",
+     "start": 4.656,
+     "end": 5.016
+    },
+    {
+     "text": "cada.",
+     "start": 5.062,
+     "end": 5.666
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-penal-dificil/q1.mp3",
+   "texto": "Coação moral irresistível exclui o quê?",
+   "velocidade": 1.1,
+   "duracao": 2.743,
+   "fala_fim": 2.694,
+   "palavras": [
+    {
+     "text": "Coação",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "moral",
+     "start": 0.36,
+     "end": 0.604
+    },
+    {
+     "text": "irresistível",
+     "start": 0.662,
+     "end": 1.254
+    },
+    {
+     "text": "exclui",
+     "start": 1.3,
+     "end": 1.579
+    },
+    {
+     "text": "o",
+     "start": 1.614,
+     "end": 1.637
+    },
+    {
+     "text": "quê?",
+     "start": 1.695,
+     "end": 2.694
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-penal-dificil/r1.mp3",
+   "texto": "A culpabilidade! E só o coator é punido.",
+   "velocidade": 1.1,
+   "duracao": 2.691,
+   "fala_fim": 2.647,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.081
+    },
+    {
+     "text": "culpabilidade!",
+     "start": 0.151,
+     "end": 0.952
+    },
+    {
+     "text": "E",
+     "start": 1.057,
+     "end": 1.126
+    },
+    {
+     "text": "só",
+     "start": 1.184,
+     "end": 1.312
+    },
+    {
+     "text": "o",
+     "start": 1.347,
+     "end": 1.37
+    },
+    {
+     "text": "coator",
+     "start": 1.416,
+     "end": 1.707
+    },
+    {
+     "text": "é",
+     "start": 1.741,
+     "end": 1.765
+    },
+    {
+     "text": "punido.",
+     "start": 1.8,
+     "end": 2.647
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-penal-dificil/q2.mp3",
+   "texto": "Qual destes crimes não admite tentativa?",
+   "velocidade": 1.1,
+   "duracao": 2.09,
+   "fala_fim": 2.043,
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "destes",
+     "start": 0.279,
+     "end": 0.534
+    },
+    {
+     "text": "crimes",
+     "start": 0.569,
+     "end": 0.848
+    },
+    {
+     "text": "não",
+     "start": 0.882,
+     "end": 0.975
+    },
+    {
+     "text": "admite",
+     "start": 0.998,
+     "end": 1.289
+    },
+    {
+     "text": "tentativa?",
+     "start": 1.324,
+     "end": 2.043
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-penal-dificil/r2.mp3",
+   "texto": "O crime omissivo próprio: ou o agente se omite e o crime já se consuma, ou age e não há crime.",
+   "velocidade": 1.1,
+   "duracao": 6.452,
+   "fala_fim": 6.409,
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "crime",
+     "start": 0.163,
+     "end": 0.418
+    },
+    {
+     "text": "omissivo",
+     "start": 0.441,
+     "end": 0.952
+    },
+    {
+     "text": "próprio:",
+     "start": 1.01,
+     "end": 1.44
+    },
+    {
+     "text": "ou",
+     "start": 1.73,
+     "end": 1.846
+    },
+    {
+     "text": "o",
+     "start": 1.869,
+     "end": 1.892
+    },
+    {
+     "text": "agente",
+     "start": 1.95,
+     "end": 2.264
+    },
+    {
+     "text": "se",
+     "start": 2.299,
+     "end": 2.368
+    },
+    {
+     "text": "omite",
+     "start": 2.403,
+     "end": 2.752
+    },
+    {
+     "text": "e",
+     "start": 2.833,
+     "end": 2.937
+    },
+    {
+     "text": "o",
+     "start": 2.984,
+     "end": 3.019
+    },
+    {
+     "text": "crime",
+     "start": 3.053,
+     "end": 3.297
+    },
+    {
+     "text": "já",
+     "start": 3.32,
+     "end": 3.425
+    },
+    {
+     "text": "se",
+     "start": 3.471,
+     "end": 3.541
+    },
+    {
+     "text": "consuma,",
+     "start": 3.587,
+     "end": 4.226
+    },
+    {
+     "text": "ou",
+     "start": 4.516,
+     "end": 4.644
+    },
+    {
+     "text": "age",
+     "start": 4.725,
+     "end": 5.016
+    },
+    {
+     "text": "e",
+     "start": 5.201,
+     "end": 5.306
+    },
+    {
+     "text": "não",
+     "start": 5.364,
+     "end": 5.492
+    },
+    {
+     "text": "há",
+     "start": 5.538,
+     "end": 5.584
+    },
+    {
+     "text": "crime.",
+     "start": 5.631,
+     "end": 6.409
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-penal-dificil/q3.mp3",
+   "texto": "Embriaguez voluntária e completa: qual é o efeito?",
+   "velocidade": 1.1,
+   "duracao": 3.605,
+   "fala_fim": 3.576,
+   "palavras": [
+    {
+     "text": "Embriaguez",
+     "start": 0.0,
+     "end": 0.615
+    },
+    {
+     "text": "voluntária",
+     "start": 0.673,
+     "end": 1.173
+    },
+    {
+     "text": "e",
+     "start": 1.242,
+     "end": 1.347
+    },
+    {
+     "text": "completa:",
+     "start": 1.405,
+     "end": 1.927
+    },
+    {
+     "text": "qual",
+     "start": 2.334,
+     "end": 2.485
+    },
+    {
+     "text": "é",
+     "start": 2.519,
+     "end": 2.577
+    },
+    {
+     "text": "o",
+     "start": 2.624,
+     "end": 2.67
+    },
+    {
+     "text": "efeito?",
+     "start": 2.705,
+     "end": 3.576
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-penal-dificil/r3.mp3",
+   "texto": "Não exclui a imputabilidade! Só isenta de pena a que vem de caso fortuito ou força maior.",
+   "velocidade": 1.1,
+   "duracao": 5.251,
+   "fala_fim": 5.201,
+   "palavras": [
+    {
+     "text": "Não",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "exclui",
+     "start": 0.232,
+     "end": 0.522
+    },
+    {
+     "text": "a",
+     "start": 0.546,
+     "end": 0.569
+    },
+    {
+     "text": "imputabilidade!",
+     "start": 0.615,
+     "end": 1.44
+    },
+    {
+     "text": "Só",
+     "start": 1.695,
+     "end": 1.869
+    },
+    {
+     "text": "isenta",
+     "start": 1.927,
+     "end": 2.252
+    },
+    {
+     "text": "de",
+     "start": 2.287,
+     "end": 2.357
+    },
+    {
+     "text": "pena",
+     "start": 2.415,
+     "end": 2.67
+    },
+    {
+     "text": "a",
+     "start": 2.694,
+     "end": 2.717
+    },
+    {
+     "text": "que",
+     "start": 2.775,
+     "end": 2.844
+    },
+    {
+     "text": "vem",
+     "start": 2.891,
+     "end": 3.019
+    },
+    {
+     "text": "de",
+     "start": 3.053,
+     "end": 3.1
+    },
+    {
+     "text": "caso",
+     "start": 3.158,
+     "end": 3.379
+    },
+    {
+     "text": "fortuito",
+     "start": 3.425,
+     "end": 3.901
+    },
+    {
+     "text": "ou",
+     "start": 3.936,
+     "end": 3.982
+    },
+    {
+     "text": "força",
+     "start": 4.04,
+     "end": 4.307
+    },
+    {
+     "text": "maior.",
+     "start": 4.354,
+     "end": 5.201
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-penal-dificil/q4.mp3",
+   "texto": "A prescrição cai pela metade se, na data do crime, o agente era menor de quantos anos?",
+   "velocidade": 1.1,
+   "duracao": 4.911,
+   "fala_fim": 4.876,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "prescrição",
+     "start": 0.128,
+     "end": 0.58
+    },
+    {
+     "text": "cai",
+     "start": 0.615,
+     "end": 0.755
+    },
+    {
+     "text": "pela",
+     "start": 0.789,
+     "end": 0.94
+    },
+    {
+     "text": "metade",
+     "start": 0.975,
+     "end": 1.312
+    },
+    {
+     "text": "se,",
+     "start": 1.347,
+     "end": 1.44
+    },
+    {
+     "text": "na",
+     "start": 1.463,
+     "end": 1.533
+    },
+    {
+     "text": "data",
+     "start": 1.591,
+     "end": 1.823
+    },
+    {
+     "text": "do",
+     "start": 1.869,
+     "end": 1.939
+    },
+    {
+     "text": "crime,",
+     "start": 1.974,
+     "end": 2.38
+    },
+    {
+     "text": "o",
+     "start": 2.67,
+     "end": 2.74
+    },
+    {
+     "text": "agente",
+     "start": 2.798,
+     "end": 3.158
+    },
+    {
+     "text": "era",
+     "start": 3.181,
+     "end": 3.286
+    },
+    {
+     "text": "menor",
+     "start": 3.32,
+     "end": 3.553
+    },
+    {
+     "text": "de",
+     "start": 3.599,
+     "end": 3.657
+    },
+    {
+     "text": "quantos",
+     "start": 3.692,
+     "end": 3.947
+    },
+    {
+     "text": "anos?",
+     "start": 4.005,
+     "end": 4.876
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-penal-dificil/r4.mp3",
+   "texto": "Vinte e um anos! Ou se ele tiver mais de setenta na data da sentença.",
+   "velocidade": 1.1,
+   "duracao": 4.023,
+   "fala_fim": 3.994,
+   "palavras": [
+    {
+     "text": "Vinte",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "e",
+     "start": 0.348,
+     "end": 0.372
+    },
+    {
+     "text": "um",
+     "start": 0.418,
+     "end": 0.499
+    },
+    {
+     "text": "anos!",
+     "start": 0.557,
+     "end": 0.882
+    },
+    {
+     "text": "Ou",
+     "start": 1.289,
+     "end": 1.382
+    },
+    {
+     "text": "se",
+     "start": 1.405,
+     "end": 1.463
+    },
+    {
+     "text": "ele",
+     "start": 1.486,
+     "end": 1.567
+    },
+    {
+     "text": "tiver",
+     "start": 1.591,
+     "end": 1.834
+    },
+    {
+     "text": "mais",
+     "start": 1.892,
+     "end": 2.078
+    },
+    {
+     "text": "de",
+     "start": 2.113,
+     "end": 2.171
+    },
+    {
+     "text": "setenta",
+     "start": 2.229,
+     "end": 2.601
+    },
+    {
+     "text": "na",
+     "start": 2.647,
+     "end": 2.705
+    },
+    {
+     "text": "data",
+     "start": 2.752,
+     "end": 2.949
+    },
+    {
+     "text": "da",
+     "start": 2.984,
+     "end": 3.065
+    },
+    {
+     "text": "sentença.",
+     "start": 3.1,
+     "end": 3.994
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-penal-dificil/q5.mp3",
+   "texto": "O agente de segurança que repele agressão a uma vítima mantida refém age em quê?",
+   "velocidade": 1.1,
+   "duracao": 4.258,
+   "fala_fim": 4.226,
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "agente",
+     "start": 0.139,
+     "end": 0.383
+    },
+    {
+     "text": "de",
+     "start": 0.418,
+     "end": 0.476
+    },
+    {
+     "text": "segurança",
+     "start": 0.522,
+     "end": 0.975
+    },
+    {
+     "text": "que",
+     "start": 1.022,
+     "end": 1.091
+    },
+    {
+     "text": "repele",
+     "start": 1.126,
+     "end": 1.393
+    },
+    {
+     "text": "agressão",
+     "start": 1.416,
+     "end": 1.846
+    },
+    {
+     "text": "a",
+     "start": 1.881,
+     "end": 1.904
+    },
+    {
+     "text": "uma",
+     "start": 1.927,
+     "end": 2.067
+    },
+    {
+     "text": "vítima",
+     "start": 2.125,
+     "end": 2.415
+    },
+    {
+     "text": "mantida",
+     "start": 2.461,
+     "end": 2.821
+    },
+    {
+     "text": "refém",
+     "start": 2.868,
+     "end": 3.146
+    },
+    {
+     "text": "age",
+     "start": 3.216,
+     "end": 3.367
+    },
+    {
+     "text": "em",
+     "start": 3.39,
+     "end": 3.437
+    },
+    {
+     "text": "quê?",
+     "start": 3.495,
+     "end": 4.226
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-penal-dificil/r5.mp3",
+   "texto": "Legítima defesa! Artigo vinte e cinco, parágrafo único. Quem marcou estrito cumprimento do dever legal caiu na pegadinha.",
+   "velocidade": 1.1,
+   "duracao": 7.837,
+   "fala_fim": 7.802,
+   "palavras": [
+    {
+     "text": "Legítima",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "defesa!",
+     "start": 0.522,
+     "end": 1.01
+    },
+    {
+     "text": "Artigo",
+     "start": 1.474,
+     "end": 1.823
+    },
+    {
+     "text": "vinte",
+     "start": 1.869,
+     "end": 2.101
+    },
+    {
+     "text": "e",
+     "start": 2.148,
+     "end": 2.171
+    },
+    {
+     "text": "cinco,",
+     "start": 2.218,
+     "end": 2.67
+    },
+    {
+     "text": "parágrafo",
+     "start": 2.775,
+     "end": 3.286
+    },
+    {
+     "text": "único.",
+     "start": 3.332,
+     "end": 3.715
+    },
+    {
+     "text": "Quem",
+     "start": 4.18,
+     "end": 4.342
+    },
+    {
+     "text": "marcou",
+     "start": 4.377,
+     "end": 4.667
+    },
+    {
+     "text": "estrito",
+     "start": 4.714,
+     "end": 5.05
+    },
+    {
+     "text": "cumprimento",
+     "start": 5.085,
+     "end": 5.608
+    },
+    {
+     "text": "do",
+     "start": 5.666,
+     "end": 5.724
+    },
+    {
+     "text": "dever",
+     "start": 5.77,
+     "end": 6.06
+    },
+    {
+     "text": "legal",
+     "start": 6.118,
+     "end": 6.432
+    },
+    {
+     "text": "caiu",
+     "start": 6.502,
+     "end": 6.734
+    },
+    {
+     "text": "na",
+     "start": 6.769,
+     "end": 6.827
+    },
+    {
+     "text": "pegadinha.",
+     "start": 6.873,
+     "end": 7.802
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-penal-dificil/q6.mp3",
+   "texto": "Furto: o autor devolve tudo, por vontade própria, antes do recebimento da denúncia. Que instituto é esse?",
+   "velocidade": 1.1,
+   "duracao": 7.105,
+   "fala_fim": 7.059,
+   "palavras": [
+    {
+     "text": "Furto:",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "o",
+     "start": 0.708,
+     "end": 0.755
+    },
+    {
+     "text": "autor",
+     "start": 0.778,
+     "end": 1.091
+    },
+    {
+     "text": "devolve",
+     "start": 1.173,
+     "end": 1.556
+    },
+    {
+     "text": "tudo,",
+     "start": 1.602,
+     "end": 2.02
+    },
+    {
+     "text": "por",
+     "start": 2.368,
+     "end": 2.508
+    },
+    {
+     "text": "vontade",
+     "start": 2.554,
+     "end": 2.902
+    },
+    {
+     "text": "própria,",
+     "start": 2.949,
+     "end": 3.39
+    },
+    {
+     "text": "antes",
+     "start": 3.68,
+     "end": 3.936
+    },
+    {
+     "text": "do",
+     "start": 3.959,
+     "end": 4.017
+    },
+    {
+     "text": "recebimento",
+     "start": 4.063,
+     "end": 4.563
+    },
+    {
+     "text": "da",
+     "start": 4.598,
+     "end": 4.679
+    },
+    {
+     "text": "denúncia.",
+     "start": 4.725,
+     "end": 5.201
+    },
+    {
+     "text": "Que",
+     "start": 5.84,
+     "end": 5.944
+    },
+    {
+     "text": "instituto",
+     "start": 5.968,
+     "end": 6.374
+    },
+    {
+     "text": "é",
+     "start": 6.42,
+     "end": 6.444
+    },
+    {
+     "text": "esse?",
+     "start": 6.502,
+     "end": 7.059
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-penal-dificil/r6.mp3",
+   "texto": "Arrependimento posterior! A pena é reduzida de um a dois terços.",
+   "velocidade": 1.1,
+   "duracao": 3.762,
+   "fala_fim": 3.715,
+   "palavras": [
+    {
+     "text": "Arrependimento",
+     "start": 0.0,
+     "end": 0.592
+    },
+    {
+     "text": "posterior!",
+     "start": 0.615,
+     "end": 1.242
+    },
+    {
+     "text": "A",
+     "start": 1.591,
+     "end": 1.649
+    },
+    {
+     "text": "pena",
+     "start": 1.718,
+     "end": 1.904
+    },
+    {
+     "text": "é",
+     "start": 1.927,
+     "end": 1.95
+    },
+    {
+     "text": "reduzida",
+     "start": 1.997,
+     "end": 2.461
+    },
+    {
+     "text": "de",
+     "start": 2.508,
+     "end": 2.566
+    },
+    {
+     "text": "um",
+     "start": 2.624,
+     "end": 2.694
+    },
+    {
+     "text": "a",
+     "start": 2.74,
+     "end": 2.763
+    },
+    {
+     "text": "dois",
+     "start": 2.798,
+     "end": 2.972
+    },
+    {
+     "text": "terços.",
+     "start": 3.019,
+     "end": 3.715
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-penal-dificil/q7.mp3",
+   "texto": "Ele quer matar o próprio pai, mas por engano mata um desconhecido. Incide a agravante de crime contra ascendente?",
+   "velocidade": 1.1,
+   "duracao": 6.713,
+   "fala_fim": 6.687,
+   "palavras": [
+    {
+     "text": "Ele",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "quer",
+     "start": 0.186,
+     "end": 0.313
+    },
+    {
+     "text": "matar",
+     "start": 0.372,
+     "end": 0.615
+    },
+    {
+     "text": "o",
+     "start": 0.662,
+     "end": 0.685
+    },
+    {
+     "text": "próprio",
+     "start": 0.72,
+     "end": 1.01
+    },
+    {
+     "text": "pai,",
+     "start": 1.033,
+     "end": 1.474
+    },
+    {
+     "text": "mas",
+     "start": 1.765,
+     "end": 1.95
+    },
+    {
+     "text": "por",
+     "start": 2.009,
+     "end": 2.113
+    },
+    {
+     "text": "engano",
+     "start": 2.148,
+     "end": 2.403
+    },
+    {
+     "text": "mata",
+     "start": 2.461,
+     "end": 2.682
+    },
+    {
+     "text": "um",
+     "start": 2.717,
+     "end": 2.763
+    },
+    {
+     "text": "desconhecido.",
+     "start": 2.821,
+     "end": 3.541
+    },
+    {
+     "text": "Incide",
+     "start": 4.005,
+     "end": 4.47
+    },
+    {
+     "text": "a",
+     "start": 4.493,
+     "end": 4.516
+    },
+    {
+     "text": "agravante",
+     "start": 4.551,
+     "end": 5.039
+    },
+    {
+     "text": "de",
+     "start": 5.085,
+     "end": 5.143
+    },
+    {
+     "text": "crime",
+     "start": 5.19,
+     "end": 5.457
+    },
+    {
+     "text": "contra",
+     "start": 5.503,
+     "end": 5.77
+    },
+    {
+     "text": "ascendente?",
+     "start": 5.793,
+     "end": 6.687
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-penal-dificil/r7.mp3",
+   "texto": "Incide! No erro sobre a pessoa, valem as condições da vítima que ele queria atingir.",
+   "velocidade": 1.1,
+   "duracao": 5.251,
+   "fala_fim": 5.201,
+   "palavras": [
+    {
+     "text": "Incide!",
+     "start": 0.0,
+     "end": 0.58
+    },
+    {
+     "text": "No",
+     "start": 1.219,
+     "end": 1.335
+    },
+    {
+     "text": "erro",
+     "start": 1.358,
+     "end": 1.498
+    },
+    {
+     "text": "sobre",
+     "start": 1.533,
+     "end": 1.73
+    },
+    {
+     "text": "a",
+     "start": 1.753,
+     "end": 1.776
+    },
+    {
+     "text": "pessoa,",
+     "start": 1.811,
+     "end": 2.368
+    },
+    {
+     "text": "valem",
+     "start": 2.531,
+     "end": 2.786
+    },
+    {
+     "text": "as",
+     "start": 2.821,
+     "end": 2.879
+    },
+    {
+     "text": "condições",
+     "start": 2.926,
+     "end": 3.344
+    },
+    {
+     "text": "da",
+     "start": 3.379,
+     "end": 3.448
+    },
+    {
+     "text": "vítima",
+     "start": 3.506,
+     "end": 3.855
+    },
+    {
+     "text": "que",
+     "start": 3.901,
+     "end": 3.971
+    },
+    {
+     "text": "ele",
+     "start": 3.994,
+     "end": 4.087
+    },
+    {
+     "text": "queria",
+     "start": 4.122,
+     "end": 4.331
+    },
+    {
+     "text": "atingir.",
+     "start": 4.354,
+     "end": 5.201
+    }
+   ]
+  },
+  "fim": {
+   "arquivo": "voz-quiz-penal-dificil/fim.mp3",
+   "texto": "E aí, ainda tá fácil? Comenta quantas você acertou, e segue pra mais!",
+   "velocidade": 1.1,
+   "duracao": 4.075,
+   "fala_fim": 4.04,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "aí,",
+     "start": 0.174,
+     "end": 0.383
+    },
+    {
+     "text": "ainda",
+     "start": 0.43,
+     "end": 0.615
+    },
+    {
+     "text": "tá",
+     "start": 0.662,
+     "end": 0.743
+    },
+    {
+     "text": "fácil?",
+     "start": 0.801,
+     "end": 1.149
+    },
+    {
+     "text": "Comenta",
+     "start": 1.556,
+     "end": 1.869
+    },
+    {
+     "text": "quantas",
+     "start": 1.916,
+     "end": 2.183
+    },
+    {
+     "text": "você",
+     "start": 2.218,
+     "end": 2.368
+    },
+    {
+     "text": "acertou,",
+     "start": 2.392,
+     "end": 2.856
+    },
+    {
+     "text": "e",
+     "start": 2.995,
+     "end": 3.077
+    },
+    {
+     "text": "segue",
+     "start": 3.135,
+     "end": 3.32
+    },
+    {
+     "text": "pra",
+     "start": 3.344,
+     "end": 3.46
+    },
+    {
+     "text": "mais!",
+     "start": 3.495,
+     "end": 4.04
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
