@@ -1,0 +1,18 @@
+[
+ ["h", "Quiz de Constitucional, nível difícil! Vocês pediram, então toma: sete perguntas, seis segundos cada."],
+ ["q1", "Qual destes crimes é, ao mesmo tempo, inafiançável e imprescritível?"],
+ ["r1", "Racismo! Tortura, tráfico e terrorismo são inafiançáveis, mas prescrevem."],
+ ["q2", "Pra conhecer os seus dados num registro de órgão público, qual é o remédio?"],
+ ["r2", "Habeas data! O mandado de segurança só cabe quando não couber habeas corpus nem habeas data."],
+ ["q3", "Quem já é civilmente identificado pode passar por identificação criminal?"],
+ ["r3", "Pode, mas só nas hipóteses previstas em lei!"],
+ ["q4", "Ao militar das Forças Armadas, a Constituição proíbe o quê?"],
+ ["r4", "Sindicalização e greve! Votar ele pode, e se for alistável, pode até ser eleito."],
+ ["q5", "Sem flagrante e sem ordem judicial, em qual caso a prisão é admitida?"],
+ ["r5", "Transgressão militar ou crime propriamente militar, definidos em lei! Crime hediondo não muda essa regra."],
+ ["q6", "Qual destes não está no rol do artigo cento e quarenta e quatro?"],
+ ["r6", "A Força Nacional! A polícia ferroviária federal está lá, e as polícias penais entraram em dois mil e dezenove."],
+ ["q7", "O brasileiro naturalizado pode ser extraditado por tráfico de drogas cometido quando?"],
+ ["r7", "Antes ou depois da naturalização! Já por crime comum, só se foi antes."],
+ ["fim", "E aí, quantas você acertou? E tem presente de Natal: Operação Papai Noel! Com o cupom Operação Papai Noel, você ganha quinze por cento de desconto nos planos pagos, até seis de janeiro. Link na bio!"]
+]

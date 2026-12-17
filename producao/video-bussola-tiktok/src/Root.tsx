@@ -28,6 +28,7 @@ import { DICAS, dicaVideo, totalDica } from "./dica/Dica";
 import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, EDITAIS, editalCapa, editalVideo, totalEdital, totalNacional } from "./anuncio/Anuncio";
 import { CapaQuizGcmFolha, QuizGcmFolhaVideo, TOTAL_QUIZ_GCM_2 } from "./quiz/QuizGcmFolha";
 import { CapaQuizGcm, QuizGcmVideo, TOTAL_QUIZ_GCM } from "./quiz/QuizGcm";
+import { CapaQuizConstDificil, QuizConstDificilVideo, TOTAL_QUIZ_CONST_DIFICIL } from "./quiz/QuizConstDificil";
 import { CapaQuizPenalDificil, QuizPenalDificilVideo, TOTAL_QUIZ_PENAL_DIFICIL } from "./quiz/QuizPenalDificil";
 import { CapaQuizPenalFolha, QuizPenalFolhaVideo, TOTAL_QUIZ_PENAL } from "./quiz/QuizPenalFolha";
 import { CapaQuizConstFolha, QuizConstFolhaVideo, TOTAL_QUIZ_CONST } from "./quiz/QuizConstFolha";
@@ -117,6 +118,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="QuizPort" component={QuizPortFolhaVideo} durationInFrames={TOTAL_QUIZ_PORT} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaQuizPort" component={CapaQuizPortFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="QuizPenal" component={QuizPenalFolhaVideo} durationInFrames={TOTAL_QUIZ_PENAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="QuizConstDificil" component={QuizConstDificilVideo} durationInFrames={TOTAL_QUIZ_CONST_DIFICIL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="CapaQuizConstDificil" component={CapaQuizConstDificil} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="QuizPenalDificil" component={QuizPenalDificilVideo} durationInFrames={TOTAL_QUIZ_PENAL_DIFICIL} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaQuizPenalDificil" component={CapaQuizPenalDificil} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaQuizPenal" component={CapaQuizPenalFolha} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
