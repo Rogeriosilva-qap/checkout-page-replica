@@ -1,0 +1,460 @@
+{
+ "cenas": {
+  "c1": {
+   "arquivo": "voz-compara-concursos/c1.mp3",
+   "texto": "Se você estuda para a Polícia Civil de Goiás, olha isso.",
+   "velocidade": 1.1,
+   "duracao": 3.109,
+   "fala_fim": 3.065,
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "você",
+     "start": 0.186,
+     "end": 0.348
+    },
+    {
+     "text": "estuda",
+     "start": 0.406,
+     "end": 0.662
+    },
+    {
+     "text": "para",
+     "start": 0.697,
+     "end": 0.813
+    },
+    {
+     "text": "a",
+     "start": 0.836,
+     "end": 0.859
+    },
+    {
+     "text": "Polícia",
+     "start": 0.894,
+     "end": 1.207
+    },
+    {
+     "text": "Civil",
+     "start": 1.242,
+     "end": 1.451
+    },
+    {
+     "text": "de",
+     "start": 1.486,
+     "end": 1.533
+    },
+    {
+     "text": "Goiás,",
+     "start": 1.579,
+     "end": 1.95
+    },
+    {
+     "text": "olha",
+     "start": 1.997,
+     "end": 2.218
+    },
+    {
+     "text": "isso.",
+     "start": 2.276,
+     "end": 3.065
+    }
+   ]
+  },
+  "c2": {
+   "arquivo": "voz-compara-concursos/c2.mp3",
+   "texto": "Quarenta e seis por cento! Você já cobre quase metade da prova da PM de Goiás.",
+   "velocidade": 1.1,
+   "duracao": 3.997,
+   "fala_fim": 3.947,
+   "palavras": [
+    {
+     "text": "Quarenta",
+     "start": 0.0,
+     "end": 0.418
+    },
+    {
+     "text": "e",
+     "start": 0.441,
+     "end": 0.464
+    },
+    {
+     "text": "seis",
+     "start": 0.511,
+     "end": 0.697
+    },
+    {
+     "text": "por",
+     "start": 0.743,
+     "end": 0.871
+    },
+    {
+     "text": "cento!",
+     "start": 0.906,
+     "end": 1.173
+    },
+    {
+     "text": "Você",
+     "start": 1.196,
+     "end": 1.37
+    },
+    {
+     "text": "já",
+     "start": 1.428,
+     "end": 1.509
+    },
+    {
+     "text": "cobre",
+     "start": 1.567,
+     "end": 1.776
+    },
+    {
+     "text": "quase",
+     "start": 1.811,
+     "end": 2.032
+    },
+    {
+     "text": "metade",
+     "start": 2.078,
+     "end": 2.38
+    },
+    {
+     "text": "da",
+     "start": 2.415,
+     "end": 2.485
+    },
+    {
+     "text": "prova",
+     "start": 2.519,
+     "end": 2.705
+    },
+    {
+     "text": "da",
+     "start": 2.728,
+     "end": 2.798
+    },
+    {
+     "text": "PM",
+     "start": 2.833,
+     "end": 3.007
+    },
+    {
+     "text": "de",
+     "start": 3.065,
+     "end": 3.111
+    },
+    {
+     "text": "Goiás.",
+     "start": 3.158,
+     "end": 3.947
+    }
+   ]
+  },
+  "c3": {
+   "arquivo": "voz-compara-concursos/c3.mp3",
+   "texto": "Mas quem estuda para a PM de Goiás cobre só vinte e um por cento da Polícia Civil. A ordem dos estudos importa.",
+   "velocidade": 1.1,
+   "duracao": 7.001,
+   "fala_fim": 6.966,
+   "palavras": [
+    {
+     "text": "Mas",
+     "start": 0.0,
+     "end": 0.163
+    },
+    {
+     "text": "quem",
+     "start": 0.209,
+     "end": 0.325
+    },
+    {
+     "text": "estuda",
+     "start": 0.36,
+     "end": 0.639
+    },
+    {
+     "text": "para",
+     "start": 0.685,
+     "end": 0.836
+    },
+    {
+     "text": "a",
+     "start": 0.859,
+     "end": 0.882
+    },
+    {
+     "text": "PM",
+     "start": 0.929,
+     "end": 1.509
+    },
+    {
+     "text": "de",
+     "start": 1.591,
+     "end": 1.637
+    },
+    {
+     "text": "Goiás",
+     "start": 1.695,
+     "end": 2.101
+    },
+    {
+     "text": "cobre",
+     "start": 2.508,
+     "end": 2.763
+    },
+    {
+     "text": "só",
+     "start": 2.81,
+     "end": 2.914
+    },
+    {
+     "text": "vinte",
+     "start": 3.019,
+     "end": 3.32
+    },
+    {
+     "text": "e",
+     "start": 3.355,
+     "end": 3.379
+    },
+    {
+     "text": "um",
+     "start": 3.46,
+     "end": 3.541
+    },
+    {
+     "text": "por",
+     "start": 3.599,
+     "end": 3.727
+    },
+    {
+     "text": "cento",
+     "start": 3.785,
+     "end": 4.04
+    },
+    {
+     "text": "da",
+     "start": 4.075,
+     "end": 4.145
+    },
+    {
+     "text": "Polícia",
+     "start": 4.191,
+     "end": 4.47
+    },
+    {
+     "text": "Civil.",
+     "start": 4.505,
+     "end": 4.934
+    },
+    {
+     "text": "A",
+     "start": 5.224,
+     "end": 5.259
+    },
+    {
+     "text": "ordem",
+     "start": 5.364,
+     "end": 5.608
+    },
+    {
+     "text": "dos",
+     "start": 5.654,
+     "end": 5.747
+    },
+    {
+     "text": "estudos",
+     "start": 5.805,
+     "end": 6.107
+    },
+    {
+     "text": "importa.",
+     "start": 6.165,
+     "end": 6.966
+    }
+   ]
+  },
+  "c4": {
+   "arquivo": "voz-compara-concursos/c4.mp3",
+   "texto": "E o seu concurso, cobre quanto do outro? Comenta os dois concursos que você está estudando, que eu te respondo.",
+   "velocidade": 1.1,
+   "duracao": 6.087,
+   "fala_fim": 6.037,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "o",
+     "start": 0.116,
+     "end": 0.139
+    },
+    {
+     "text": "seu",
+     "start": 0.174,
+     "end": 0.279
+    },
+    {
+     "text": "concurso,",
+     "start": 0.325,
+     "end": 0.929
+    },
+    {
+     "text": "cobre",
+     "start": 1.277,
+     "end": 1.556
+    },
+    {
+     "text": "quanto",
+     "start": 1.591,
+     "end": 1.811
+    },
+    {
+     "text": "do",
+     "start": 1.846,
+     "end": 1.916
+    },
+    {
+     "text": "outro?",
+     "start": 1.974,
+     "end": 2.334
+    },
+    {
+     "text": "Comenta",
+     "start": 2.798,
+     "end": 3.158
+    },
+    {
+     "text": "os",
+     "start": 3.193,
+     "end": 3.251
+    },
+    {
+     "text": "dois",
+     "start": 3.297,
+     "end": 3.437
+    },
+    {
+     "text": "concursos",
+     "start": 3.483,
+     "end": 3.843
+    },
+    {
+     "text": "que",
+     "start": 3.889,
+     "end": 3.959
+    },
+    {
+     "text": "você",
+     "start": 3.994,
+     "end": 4.168
+    },
+    {
+     "text": "está",
+     "start": 4.214,
+     "end": 4.377
+    },
+    {
+     "text": "estudando,",
+     "start": 4.423,
+     "end": 4.876
+    },
+    {
+     "text": "que",
+     "start": 4.899,
+     "end": 4.969
+    },
+    {
+     "text": "eu",
+     "start": 4.992,
+     "end": 5.05
+    },
+    {
+     "text": "te",
+     "start": 5.074,
+     "end": 5.132
+    },
+    {
+     "text": "respondo.",
+     "start": 5.166,
+     "end": 6.037
+    }
+   ]
+  },
+  "c5": {
+   "arquivo": "voz-compara-concursos/c5.mp3",
+   "texto": "Na Operação Aprovação, você compara seus concursos de graça. Link na bio.",
+   "velocidade": 1.1,
+   "duracao": 4.206,
+   "fala_fim": 4.18,
+   "palavras": [
+    {
+     "text": "Na",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "Operação",
+     "start": 0.139,
+     "end": 0.522
+    },
+    {
+     "text": "Aprovação,",
+     "start": 0.546,
+     "end": 1.103
+    },
+    {
+     "text": "você",
+     "start": 1.126,
+     "end": 1.289
+    },
+    {
+     "text": "compara",
+     "start": 1.347,
+     "end": 1.637
+    },
+    {
+     "text": "seus",
+     "start": 1.672,
+     "end": 1.811
+    },
+    {
+     "text": "concursos",
+     "start": 1.858,
+     "end": 2.299
+    },
+    {
+     "text": "de",
+     "start": 2.334,
+     "end": 2.392
+    },
+    {
+     "text": "graça.",
+     "start": 2.438,
+     "end": 2.844
+    },
+    {
+     "text": "Link",
+     "start": 3.251,
+     "end": 3.471
+    },
+    {
+     "text": "na",
+     "start": 3.541,
+     "end": 3.634
+    },
+    {
+     "text": "bio.",
+     "start": 3.692,
+     "end": 4.18
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}

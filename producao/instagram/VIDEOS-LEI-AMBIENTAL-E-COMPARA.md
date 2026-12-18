@@ -3,7 +3,7 @@
 Composições Remotion: `LeiAmbiental` e `ComparaConcursos` (`src/promo/`), peças comuns em `src/promo/alerta-kit.tsx`.
 Paleta e fonte do perfil (Inter 900, vermelho itálico), @ discreto no canto, legenda grande queimada sincronizada com a fala.
 
-**Status:** narração pendente. O ElevenLabs recusou com "failed or incomplete payment" (18/12/2026).
+**Status:** pronto (narração gerada em 18/12 após regularizar o ElevenLabs). Vídeos: `video-bussola-tiktok/out/promo/lei-ambiental.mp4` (39,9 s) e `compara-concursos.mp4` (34,8 s).
 Depois de regularizar a assinatura:
 ```
 python3 scripts/elevenlabs.py --roteiro roteiros/lei-ambiental.json --pasta voz-lei-ambiental --velocidade 1.1

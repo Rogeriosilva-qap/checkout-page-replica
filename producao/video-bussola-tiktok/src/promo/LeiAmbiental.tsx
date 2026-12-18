@@ -10,7 +10,7 @@ import { f, fim, Fundo, Handle, Legenda, linhaDoTempo, Narr, Punch, SeloNatal, S
 
 const N = narrJson as unknown as Narr;
 const CONTA = 5; // cronômetro (s)
-const base = linhaDoTempo([{ id: "c1", base: 3 }, { id: "c2", base: 12 }, { id: "c3", base: 5 }, { id: "c4", base: 8 }, { id: "c5", base: 10 }], N);
+const base = linhaDoTempo([{ id: "c1", base: 3 }, { id: "c2", base: 12 }, { id: "c3", base: 5 }, { id: "c4", base: 8 }, { id: "c5", base: 8.3 }], N);
 // a cena 2 ganha os 5 s do cronômetro depois da fala
 const fala2 = (N.cenas.c2?.duracao ?? 6) + 0.25;
 const extra2 = Math.max(0, fala2 + 0.4 + CONTA + 0.6 - base[1].dur);

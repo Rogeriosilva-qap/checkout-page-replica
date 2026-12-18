@@ -74,7 +74,7 @@ export const ComparaConcursosVideo: React.FC = () => {
   const t = fr / 30;
   const cena = [...TLC].reverse().find((c) => t >= c.ini)!.id;
   const c3 = S.c3, c4 = S.c4, c5 = S.c5;
-  const w21 = N.cenas.c3?.palavras.find((w) => /^vinte/i.test(w.text));
+  const w21 = N.cenas.c3?.palavras.find((w) => /^(vinte|21)/i.test(w.text));
   const foco21 = f(c3.fala + (w21?.start ?? c3.dur * 0.45));
   const passo = (k: number) => f(c5.ini + c5.dur * k);
   const tot = TOTAL_COMPARA_CONCURSOS;

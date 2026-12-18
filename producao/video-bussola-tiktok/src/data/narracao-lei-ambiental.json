@@ -1,30 +1,380 @@
 {
- "provisorio": true,
+ "voz": "4J31DrhygVjvFsoj7BsM",
  "cenas": {
   "c1": {
-   "arquivo": "",
-   "duracao": 3.33,
-   "palavras": []
+   "arquivo": "voz-lei-ambiental/final/c1.wav",
+   "duracao": 3.415,
+   "texto": "Se você estudou crime ambiental por material antigo, vai errar essa.",
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "você",
+     "start": 0.174,
+     "end": 0.337
+    },
+    {
+     "text": "estudou",
+     "start": 0.383,
+     "end": 0.685
+    },
+    {
+     "text": "crime",
+     "start": 0.72,
+     "end": 0.94
+    },
+    {
+     "text": "ambiental",
+     "start": 0.964,
+     "end": 1.358
+    },
+    {
+     "text": "por",
+     "start": 1.416,
+     "end": 1.509
+    },
+    {
+     "text": "material",
+     "start": 1.556,
+     "end": 1.881
+    },
+    {
+     "text": "antigo,",
+     "start": 1.916,
+     "end": 2.45
+    },
+    {
+     "text": "vai",
+     "start": 2.734,
+     "end": 2.896
+    },
+    {
+     "text": "errar",
+     "start": 2.931,
+     "end": 3.187
+    },
+    {
+     "text": "essa.",
+     "start": 3.245,
+     "end": 3.416
+    }
+   ]
   },
   "c2": {
-   "arquivo": "",
-   "duracao": 6.06,
-   "palavras": []
+   "arquivo": "voz-lei-ambiental/final/c2.wav",
+   "duracao": 7.012,
+   "texto": "Matar animal silvestre sem permissão da autoridade competente: qual é a pena? Comenta a letra antes de ver a resposta.",
+   "palavras": [
+    {
+     "text": "Matar",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "animal",
+     "start": 0.36,
+     "end": 0.662
+    },
+    {
+     "text": "silvestre",
+     "start": 0.72,
+     "end": 1.242
+    },
+    {
+     "text": "sem",
+     "start": 1.265,
+     "end": 1.393
+    },
+    {
+     "text": "permissão",
+     "start": 1.44,
+     "end": 1.869
+    },
+    {
+     "text": "da",
+     "start": 1.904,
+     "end": 1.962
+    },
+    {
+     "text": "autoridade",
+     "start": 1.985,
+     "end": 2.473
+    },
+    {
+     "text": "competente:",
+     "start": 2.519,
+     "end": 3.239
+    },
+    {
+     "text": "qual",
+     "start": 3.587,
+     "end": 3.738
+    },
+    {
+     "text": "é",
+     "start": 3.785,
+     "end": 3.831
+    },
+    {
+     "text": "a",
+     "start": 3.866,
+     "end": 3.889
+    },
+    {
+     "text": "pena?",
+     "start": 3.947,
+     "end": 4.319
+    },
+    {
+     "text": "Comenta",
+     "start": 4.725,
+     "end": 5.074
+    },
+    {
+     "text": "a",
+     "start": 5.097,
+     "end": 5.12
+    },
+    {
+     "text": "letra",
+     "start": 5.178,
+     "end": 5.457
+    },
+    {
+     "text": "antes",
+     "start": 5.48,
+     "end": 5.654
+    },
+    {
+     "text": "de",
+     "start": 5.689,
+     "end": 5.747
+    },
+    {
+     "text": "ver",
+     "start": 5.805,
+     "end": 5.921
+    },
+    {
+     "text": "a",
+     "start": 5.944,
+     "end": 5.968
+    },
+    {
+     "text": "resposta.",
+     "start": 6.002,
+     "end": 7.012
+    }
+   ]
   },
   "c3": {
-   "arquivo": "",
-   "duracao": 4.24,
-   "palavras": []
+   "arquivo": "voz-lei-ambiental/final/c3.wav",
+   "duracao": 4.442,
+   "texto": "Detenção de seis meses a um ano era a pena antiga. Não vale mais.",
+   "palavras": [
+    {
+     "text": "Detenção",
+     "start": 0.0,
+     "end": 0.511
+    },
+    {
+     "text": "de",
+     "start": 0.546,
+     "end": 0.604
+    },
+    {
+     "text": "6 meses a 1 ano",
+     "start": 0.662,
+     "end": 1.8
+    },
+    {
+     "text": "era",
+     "start": 2.147,
+     "end": 2.333
+    },
+    {
+     "text": "a",
+     "start": 2.356,
+     "end": 2.379
+    },
+    {
+     "text": "pena",
+     "start": 2.437,
+     "end": 2.634
+    },
+    {
+     "text": "antiga.",
+     "start": 2.658,
+     "end": 3.145
+    },
+    {
+     "text": "Não",
+     "start": 3.308,
+     "end": 3.447
+    },
+    {
+     "text": "vale",
+     "start": 3.482,
+     "end": 3.645
+    },
+    {
+     "text": "mais.",
+     "start": 3.691,
+     "end": 4.442
+    }
+   ]
   },
   "c4": {
-   "arquivo": "",
-   "duracao": 8.79,
-   "palavras": []
+   "arquivo": "voz-lei-ambiental/final/c4.wav",
+   "duracao": 8.084,
+   "texto": "A Lei quinze mil quinhentos e oitenta e sete, de dois mil e vinte e seis, endureceu a pena. Quem estuda por questão desatualizada perde ponto e nem percebe.",
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "Lei",
+     "start": 0.151,
+     "end": 0.267
+    },
+    {
+     "text": "15.587,",
+     "start": 0.313,
+     "end": 2.032
+    },
+    {
+     "text": "de 2026,",
+     "start": 2.067,
+     "end": 3.413
+    },
+    {
+     "text": "endureceu",
+     "start": 3.634,
+     "end": 4.122
+    },
+    {
+     "text": "a",
+     "start": 4.18,
+     "end": 4.203
+    },
+    {
+     "text": "pena.",
+     "start": 4.249,
+     "end": 4.574
+    },
+    {
+     "text": "Quem",
+     "start": 4.923,
+     "end": 5.085
+    },
+    {
+     "text": "estuda",
+     "start": 5.12,
+     "end": 5.41
+    },
+    {
+     "text": "por",
+     "start": 5.445,
+     "end": 5.55
+    },
+    {
+     "text": "questão",
+     "start": 5.596,
+     "end": 5.944
+    },
+    {
+     "text": "desatualizada",
+     "start": 5.991,
+     "end": 6.734
+    },
+    {
+     "text": "perde",
+     "start": 6.792,
+     "end": 7.036
+    },
+    {
+     "text": "ponto",
+     "start": 7.094,
+     "end": 7.396
+    },
+    {
+     "text": "e",
+     "start": 7.43,
+     "end": 7.454
+    },
+    {
+     "text": "nem",
+     "start": 7.488,
+     "end": 7.593
+    },
+    {
+     "text": "percebe.",
+     "start": 7.651,
+     "end": 8.084
+    }
+   ]
   },
   "c5": {
-   "arquivo": "",
-   "duracao": 3.03,
-   "palavras": []
+   "arquivo": "voz-lei-ambiental/final/c5.wav",
+   "duracao": 2.893,
+   "texto": "Faz um simulado grátis do seu concurso. Link na bio.",
+   "palavras": [
+    {
+     "text": "Faz",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "um",
+     "start": 0.255,
+     "end": 0.302
+    },
+    {
+     "text": "simulado",
+     "start": 0.36,
+     "end": 0.789
+    },
+    {
+     "text": "grátis",
+     "start": 0.836,
+     "end": 1.126
+    },
+    {
+     "text": "do",
+     "start": 1.184,
+     "end": 1.242
+    },
+    {
+     "text": "seu",
+     "start": 1.3,
+     "end": 1.405
+    },
+    {
+     "text": "concurso.",
+     "start": 1.44,
+     "end": 1.95
+    },
+    {
+     "text": "Link",
+     "start": 2.241,
+     "end": 2.461
+    },
+    {
+     "text": "na",
+     "start": 2.519,
+     "end": 2.601
+    },
+    {
+     "text": "bio.",
+     "start": 2.659,
+     "end": 2.893
+    }
+   ]
   }
  }
 }
