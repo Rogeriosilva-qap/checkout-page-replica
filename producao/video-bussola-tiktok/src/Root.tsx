@@ -51,6 +51,8 @@ import { FichasAudioVideo, CapaFichasAudio, TOTAL_FICHAS_AUDIO } from "./promo/F
 import { DepoimentoTiagoVideo, CapaDepoimentoTiago, TOTAL_DEPOIMENTO } from "./promo/DepoimentoTiago";
 import { DepoimentoTiagoNarradoVideo, TOTAL_DEPOIMENTO_NARRADO } from "./promo/DepoimentoTiagoNarrado";
 import { PadraoBancaVideo, CapaPadraoBanca, TOTAL_PADRAO_BANCA } from "./promo/PadraoBanca";
+import { LeiAmbientalVideo, TOTAL_LEI_AMBIENTAL } from "./promo/LeiAmbiental";
+import { ComparaConcursosVideo, TOTAL_COMPARA_CONCURSOS } from "./promo/ComparaConcursos";
 import { ProvaConfiancaVideo, CapaProvaConfianca, TOTAL_PROVA_CONFIANCA } from "./promo/ProvaConfianca";
 import { POVS, povComponent } from "./pov/PovConcurseiro";
 import { CapaMacetesRedacao, MacetesRedacaoVideo, TOTAL_MACETES_RED } from "./redacao/MacetesRedacao";
@@ -160,6 +162,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="DepoimentoTiago" component={DepoimentoTiagoVideo} durationInFrames={TOTAL_DEPOIMENTO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaDepoimentoTiago" component={CapaDepoimentoTiago} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="DepoimentoTiagoNarrado" component={DepoimentoTiagoNarradoVideo} durationInFrames={TOTAL_DEPOIMENTO_NARRADO} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="LeiAmbiental" component={LeiAmbientalVideo} durationInFrames={TOTAL_LEI_AMBIENTAL} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="ComparaConcursos" component={ComparaConcursosVideo} durationInFrames={TOTAL_COMPARA_CONCURSOS} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="ProvaConfianca" component={ProvaConfiancaVideo} durationInFrames={TOTAL_PROVA_CONFIANCA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="PadraoBanca" component={PadraoBancaVideo} durationInFrames={TOTAL_PADRAO_BANCA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaPadraoBanca" component={CapaPadraoBanca} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />

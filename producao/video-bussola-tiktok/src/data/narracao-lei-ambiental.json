@@ -1,0 +1,30 @@
+{
+ "provisorio": true,
+ "cenas": {
+  "c1": {
+   "arquivo": "",
+   "duracao": 3.33,
+   "palavras": []
+  },
+  "c2": {
+   "arquivo": "",
+   "duracao": 6.06,
+   "palavras": []
+  },
+  "c3": {
+   "arquivo": "",
+   "duracao": 4.24,
+   "palavras": []
+  },
+  "c4": {
+   "arquivo": "",
+   "duracao": 8.79,
+   "palavras": []
+  },
+  "c5": {
+   "arquivo": "",
+   "duracao": 3.03,
+   "palavras": []
+  }
+ }
+}
