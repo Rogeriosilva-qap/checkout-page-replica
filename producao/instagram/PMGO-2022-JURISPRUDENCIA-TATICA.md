@@ -1,7 +1,8 @@
-# Reel "PMGO 2022: 52 mil inscritos e sobrou vaga" + Jurisprudência Tática (1min25s)
+# Reel "PMGO 2022: 52 mil inscritos e sobrou vaga" + Jurisprudência Tática (1min21s)
 
 Arquivos:
 - Vídeo: `video-bussola-tiktok/out/promo/pmgo-2022-jurisprudencia-tatica.mp4`
+- Versão WhatsApp (capa no 1º quadro, para a miniatura do grupo): `video-bussola-tiktok/out/promo/pmgo-2022-jurisprudencia-tatica-whatsapp.mp4`
 - Capa: `video-bussola-tiktok/out/promo/capa-pmgo-2022-jurisprudencia-tatica.png`
 (Os nomes dos arquivos já levam as palavras-chave: o Google e o Instagram também leem isso.)
 
@@ -26,12 +27,14 @@ A prova do Instituto AOCP cobrou jurisprudência do STF e do STJ em 5 questões:
 
 Você consegue acompanhar a jurisprudência sem ler acórdão de 500 páginas? Agora consegue: a Jurisprudência Tática, ferramenta nova da Operação Aprovação, traz cada tese em 1 frase, se ainda vale, a lei seca do lado, a pegadinha da banca e o V/F relâmpago. Conta grátis: link na bio.
 
+🎅 Ho, ho, ho! Operação Papai Noel: cupom OPERACAOPAPAINOEL = 15% de desconto nos planos pagos, até 06/01.
+
 Salva esse vídeo e manda pra quem vai fazer a PMGO. 👊
 
 #pmgo #concursopmgo #policiamilitardegoias #soldadopmgo #aocp #institutoaocp #jurisprudencia #stf #stj #sumula582 #concursopolicial #concurseiro #direitopenal #pmgo2026
 
 ## Legenda TikTok
-prova pmgo 2022 aocp: 52 mil inscritos e sobrou vaga 😳 jurisprudência do STF e STJ derrubou muita gente. jurisprudência tática na bio (conta grátis)
+prova pmgo 2022 aocp: 52 mil inscritos e sobrou vaga 😳 jurisprudência do STF e STJ derrubou muita gente. jurisprudência tática na bio (conta grátis) · 🎅 cupom OPERACAOPAPAINOEL 15% off até 06/01
 #pmgo #concursopmgo #aocp #jurisprudencia #stj #stf #concursopolicial #concurseiro
 
 ## Texto alternativo da capa (Instagram > Configurações avançadas > Texto alternativo)
@@ -42,3 +45,7 @@ Capa: "PMGO 2022 Soldado AOCP: 52 mil inscritos e sobrou vaga. O culpado: jurisp
 - Fixe um comentário: "Q19 da PMGO 2022: roubo com faca, preso 2 quarteirões depois = roubo majorado CONSUMADO (Súmula 582 STJ). Quer o cartão completo? Jurisprudência Tática, link na bio."
 - O texto na tela e a narração repetem "PMGO", "AOCP", "jurisprudência", "STF", "STJ", "Súmula 582": o TikTok e o Instagram transcrevem o áudio e leem o texto da tela para a busca.
 - Para o Google: a página /jurisprudencia da plataforma já tem título, descrição e dados estruturados (FAQ e Article por cartão). Vale colocar o link dela no YouTube Shorts (descrição) e no Pinterest com a capa: são os dois que o Google indexa com mais facilidade, inclusive na busca de imagens.
+
+## Narração
+- Siglas escritas pela pronúncia no roteiro ("ésse-tê-jota", "ésse-tê-éfe", "á-ó-cê-pê") para a voz falar corrido; na legenda aparecem STJ, STF e AOCP.
+- Velocidade 1,2 (o máximo que o ElevenLabs aceita) e pausas entre cenas mais curtas.

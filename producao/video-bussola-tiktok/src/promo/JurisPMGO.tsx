@@ -9,19 +9,19 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, us
 import narrJson from "../data/narracao-juris-pmgo.json";
 import { C, FONT, MONO } from "../theme";
 import { Selo } from "../components/assets";
-import { f, fim, Fundo, Handle, Legenda, linhaDoTempo, Narr, Punch, Sfx, Titulo, Trilha, Voz } from "./alerta-kit";
+import { f, fim, Fundo, Handle, Legenda, linhaDoTempo, Narr, Punch, SeloNatal, Sfx, Titulo, Trilha, Voz } from "./alerta-kit";
 
 const N = narrJson as unknown as Narr;
 const VERDE = "#22B35E";
 const CONTA = 3;
-const base = linhaDoTempo(["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10"].map((id) => ({ id, base: id === "c10" ? 9 : 2 })), N);
+const base = linhaDoTempo(["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10", "c11"].map((id) => ({ id, base: id === "c11" ? 8.5 : 2 })), N, 0.2, 0.35);
 const fala4 = N.cenas.c4.duracao + 0.25;
 const extra = Math.max(0, fala4 + 0.3 + CONTA + 0.4 - base[3].dur);
 const TL = base.map((c, i) => (i === 3 ? { ...c, dur: c.dur + extra } : i > 3 ? { ...c, ini: c.ini + extra, fala: c.fala + extra } : c));
 const S = Object.fromEntries(TL.map((c) => [c.id, c])) as Record<string, (typeof TL)[number]>;
 const CRONO = S.c4.ini + fala4 + 0.3;
 export const TOTAL_JURIS_PMGO = f(fim(TL));
-export const timelineJurisPMGO = () => ({ total: fim(TL), scenes: [{ id: "gancho", start: 0 }, ...TL.slice(1).map((c) => ({ id: c.id === "c10" ? "cta" : c.id, start: c.ini }))] });
+export const timelineJurisPMGO = () => ({ total: fim(TL), scenes: [{ id: "gancho", start: 0 }, ...TL.slice(1).filter((c) => c.id !== "c11").map((c) => ({ id: c.id === "c10" ? "cta" : c.id, start: c.ini }))] });
 /** instante (s, absoluto) da palavra que casa com `re` na fala `id` */
 const em = (id: string, re: RegExp, pad = 0) => S[id].fala + (N.cenas[id].palavras.find((w) => re.test(w.text))?.start ?? pad);
 
@@ -255,6 +255,44 @@ const C10: React.FC = () => {
   </Punch>;
 };
 
+/** Figurinha de emoji que entra com pulo e balança (deixa o vídeo mais humano). */
+const Emoji: React.FC<{ e: string; at: number; x: number; y: number; size?: number; ate?: number }> = ({ e, at, x, y, size = 150, ate }) => {
+  const fr = useCurrentFrame();
+  const s = useS(at, { damping: 8, stiffness: 220 });
+  if (fr < at || (ate !== undefined && fr > ate)) return null;
+  const bal = Math.sin((fr - at) / 6) * 7;
+  return <div style={{ position: "absolute", left: x, top: y, fontSize: size, lineHeight: 1, transform: `scale(${s}) rotate(${bal}deg)`, filter: "drop-shadow(0 10px 24px rgba(0,0,0,.6))", zIndex: 40 }}>{e}</div>;
+};
+const fimDe = (id: string) => f(S[id].ini + S[id].dur);
+const EMOJIS: { id: string; re: RegExp; e: string; x: number; y: number; size?: number }[] = [
+  { id: "c1", re: /^preenchidas/, e: "😳", x: 800, y: 1080 },
+  { id: "c2", re: /^sobrando/, e: "🤯", x: 790, y: 640 },
+  { id: "c3", re: /^lei/, e: "⚖️", x: 790, y: 1150 },
+  { id: "c4", re: /^tentado/, e: "🤔", x: 790, y: 1050 },
+  { id: "c5", re: /^Consumado/, e: "✅", x: 800, y: 230, size: 130 },
+  { id: "c6", re: /^precisa/, e: "😮‍💨", x: 760, y: 560 },
+  { id: "c7", re: /^tese/, e: "📲", x: 830, y: 300, size: 120 },
+  { id: "c8", re: /^hediondo/, e: "🤨", x: 820, y: 380, size: 130 },
+  { id: "c9", re: /^cena/, e: "🚓", x: 800, y: 290, size: 130 },
+  { id: "c10", re: /^grátis/, e: "🙌", x: 790, y: 470, size: 140 },
+];
+
+const C11: React.FC = () => {
+  const a = f(S.c11.ini), noel = f(em("c11", /^Papai/, 2.2));
+  const fr = useCurrentFrame();
+  const n = useS(noel, { damping: 8, stiffness: 200 });
+  const bal = Math.sin((fr - noel) / 5) * 8;
+  return <Punch at={a}>
+    <div style={{ position: "absolute", left: 60, right: 140, top: 240 }}><Titulo t="Presente de *Natal*" size={104} at={a} /></div>
+    <SeloNatal at={a + 6} top={540} />
+    {fr >= noel - 2 && <div style={{ position: "absolute", left: 720, top: 400, fontSize: 200, lineHeight: 1, transform: `scale(${n}) rotate(${bal}deg)`, transformOrigin: "50% 90%", filter: "drop-shadow(0 12px 30px rgba(0,0,0,.6))", zIndex: 50 }}>🎅</div>}
+    <div style={{ position: "absolute", left: 0, right: 80, top: 1180, display: "flex", justifyContent: "center", alignItems: "center", gap: 18 }}>
+      <Selo size={80} />
+      <div style={{ background: C.red, color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 56, padding: "10px 30px", borderRadius: 16 }}>LINK NA BIO 👆</div>
+    </div>
+  </Punch>;
+};
+
 export const JurisPMGOVideo: React.FC = () => {
   const fr = useCurrentFrame();
   const t = fr / 30;
@@ -272,6 +310,8 @@ export const JurisPMGOVideo: React.FC = () => {
     {cena === "c8" && <C8 />}
     {cena === "c9" && <C9 />}
     {cena === "c10" && <C10 />}
+    {cena === "c11" && <C11 />}
+    {EMOJIS.map((m) => <Emoji key={m.id} e={m.e} at={f(em(m.id, m.re, 1))} x={m.x} y={m.y} size={m.size} ate={fimDe(m.id)} />)}
     <Handle />
     <Legenda N={N} tl={TL} y={(id) => (id === "c4" ? 1640 : 1560)} />
     {TL.map((c) => <Voz key={c.id} N={N} id={c.id} at={c.fala} />)}
@@ -282,6 +322,8 @@ export const JurisPMGOVideo: React.FC = () => {
     <Sfx nome="ding.mp3" at={S.c5.ini + 0.1} vol={0.5} dur={40} />
     <Sfx nome="carimbo.mp3" at={em("c8", /^não/i, 5.5)} vol={0.45} />
     <Sfx nome="pop.mp3" at={em("c10", /^bio/i, 5.5)} vol={0.45} />
+    {EMOJIS.map((m) => <Sfx key={m.id} nome="pop.mp3" at={em(m.id, m.re, 1)} vol={0.22} dur={15} />)}
+    <Sfx nome="hohoho.mp3" at={em("c11", /^Papai/, 2.2) - 0.2} vol={0.16} dur={66} />
     <Trilha arquivo="trilha-juris-pmgo.wav" total={tot} />
   </AbsoluteFill>;
 };
