@@ -2,6 +2,8 @@
 // "Crimes contra o patrimônio" da plataforma. A nº 1 é a do Desafio do Dia que o usuário mandou nos grupos (só 1 aluno acertou).
 // Conferido no Planalto (CP compilado) em 23/12/2026: arts. 155, 157, 171 e 180 com penas da Lei 15.397/2026; arts. 181-183.
 // Bases: art. 183, III (Q1); STJ Tema 934 (Q2); art. 157, § 1º (Q3); Súmula 96 STJ (Q4); art. 171 (Q5); art. 180, § 3º (Q6); art. 182, II (Q7).
+// Gancho: só a nº 1 foi mandada nos grupos; as outras são inéditas. Não é questão de prova real (origem IA na plataforma):
+// dizemos só que o assunto cai em prova de Polícia Civil (está nos editais PCMG/PCPR cadastrados).
 // CTA: cadastro grátis + cupom OPERACAOPAPAINOEL (15%, planos pagos, até 06/01/2027).
 import React from "react";
 import { AbsoluteFill, Audio, Img, Easing, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
@@ -254,7 +256,7 @@ const Carimbo: React.FC = () => {
   const s = spring({ frame: f - 10, fps, config: { damping: 9, stiffness: 260 } });
   return (
     <div style={{ position: "absolute", left: 120, right: 200, top: 760, transform: `rotate(-8deg) scale(${2 - s})`, opacity: s, border: `8px solid ${C.red}`, borderRadius: 18, padding: "22px 26px", background: "rgba(247,245,240,.94)", textAlign: "center" }}>
-      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: C.red }}>MANDEI NOS GRUPOS DE ESTUDO</div>
+      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: C.red }}>A Nº 1 FOI PARA OS NOSSOS GRUPOS</div>
       <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 86, lineHeight: 1, color: C.red, textTransform: "uppercase", marginTop: 6 }}>Só 1 aluno acertou 😳</div>
     </div>
   );
@@ -303,7 +305,7 @@ export const CapaQuizPatrimonio: React.FC = () => (
           </div>
         ))}
       </div>
-      <div style={{ position: "absolute", left: 60, right: 60, bottom: 60, fontFamily: MONO, fontWeight: 700, fontSize: 32, color: TINTA, opacity: 0.7 }}>7 QUESTÕES · 6 S CADA</div>
+      <div style={{ position: "absolute", left: 60, right: 60, bottom: 60, fontFamily: MONO, fontWeight: 700, fontSize: 32, color: TINTA, opacity: 0.7 }}>CAI EM PROVA DE POLÍCIA CIVIL · 7 QUESTÕES</div>
     </div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1450, display: "flex", justifyContent: "center", alignItems: "center", gap: 20 }}>
       <Selo size={110} />

@@ -2,150 +2,175 @@
  "cenas": {
   "h": {
    "arquivo": "voz-quiz-patrimonio/h.mp3",
-   "texto": "Mandei essa questão nos nossos grupos de estudo, e só um aluno acertou. Bora ver se você acerta? Sete perguntas de crimes contra o patrimônio, seis segundos cada.",
+   "texto": "A primeira questão desse quiz eu mandei nos nossos grupos, e só um aluno acertou. É crimes contra o patrimônio, assunto que cai em prova de Polícia Civil. Sete perguntas, seis segundos cada!",
    "velocidade": 1.1,
-   "duracao": 8.96,
-   "fala_fim": 8.916,
+   "duracao": 11.102,
+   "fala_fim": 11.053,
    "palavras": [
     {
-     "text": "Mandei",
+     "text": "A",
      "start": 0.0,
-     "end": 0.279
+     "end": 0.093
     },
     {
-     "text": "essa",
-     "start": 0.302,
-     "end": 0.441
+     "text": "primeira",
+     "start": 0.151,
+     "end": 0.395
     },
     {
      "text": "questão",
-     "start": 0.476,
-     "end": 0.743
+     "start": 0.43,
+     "end": 0.755
+    },
+    {
+     "text": "desse",
+     "start": 0.801,
+     "end": 0.975
+    },
+    {
+     "text": "quiz",
+     "start": 1.033,
+     "end": 1.277
+    },
+    {
+     "text": "eu",
+     "start": 1.324,
+     "end": 1.37
+    },
+    {
+     "text": "mandei",
+     "start": 1.416,
+     "end": 1.695
     },
     {
      "text": "nos",
-     "start": 0.766,
-     "end": 0.871
+     "start": 1.718,
+     "end": 1.846
     },
     {
      "text": "nossos",
-     "start": 0.917,
-     "end": 1.173
+     "start": 1.904,
+     "end": 2.136
     },
     {
-     "text": "grupos",
-     "start": 1.219,
-     "end": 1.474
-    },
-    {
-     "text": "de",
-     "start": 1.509,
-     "end": 1.567
-    },
-    {
-     "text": "estudo,",
-     "start": 1.591,
-     "end": 2.055
+     "text": "grupos,",
+     "start": 2.183,
+     "end": 2.612
     },
     {
      "text": "e",
-     "start": 2.31,
-     "end": 2.415
+     "start": 2.798,
+     "end": 2.902
     },
     {
      "text": "só",
-     "start": 2.473,
-     "end": 2.601
+     "start": 2.984,
+     "end": 3.17
     },
     {
      "text": "um",
-     "start": 2.67,
-     "end": 2.728
+     "start": 3.228,
+     "end": 3.274
     },
     {
      "text": "aluno",
-     "start": 2.786,
-     "end": 3.019
+     "start": 3.332,
+     "end": 3.611
     },
     {
      "text": "acertou.",
-     "start": 3.042,
-     "end": 3.483
-    },
-    {
-     "text": "Bora",
      "start": 3.646,
-     "end": 3.808
+     "end": 4.145
     },
     {
-     "text": "ver",
-     "start": 3.831,
-     "end": 3.936
-    },
-    {
-     "text": "se",
-     "start": 3.971,
-     "end": 4.017
-    },
-    {
-     "text": "você",
-     "start": 4.04,
-     "end": 4.203
-    },
-    {
-     "text": "acerta?",
-     "start": 4.249,
-     "end": 4.667
-    },
-    {
-     "text": "Sete",
-     "start": 5.538,
-     "end": 5.77
-    },
-    {
-     "text": "perguntas",
-     "start": 5.805,
-     "end": 6.188
-    },
-    {
-     "text": "de",
-     "start": 6.211,
-     "end": 6.269
+     "text": "É",
+     "start": 4.435,
+     "end": 4.493
     },
     {
      "text": "crimes",
-     "start": 6.316,
-     "end": 6.571
+     "start": 4.551,
+     "end": 4.818
     },
     {
      "text": "contra",
-     "start": 6.606,
-     "end": 6.815
+     "start": 4.876,
+     "end": 5.143
     },
     {
      "text": "o",
-     "start": 6.838,
-     "end": 6.861
+     "start": 5.166,
+     "end": 5.19
     },
     {
      "text": "patrimônio,",
-     "start": 6.885,
-     "end": 7.454
+     "start": 5.224,
+     "end": 5.817
+    },
+    {
+     "text": "assunto",
+     "start": 5.886,
+     "end": 6.246
+    },
+    {
+     "text": "que",
+     "start": 6.281,
+     "end": 6.362
+    },
+    {
+     "text": "cai",
+     "start": 6.42,
+     "end": 6.594
+    },
+    {
+     "text": "em",
+     "start": 6.618,
+     "end": 6.664
+    },
+    {
+     "text": "prova",
+     "start": 6.722,
+     "end": 6.966
+    },
+    {
+     "text": "de",
+     "start": 7.001,
+     "end": 7.059
+    },
+    {
+     "text": "Polícia",
+     "start": 7.105,
+     "end": 7.396
+    },
+    {
+     "text": "Civil.",
+     "start": 7.442,
+     "end": 7.883
+    },
+    {
+     "text": "Sete",
+     "start": 8.29,
+     "end": 8.545
+    },
+    {
+     "text": "perguntas,",
+     "start": 8.58,
+     "end": 9.265
     },
     {
      "text": "seis",
-     "start": 7.709,
-     "end": 7.941
+     "start": 9.404,
+     "end": 9.671
     },
     {
      "text": "segundos",
-     "start": 7.964,
-     "end": 8.29
+     "start": 9.694,
+     "end": 10.054
     },
     {
-     "text": "cada.",
-     "start": 8.336,
-     "end": 8.916
+     "text": "cada!",
+     "start": 10.112,
+     "end": 11.053
     }
    ]
   },
