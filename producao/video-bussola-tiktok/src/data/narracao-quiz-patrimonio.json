@@ -1,0 +1,1792 @@
+{
+ "voz": "4J31DrhygVjvFsoj7BsM",
+ "cenas": {
+  "fim": {
+   "arquivo": "voz-quiz-patrimonio/final/fim.wav",
+   "duracao": 14.964,
+   "texto": "E aí, quantas você acertou? Todas as respostas estão nesta Ficha Tática, lá na nossa plataforma. Cadastre-se grátis, link na bio! E de presente de Natal: com o cupom Operação Papai Noel, você ganha quinze por cento de desconto nos planos pagos, até seis de janeiro.",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "aí,",
+     "start": 0.128,
+     "end": 0.337
+    },
+    {
+     "text": "quantas",
+     "start": 0.372,
+     "end": 0.662
+    },
+    {
+     "text": "você",
+     "start": 0.697,
+     "end": 0.859
+    },
+    {
+     "text": "acertou?",
+     "start": 0.894,
+     "end": 1.405
+    },
+    {
+     "text": "Todas",
+     "start": 1.591,
+     "end": 1.858
+    },
+    {
+     "text": "as",
+     "start": 1.916,
+     "end": 1.997
+    },
+    {
+     "text": "respostas",
+     "start": 2.043,
+     "end": 2.508
+    },
+    {
+     "text": "estão",
+     "start": 2.566,
+     "end": 2.775
+    },
+    {
+     "text": "nesta",
+     "start": 2.798,
+     "end": 3.007
+    },
+    {
+     "text": "Ficha",
+     "start": 3.065,
+     "end": 3.286
+    },
+    {
+     "text": "Tática,",
+     "start": 3.344,
+     "end": 3.82
+    },
+    {
+     "text": "lá",
+     "start": 4.101,
+     "end": 4.217
+    },
+    {
+     "text": "na",
+     "start": 4.275,
+     "end": 4.333
+    },
+    {
+     "text": "nossa",
+     "start": 4.368,
+     "end": 4.565
+    },
+    {
+     "text": "plataforma.",
+     "start": 4.6,
+     "end": 5.192
+    },
+    {
+     "text": "Cadastre-se",
+     "start": 5.541,
+     "end": 6.156
+    },
+    {
+     "text": "grátis,",
+     "start": 6.202,
+     "end": 6.655
+    },
+    {
+     "text": "link",
+     "start": 6.76,
+     "end": 6.969
+    },
+    {
+     "text": "na",
+     "start": 7.027,
+     "end": 7.096
+    },
+    {
+     "text": "bio!",
+     "start": 7.143,
+     "end": 7.445
+    },
+    {
+     "text": "E",
+     "start": 7.647,
+     "end": 7.717
+    },
+    {
+     "text": "de",
+     "start": 7.775,
+     "end": 7.821
+    },
+    {
+     "text": "presente",
+     "start": 7.867,
+     "end": 8.239
+    },
+    {
+     "text": "de",
+     "start": 8.274,
+     "end": 8.32
+    },
+    {
+     "text": "Natal:",
+     "start": 8.367,
+     "end": 8.773
+    },
+    {
+     "text": "com",
+     "start": 9.136,
+     "end": 9.299
+    },
+    {
+     "text": "o",
+     "start": 9.334,
+     "end": 9.369
+    },
+    {
+     "text": "cupom",
+     "start": 9.403,
+     "end": 9.81
+    },
+    {
+     "text": "Operação",
+     "start": 9.949,
+     "end": 10.425
+    },
+    {
+     "text": "Papai",
+     "start": 10.472,
+     "end": 10.727
+    },
+    {
+     "text": "Noel,",
+     "start": 10.762,
+     "end": 11.191
+    },
+    {
+     "text": "você",
+     "start": 11.453,
+     "end": 11.65
+    },
+    {
+     "text": "ganha",
+     "start": 11.708,
+     "end": 11.87
+    },
+    {
+     "text": "quinze",
+     "start": 11.94,
+     "end": 12.219
+    },
+    {
+     "text": "por",
+     "start": 12.265,
+     "end": 12.393
+    },
+    {
+     "text": "cento",
+     "start": 12.428,
+     "end": 12.672
+    },
+    {
+     "text": "de",
+     "start": 12.718,
+     "end": 12.776
+    },
+    {
+     "text": "desconto",
+     "start": 12.834,
+     "end": 13.24
+    },
+    {
+     "text": "nos",
+     "start": 13.275,
+     "end": 13.38
+    },
+    {
+     "text": "planos",
+     "start": 13.426,
+     "end": 13.658
+    },
+    {
+     "text": "pagos,",
+     "start": 13.716,
+     "end": 14.018
+    },
+    {
+     "text": "até",
+     "start": 14.042,
+     "end": 14.204
+    },
+    {
+     "text": "seis",
+     "start": 14.262,
+     "end": 14.46
+    },
+    {
+     "text": "de",
+     "start": 14.483,
+     "end": 14.541
+    },
+    {
+     "text": "janeiro.",
+     "start": 14.587,
+     "end": 14.964
+    }
+   ]
+  },
+  "h": {
+   "arquivo": "voz-quiz-patrimonio/final/h.wav",
+   "duracao": 8.143,
+   "texto": "Mandei essa questão nos nossos grupos de estudo, e só um aluno acertou. Bora ver se você acerta? Sete perguntas de crimes contra o patrimônio, seis segundos cada.",
+   "palavras": [
+    {
+     "text": "Mandei",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "essa",
+     "start": 0.302,
+     "end": 0.441
+    },
+    {
+     "text": "questão",
+     "start": 0.476,
+     "end": 0.743
+    },
+    {
+     "text": "nos",
+     "start": 0.766,
+     "end": 0.871
+    },
+    {
+     "text": "nossos",
+     "start": 0.917,
+     "end": 1.173
+    },
+    {
+     "text": "grupos",
+     "start": 1.219,
+     "end": 1.474
+    },
+    {
+     "text": "de",
+     "start": 1.509,
+     "end": 1.567
+    },
+    {
+     "text": "estudo,",
+     "start": 1.591,
+     "end": 2.055
+    },
+    {
+     "text": "e",
+     "start": 2.3,
+     "end": 2.405
+    },
+    {
+     "text": "só",
+     "start": 2.463,
+     "end": 2.591
+    },
+    {
+     "text": "um",
+     "start": 2.66,
+     "end": 2.718
+    },
+    {
+     "text": "aluno",
+     "start": 2.776,
+     "end": 3.009
+    },
+    {
+     "text": "acertou.",
+     "start": 3.032,
+     "end": 3.473
+    },
+    {
+     "text": "Bora",
+     "start": 3.636,
+     "end": 3.798
+    },
+    {
+     "text": "ver",
+     "start": 3.821,
+     "end": 3.926
+    },
+    {
+     "text": "se",
+     "start": 3.961,
+     "end": 4.007
+    },
+    {
+     "text": "você",
+     "start": 4.03,
+     "end": 4.193
+    },
+    {
+     "text": "acerta?",
+     "start": 4.239,
+     "end": 4.657
+    },
+    {
+     "text": "Sete",
+     "start": 5.094,
+     "end": 5.326
+    },
+    {
+     "text": "perguntas",
+     "start": 5.361,
+     "end": 5.744
+    },
+    {
+     "text": "de",
+     "start": 5.767,
+     "end": 5.825
+    },
+    {
+     "text": "crimes",
+     "start": 5.872,
+     "end": 6.127
+    },
+    {
+     "text": "contra",
+     "start": 6.162,
+     "end": 6.371
+    },
+    {
+     "text": "o",
+     "start": 6.394,
+     "end": 6.417
+    },
+    {
+     "text": "patrimônio,",
+     "start": 6.441,
+     "end": 7.01
+    },
+    {
+     "text": "seis",
+     "start": 7.265,
+     "end": 7.497
+    },
+    {
+     "text": "segundos",
+     "start": 7.52,
+     "end": 7.846
+    },
+    {
+     "text": "cada.",
+     "start": 7.892,
+     "end": 8.143
+    }
+   ]
+  },
+  "q1": {
+   "arquivo": "voz-quiz-patrimonio/final/q1.wav",
+   "duracao": 7.308,
+   "texto": "Gustavo, de trinta anos, furtou sem violência as joias do pai, de sessenta e sete anos. Gustavo responde pelo furto ou é isento de pena?",
+   "palavras": [
+    {
+     "text": "Gustavo,",
+     "start": 0.0,
+     "end": 0.488
+    },
+    {
+     "text": "de",
+     "start": 0.511,
+     "end": 0.58
+    },
+    {
+     "text": "trinta",
+     "start": 0.639,
+     "end": 0.964
+    },
+    {
+     "text": "anos,",
+     "start": 0.987,
+     "end": 1.184
+    },
+    {
+     "text": "furtou",
+     "start": 1.207,
+     "end": 1.509
+    },
+    {
+     "text": "sem",
+     "start": 1.556,
+     "end": 1.672
+    },
+    {
+     "text": "violência",
+     "start": 1.718,
+     "end": 2.125
+    },
+    {
+     "text": "as",
+     "start": 2.148,
+     "end": 2.194
+    },
+    {
+     "text": "joias",
+     "start": 2.229,
+     "end": 2.415
+    },
+    {
+     "text": "do",
+     "start": 2.45,
+     "end": 2.519
+    },
+    {
+     "text": "pai,",
+     "start": 2.566,
+     "end": 3.007
+    },
+    {
+     "text": "de",
+     "start": 3.262,
+     "end": 3.367
+    },
+    {
+     "text": "sessenta",
+     "start": 3.425,
+     "end": 3.843
+    },
+    {
+     "text": "e",
+     "start": 3.878,
+     "end": 3.913
+    },
+    {
+     "text": "sete",
+     "start": 3.959,
+     "end": 4.284
+    },
+    {
+     "text": "anos.",
+     "start": 4.331,
+     "end": 4.702
+    },
+    {
+     "text": "Gustavo",
+     "start": 4.957,
+     "end": 5.283
+    },
+    {
+     "text": "responde",
+     "start": 5.306,
+     "end": 5.654
+    },
+    {
+     "text": "pelo",
+     "start": 5.689,
+     "end": 5.851
+    },
+    {
+     "text": "furto",
+     "start": 5.909,
+     "end": 6.246
+    },
+    {
+     "text": "ou",
+     "start": 6.351,
+     "end": 6.478
+    },
+    {
+     "text": "é",
+     "start": 6.536,
+     "end": 6.571
+    },
+    {
+     "text": "isento",
+     "start": 6.606,
+     "end": 6.885
+    },
+    {
+     "text": "de",
+     "start": 6.931,
+     "end": 6.989
+    },
+    {
+     "text": "pena?",
+     "start": 7.047,
+     "end": 7.308
+    }
+   ]
+  },
+  "q2": {
+   "arquivo": "voz-quiz-patrimonio/final/q2.wav",
+   "duracao": 6.63,
+   "texto": "O ladrão pega o celular, corre e é preso dois minutos depois, ainda com o celular. O furto foi consumado ou tentado?",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "ladrão",
+     "start": 0.128,
+     "end": 0.406
+    },
+    {
+     "text": "pega",
+     "start": 0.453,
+     "end": 0.615
+    },
+    {
+     "text": "o",
+     "start": 0.639,
+     "end": 0.662
+    },
+    {
+     "text": "celular,",
+     "start": 0.685,
+     "end": 1.265
+    },
+    {
+     "text": "corre",
+     "start": 1.51,
+     "end": 1.893
+    },
+    {
+     "text": "e",
+     "start": 1.974,
+     "end": 2.137
+    },
+    {
+     "text": "é",
+     "start": 2.16,
+     "end": 2.195
+    },
+    {
+     "text": "preso",
+     "start": 2.253,
+     "end": 2.508
+    },
+    {
+     "text": "dois",
+     "start": 2.543,
+     "end": 2.717
+    },
+    {
+     "text": "minutos",
+     "start": 2.764,
+     "end": 3.008
+    },
+    {
+     "text": "depois,",
+     "start": 3.054,
+     "end": 3.484
+    },
+    {
+     "text": "ainda",
+     "start": 3.553,
+     "end": 3.843
+    },
+    {
+     "text": "com",
+     "start": 3.89,
+     "end": 4.006
+    },
+    {
+     "text": "o",
+     "start": 4.041,
+     "end": 4.064
+    },
+    {
+     "text": "celular.",
+     "start": 4.087,
+     "end": 4.598
+    },
+    {
+     "text": "O",
+     "start": 4.839,
+     "end": 4.897
+    },
+    {
+     "text": "furto",
+     "start": 4.955,
+     "end": 5.164
+    },
+    {
+     "text": "foi",
+     "start": 5.188,
+     "end": 5.327
+    },
+    {
+     "text": "consumado",
+     "start": 5.362,
+     "end": 5.931
+    },
+    {
+     "text": "ou",
+     "start": 6.07,
+     "end": 6.174
+    },
+    {
+     "text": "tentado?",
+     "start": 6.233,
+     "end": 6.631
+    }
+   ]
+  },
+  "q3": {
+   "arquivo": "voz-quiz-patrimonio/final/q3.wav",
+   "duracao": 5.78,
+   "texto": "Ele pegou a coisa escondido e, ao ser flagrado, ameaçou o vigia pra fugir com ela. Que crime é esse?",
+   "palavras": [
+    {
+     "text": "Ele",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "pegou",
+     "start": 0.197,
+     "end": 0.395
+    },
+    {
+     "text": "a",
+     "start": 0.453,
+     "end": 0.476
+    },
+    {
+     "text": "coisa",
+     "start": 0.522,
+     "end": 0.766
+    },
+    {
+     "text": "escondido",
+     "start": 0.789,
+     "end": 1.405
+    },
+    {
+     "text": "e,",
+     "start": 1.521,
+     "end": 1.683
+    },
+    {
+     "text": "ao",
+     "start": 1.707,
+     "end": 1.8
+    },
+    {
+     "text": "ser",
+     "start": 1.858,
+     "end": 1.985
+    },
+    {
+     "text": "flagrado,",
+     "start": 2.043,
+     "end": 2.694
+    },
+    {
+     "text": "ameaçou",
+     "start": 2.879,
+     "end": 3.332
+    },
+    {
+     "text": "o",
+     "start": 3.355,
+     "end": 3.379
+    },
+    {
+     "text": "vigia",
+     "start": 3.425,
+     "end": 3.68
+    },
+    {
+     "text": "pra",
+     "start": 3.727,
+     "end": 3.831
+    },
+    {
+     "text": "fugir",
+     "start": 3.878,
+     "end": 4.156
+    },
+    {
+     "text": "com",
+     "start": 4.203,
+     "end": 4.331
+    },
+    {
+     "text": "ela.",
+     "start": 4.389,
+     "end": 4.667
+    },
+    {
+     "text": "Que",
+     "start": 4.973,
+     "end": 5.101
+    },
+    {
+     "text": "crime",
+     "start": 5.147,
+     "end": 5.414
+    },
+    {
+     "text": "é",
+     "start": 5.449,
+     "end": 5.472
+    },
+    {
+     "text": "esse?",
+     "start": 5.519,
+     "end": 5.78
+    }
+   ]
+  },
+  "q4": {
+   "arquivo": "voz-quiz-patrimonio/final/q4.wav",
+   "duracao": 5.788,
+   "texto": "O criminoso ameaça a vítima e exige um PIX, mas ela não paga. A extorsão está consumada ou tentada?",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "criminoso",
+     "start": 0.163,
+     "end": 0.569
+    },
+    {
+     "text": "ameaça",
+     "start": 0.592,
+     "end": 0.987
+    },
+    {
+     "text": "a",
+     "start": 1.01,
+     "end": 1.033
+    },
+    {
+     "text": "vítima",
+     "start": 1.091,
+     "end": 1.474
+    },
+    {
+     "text": "e",
+     "start": 1.509,
+     "end": 1.579
+    },
+    {
+     "text": "exige",
+     "start": 1.614,
+     "end": 1.858
+    },
+    {
+     "text": "um",
+     "start": 1.892,
+     "end": 1.939
+    },
+    {
+     "text": "PIX,",
+     "start": 1.997,
+     "end": 2.392
+    },
+    {
+     "text": "mas",
+     "start": 2.45,
+     "end": 2.589
+    },
+    {
+     "text": "ela",
+     "start": 2.635,
+     "end": 2.74
+    },
+    {
+     "text": "não",
+     "start": 2.775,
+     "end": 2.879
+    },
+    {
+     "text": "paga.",
+     "start": 2.926,
+     "end": 3.262
+    },
+    {
+     "text": "A",
+     "start": 3.611,
+     "end": 3.669
+    },
+    {
+     "text": "extorsão",
+     "start": 3.727,
+     "end": 4.133
+    },
+    {
+     "text": "está",
+     "start": 4.168,
+     "end": 4.331
+    },
+    {
+     "text": "consumada",
+     "start": 4.389,
+     "end": 5.05
+    },
+    {
+     "text": "ou",
+     "start": 5.132,
+     "end": 5.271
+    },
+    {
+     "text": "tentada?",
+     "start": 5.329,
+     "end": 5.788
+    }
+   ]
+  },
+  "q5": {
+   "arquivo": "voz-quiz-patrimonio/final/q5.wav",
+   "duracao": 4.754,
+   "texto": "O golpista vende um carro que não existe, e a vítima faz o PIX, enganada. Que crime é esse?",
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.07
+    },
+    {
+     "text": "golpista",
+     "start": 0.128,
+     "end": 0.488
+    },
+    {
+     "text": "vende",
+     "start": 0.534,
+     "end": 0.697
+    },
+    {
+     "text": "um",
+     "start": 0.72,
+     "end": 0.766
+    },
+    {
+     "text": "carro",
+     "start": 0.813,
+     "end": 0.987
+    },
+    {
+     "text": "que",
+     "start": 1.022,
+     "end": 1.091
+    },
+    {
+     "text": "não",
+     "start": 1.126,
+     "end": 1.207
+    },
+    {
+     "text": "existe,",
+     "start": 1.242,
+     "end": 1.718
+    },
+    {
+     "text": "e",
+     "start": 1.931,
+     "end": 2.035
+    },
+    {
+     "text": "a",
+     "start": 2.082,
+     "end": 2.105
+    },
+    {
+     "text": "vítima",
+     "start": 2.151,
+     "end": 2.418
+    },
+    {
+     "text": "faz",
+     "start": 2.465,
+     "end": 2.592
+    },
+    {
+     "text": "o",
+     "start": 2.65,
+     "end": 2.674
+    },
+    {
+     "text": "PIX,",
+     "start": 2.732,
+     "end": 2.975
+    },
+    {
+     "text": "enganada.",
+     "start": 3.022,
+     "end": 3.626
+    },
+    {
+     "text": "Que",
+     "start": 3.974,
+     "end": 4.102
+    },
+    {
+     "text": "crime",
+     "start": 4.148,
+     "end": 4.427
+    },
+    {
+     "text": "é",
+     "start": 4.45,
+     "end": 4.473
+    },
+    {
+     "text": "esse?",
+     "start": 4.508,
+     "end": 4.754
+    }
+   ]
+  },
+  "q6": {
+   "arquivo": "voz-quiz-patrimonio/final/q6.wav",
+   "duracao": 5.74,
+   "texto": "Ele compra um celular novo por trezentos reais de um desconhecido na rua. Em tese, que receptação é essa?",
+   "palavras": [
+    {
+     "text": "Ele",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "compra",
+     "start": 0.209,
+     "end": 0.464
+    },
+    {
+     "text": "um",
+     "start": 0.488,
+     "end": 0.546
+    },
+    {
+     "text": "celular",
+     "start": 0.592,
+     "end": 0.929
+    },
+    {
+     "text": "novo",
+     "start": 0.998,
+     "end": 1.265
+    },
+    {
+     "text": "por",
+     "start": 1.312,
+     "end": 1.416
+    },
+    {
+     "text": "trezentos",
+     "start": 1.463,
+     "end": 1.823
+    },
+    {
+     "text": "reais",
+     "start": 1.881,
+     "end": 2.09
+    },
+    {
+     "text": "de",
+     "start": 2.113,
+     "end": 2.159
+    },
+    {
+     "text": "um",
+     "start": 2.206,
+     "end": 2.264
+    },
+    {
+     "text": "desconhecido",
+     "start": 2.287,
+     "end": 2.786
+    },
+    {
+     "text": "na",
+     "start": 2.833,
+     "end": 2.926
+    },
+    {
+     "text": "rua.",
+     "start": 2.984,
+     "end": 3.274
+    },
+    {
+     "text": "Em",
+     "start": 3.663,
+     "end": 3.791
+    },
+    {
+     "text": "tese,",
+     "start": 3.849,
+     "end": 4.372
+    },
+    {
+     "text": "que",
+     "start": 4.57,
+     "end": 4.686
+    },
+    {
+     "text": "receptação",
+     "start": 4.721,
+     "end": 5.301
+    },
+    {
+     "text": "é",
+     "start": 5.359,
+     "end": 5.429
+    },
+    {
+     "text": "essa?",
+     "start": 5.464,
+     "end": 5.741
+    }
+   ]
+  },
+  "q7": {
+   "arquivo": "voz-quiz-patrimonio/final/q7.wav",
+   "duracao": 3.513,
+   "texto": "E se ele furta, sem violência, do próprio irmão? Fica isento de pena?",
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "se",
+     "start": 0.174,
+     "end": 0.232
+    },
+    {
+     "text": "ele",
+     "start": 0.255,
+     "end": 0.36
+    },
+    {
+     "text": "furta,",
+     "start": 0.418,
+     "end": 0.917
+    },
+    {
+     "text": "sem",
+     "start": 1.103,
+     "end": 1.265
+    },
+    {
+     "text": "violência,",
+     "start": 1.324,
+     "end": 1.741
+    },
+    {
+     "text": "do",
+     "start": 1.765,
+     "end": 1.834
+    },
+    {
+     "text": "próprio",
+     "start": 1.881,
+     "end": 2.159
+    },
+    {
+     "text": "irmão?",
+     "start": 2.183,
+     "end": 2.508
+    },
+    {
+     "text": "Fica",
+     "start": 2.577,
+     "end": 2.786
+    },
+    {
+     "text": "isento",
+     "start": 2.81,
+     "end": 3.053
+    },
+    {
+     "text": "de",
+     "start": 3.1,
+     "end": 3.158
+    },
+    {
+     "text": "pena?",
+     "start": 3.216,
+     "end": 3.514
+    }
+   ]
+  },
+  "r1": {
+   "arquivo": "voz-quiz-patrimonio/final/r1.wav",
+   "duracao": 6.866,
+   "texto": "Responde pelo furto! Filho que furta do pai é isento, mas a isenção não vale se a vítima tem sessenta anos ou mais.",
+   "palavras": [
+    {
+     "text": "Responde",
+     "start": 0.0,
+     "end": 0.522
+    },
+    {
+     "text": "pelo",
+     "start": 0.557,
+     "end": 0.731
+    },
+    {
+     "text": "furto!",
+     "start": 0.789,
+     "end": 1.254
+    },
+    {
+     "text": "Filho",
+     "start": 1.68,
+     "end": 1.947
+    },
+    {
+     "text": "que",
+     "start": 1.982,
+     "end": 2.064
+    },
+    {
+     "text": "furta",
+     "start": 2.122,
+     "end": 2.389
+    },
+    {
+     "text": "do",
+     "start": 2.435,
+     "end": 2.505
+    },
+    {
+     "text": "pai",
+     "start": 2.563,
+     "end": 2.876
+    },
+    {
+     "text": "é",
+     "start": 3.039,
+     "end": 3.143
+    },
+    {
+     "text": "isento,",
+     "start": 3.201,
+     "end": 3.712
+    },
+    {
+     "text": "mas",
+     "start": 3.851,
+     "end": 3.991
+    },
+    {
+     "text": "a",
+     "start": 4.049,
+     "end": 4.072
+    },
+    {
+     "text": "isenção",
+     "start": 4.119,
+     "end": 4.56
+    },
+    {
+     "text": "não",
+     "start": 4.606,
+     "end": 4.734
+    },
+    {
+     "text": "vale",
+     "start": 4.792,
+     "end": 5.047
+    },
+    {
+     "text": "se",
+     "start": 5.082,
+     "end": 5.163
+    },
+    {
+     "text": "a",
+     "start": 5.187,
+     "end": 5.21
+    },
+    {
+     "text": "vítima",
+     "start": 5.256,
+     "end": 5.547
+    },
+    {
+     "text": "tem",
+     "start": 5.593,
+     "end": 5.721
+    },
+    {
+     "text": "sessenta",
+     "start": 5.779,
+     "end": 6.208
+    },
+    {
+     "text": "anos",
+     "start": 6.232,
+     "end": 6.394
+    },
+    {
+     "text": "ou",
+     "start": 6.452,
+     "end": 6.499
+    },
+    {
+     "text": "mais.",
+     "start": 6.545,
+     "end": 6.866
+    }
+   ]
+  },
+  "r2": {
+   "arquivo": "voz-quiz-patrimonio/final/r2.wav",
+   "duracao": 5.19,
+   "texto": "Consumado! Basta a inversão da posse, mesmo por pouco tempo. Não precisa de posse mansa e pacífica.",
+   "palavras": [
+    {
+     "text": "Consumado!",
+     "start": 0.0,
+     "end": 0.65
+    },
+    {
+     "text": "Basta",
+     "start": 1.057,
+     "end": 1.347
+    },
+    {
+     "text": "a",
+     "start": 1.37,
+     "end": 1.405
+    },
+    {
+     "text": "inversão",
+     "start": 1.463,
+     "end": 1.8
+    },
+    {
+     "text": "da",
+     "start": 1.823,
+     "end": 1.892
+    },
+    {
+     "text": "posse,",
+     "start": 1.95,
+     "end": 2.252
+    },
+    {
+     "text": "mesmo",
+     "start": 2.287,
+     "end": 2.519
+    },
+    {
+     "text": "por",
+     "start": 2.543,
+     "end": 2.647
+    },
+    {
+     "text": "pouco",
+     "start": 2.694,
+     "end": 2.879
+    },
+    {
+     "text": "tempo.",
+     "start": 2.914,
+     "end": 3.239
+    },
+    {
+     "text": "Não",
+     "start": 3.587,
+     "end": 3.715
+    },
+    {
+     "text": "precisa",
+     "start": 3.738,
+     "end": 4.029
+    },
+    {
+     "text": "de",
+     "start": 4.052,
+     "end": 4.11
+    },
+    {
+     "text": "posse",
+     "start": 4.156,
+     "end": 4.365
+    },
+    {
+     "text": "mansa",
+     "start": 4.412,
+     "end": 4.644
+    },
+    {
+     "text": "e",
+     "start": 4.667,
+     "end": 4.69
+    },
+    {
+     "text": "pacífica.",
+     "start": 4.737,
+     "end": 5.19
+    }
+   ]
+  },
+  "r3": {
+   "arquivo": "voz-quiz-patrimonio/final/r3.wav",
+   "duracao": 5.737,
+   "texto": "Roubo impróprio! Primeiro subtrai, depois usa a ameaça ou a violência pra garantir a coisa ou a fuga.",
+   "palavras": [
+    {
+     "text": "Roubo",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "impróprio!",
+     "start": 0.244,
+     "end": 0.731
+    },
+    {
+     "text": "Primeiro",
+     "start": 1.08,
+     "end": 1.382
+    },
+    {
+     "text": "subtrai,",
+     "start": 1.405,
+     "end": 1.95
+    },
+    {
+     "text": "depois",
+     "start": 2.185,
+     "end": 2.498
+    },
+    {
+     "text": "usa",
+     "start": 2.568,
+     "end": 2.73
+    },
+    {
+     "text": "a",
+     "start": 2.754,
+     "end": 2.777
+    },
+    {
+     "text": "ameaça",
+     "start": 2.812,
+     "end": 3.334
+    },
+    {
+     "text": "ou",
+     "start": 3.381,
+     "end": 3.474
+    },
+    {
+     "text": "a",
+     "start": 3.532,
+     "end": 3.555
+    },
+    {
+     "text": "violência",
+     "start": 3.601,
+     "end": 4.066
+    },
+    {
+     "text": "pra",
+     "start": 4.112,
+     "end": 4.217
+    },
+    {
+     "text": "garantir",
+     "start": 4.251,
+     "end": 4.542
+    },
+    {
+     "text": "a",
+     "start": 4.588,
+     "end": 4.611
+    },
+    {
+     "text": "coisa",
+     "start": 4.658,
+     "end": 5.029
+    },
+    {
+     "text": "ou",
+     "start": 5.192,
+     "end": 5.343
+    },
+    {
+     "text": "a",
+     "start": 5.401,
+     "end": 5.424
+    },
+    {
+     "text": "fuga.",
+     "start": 5.47,
+     "end": 5.737
+    }
+   ]
+  },
+  "r4": {
+   "arquivo": "voz-quiz-patrimonio/final/r4.wav",
+   "duracao": 5.55,
+   "texto": "Consumada! Súmula noventa e seis do STJ: a extorsão se consuma mesmo sem receber a vantagem.",
+   "palavras": [
+    {
+     "text": "Consumada!",
+     "start": 0.0,
+     "end": 0.708
+    },
+    {
+     "text": "Súmula",
+     "start": 1.102,
+     "end": 1.45
+    },
+    {
+     "text": "noventa",
+     "start": 1.496,
+     "end": 1.798
+    },
+    {
+     "text": "e",
+     "start": 1.833,
+     "end": 1.856
+    },
+    {
+     "text": "seis",
+     "start": 1.914,
+     "end": 2.17
+    },
+    {
+     "text": "do",
+     "start": 2.216,
+     "end": 2.309
+    },
+    {
+     "text": "STJ:",
+     "start": 2.367,
+     "end": 3.052
+    },
+    {
+     "text": "a",
+     "start": 3.321,
+     "end": 3.368
+    },
+    {
+     "text": "extorsão",
+     "start": 3.414,
+     "end": 3.821
+    },
+    {
+     "text": "se",
+     "start": 3.844,
+     "end": 3.902
+    },
+    {
+     "text": "consuma",
+     "start": 3.948,
+     "end": 4.297
+    },
+    {
+     "text": "mesmo",
+     "start": 4.343,
+     "end": 4.633
+    },
+    {
+     "text": "sem",
+     "start": 4.657,
+     "end": 4.773
+    },
+    {
+     "text": "receber",
+     "start": 4.807,
+     "end": 5.098
+    },
+    {
+     "text": "a",
+     "start": 5.133,
+     "end": 5.156
+    },
+    {
+     "text": "vantagem.",
+     "start": 5.179,
+     "end": 5.55
+    }
+   ]
+  },
+  "r5": {
+   "arquivo": "voz-quiz-patrimonio/final/r5.wav",
+   "duracao": 6.614,
+   "texto": "Estelionato! A vítima entrega enganada. No furto mediante fraude, a fraude só distrai, e o próprio agente subtrai.",
+   "palavras": [
+    {
+     "text": "Estelionato!",
+     "start": 0.0,
+     "end": 0.801
+    },
+    {
+     "text": "A",
+     "start": 1.076,
+     "end": 1.134
+    },
+    {
+     "text": "vítima",
+     "start": 1.192,
+     "end": 1.447
+    },
+    {
+     "text": "entrega",
+     "start": 1.47,
+     "end": 1.749
+    },
+    {
+     "text": "enganada.",
+     "start": 1.772,
+     "end": 2.283
+    },
+    {
+     "text": "No",
+     "start": 2.573,
+     "end": 2.678
+    },
+    {
+     "text": "furto",
+     "start": 2.736,
+     "end": 3.003
+    },
+    {
+     "text": "mediante",
+     "start": 3.061,
+     "end": 3.386
+    },
+    {
+     "text": "fraude,",
+     "start": 3.444,
+     "end": 3.92
+    },
+    {
+     "text": "a",
+     "start": 4.106,
+     "end": 4.164
+    },
+    {
+     "text": "fraude",
+     "start": 4.234,
+     "end": 4.477
+    },
+    {
+     "text": "só",
+     "start": 4.501,
+     "end": 4.594
+    },
+    {
+     "text": "distrai,",
+     "start": 4.652,
+     "end": 5.197
+    },
+    {
+     "text": "e",
+     "start": 5.383,
+     "end": 5.464
+    },
+    {
+     "text": "o",
+     "start": 5.499,
+     "end": 5.522
+    },
+    {
+     "text": "próprio",
+     "start": 5.569,
+     "end": 5.871
+    },
+    {
+     "text": "agente",
+     "start": 5.894,
+     "end": 6.149
+    },
+    {
+     "text": "subtrai.",
+     "start": 6.173,
+     "end": 6.615
+    }
+   ]
+  },
+  "r6": {
+   "arquivo": "voz-quiz-patrimonio/final/r6.wav",
+   "duracao": 4.969,
+   "texto": "Receptação culposa! Pelo preço, ele devia presumir que era produto de crime. A dolosa exige saber.",
+   "palavras": [
+    {
+     "text": "Receptação",
+     "start": 0.0,
+     "end": 0.569
+    },
+    {
+     "text": "culposa!",
+     "start": 0.604,
+     "end": 1.138
+    },
+    {
+     "text": "Pelo",
+     "start": 1.484,
+     "end": 1.682
+    },
+    {
+     "text": "preço,",
+     "start": 1.728,
+     "end": 1.995
+    },
+    {
+     "text": "ele",
+     "start": 2.018,
+     "end": 2.111
+    },
+    {
+     "text": "devia",
+     "start": 2.158,
+     "end": 2.367
+    },
+    {
+     "text": "presumir",
+     "start": 2.401,
+     "end": 2.773
+    },
+    {
+     "text": "que",
+     "start": 2.819,
+     "end": 2.889
+    },
+    {
+     "text": "era",
+     "start": 2.912,
+     "end": 3.017
+    },
+    {
+     "text": "produto",
+     "start": 3.063,
+     "end": 3.4
+    },
+    {
+     "text": "de",
+     "start": 3.435,
+     "end": 3.504
+    },
+    {
+     "text": "crime.",
+     "start": 3.551,
+     "end": 3.887
+    },
+    {
+     "text": "A",
+     "start": 3.945,
+     "end": 4.004
+    },
+    {
+     "text": "dolosa",
+     "start": 4.073,
+     "end": 4.375
+    },
+    {
+     "text": "exige",
+     "start": 4.398,
+     "end": 4.607
+    },
+    {
+     "text": "saber.",
+     "start": 4.642,
+     "end": 4.969
+    }
+   ]
+  },
+  "r7": {
+   "arquivo": "voz-quiz-patrimonio/final/r7.wav",
+   "duracao": 6.63,
+   "texto": "Não fica! Isenção é pra cônjuge, ascendente e descendente. Contra irmão, só se procede mediante representação.",
+   "palavras": [
+    {
+     "text": "Não",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "fica!",
+     "start": 0.221,
+     "end": 0.592
+    },
+    {
+     "text": "Isenção",
+     "start": 0.974,
+     "end": 1.392
+    },
+    {
+     "text": "é",
+     "start": 1.427,
+     "end": 1.45
+    },
+    {
+     "text": "pra",
+     "start": 1.485,
+     "end": 1.601
+    },
+    {
+     "text": "cônjuge,",
+     "start": 1.659,
+     "end": 2.147
+    },
+    {
+     "text": "ascendente",
+     "start": 2.252,
+     "end": 2.809
+    },
+    {
+     "text": "e",
+     "start": 2.832,
+     "end": 2.855
+    },
+    {
+     "text": "descendente.",
+     "start": 2.902,
+     "end": 3.517
+    },
+    {
+     "text": "Contra",
+     "start": 3.865,
+     "end": 4.156
+    },
+    {
+     "text": "irmão,",
+     "start": 4.179,
+     "end": 4.562
+    },
+    {
+     "text": "só",
+     "start": 4.643,
+     "end": 4.759
+    },
+    {
+     "text": "se",
+     "start": 4.806,
+     "end": 4.875
+    },
+    {
+     "text": "procede",
+     "start": 4.922,
+     "end": 5.235
+    },
+    {
+     "text": "mediante",
+     "start": 5.282,
+     "end": 5.595
+    },
+    {
+     "text": "representação.",
+     "start": 5.63,
+     "end": 6.63
+    }
+   ]
+  }
+ }
+}
