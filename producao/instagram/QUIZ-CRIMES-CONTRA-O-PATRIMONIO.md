@@ -36,3 +36,31 @@ cadastro grátis no link da bio · 🎅 cupom OPERACAOPAPAINOEL 15% off nos plan
 
 ## Comentário fixado
 Gabarito: 1-A · 2-B · 3-C · 4-B · 5-B · 6-B · 7-B ✅ A nº 1 derrubou quase todo mundo: o filho NÃO fica isento porque o pai tem 60 anos ou mais (art. 183, III).
+
+## Stories de divulgação (sequência de 4)
+
+**Story 1 — gancho (fundo: capa do quiz)**
+> Mandei essa questão nos nossos grupos de estudo…
+> e SÓ 1 aluno acertou 😳
+> Você acerta? 👇
+Figurinha **Quiz** (Instagram), pergunta: "Filho furta, sem violência, joias do pai de 67 anos. Ele…"
+A) responde pelo furto ✅ · B) depende de representação · C) é isento: sem violência · D) é isento: pai é ascendente
+
+**Story 2 — revelação (fundo preto, texto grande)**
+> Gabarito: A ✅
+> Filho que furta do pai é isento de pena…
+> MAS não vale se a vítima tem 60 anos ou mais (art. 183, III).
+> Errou? Relaxa: tem mais 6 no quiz 👇
+
+**Story 3 — chamada para o Reel (repost do quiz)**
+> QUIZ NOVO NO PERFIL 🔥
+> 7 questões de Crimes contra o Patrimônio
+> Cai em prova de Polícia Civil 👮
+> Comenta lá quantas você acertou: _/7
+Figurinha **Mencionar post** ou toque no Reel compartilhado.
+
+**Story 4 — CTA (fundo: painel do cupom ou print da Ficha Tática)**
+> Todas as respostas estão na nossa Ficha Tática 📋
+> Cadastro grátis 👉 link
+> 🎅 Ho, ho, ho! Cupom OPERACAOPAPAINOEL = 15% OFF nos planos pagos, até 06/01
+Figurinha **Link** para a página da plataforma + figurinha de **contagem regressiva** "Operação Papai Noel acaba" (06/01, 23h59).
