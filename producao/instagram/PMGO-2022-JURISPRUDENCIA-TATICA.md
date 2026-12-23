@@ -31,10 +31,10 @@ Você consegue acompanhar a jurisprudência sem ler acórdão de 500 páginas? A
 
 Salva esse vídeo e manda pra quem vai fazer a PMGO. 👊
 
-#pmgo #concursopmgo #policiamilitardegoias #soldadopmgo #aocp #institutoaocp #jurisprudencia #stf #stj #sumula582 #concursopolicial #concurseiro #direitopenal #pmgo2026
+#pmgo #concursopmgo #policiamilitardegoias #soldadopmgo #aocp #institutoaocp #jurisprudencia #stf #stj #sumula582 #concursopolicial #concurseiro #direitopenal
 
 ## Legenda TikTok
-prova pmgo 2022 aocp: 52 mil inscritos e sobrou vaga 😳 jurisprudência do STF e STJ derrubou muita gente. jurisprudência tática na bio (conta grátis) · 🎅 cupom OPERACAOPAPAINOEL 15% off até 06/01
+prova pmgo 2022 aocp: 52 mil inscritos e sobrou vaga 😳 a prova cobrou jurisprudência do STF e do STJ. jurisprudência tática na bio (conta grátis) · 🎅 cupom OPERACAOPAPAINOEL 15% off até 06/01
 #pmgo #concursopmgo #aocp #jurisprudencia #stj #stf #concursopolicial #concurseiro
 
 ## Texto alternativo da capa (Instagram > Configurações avançadas > Texto alternativo)
