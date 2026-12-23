@@ -199,6 +199,15 @@ const Fundo: React.FC = () => (
 );
 
 const CUPOM = "OPERACAOPAPAINOEL";
+const NOEL_EM = Math.round((N.cenas.fim.palavras.find((w) => /^papai/i.test(w.text))?.start ?? 11) * 30) + 4;
+const PapaiNoel: React.FC = () => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (f < NOEL_EM - 4) return null;
+  const s = spring({ frame: f - NOEL_EM + 4, fps, config: { damping: 8, stiffness: 200 } });
+  const balanca = Math.sin(((f - NOEL_EM) / fps) * Math.PI * 4) * 8;
+  return <div style={{ position: "absolute", right: 40, top: 560, fontSize: 190, lineHeight: 1, transform: `scale(${s}) rotate(${balanca}deg)`, transformOrigin: "50% 90%", filter: "drop-shadow(0 10px 30px rgba(0,0,0,.6))", zIndex: 5 }}>🎅</div>;
+};
 const Fim: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -284,7 +293,7 @@ export const QuizPatrimonioVideo: React.FC = () => {
           </React.Fragment>
         );
       })}
-      <Sequence from={tot - FIM}><Fim /><Voz id="fim" at={4} /><Sfx nome="pop" at={6} vol={0.4} dur={15} /></Sequence>
+      <Sequence from={tot - FIM}><Fim /><PapaiNoel /><Voz id="fim" at={4} /><Sfx nome="hohoho" at={NOEL_EM - 6} vol={0.16} dur={66} /><Sfx nome="pop" at={6} vol={0.4} dur={15} /></Sequence>
       <Audio src={staticFile("trilha-quiz-patrimonio.wav")} volume={(fr) => 0.11 * interpolate(fr, [tot - 20, tot], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
     </AbsoluteFill>
   );

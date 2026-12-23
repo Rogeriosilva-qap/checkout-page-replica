@@ -24,6 +24,7 @@ SONS = {
     "sirene": ("Short police siren whoop, two quick wails", 1.5),
     "estatica": ("Radio static noise burst with squelch, military radio", 1.2),
     "bipe": ("Radio roger beep, short two-tone end of transmission", 0.5),
+    "hohoho": ("Jolly deep-voiced Santa Claus laughing 'Ho ho ho!', warm and cheerful, no music", 2.0),
 }
 os.makedirs(OUT, exist_ok=True)
 for nome, (txt, dur) in SONS.items():
