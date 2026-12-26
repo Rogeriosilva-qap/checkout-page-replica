@@ -1,6 +1,6 @@
 # Reel 3D "Nem toda GCM vira Polícia Municipal"
 
-- `out/promo/reel-policia-municipal-3d.mp4` (66 s) · `-whatsapp.mp4` (capa no primeiro 0,7 s) · `-capa.png`
+- `out/promo/reel-policia-municipal-3d.mp4` (73 s) · `-whatsapp.mp4` (capa no primeiro 0,7 s) · `-capa.png`
 - Cidade em 3D reutilizável: `src/tres/maquete.tsx`. Render exige `--gl=swangle`.
 
 ## Fontes (conferidas em 26/12/2026)
@@ -24,7 +24,7 @@ A Emenda 142, de dezembro de 2026, diz que o município PODE criar a Polícia Mu
 
 E o guarda já concursado? O cargo só pode ser transformado se a guarda já tiver atendido aos requisitos. O outro caminho é concurso público.
 
-📚 Na plataforma já tem Ficha Tática sobre a Emenda 142. 3 dias grátis, sem cartão. Link na bio.
+📚 Na plataforma já tem Ficha Tática sobre a Emenda 142. Revise no ônibus, na estrada ou no hotel antes da prova. Ou imprima e cole na parede. 3 dias grátis, sem cartão. Link na bio.
 
 💬 Na sua cidade é Guarda ou Polícia Municipal? Comenta aqui.
 📌 Salva para revisar e manda para um guarda que precisa saber disso.
@@ -41,5 +41,5 @@ GCM vira Polícia Municipal? Nem toda! 🚔 O que a Emenda 142/2026 exige do mun
 
 A Emenda 142/2026 colocou a regra na Constituição: o município *pode* criar, mas precisa cumprir requisitos. Veja quais são em 1 minuto.
 
-📚 Já tem Ficha Tática sobre isso na plataforma. *3 dias grátis*, sem cartão:
+📚 Já tem Ficha Tática sobre isso na plataforma: revise no ônibus, no hotel antes da prova ou imprima e cole na parede. *3 dias grátis*, sem cartão:
 👉 https://xn--simuladosoperaoaprovao-q4bh5gi.com.br
