@@ -5,7 +5,8 @@
 import React, { useEffect, useState } from "react";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
-import { AbsoluteFill, cancelRender, continueRender, delayRender, Easing, interpolate, spring, useCurrentFrame } from "remotion";
+import * as THREE from "three";
+import { AbsoluteFill, cancelRender, continueRender, delayRender, Easing, Img, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 import narrJson from "../data/narracao-policia-municipal.json";
 import { C, FONT, MONO } from "../theme";
 import { Selo } from "../components/assets";
@@ -14,7 +15,7 @@ import { f, fim, Handle, Legenda, linhaDoTempo, Narr, Sfx, Titulo, Trilha, Voz }
 
 const N = narrJson as unknown as Narr;
 const IDS = ["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10", "c11", "c12", "c13", "c14"];
-const MIN: Record<string, number> = { c8: 6.6, c14: 5.6 };
+const MIN: Record<string, number> = { c8: 6.6, c12: 6, c14: 5.6 };
 const TL = linhaDoTempo(IDS.map((id) => ({ id, base: MIN[id] ?? 2 })), N, 0.2, 0.32);
 const S = Object.fromEntries(TL.map((c) => [c.id, c])) as Record<string, (typeof TL)[number]>;
 export const TOTAL_PM3D = f(fim(TL));
@@ -46,13 +47,13 @@ const Totem: React.FC<{ texto: string; w?: number; h?: number; bg?: string; cor?
   <Cil r1={0.09} h={y} p={[0, y / 2, 0]} m={mat("#3A3A44", { metal: 0.5, rough: 0.4 })} /><Cil r1={0.5} h={0.12} p={[0, 0.06, 0]} m={mat("#3A3A44")} />
   <Caixa s={[w + 0.14, h + 0.14, 0.2]} p={[0, y + h / 2, 0]} m={mat("#15151A")} /><Placa texto={texto} w={w} h={h} p={[0, y + h / 2, 0.11]} bg={bg} cor={cor} /></group>;
 
-/** Folha da Ficha Tática (ilustrativa: título e blocos, sem o conteúdo pago). */
-const Folha: React.FC<{ w?: number }> = ({ w = 1.5 }) => <group>
-  <Caixa s={[w, w * 1.4, 0.04]} m={mat("#F7F5F0")} canto={0.01} /><Placa texto="FICHA TÁTICA" w={w * 0.9} h={w * 0.2} p={[0, w * 0.55, 0.025]} />
-  <Placa texto={"EC 142/2026"} w={w * 0.9} h={w * 0.2} p={[0, w * 0.32, 0.025]} bg="#F7F5F0" cor="#15151A" />
-  {[0, 1, 2].map((i) => <group key={i} position={[0, w * (0.12 - i * 0.24), 0.026]}><Caixa s={[w * 0.05, w * 0.18, 0.01]} p={[-w * 0.41, 0, 0]} m={mat(COR.vermelho)} canto={0.002} />{[0, 1, 2].map((k) => <Caixa key={k} s={[w * (k === 2 ? 0.45 : 0.72), w * 0.03, 0.008]} p={[k === 2 ? -w * 0.115 : w * 0.02, w * (0.06 - k * 0.06), 0]} m={mat("#A7A7AD")} canto={0.002} />)}</group>)}
-</group>;
-const Telefone: React.FC = () => <group><Caixa s={[1.5, 2.9, 0.16]} m={mat("#0C0C0F", { rough: 0.25, metal: 0.5 })} canto={0.08} /><group position={[0, 0, 0.09]} scale={[1, 1.32, 1]}><Folha w={1.34} /></group></group>;
+// Páginas REAIS da Ficha Tática "EC nº 142/2026", geradas com o gerador de download da própria plataforma (celular 9:16 e A4).
+const PAGS = ["celular-1", "celular-2", "a4-1", "a4-2"] as const;
+const pag = (n: string) => staticFile(`plataforma/ec142/${n}.png`);
+const TEX: Record<string, THREE.Texture> = {};
+const carregarPags = () => Promise.all(PAGS.map((n) => new Promise<void>((ok, no) => { const im = new Image(); im.onload = () => { const x = new THREE.Texture(im); x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = 16; x.needsUpdate = true; TEX[n] = x; ok(); }; im.onerror = () => no(new Error(`página ${n}`)); im.src = pag(n); })));
+const Pagina: React.FC<{ n: (typeof PAGS)[number]; w: number }> = ({ n, w }) => { const h = w * (n.startsWith("a4") ? 1684 / 1191 : 16 / 9); return <group><Caixa s={[w, h, 0.03]} m={mat("#F7F5F0")} canto={0.005} /><mesh position={[0, 0, 0.022]}><planeGeometry args={[w, h]} /><meshBasicMaterial map={TEX[n]} toneMapped={false} fog={false} /></mesh></group>; };
+const Telefone: React.FC<{ n?: "celular-1" | "celular-2" }> = ({ n = "celular-1" }) => <group><Caixa s={[1.98, 3.5, 0.16]} m={mat("#3A3A42", { rough: 0.25, metal: 0.5 })} canto={0.08} /><group position={[0, 0, 0.08]}><Pagina n={n} w={1.84} /></group></group>;
 const Onibus: React.FC = () => <group>
   <Caixa s={[4.6, 1.5, 1.35]} p={[0, 1.15, 0]} m={mat(COR.branco, { rough: 0.35 })} canto={0.16} /><Caixa s={[4.62, 0.2, 1.37]} p={[0, 0.72, 0]} m={mat(COR.vermelho)} canto={0.04} />
   {[-1.7, -0.95, -0.2, 0.55, 1.3].map((x) => <Caixa key={x} s={[0.62, 0.55, 1.38]} p={[x, 1.42, 0]} m={mat("#2A2C36", { em: COR.luz, emi: 0.45 })} canto={0.05} />)}<Caixa s={[0.1, 0.75, 1.15]} p={[2.28, 1.3, 0]} m={mat("#14161D", { rough: 0.2 })} />
@@ -62,7 +63,7 @@ const Hotel: React.FC = () => <group><Caixa s={[3.4, 4, 2.2]} p={[0, 2, -0.6]} m
   {[0, 1, 2].flatMap((j) => [-1.1, 0, 1.1].map((x) => <Caixa key={`${j}${x}`} s={[0.62, 0.62, 0.06]} p={[x, 1.55 + j * 0.9, 0.52]} m={mat("#2A2C36", { em: COR.luz, emi: j === 1 && x === 0 ? 1.5 : 0.25 })} />))}
   <Caixa s={[1, 0.95, 0.08]} p={[0, 0.48, 0.52]} m={mat("#3B2A2A")} /><Caixa s={[1.6, 0.12, 0.7]} p={[0, 1.02, 0.8]} m={mat(COR.vermelho)} /><Placa texto="HOTEL" w={2.6} h={0.7} p={[0, 4.4, 0.3]} /></group>;
 const Parede: React.FC = () => <group><Caixa s={[6, 4.4, 0.3]} p={[0, 2.2, -0.2]} m={mat("#8C8D98")} /><Caixa s={[6.1, 0.3, 0.42]} p={[0, 0.15, -0.16]} m={mat("#F4F4F6")} />
-  {[-1.85, 0, 1.85].map((x, i) => <Ap key={x} at={em("c13", /^colar/) + i * 0.16} p={[x, 2.5, 0]}><group rotation={[0, 0, (i - 1) * -0.05]}><Folha w={1.6} />{[-0.6, 0.6].map((k) => <Caixa key={k} s={[0.34, 0.14, 0.02]} p={[k, 1.08, 0.04]} r={[0, 0, k]} m={mat(COR.vermelho)} canto={0.005} />)}</group></Ap>)}</group>;
+  {(["a4-1", "a4-2"] as const).map((n, i) => <Ap key={n} at={em("c13", /^colar/) + i * 0.2} p={[i ? 1.42 : -1.42, 2.4, 0]}><group rotation={[0, 0, i ? -0.03 : 0.03]}><Pagina n={n} w={2.6} />{[-1.05, 1.05].map((k) => <Caixa key={k} s={[0.5, 0.18, 0.02]} p={[k, 1.78, 0.05]} r={[0, 0, k * 0.6]} m={mat(COR.vermelho)} canto={0.005} />)}</group></Ap>)}</group>;
 
 const DEG = 1.75, dx = (i: number) => -2.62 + i * DEG, dh = (i: number) => 0.7 + i * 0.75;
 const Q = 0.2; // topo da calçada
@@ -145,10 +146,9 @@ const Cenario: React.FC<{ id: string }> = ({ id }) => {
     {id === "c11" && <>
       <Ap at={S.c11.ini} p={[0, 0, 0]}>{(() => { const a = f(em("c11", /^Material/)), t = sp(fr, a, 14, 120); return <><group position={[-1.5, 2.3 - t * 0.95, 0.4]} rotation={[-t * 1.1, 0.25, t * 0.35]}><Livro titulo={"MATERIAL\nANTIGO"} cor="#55565F" txt="#A7A7AD" w={2.1} /></group>
         <group position={[1.4, 2.5 + Math.sin(fr / 14) * 0.06, 0.6]} rotation={[0, -0.25, 0]}><Livro titulo={"ATUALI-\nZADO\nEC 142"} w={2.3} />{t > 0.5 && <Marca ok p={[0.8, 1.5, 0.5]} e={0.8} />}</group></>; })()}</Ap></>}
-    {id === "c12" && <><Ap at={S.c12.ini} p={[0, 3.1, 0.5]} flutua={0.08} gira={0.35}><Folha w={3.1} /></Ap><Ap at={em("c12", /^Emenda/) - 0.1} p={[1.7, 1.2, 1.3]}><Marca ok e={1} /></Ap></>}
     {id === "c13" && (() => { const t = fr / 30, h = em("c13", /^hotel/) - 0.25, w = em("c13", /^imprimir/) - 0.3; return <>
-      {t < h && <><group position={[interpolate(t, [S.c13.ini, h], [-4, 1.2]), 0, -PASSO / 2 + 0.75]} scale={1.3}><Onibus /></group><Ap at={em("c13", /^revisar/)} p={[1.9, 1.9, 1.8]} flutua={0.08} gira={0.3}><group scale={0.95}><Telefone /></group></Ap></>}
-      {t >= h && t < w && <><Ap at={h} p={[-0.9, Q, 0]}><Hotel /></Ap><Ap at={h + 0.2} p={[2.2, 2.4, 1.2]} flutua={0.08} gira={0.3}><Telefone /></Ap></>}
+      {t < h && <><group position={[interpolate(t, [S.c13.ini, h], [-4, 1.2]), 0, -PASSO / 2 + 0.75]} scale={1.3}><Onibus /></group><Ap at={em("c13", /^revisar/)} p={[1.75, 2.3, 2]} flutua={0.08} gira={0.22}><Telefone /></Ap></>}
+      {t >= h && t < w && <><Ap at={h} p={[-1.4, Q, 0]}><Hotel /></Ap><Ap at={h + 0.2} p={[1.95, 2.3, 1.8]} flutua={0.08} gira={0.22}><Telefone n="celular-2" /></Ap></>}
       {t >= w && <Ap at={w} p={[0, Q, 0]}><Parede /></Ap>}</>; })()}
     {id === "c14" && <Viatura p={[5.9, 0, interpolate(fr, [f(abre), f(abre + 8)], [8, -9])]} ry={Math.PI / 2} />}
   </>;
@@ -195,7 +195,7 @@ const TITULOS: Record<string, { t: string; size?: number; fonte?: string }> = {
   c9: { t: "Gabarito: *errado*", size: 116, fonte: "EC 142/2026, art. 2º" },
   c10: { t: "A guarda *continua*", size: 116, fonte: "STF: ADPF 995" },
   c11: { t: "Seu material *já mudou?*", size: 112 },
-  c12: { t: "Ficha *Tática*", size: 124, fonte: "EC 142/2026: polícias municipais e guardas" },
+  c12: { t: "Ficha *Tática*", size: 124, fonte: "Página real da plataforma" },
   c13: { t: "Revise *onde estiver*", size: 112, fonte: "PDF para celular e A4 para imprimir" },
 };
 const Final: React.FC = () => {
@@ -211,10 +211,45 @@ const Final: React.FC = () => {
   </>;
 };
 
+/** c12: a ficha real em destaque. Capa com o título circulado; depois, o card "Guarda vira polícia?" da página 3. */
+const FichaReal: React.FC = () => {
+  const fr = useCurrentFrame(), a = f(S.c12.ini), e = f(em("c12", /^Emenda/) - 0.05), v = f(S.c12.ini + 3.95), s = sp(fr, a + 2, 14, 120), m = interpolate(fr, [e, e + 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) }), q = sp(fr, v, 14, 130), W = 860;
+  const moldura: React.CSSProperties = { position: "absolute", left: 70, width: W, overflow: "hidden", borderRadius: 26, border: `5px solid ${C.red}`, boxShadow: "0 30px 90px #000, 0 0 70px rgba(227,25,43,.45)" };
+  return <><AbsoluteFill style={{ background: "rgba(14,14,17,.5)" }} /><AbsoluteFill style={{ perspective: 1600 }}>
+    <div style={{ ...moldura, top: 480, height: 915, opacity: s * (1 - q), transform: `translateY(${(1 - s) * 500}px) translateX(${-q * 500}px) rotateY(${(1 - s) * 30 - 3 + (fr - a) * 0.03}deg) scale(${1 + (fr - a) * 0.0004})` }}>
+      <Img src={pag("celular-1")} style={{ width: W, display: "block" }} />
+      <svg width={W} height={915} style={{ position: "absolute", inset: 0 }}><rect x={20} y={278} width={800} height={208} rx={24} fill="none" stroke={C.red} strokeWidth={9} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - m} opacity={m > 0 ? 1 : 0} /></svg>
+    </div>
+    {fr >= v && <div style={{ ...moldura, top: 640, height: 516, opacity: q, transform: `translateX(${(1 - q) * 600}px) rotateY(${(1 - q) * -30 + 2}deg) scale(${1 + (fr - v) * 0.0006})` }}><Img src={pag("celular-3")} style={{ width: W, display: "block", marginTop: -500 }} /></div>}
+  </AbsoluteFill></>;
+};
+
+/** Emojis que entram com mola na palavra: [emoji, instante, x, y, tamanho]. */
+const EMOJIS: Record<string, [string, number, number, number, number?][]> = {
+  c1: [["👮", 0.1, 800, 560], ["🤔", em("c1", /^vira/), 800, 1270]],
+  c2: [["⚖️", em("c2", /^STF/), 100, 560], ["😮", em("c2", /^mudou/), 800, 560]],
+  c3: [["👍", em("c3", /^pode/), 90, 1230], ["🙅", em("c3", /^obrigado/) - 0.2, 820, 1230]],
+  c4: [["💰", em("c4", /^receita/) - 0.2, 780, 1180]],
+  c5: [["📚", em("c5", /^cumprir/), 790, 620]],
+  c6: [["🎓", em("c6", /^formação/), 90, 620], ["🤝", em("c6", /^pactuar/), 800, 620]],
+  c7: [["🏅", em("c7", /^acreditação/), 820, 580], ["🧐", em("c7", /^projetos/) - 0.4, 820, 1230]],
+  c8: [["🤔", S.c8.ini + 0.2, 830, 520], ["⏰", em("c8", /^automaticamente/) + 0.75, 850, 1070]],
+  c9: [["❌", S.c9.ini + 0.15, 830, 560], ["📝", em("c9", /^concurso/) - 0.3, 90, 560]],
+  c10: [["💪", S.c10.ini + 0.3, 830, 580]],
+  c11: [["😱", em("c11", /^Material/), 90, 1240], ["✅", em("c11", /^acompanhe/), 820, 1240]],
+  c12: [["👀", S.c12.ini + 0.3, 840, 400], ["🎯", S.c12.ini + 4.3, 840, 560]],
+  c13: [["🚌", em("c13", /^ônibus/) - 0.1, 90, 640], ["🏨", em("c13", /^hotel/) - 0.1, 740, 600], ["🖨️", em("c13", /^imprimir/) - 0.1, 420, 575]],
+  c14: [["🎁", em("c14", /^3 dias/) + 0.3, 800, 560, 170]],
+};
+const Emojis: React.FC<{ id: string }> = ({ id }) => {
+  const fr = useCurrentFrame(), l = (EMOJIS[id] ?? []).filter((e) => fr >= f(e[1])), v = id === "c13" || id === "c12" ? l.slice(-1) : l;
+  return <>{v.map(([e, at, x, y, t = 130]) => { const k = fr - f(at), s = sp(fr, f(at), 9, 190); return <div key={e} style={{ position: "absolute", left: x, top: y, fontSize: t, lineHeight: 1, transform: `translateY(${Math.sin(k / 11) * 8}px) rotate(${Math.sin(k / (e === "⏰" ? 1.6 : 9)) * (e === "⏰" ? 6 : 8)}deg) scale(${s})`, filter: "drop-shadow(0 10px 22px rgba(0,0,0,.7))" }}>{e}</div>; })}</>;
+};
+
 /** Espera a Inter carregar antes de desenhar as placas (textura em canvas não se atualiza sozinha). */
 const useFonte = () => {
   const [ok, setOk] = useState(false); const [h] = useState(() => delayRender("fonte das placas 3D"));
-  useEffect(() => { document.fonts.load("900 100px Inter", "AÇÃO").then(() => { setOk(true); continueRender(h); }).catch((e) => cancelRender(e)); }, [h]);
+  useEffect(() => { Promise.all([document.fonts.load("900 100px Inter", "AÇÃO"), carregarPags()]).then(() => { setOk(true); continueRender(h); }).catch((e) => cancelRender(e)); }, [h]);
   return ok;
 };
 const Palco: React.FC<{ children: React.ReactNode }> = ({ children }) => <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.4, far: 160 }} gl={{ antialias: true }}>
@@ -228,9 +263,11 @@ export const PoliciaMunicipal3D: React.FC = () => {
     {ok && <Palco><Camera /><Cenario id={cena} /></Palco>}
     <AbsoluteFill style={{ background: "linear-gradient(rgba(14,14,17,.96) 8%, rgba(14,14,17,.8) 24%, transparent 37%, transparent 68%, rgba(14,14,17,.7) 84%)" }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 10, background: C.red }} />
+    {cena === "c12" && <FichaReal />}
     {T && <div style={{ position: "absolute", left: 60, right: 140, top: 225 }}><Titulo t={T.t} size={T.size} at={cena === "c1" ? -20 : f(S[cena].ini)} center={false} />{T.fonte && <Pilula at={S[cena].ini + 0.25}>{T.fonte}</Pilula>}</div>}
     {cena === "c8" && fr >= conta && <div style={{ position: "absolute", left: 60, width: 880, top: 1460, height: 24, borderRadius: 11, background: "rgba(255,255,255,.18)", overflow: "hidden" }}><div style={{ width: `${Math.max(0, rest) * 100}%`, height: "100%", background: C.red }} /></div>}
     {cena === "c14" && <Final />}
+    <Emojis id={cena} />
     <Handle />
     <Legenda N={N} tl={TL} y={1470} />
     {TL.map((c) => <Voz key={c.id} N={N} id={c.id} at={c.fala} />)}
@@ -243,7 +280,7 @@ export const PoliciaMunicipal3D: React.FC = () => {
     <Sfx nome="erro.mp3" at={em("c3", /^obrigado/) - 0.2} vol={0.22} />
     {[em("c4", /^consegue/), em("c5", /^cumprir/), em("c6", /^formação/), em("c6", /^pactuar/)].map((t, i) => <Sfx key={i} nome="pop.mp3" at={t} vol={0.4} />)}
     <Sfx nome="carimbo.mp3" at={em("c7", /^acreditação/)} vol={0.35} />
-    <Sfx nome="tictac.mp3" at={em("c8", /^automaticamente/) + 0.75} vol={0.35} dur={Math.max(10, f(S.c9.ini) - conta)} />
+    <Sfx nome="relogio.wav" at={em("c8", /^automaticamente/) + 0.75} vol={0.3} dur={Math.max(10, f(S.c9.ini) - conta)} />
     <Sfx nome="ding.mp3" at={S.c9.ini + 0.15} vol={0.4} dur={40} />
     <Sfx nome="sirene.mp3" at={S.c10.ini} vol={0.1} dur={f(S.c10.dur)} />
     <Sfx nome="impacto.mp3" at={em("c14", /^3 dias/)} vol={0.35} />

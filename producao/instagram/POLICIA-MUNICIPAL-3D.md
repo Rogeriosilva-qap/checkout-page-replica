@@ -1,6 +1,6 @@
 # Reel 3D "Nem toda GCM vira Polícia Municipal"
 
-- `out/promo/reel-policia-municipal-3d.mp4` (73 s) · `-whatsapp.mp4` (capa no primeiro 0,7 s) · `-capa.png`
+- `out/promo/reel-policia-municipal-3d.mp4` (75 s) · `-whatsapp.mp4` (capa no primeiro 0,7 s) · `-capa.png`
 - Cidade em 3D reutilizável: `src/tres/maquete.tsx`. Render exige `--gl=swangle`.
 
 ## Fontes (conferidas em 26/12/2026)
