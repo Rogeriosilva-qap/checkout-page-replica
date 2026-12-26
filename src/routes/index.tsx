@@ -5,6 +5,7 @@ import { CONFIG, getPriceAnchor, getPurchaseFaq } from "@/config";
 import { Button } from "@/components/ui/button";
 import { VisitorForms, SimuladosSignup } from "@/components/visitor-forms";
 import { KitNotice } from "@/components/kit-notice";
+import { PorQueFunciona } from "@/components/por-que-funciona";
 import logo from "@/assets/logo-operacao-aprovacao.png.asset.json";
 import capa from "@/assets/capa-ebook.jpg.asset.json";
 import pag14 from "@/assets/pagina-14.jpg.asset.json";
@@ -764,16 +765,18 @@ function Index() {
             </div>
             <h3 className="fit-sub">Quem publica</h3>
             <p className="narrow">
-              O e-book é publicado pela Operação Aprovação, Estudos para Segurança Pública, e divulgado por Silvaa+ no
+              O e-book é publicado pela Operação Aprovação, Estudos para Segurança Pública, com perfil oficial no
               TikTok (
-              <a href="https://www.tiktok.com/@r_silvaa19" rel="noopener">
-                @r_silvaa19
+              <a href="https://www.tiktok.com/@operacaoaprovacaooficial" rel="noopener">
+                @operacaoaprovacaooficial
               </a>
               ). É um material educacional independente, sem vínculo com corporações policiais, bancas organizadoras ou
               as empresas de IA citadas como exemplo.
             </p>
           </div>
         </section>
+
+        <PorQueFunciona />
 
         <section className="bonus" aria-labelledby="t-bonus">
           <div className="wrap">
@@ -963,9 +966,9 @@ function Index() {
           </p>
           <p>CNPJ 70.147.280/0001-40</p>
           <p>
-            Divulgação: Silvaa+ no TikTok,{" "}
-            <a href="https://www.tiktok.com/@r_silvaa19" rel="noopener">
-              @r_silvaa19
+            TikTok oficial:{" "}
+            <a href="https://www.tiktok.com/@operacaoaprovacaooficial" rel="noopener">
+              @operacaoaprovacaooficial
             </a>
             .
           </p>

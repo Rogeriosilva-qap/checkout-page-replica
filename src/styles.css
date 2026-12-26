@@ -968,3 +968,21 @@ body:has(.legal){background:var(--fundo,#fbfaf7);padding-bottom:0}
 .grupos .gr-foot{color:var(--g-mu);font-size:12.5px;line-height:1.6;margin-top:28px}
 .grupos .gr-foot a{color:var(--g-mu);text-decoration:underline}
 @media (max-width:380px){.grupos .gr-btn{padding:9px 10px;font-size:13px}.grupos .gr-ico{width:52px;height:52px}}
+
+/* por que funciona (ciência da aprendizagem) */
+.ciencia{background:var(--mist)}
+.ciencia-grid{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}
+.ciencia-grid li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:16px}
+.ciencia-grid h3{margin:0 0 .3em}
+.ciencia-grid p{margin:0;color:var(--muted)}
+.ciencia-grid small{display:block;margin-top:10px;font-family:var(--head);font-weight:600;font-size:.8rem;color:var(--red-text)}
+@media (min-width:700px){.ciencia-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.ciencia-grid{grid-template-columns:1fr 1fr 1fr}}
+.ciencia-como{background:#fff;border:1px solid var(--line)}
+.ciencia-como h3{margin-bottom:.4em}
+.ciencia-como ul{list-style:disc}
+.ciencia-refs{margin:18px 0 12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 16px}
+.ciencia-refs summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:var(--head);font-weight:600;color:var(--red-text)}
+.ciencia-refs ol{margin:4px 0 16px;padding-left:1.2em;font-size:.92rem;color:var(--muted)}
+.ciencia-refs li{margin:.5em 0;overflow-wrap:anywhere}
+.ciencia-refs a{display:inline-flex;align-items:center;min-height:44px}
