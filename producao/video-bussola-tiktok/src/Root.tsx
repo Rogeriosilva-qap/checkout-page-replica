@@ -34,6 +34,7 @@ import { CapaOrdem, OrdemDeEstudo, TOTAL_ORDEM } from "./promo/OrdemDeEstudo";
 import { CapaVirada2027, TOTAL_VIRADA, Virada2027Video } from "./promo/Virada2027";
 import { CapaJurisPMGO, JurisPMGOVideo, TOTAL_JURIS_PMGO } from "./promo/JurisPMGO";
 import { StoryPat1, StoryPat2, StoryPat3, StoryPat4 } from "./quiz/StoriesPatrimonio";
+import { StoryOrdem1, StoryOrdem2, StoryOrdem3, StoryTiro1, StoryTiro2 } from "./stories/StoriesAuto";
 import { CapaQuizPatrimonio, QuizPatrimonioVideo, TOTAL_QUIZ_PATRIMONIO } from "./quiz/QuizPatrimonio";
 import { CapaQuizConstDificil, QuizConstDificilVideo, TOTAL_QUIZ_CONST_DIFICIL } from "./quiz/QuizConstDificil";
 import { CapaQuizPenalDificil, QuizPenalDificilVideo, TOTAL_QUIZ_PENAL_DIFICIL } from "./quiz/QuizPenalDificil";
@@ -138,6 +139,11 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaVirada2027" component={CapaVirada2027} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="JurisPMGO" component={JurisPMGOVideo} durationInFrames={TOTAL_JURIS_PMGO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaJurisPMGO" component={CapaJurisPMGO} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryTiro1" component={StoryTiro1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryTiro2" component={StoryTiro2} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryOrdem1" component={StoryOrdem1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryOrdem2" component={StoryOrdem2} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryOrdem3" component={StoryOrdem3} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryPat1" component={StoryPat1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryPat2" component={StoryPat2} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryPat3" component={StoryPat3} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
