@@ -23,7 +23,9 @@ const Fundo: React.FC<{ children: React.ReactNode }> = ({ children }) => (
     <AbsoluteFill style={{ backgroundImage: `linear-gradient(${C.grid} 2px, transparent 2px), linear-gradient(90deg, ${C.grid} 2px, transparent 2px)`, backgroundSize: "60px 60px" }} />
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 42%, ${C.glow} 0%, rgba(14,14,17,0) 62%)` }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 10, background: C.red }} />
-    {children}
+    <AbsoluteFill style={{ display: "flex", flexDirection: "column", justifyContent: "center", padding: "300px 80px 400px" }}>
+      {children}
+    </AbsoluteFill>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1512, display: "flex", justifyContent: "center", alignItems: "center", gap: 14 }}>
       <Selo size={54} />
       <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 27, color: C.gray }}>{HANDLE}</div>
@@ -41,14 +43,14 @@ const Grande: React.FC<{ children: React.ReactNode; size?: number }> = ({ childr
   <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 0.98, letterSpacing: -3, textTransform: "uppercase", color: "#fff", marginTop: 18 }}>{children}</div>
 );
 /** CTA fechado. Sem figurinha de link, o único caminho é a bio: a seta aponta para cima. */
-const LinkNaBio: React.FC<{ texto?: string; top?: number }> = ({ texto = "Vídeo novo no perfil", top = 1300 }) => (
-  <div style={{ position: "absolute", left: 80, right: 80, top }}>
+const LinkNaBio: React.FC<{ texto?: string }> = ({ texto = "Vídeo novo no perfil" }) => (
+  <div style={{ marginTop: 72 }}>
     <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 46, color: "#fff", marginBottom: 16 }}>{texto}</div>
     <div style={{ display: "inline-block", background: C.red, color: "#fff", fontFamily: FONT, fontWeight: 900, fontSize: 52, padding: "14px 32px", borderRadius: 16 }}>☝ LINK NA BIO</div>
   </div>
 );
 /** Painel de placar, igual ao do Reel, para o story ser reconhecido como a mesma peça. */
-const Placar: React.FC<{ esq: [string, string]; dir: [string, string]; nota: string; top: number }> = ({ esq, dir, nota, top }) => {
+const Placar: React.FC<{ esq: [string, string]; dir: [string, string]; nota: string }> = ({ esq, dir, nota }) => {
   const col = (v: [string, string], ok: boolean) => (
     <div style={{ flex: 1, textAlign: "center" }}>
       <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 28, color: C.gray, textTransform: "uppercase", letterSpacing: 1 }}>{v[0]}</div>
@@ -56,7 +58,7 @@ const Placar: React.FC<{ esq: [string, string]; dir: [string, string]; nota: str
     </div>
   );
   return (
-    <div style={{ position: "absolute", left: 80, right: 80, top }}>
+    <div style={{ marginTop: 44 }}>
       <div style={{ background: C.box, border: `3px solid ${C.red}`, borderRadius: 24, padding: "26px 12px 18px" }}>
         <div style={{ display: "flex", alignItems: "flex-end" }}>
           {col(esq, true)}
@@ -72,7 +74,7 @@ const Placar: React.FC<{ esq: [string, string]; dir: [string, string]; nota: str
 // ── Reel "Tiro ao alvo" ───────────────────────────────────────────────────────
 export const StoryTiro1: React.FC = () => (
   <Fundo>
-    <div style={{ position: "absolute", left: 80, right: 80, top: 330 }}>
+    <div>
       <Tag t="// COMO FAZER QUESTÃO" />
       <Grande size={112}>1.000 questões<br />e ainda <Em>errando?</Em> 🎯</Grande>
       <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 50, lineHeight: 1.18, color: C.gray, marginTop: 34 }}>
@@ -85,7 +87,7 @@ export const StoryTiro1: React.FC = () => (
 
 export const StoryTiro2: React.FC = () => (
   <Fundo>
-    <div style={{ position: "absolute", left: 80, right: 80, top: 300 }}>
+    <div>
       <Tag t="// OS 4 PASSOS" />
       {[
         ["1", "MIRE", "Leia o comando: correta ou INCORRETA?"],
@@ -105,18 +107,18 @@ export const StoryTiro2: React.FC = () => (
         Erro sem causa vira <Em>erro repetido</Em> 📒
       </div>
     </div>
-    <LinkNaBio texto="O vídeo inteiro está no perfil" top={1320} />
+    <LinkNaBio texto="O vídeo inteiro está no perfil" />
   </Fundo>
 );
 
 // ── Reel "A ordem muda tudo" ──────────────────────────────────────────────────
 export const StoryOrdem1: React.FC = () => (
   <Fundo>
-    <div style={{ position: "absolute", left: 80, right: 80, top: 330 }}>
+    <div>
       <Tag t="// GOIÁS E MINAS" />
-      <Grande size={104}>PCGO, PMGO<br />ou PCMG:<br /><Em>qual primeiro?</Em> 🧱</Grande>
+      <Grande size={104}>PCGO, PMGO<br />ou PCMG:<br /><Em>qual primeiro?</Em></Grande>
       <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 48, lineHeight: 1.18, color: C.gray, marginTop: 34 }}>
-        Mesmo tempo de estudo.<br />Resultados diferentes.<br /><span style={{ color: "#fff" }}>A diferença foi a ordem.</span>
+        Mesmo tempo de estudo.<br />Resultados diferentes.<br /><span style={{ color: "#fff" }}>A diferença foi a ordem.</span> 🧱
       </div>
     </div>
     <LinkNaBio />
@@ -125,28 +127,28 @@ export const StoryOrdem1: React.FC = () => (
 
 export const StoryOrdem2: React.FC = () => (
   <Fundo>
-    <div style={{ position: "absolute", left: 80, right: 80, top: 320 }}>
+    <div>
       <Tag t="// MATÉRIAS QUE FALTAM" />
       <Grande size={76}>Para disputar<br />os <Em>três</Em> concursos</Grande>
     </div>
-    <Placar esq={["base PC de Goiás", "6"]} dir={["base PM de Goiás", "8"]} nota="matérias diferentes · editais GO 2022 e MG 2024" top={700} />
-    <div style={{ position: "absolute", left: 80, right: 80, top: 1140, fontFamily: FONT, fontWeight: 800, fontSize: 42, lineHeight: 1.2, color: C.gray }}>
+    <Placar esq={["base PC de Goiás", "6"]} dir={["base PM de Goiás", "8"]} nota="matérias diferentes · editais GO 2022 e MG 2024" />
+    <div style={{ marginTop: 44, fontFamily: FONT, fontWeight: 800, fontSize: 42, lineHeight: 1.2, color: C.gray }}>
       Quem começa pela <span style={{ color: "#fff" }}>Civil</span> desce para a Militar sem recomeçar nada.
     </div>
-    <LinkNaBio texto="A conta inteira está no vídeo" top={1300} />
+    <LinkNaBio texto="A conta inteira está no vídeo" />
   </Fundo>
 );
 
 export const StoryOrdem3: React.FC = () => (
   <Fundo>
-    <div style={{ position: "absolute", left: 80, right: 80, top: 320 }}>
+    <div>
       <Tag t="// NÃO É SÓ QUANTIDADE" />
       <Grande size={76}>Tópicos de <Em>edital</Em> ⛏️</Grande>
     </div>
-    <Placar esq={["PC de Goiás", "265"]} dir={["PM de Goiás", "162"]} nota="em Direito Penal, 33 contra 22" top={700} />
-    <div style={{ position: "absolute", left: 80, right: 80, top: 1140, fontFamily: FONT, fontWeight: 800, fontSize: 42, lineHeight: 1.2, color: C.gray }}>
+    <Placar esq={["PC de Goiás", "265"]} dir={["PM de Goiás", "162"]} nota="em Direito Penal, 33 contra 22" />
+    <div style={{ marginTop: 44, fontFamily: FONT, fontWeight: 800, fontSize: 42, lineHeight: 1.2, color: C.gray }}>
       Quem estuda no nível da Civil responde a questão da Militar. <span style={{ color: "#fff" }}>O contrário deixa buraco.</span>
     </div>
-    <LinkNaBio texto="3 dias grátis, sem cartão" top={1300} />
+    <LinkNaBio texto="3 dias grátis, sem cartão" />
   </Fundo>
 );
