@@ -52,8 +52,10 @@ que vazaria em log de servidor.
 Três incertezas que a documentação da Meta deixava em aberto, agora medidas:
 
 - **Cota é 100, não 50.** `config.quota_total = 100`, janela de 86400 s.
-- **Story NÃO consome a cota.** `quota_usage` continuou `0` depois de publicar.
-  Ou seja, postar story pela API não rouba espaço dos Reels e posts de feed feitos à mão.
+- **Story consome a cota, mas o contador atrasa.** Lido logo depois de publicar,
+  `quota_usage` ainda marcava `0`; minutos depois, `1`. Não confie na leitura imediata
+  para decidir se publicou. Com 100 por dia e nosso volume, a folga é enorme de qualquer
+  forma — mas o robô confere a cota antes de cada publicação.
 - **A conta como está (profissional) publica story sem problema.** Não foi preciso
   verificar se era Business ou Creator, nem mudar nada no tipo de conta.
 - Imagem 9:16 de 1080x1920 foi aceita sem corte.
