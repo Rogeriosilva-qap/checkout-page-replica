@@ -1,0 +1,41 @@
+# Publica os stories agendados em producao/instagram/stories-fila.json.
+#
+# O agendador do GitHub so dispara a partir da branch principal, por isso este
+# arquivo precisa estar na main. Os horarios do cron sao sempre em UTC; a janela
+# abaixo cobre das 9h as 23h de Brasilia.
+name: Stories automáticos
+
+on:
+  schedule:
+    - cron: "*/15 12-23,0-2 * * *"
+  workflow_dispatch:        # permite disparar na mao pela aba Actions
+
+concurrency:
+  group: stories            # nunca duas rodadas ao mesmo tempo: evita story repetido
+  cancel-in-progress: false
+
+permissions:
+  contents: write           # para gravar o resultado de volta na fila
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publicar o que venceu
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 producao/instagram/publicar_story.py
+
+      - name: Gravar o resultado na fila
+        run: |
+          if git diff --quiet -- producao/instagram/stories-fila.json; then
+            echo "nada mudou na fila"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add producao/instagram/stories-fila.json
+          git commit -m "Stories: resultado da rodada [skip ci]"
+          git push

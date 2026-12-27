@@ -1,0 +1,38 @@
+{
+  "_leia": "Fila dos stories automaticos. Horarios em -03:00 (Brasilia). O robo publica o que venceu e escreve o resultado aqui mesmo, por isso este arquivo e tambem o historico. status: pendente | publicado | falhou | perdido. Para agendar um story novo, acrescente uma entrada com status pendente.",
+  "stories": [
+    {
+      "id": "tiro-1",
+      "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryTiro1.jpg",
+      "publicar_em": "2026-12-27T19:00:00-03:00",
+      "status": "pendente"
+    },
+    {
+      "id": "tiro-2",
+      "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryTiro2.jpg",
+      "publicar_em": "2026-12-27T20:30:00-03:00",
+      "status": "pendente"
+    },
+    {
+      "id": "ordem-2",
+      "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryOrdem2.jpg",
+      "publicar_em": "2026-12-28T19:00:00-03:00",
+      "status": "pendente"
+    },
+    {
+      "id": "ordem-3",
+      "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryOrdem3.jpg",
+      "publicar_em": "2026-12-28T20:30:00-03:00",
+      "status": "pendente"
+    },
+    {
+      "id": "ordem-1",
+      "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryOrdem1.jpg",
+      "publicar_em": "2026-12-26T21:48:00-03:00",
+      "status": "publicado",
+      "media_id": "18135533170947031",
+      "publicado_em": "2026-12-27T00:48:17+00:00",
+      "_nota": "publicado a mao no teste da API"
+    }
+  ]
+}
