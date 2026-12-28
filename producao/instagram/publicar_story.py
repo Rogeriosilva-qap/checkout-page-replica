@@ -14,8 +14,15 @@ from datetime import datetime, timedelta, timezone
 API = "https://graph.facebook.com/v23.0"
 IG = "17841449808465699"          # conta operacaoaprovacaoconcursos; nao e segredo
 FILA = os.path.join(os.path.dirname(__file__), "stories-fila.json")
-ATRASO_MAXIMO = timedelta(hours=2)  # nao publica algo muito vencido: o gancho ja passou
+# O agendador do GitHub e sabidamente irregular: pedimos de 15 em 15 minutos e ele
+# rodou 4 vezes em 24 horas. Por isso o atraso nao pode mais custar o story.
+# Regra: publica a qualquer momento ate as 21h45; passou disso, o story NAO se perde,
+# ele reagenda para o mesmo horario do dia seguinte.
+HORA_LIMITE = 21        # ultima hora aceitavel de publicacao (Brasilia)
+MINUTO_LIMITE = 45
+REAGENDAMENTOS_MAXIMOS = 3
 TENTATIVAS_MAXIMAS = 3
+BR = timezone(timedelta(hours=-3))
 
 def chamar(metodo, caminho, campos=None):
     token = os.environ["IG_TOKEN"]
@@ -92,9 +99,20 @@ def main():
         quando = datetime.fromisoformat(item["publicar_em"])
         if quando > agora:
             continue
-        if agora - quando > ATRASO_MAXIMO:
-            print(f"-> {item['id']}: vencido ha mais de 2h, pulando")
-            item["status"] = "perdido"
+        # Passou da hora limite do dia? Empurra para amanha em vez de perder.
+        local = quando.astimezone(BR)
+        limite = agora.astimezone(BR).replace(hour=HORA_LIMITE, minute=MINUTO_LIMITE,
+                                              second=0, microsecond=0)
+        if agora.astimezone(BR) > limite or agora.astimezone(BR).date() > local.date():
+            n = item.get("reagendamentos", 0) + 1
+            if n > REAGENDAMENTOS_MAXIMOS:
+                print(f"-> {item['id']}: reagendado {REAGENDAMENTOS_MAXIMOS}x sem sair, desistindo")
+                item["status"] = "perdido"
+            else:
+                novo = (local + timedelta(days=1)).isoformat(timespec="seconds")
+                print(f"-> {item['id']}: fora da janela, reagendado para {novo}")
+                item["publicar_em"] = novo
+                item["reagendamentos"] = n
             mudou = True
             continue
 

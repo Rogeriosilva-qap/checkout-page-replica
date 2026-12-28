@@ -6,8 +6,11 @@
 name: Stories automáticos
 
 on:
+  push:
+    branches: [main]      # qualquer commit na main tambem dispara uma rodada
+    paths: ["producao/instagram/stories-fila.json"]
   schedule:
-    - cron: "*/15 12-23,0-2 * * *"
+    - cron: "0,30 12-23,0-1 * * *"
   workflow_dispatch:        # permite disparar na mao pela aba Actions
 
 concurrency:
