@@ -9,7 +9,7 @@ import os, wave
 import numpy as np
 
 SR = 48000
-DUR = 102.9  # casado com a narracao; refazer sempre que uma fala mudar
+DUR = 105.1  # casado com a narracao; refazer sempre que uma fala mudar
 BPM = 92
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 

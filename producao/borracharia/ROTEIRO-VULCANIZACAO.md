@@ -62,7 +62,7 @@ adesão" (alegação de fabricante de material, sem ensaio independente); nem us
 5. Repara nas setas. Elas apontam para o talão. É assim que o manchão dobra junto com o pneu, em vez de descolar na borda.
 6. E não é cola. É vulcanização: calor, tempo e pressão. Três horas na máquina, ligando e desligando sozinha — porque se esquentar demais, a borracha queima em vez de curar.
 7. Antes de tudo isso, mede. O tamanho do corte é que decide qual manchão entra. É tabela do fabricante, não é olhômetro.
-8. E quando não dá, a gente fala que não dá. Corte que pega o aço da banda e avaria no talão: esses a gente condena. Agora, pneu que rodou vazio nem sempre. A gente testa antes. Se a lona arrebentou, aparecem calombos na lateral. Aí sim, condena.
+8. E quando não dá, a gente fala que não dá. Corte que pega o aço da banda e avaria no talão: esses a gente condena. Agora, pneu que rodou vazio nem sempre. A gente testa antes. Um calombo sozinho a gente recupera: refaz a linhagem. Mas quando rodou murcho e deu vários calombos, aí não dá.
 9. Porque consertar é bom pro seu bolso. Mas ninguém aqui vai arriscar a sua família por um serviço.
 10. Pai e Filhos. Em Crixás desde dois mil e treze.
 
@@ -112,18 +112,31 @@ Mas duas coisas NÃO se ajustam e precisam de mão:
 Ambas desfazem afirmações absolutas demais que eu tinha escrito, e as duas tornam o vídeo
 mais correto e mais útil para quem assiste.
 
-**Rodar vazio não condena sozinho.** Eu havia posto "pneu que rodou vazio" na mesma lista de
-descarte automático que o corte no aço da banda e a avaria no talão. Está errado. Rodar vazio
-é motivo para **inspecionar**, não para condenar: muitos pneus rodam vazios e seguem com a
-carcaça íntegra. O que condena é o **sinal** de que a lona arrebentou, e esse sinal são os
-calombos no flanco — a borracha estufa nos pontos onde os cordonéis romperam. Sem calombo,
-testa e segue; com calombo, condena.
+**Rodar vazio não condena, e calombo também não.** São duas correções encaixadas, e eu errei
+nas duas por generalizar.
 
-Na tela isso virou a diferença entre um ✕ e um "?": os dois primeiros itens continuam com ✕
-vermelho, "rodou vazio" ganha um "?" âmbar com "a gente testa antes", e o ✕ só aparece junto
-com os calombos, que são mostrados em 3D no flanco de um pneu rodando, marcados em vermelho.
-De frente a bolha aponta para a câmera e não quebra a silhueta, então ela precisa da marcação
-e de o pneu estar de três quartos, senão o espectador não acha o que deveria estar vendo.
+Primeiro eu havia posto "pneu que rodou vazio" na mesma lista de descarte automático que o
+corte no aço da banda e a avaria no talão. Rodar vazio é motivo para **inspecionar**: muitos
+pneus rodam vazios e seguem com a carcaça íntegra.
+
+Corrigi para "o que condena é o calombo" — e isso também estava errado, por generalizar de
+novo. **Um calombo sozinho se recupera**, refazendo a linhagem naquele ponto. O que condena é
+o pneu que rodou murcho e estufou em **vários pontos**: aí a lona arrebentou em série e não há
+reparo que devolva a carcaça.
+
+A cena ficou em quatro tempos, e a cor faz o trabalho sem precisar de texto explicativo:
+
+| tempo | marca | o que diz |
+|---|---|---|
+| corte no aço da banda | ✕ vermelho | condena |
+| avaria no talão | ✕ vermelho | condena |
+| rodou vazio | ? âmbar | a gente testa antes |
+| um calombo | círculo **verde** no flanco | dá pra recuperar: refaz a linhagem |
+| vários calombos | três círculos **vermelhos** | aí não dá |
+
+Os calombos são mostrados em 3D no flanco de um pneu rodando. De frente a bolha aponta para a
+câmera e não quebra a silhueta, então ela precisa da marcação colorida e de o pneu estar de
+três quartos, senão o espectador não acha o que deveria estar vendo.
 
 **A máquina importa.** Vulcanizar o manchão não é só aplicar calor: a máquina de remendar
 câmara de ar não dá conta do serviço num pneu. Tem que ser a máquina certa, com o controle

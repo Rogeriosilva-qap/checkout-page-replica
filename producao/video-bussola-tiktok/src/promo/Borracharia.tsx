@@ -114,8 +114,8 @@ const CHAO = -1.80;
 /** Pneu rodando com o achatamento no contato. O achatamento fica parado no chao e a
  *  borracha passa por ele -- que e o que acontece de verdade. */
 const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; marca?: boolean;
-  setas?: number; calombos?: number }> = ({ giro, carga = 1, manchao = false, marca = true,
-  setas = 0, calombos = 0 }) => {
+  setas?: number; calombos?: number; calomboCor?: string }> = ({ giro, carga = 1, manchao = false,
+  marca = true, setas = 0, calombos = 0, calomboCor = K.vermelho }) => {
   const malha = React.useMemo(() => malhaPneuRodando(carga), [carga]);
   const naSuperficie = (th: number, r0: number, y0: number) => pontoNoFlanco(th, carga, 0.44, r0, y0);
   return (
@@ -124,19 +124,19 @@ const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; m
       <group rotation={[0, giro, 0]}><Roda /></group>
       {/* Calombos: quando a lona arrebenta em varios pontos, a borracha do flanco estufa ali.
           E esse o sinal que condena um pneu que rodou vazio, e nao o fato de ter rodado vazio. */}
-      {calombos > 0 ? Array.from({ length: 3 }, (_, k) => {
+      {calombos > 0 ? Array.from({ length: Math.round(calombos) }, (_, k) => {
         const th = giro + 0.9 + k * 1.7;
         const [x, y, z] = naSuperficie(th, 1.60 + (k % 2) * 0.11, 0.637);
         return (
           <group key={k} position={[x, y, z]}>
-            <mesh scale={[1, 1, 0.6 * calombos]}>
+            <mesh scale={[1, 1, 0.6]}>
               <sphereGeometry args={[0.24 + (k % 2) * 0.05, 20, 14]} />
               <meshStandardMaterial color="#4A4A56" roughness={0.88} />
             </mesh>
             <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.02, 0]}>
               <ringGeometry args={[0.30 + (k % 2) * 0.05, 0.345 + (k % 2) * 0.05, 28]} />
-              <meshStandardMaterial color={K.vermelho} emissive={K.vermelho}
-                emissiveIntensity={1.3 * calombos} side={2} transparent opacity={calombos} />
+              <meshStandardMaterial color={calomboCor} emissive={calomboCor}
+                emissiveIntensity={1.3} side={2} />
             </mesh>
           </group>
         );
@@ -470,26 +470,30 @@ const C7: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- cena 8
-/** O que condena. Rodar vazio NAO condena sozinho: condena o sinal de que a lona
- *  arrebentou, que sao os calombos no flanco. O cliente corrigiu isso em 28/12. */
+/** O que condena, em quatro tempos. Rodar vazio NAO condena sozinho, e calombo tambem nao:
+ *  um calombo so se recupera, refazendo a linhagem. O que condena e o pneu que rodou murcho
+ *  e estufou em varios pontos. O cliente corrigiu as duas coisas em 28/12. */
 const C8: React.FC = () => {
   const f = useCurrentFrame();
   const aAco = naPalavra("cena-08", "aco", -0.5);
   const aTalao = naPalavra("cena-08", "talao", -0.5);
   const aVazio = naPalavra("cena-08", "vazio", -1.2);
-  const aCalombo = naPalavra("cena-08", "calombos", -1.6);
+  const aUm = naPalavra("cena-08", "sozinho", -1.1);
+  const aVarios = naPalavra("cena-08", "varios", -1.5);
 
   const itens: [number, string, string][] = [
     [aAco, "Corte que pega", "o aço da banda"],
     [aTalao, "Avaria", "no talão"],
   ];
+  const noPneu = f >= aUm;
   return (
     <Fundo>
-      {f >= aCalombo ? (
+      {noPneu ? (
         <Palco cam={[0, -0.10, 11.4]}>
           <group rotation={[0, 0.5, 0]}>
             <PneuRodando giro={f * 0.045} marca={false}
-              calombos={ease(f, aCalombo, aCalombo + 30, 0, 1)} />
+              calombos={f >= aVarios ? 3 : 1}
+              calomboCor={f >= aVarios ? K.vermelho : K.verde} />
           </group>
           <Chao />
         </Palco>
@@ -514,7 +518,7 @@ const C8: React.FC = () => {
       ) : null}
 
       {/* rodou vazio nao e um X: e um ponto de interrogacao, que o teste responde */}
-      {f >= aVazio && f < aCalombo ? (
+      {f >= aVazio && f < aUm ? (
         <div style={{ position: "absolute", left: 80, right: 80, top: 760,
           opacity: ease(f, aVazio, aVazio + 18, 0, 1) }}>
           <div style={{ display: "flex", alignItems: "center", gap: 28 }}>
@@ -530,13 +534,26 @@ const C8: React.FC = () => {
         </div>
       ) : null}
 
-      {f >= aCalombo ? (
-        <div style={{ position: "absolute", left: 80, right: 80, top: 1290,
-          opacity: ease(f, aCalombo + 10, aCalombo + 34, 0, 1) }}>
-          <Etiqueta cor={K.vermelho}>a lona arrebentou</Etiqueta>
+      {/* um calombo so: tem conserto */}
+      {f >= aUm && f < aVarios ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1270,
+          opacity: ease(f, aUm + 8, aUm + 30, 0, 1) }}>
+          <Etiqueta cor={K.verde}>um calombo só</Etiqueta>
           <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: K.branco, marginTop: 16,
             letterSpacing: -2.4, lineHeight: 1.02 }}>
-            CALOMBO NA LATERAL:<br /><span style={{ color: K.vermelho }}>AÍ CONDENA.</span>
+            <span style={{ color: K.verde }}>DÁ PRA RECUPERAR:</span><br />REFAZ A LINHAGEM
+          </div>
+        </div>
+      ) : null}
+
+      {/* varios calombos: a carcaca arrebentou em varios pontos */}
+      {f >= aVarios ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1270,
+          opacity: ease(f, aVarios + 8, aVarios + 30, 0, 1) }}>
+          <Etiqueta cor={K.vermelho}>rodou murcho e estufou em vários pontos</Etiqueta>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: K.branco, marginTop: 16,
+            letterSpacing: -2.4, lineHeight: 1.02 }}>
+            VÁRIOS CALOMBOS:<br /><span style={{ color: K.vermelho }}>AÍ NÃO DÁ.</span>
           </div>
         </div>
       ) : null}

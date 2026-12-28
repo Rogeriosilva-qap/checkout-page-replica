@@ -965,245 +965,290 @@
   },
   "cena-08": {
    "arquivo": "voz-borracharia/cena-08.mp3",
-   "texto": "E quando não dá, a gente fala que não dá. Corte que pega o aço da banda e avaria no talão: esses a gente condena. Agora, pneu que rodou vazio nem sempre. A gente testa antes. Se a lona arrebentou, aparecem calombos na lateral. Aí sim, condena.",
+   "texto": "E quando não dá, a gente fala que não dá. Corte que pega o aço da banda e avaria no talão: esses a gente condena. Agora, pneu que rodou vazio nem sempre. A gente testa antes. Um calombo sozinho a gente recupera: refaz a linhagem. Mas quando rodou murcho e deu vários calombos, aí não dá.",
    "velocidade": 1.03,
-   "duracao": 18.808,
-   "fala_fim": 18.762,
+   "duracao": 21.081,
+   "fala_fim": 21.037,
    "palavras": [
     {
      "text": "E",
      "start": 0.0,
-     "end": 0.151
+     "end": 0.104
     },
     {
      "text": "quando",
-     "start": 0.267,
-     "end": 0.534
+     "start": 0.221,
+     "end": 0.464
     },
     {
      "text": "não",
-     "start": 0.58,
-     "end": 0.72
+     "start": 0.522,
+     "end": 0.65
     },
     {
      "text": "dá,",
-     "start": 0.789,
-     "end": 1.196
+     "start": 0.72,
+     "end": 1.068
     },
     {
      "text": "a",
-     "start": 1.312,
-     "end": 1.37
+     "start": 1.126,
+     "end": 1.207
     },
     {
      "text": "gente",
-     "start": 1.451,
-     "end": 1.637
+     "start": 1.277,
+     "end": 1.463
     },
     {
      "text": "fala",
-     "start": 1.695,
-     "end": 1.927
+     "start": 1.509,
+     "end": 1.73
     },
     {
      "text": "que",
-     "start": 1.974,
-     "end": 2.055
+     "start": 1.788,
+     "end": 1.892
     },
     {
      "text": "não",
-     "start": 2.113,
-     "end": 2.241
+     "start": 1.95,
+     "end": 2.09
     },
     {
      "text": "dá.",
-     "start": 2.287,
-     "end": 2.635
+     "start": 2.148,
+     "end": 2.519
     },
     {
      "text": "Corte",
-     "start": 3.425,
-     "end": 3.831
+     "start": 2.949,
+     "end": 3.495
     },
     {
      "text": "que",
-     "start": 3.889,
-     "end": 3.982
+     "start": 3.564,
+     "end": 3.692
     },
     {
      "text": "pega",
-     "start": 4.052,
-     "end": 4.307
+     "start": 3.773,
+     "end": 4.063
     },
     {
      "text": "o",
-     "start": 4.342,
-     "end": 4.389
+     "start": 4.087,
+     "end": 4.133
     },
     {
      "text": "aço",
-     "start": 4.447,
-     "end": 4.621
+     "start": 4.214,
+     "end": 4.423
     },
     {
      "text": "da",
-     "start": 4.644,
-     "end": 4.748
+     "start": 4.447,
+     "end": 4.551
     },
     {
      "text": "banda",
-     "start": 4.83,
-     "end": 5.236
+     "start": 4.621,
+     "end": 5.004
     },
     {
      "text": "e",
-     "start": 5.294,
-     "end": 5.41
+     "start": 5.062,
+     "end": 5.178
     },
     {
      "text": "avaria",
-     "start": 5.468,
-     "end": 5.898
+     "start": 5.224,
+     "end": 5.631
     },
     {
      "text": "no",
-     "start": 5.944,
-     "end": 6.014
+     "start": 5.666,
+     "end": 5.735
     },
     {
      "text": "talão:",
-     "start": 6.084,
-     "end": 6.629
+     "start": 5.782,
+     "end": 6.223
     },
     {
      "text": "esses",
-     "start": 7.059,
-     "end": 7.419
+     "start": 6.49,
+     "end": 6.873
     },
     {
      "text": "a",
-     "start": 7.488,
-     "end": 7.512
+     "start": 6.943,
+     "end": 6.966
     },
     {
      "text": "gente",
-     "start": 7.558,
-     "end": 7.732
+     "start": 7.024,
+     "end": 7.21
     },
     {
      "text": "condena.",
-     "start": 7.79,
-     "end": 8.336
+     "start": 7.256,
+     "end": 7.872
     },
     {
      "text": "Agora,",
-     "start": 8.649,
-     "end": 9.195
+     "start": 8.545,
+     "end": 9.091
     },
     {
      "text": "pneu",
-     "start": 9.23,
-     "end": 9.509
+     "start": 9.114,
+     "end": 9.52
     },
     {
      "text": "que",
-     "start": 9.567,
-     "end": 9.648
+     "start": 9.578,
+     "end": 9.683
     },
     {
      "text": "rodou",
-     "start": 9.694,
-     "end": 10.019
+     "start": 9.741,
+     "end": 10.124
     },
     {
      "text": "vazio",
-     "start": 10.089,
-     "end": 10.461
+     "start": 10.194,
+     "end": 10.635
     },
     {
      "text": "nem",
-     "start": 10.495,
-     "end": 10.623
+     "start": 10.67,
+     "end": 10.786
     },
     {
      "text": "sempre.",
-     "start": 10.693,
-     "end": 11.227
+     "start": 10.855,
+     "end": 11.389
     },
     {
      "text": "A",
-     "start": 11.807,
-     "end": 11.877
+     "start": 11.587,
+     "end": 11.668
     },
     {
      "text": "gente",
-     "start": 11.993,
-     "end": 12.179
+     "start": 11.784,
+     "end": 11.981
     },
     {
      "text": "testa",
-     "start": 12.237,
-     "end": 12.597
+     "start": 12.051,
+     "end": 12.446
     },
     {
      "text": "antes.",
-     "start": 12.62,
-     "end": 13.293
+     "start": 12.469,
+     "end": 13.061
     },
     {
-     "text": "Se",
-     "start": 13.444,
-     "end": 13.642
+     "text": "Um",
+     "start": 13.212,
+     "end": 13.328
+    },
+    {
+     "text": "calombo",
+     "start": 13.386,
+     "end": 13.758
+    },
+    {
+     "text": "sozinho",
+     "start": 13.816,
+     "end": 14.327
     },
     {
      "text": "a",
-     "start": 13.711,
-     "end": 13.735
+     "start": 14.35,
+     "end": 14.373
     },
     {
-     "text": "lona",
-     "start": 13.793,
-     "end": 14.106
+     "text": "gente",
+     "start": 14.408,
+     "end": 14.582
     },
     {
-     "text": "arrebentou,",
-     "start": 14.153,
-     "end": 15.0
+     "text": "recupera:",
+     "start": 14.605,
+     "end": 15.348
     },
     {
-     "text": "aparecem",
-     "start": 15.07,
-     "end": 15.592
+     "text": "refaz",
+     "start": 15.464,
+     "end": 15.894
     },
     {
-     "text": "calombos",
-     "start": 15.639,
-     "end": 16.149
+     "text": "a",
+     "start": 15.952,
+     "end": 15.975
     },
     {
-     "text": "na",
-     "start": 16.208,
-     "end": 16.289
+     "text": "linhagem.",
+     "start": 15.999,
+     "end": 16.533
     },
     {
-     "text": "lateral.",
-     "start": 16.335,
-     "end": 16.893
+     "text": "Mas",
+     "start": 17.322,
+     "end": 17.519
     },
     {
-     "text": "Aí",
-     "start": 17.09,
-     "end": 17.38
+     "text": "quando",
+     "start": 17.601,
+     "end": 17.845
     },
     {
-     "text": "sim,",
-     "start": 17.461,
-     "end": 17.868
+     "text": "rodou",
+     "start": 17.891,
+     "end": 18.228
     },
     {
-     "text": "condena.",
-     "start": 17.926,
-     "end": 18.762
+     "text": "murcho",
+     "start": 18.286,
+     "end": 18.68
+    },
+    {
+     "text": "e",
+     "start": 18.704,
+     "end": 18.727
+    },
+    {
+     "text": "deu",
+     "start": 18.785,
+     "end": 18.936
+    },
+    {
+     "text": "vários",
+     "start": 19.017,
+     "end": 19.296
+    },
+    {
+     "text": "calombos,",
+     "start": 19.354,
+     "end": 20.132
+    },
+    {
+     "text": "aí",
+     "start": 20.201,
+     "end": 20.317
+    },
+    {
+     "text": "não",
+     "start": 20.364,
+     "end": 20.468
+    },
+    {
+     "text": "dá.",
+     "start": 20.526,
+     "end": 21.037
     }
    ]
   },
