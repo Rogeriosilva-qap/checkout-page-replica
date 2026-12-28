@@ -1,0 +1,1185 @@
+{
+ "cenas": {
+  "cena-01": {
+   "arquivo": "voz-borracharia/cena-01.mp3",
+   "texto": "Esse pneu aqui ia pro lixo.",
+   "velocidade": 1.03,
+   "duracao": 1.698,
+   "fala_fim": 1.672,
+   "palavras": [
+    {
+     "text": "Esse",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "pneu",
+     "start": 0.279,
+     "end": 0.546
+    },
+    {
+     "text": "aqui",
+     "start": 0.592,
+     "end": 0.731
+    },
+    {
+     "text": "ia",
+     "start": 0.755,
+     "end": 0.824
+    },
+    {
+     "text": "pro",
+     "start": 0.859,
+     "end": 0.975
+    },
+    {
+     "text": "lixo.",
+     "start": 1.022,
+     "end": 1.672
+    }
+   ]
+  },
+  "cena-02": {
+   "arquivo": "voz-borracharia/cena-02.mp3",
+   "texto": "Um aro vinte de Ranger não é barato. A gente podia vender um novo e ganhar mais. Mas dava pra consertar.",
+   "velocidade": 1.03,
+   "duracao": 7.131,
+   "fala_fim": 7.105,
+   "palavras": [
+    {
+     "text": "Um",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "aro",
+     "start": 0.232,
+     "end": 0.395
+    },
+    {
+     "text": "vinte",
+     "start": 0.441,
+     "end": 0.731
+    },
+    {
+     "text": "de",
+     "start": 0.789,
+     "end": 0.871
+    },
+    {
+     "text": "Ranger",
+     "start": 0.929,
+     "end": 1.289
+    },
+    {
+     "text": "não",
+     "start": 1.347,
+     "end": 1.463
+    },
+    {
+     "text": "é",
+     "start": 1.509,
+     "end": 1.533
+    },
+    {
+     "text": "barato.",
+     "start": 1.579,
+     "end": 2.125
+    },
+    {
+     "text": "A",
+     "start": 2.624,
+     "end": 2.705
+    },
+    {
+     "text": "gente",
+     "start": 2.786,
+     "end": 2.949
+    },
+    {
+     "text": "podia",
+     "start": 2.984,
+     "end": 3.262
+    },
+    {
+     "text": "vender",
+     "start": 3.309,
+     "end": 3.622
+    },
+    {
+     "text": "um",
+     "start": 3.704,
+     "end": 3.762
+    },
+    {
+     "text": "novo",
+     "start": 3.808,
+     "end": 4.168
+    },
+    {
+     "text": "e",
+     "start": 4.214,
+     "end": 4.261
+    },
+    {
+     "text": "ganhar",
+     "start": 4.307,
+     "end": 4.551
+    },
+    {
+     "text": "mais.",
+     "start": 4.598,
+     "end": 5.166
+    },
+    {
+     "text": "Mas",
+     "start": 5.399,
+     "end": 5.584
+    },
+    {
+     "text": "dava",
+     "start": 5.642,
+     "end": 5.863
+    },
+    {
+     "text": "pra",
+     "start": 5.909,
+     "end": 6.026
+    },
+    {
+     "text": "consertar.",
+     "start": 6.072,
+     "end": 7.105
+    }
+   ]
+  },
+  "cena-03": {
+   "arquivo": "voz-borracharia/cena-03.mp3",
+   "texto": "O corte foi na lateral. E a lateral é a parte que mais trabalha no pneu: ela não tem cinta de aço como a banda de rodagem. Ela dobra e desdobra a cada volta da roda.",
+   "velocidade": 1.03,
+   "duracao": 11.886,
+   "fala_fim": 11.842,
+   "palavras": [
+    {
+     "text": "O",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "corte",
+     "start": 0.221,
+     "end": 0.557
+    },
+    {
+     "text": "foi",
+     "start": 0.615,
+     "end": 0.731
+    },
+    {
+     "text": "na",
+     "start": 0.755,
+     "end": 0.824
+    },
+    {
+     "text": "lateral.",
+     "start": 0.871,
+     "end": 1.498
+    },
+    {
+     "text": "E",
+     "start": 1.869,
+     "end": 1.985
+    },
+    {
+     "text": "a",
+     "start": 2.067,
+     "end": 2.09
+    },
+    {
+     "text": "lateral",
+     "start": 2.148,
+     "end": 2.682
+    },
+    {
+     "text": "é",
+     "start": 2.798,
+     "end": 2.879
+    },
+    {
+     "text": "a",
+     "start": 2.937,
+     "end": 2.961
+    },
+    {
+     "text": "parte",
+     "start": 3.03,
+     "end": 3.344
+    },
+    {
+     "text": "que",
+     "start": 3.402,
+     "end": 3.483
+    },
+    {
+     "text": "mais",
+     "start": 3.541,
+     "end": 3.75
+    },
+    {
+     "text": "trabalha",
+     "start": 3.773,
+     "end": 4.133
+    },
+    {
+     "text": "no",
+     "start": 4.156,
+     "end": 4.203
+    },
+    {
+     "text": "pneu:",
+     "start": 4.238,
+     "end": 4.76
+    },
+    {
+     "text": "ela",
+     "start": 5.341,
+     "end": 5.55
+    },
+    {
+     "text": "não",
+     "start": 5.596,
+     "end": 5.689
+    },
+    {
+     "text": "tem",
+     "start": 5.724,
+     "end": 5.851
+    },
+    {
+     "text": "cinta",
+     "start": 5.909,
+     "end": 6.2
+    },
+    {
+     "text": "de",
+     "start": 6.246,
+     "end": 6.327
+    },
+    {
+     "text": "aço",
+     "start": 6.409,
+     "end": 6.687
+    },
+    {
+     "text": "como",
+     "start": 6.734,
+     "end": 6.908
+    },
+    {
+     "text": "a",
+     "start": 6.931,
+     "end": 6.954
+    },
+    {
+     "text": "banda",
+     "start": 7.001,
+     "end": 7.221
+    },
+    {
+     "text": "de",
+     "start": 7.256,
+     "end": 7.314
+    },
+    {
+     "text": "rodagem.",
+     "start": 7.361,
+     "end": 7.953
+    },
+    {
+     "text": "Ela",
+     "start": 8.452,
+     "end": 8.696
+    },
+    {
+     "text": "dobra",
+     "start": 8.766,
+     "end": 9.242
+    },
+    {
+     "text": "e",
+     "start": 9.3,
+     "end": 9.369
+    },
+    {
+     "text": "desdobra",
+     "start": 9.427,
+     "end": 10.054
+    },
+    {
+     "text": "a",
+     "start": 10.112,
+     "end": 10.17
+    },
+    {
+     "text": "cada",
+     "start": 10.263,
+     "end": 10.577
+    },
+    {
+     "text": "volta",
+     "start": 10.635,
+     "end": 10.902
+    },
+    {
+     "text": "da",
+     "start": 10.948,
+     "end": 11.018
+    },
+    {
+     "text": "roda.",
+     "start": 11.064,
+     "end": 11.842
+    }
+   ]
+  },
+  "cena-04": {
+   "arquivo": "voz-borracharia/cena-04.mp3",
+   "texto": "Por isso o conserto não é um remendo colado. É um manchão com lona dentro, a mesma linhagem que o pneu tem na carcaça.",
+   "velocidade": 1.03,
+   "duracao": 7.784,
+   "fala_fim": 7.755,
+   "palavras": [
+    {
+     "text": "Por",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "isso",
+     "start": 0.267,
+     "end": 0.43
+    },
+    {
+     "text": "o",
+     "start": 0.453,
+     "end": 0.476
+    },
+    {
+     "text": "conserto",
+     "start": 0.522,
+     "end": 1.057
+    },
+    {
+     "text": "não",
+     "start": 1.103,
+     "end": 1.231
+    },
+    {
+     "text": "é",
+     "start": 1.265,
+     "end": 1.3
+    },
+    {
+     "text": "um",
+     "start": 1.335,
+     "end": 1.382
+    },
+    {
+     "text": "remendo",
+     "start": 1.44,
+     "end": 1.869
+    },
+    {
+     "text": "colado.",
+     "start": 1.927,
+     "end": 2.473
+    },
+    {
+     "text": "É",
+     "start": 2.972,
+     "end": 3.042
+    },
+    {
+     "text": "um",
+     "start": 3.135,
+     "end": 3.193
+    },
+    {
+     "text": "manchão",
+     "start": 3.216,
+     "end": 3.622
+    },
+    {
+     "text": "com",
+     "start": 3.669,
+     "end": 3.796
+    },
+    {
+     "text": "lona",
+     "start": 3.843,
+     "end": 4.087
+    },
+    {
+     "text": "dentro,",
+     "start": 4.133,
+     "end": 4.702
+    },
+    {
+     "text": "a",
+     "start": 4.795,
+     "end": 4.853
+    },
+    {
+     "text": "mesma",
+     "start": 4.923,
+     "end": 5.224
+    },
+    {
+     "text": "linhagem",
+     "start": 5.248,
+     "end": 5.712
+    },
+    {
+     "text": "que",
+     "start": 5.77,
+     "end": 5.84
+    },
+    {
+     "text": "o",
+     "start": 5.875,
+     "end": 5.898
+    },
+    {
+     "text": "pneu",
+     "start": 5.921,
+     "end": 6.2
+    },
+    {
+     "text": "tem",
+     "start": 6.235,
+     "end": 6.327
+    },
+    {
+     "text": "na",
+     "start": 6.351,
+     "end": 6.409
+    },
+    {
+     "text": "carcaça.",
+     "start": 6.455,
+     "end": 7.755
+    }
+   ]
+  },
+  "cena-05": {
+   "arquivo": "voz-borracharia/cena-05.mp3",
+   "texto": "Repara nas setas. Elas apontam para o talão. É assim que o manchão dobra junto com o pneu, em vez de descolar na borda.",
+   "velocidade": 1.03,
+   "duracao": 8.777,
+   "fala_fim": 8.731,
+   "palavras": [
+    {
+     "text": "Repara",
+     "start": 0.0,
+     "end": 0.476
+    },
+    {
+     "text": "nas",
+     "start": 0.522,
+     "end": 0.639
+    },
+    {
+     "text": "setas.",
+     "start": 0.662,
+     "end": 1.358
+    },
+    {
+     "text": "Elas",
+     "start": 1.509,
+     "end": 1.765
+    },
+    {
+     "text": "apontam",
+     "start": 1.823,
+     "end": 2.241
+    },
+    {
+     "text": "para",
+     "start": 2.287,
+     "end": 2.45
+    },
+    {
+     "text": "o",
+     "start": 2.473,
+     "end": 2.496
+    },
+    {
+     "text": "talão.",
+     "start": 2.543,
+     "end": 3.1
+    },
+    {
+     "text": "É",
+     "start": 3.599,
+     "end": 3.68
+    },
+    {
+     "text": "assim",
+     "start": 3.762,
+     "end": 3.971
+    },
+    {
+     "text": "que",
+     "start": 4.017,
+     "end": 4.087
+    },
+    {
+     "text": "o",
+     "start": 4.11,
+     "end": 4.145
+    },
+    {
+     "text": "manchão",
+     "start": 4.18,
+     "end": 4.493
+    },
+    {
+     "text": "dobra",
+     "start": 4.528,
+     "end": 4.841
+    },
+    {
+     "text": "junto",
+     "start": 4.923,
+     "end": 5.271
+    },
+    {
+     "text": "com",
+     "start": 5.317,
+     "end": 5.445
+    },
+    {
+     "text": "o",
+     "start": 5.468,
+     "end": 5.492
+    },
+    {
+     "text": "pneu,",
+     "start": 5.515,
+     "end": 6.037
+    },
+    {
+     "text": "em",
+     "start": 6.269,
+     "end": 6.409
+    },
+    {
+     "text": "vez",
+     "start": 6.467,
+     "end": 6.676
+    },
+    {
+     "text": "de",
+     "start": 6.722,
+     "end": 6.908
+    },
+    {
+     "text": "descolar",
+     "start": 7.082,
+     "end": 7.663
+    },
+    {
+     "text": "na",
+     "start": 7.709,
+     "end": 7.79
+    },
+    {
+     "text": "borda.",
+     "start": 7.837,
+     "end": 8.731
+    }
+   ]
+  },
+  "cena-06": {
+   "arquivo": "voz-borracharia/cena-06.mp3",
+   "texto": "E não é cola. É vulcanização: calor, tempo e pressão. Três horas na máquina, ligando e desligando sozinha, porque se esquentar demais, a borracha queima em vez de curar.",
+   "velocidade": 1.03,
+   "duracao": 13.401,
+   "fala_fim": 13.375,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "não",
+     "start": 0.174,
+     "end": 0.255
+    },
+    {
+     "text": "é",
+     "start": 0.313,
+     "end": 0.337
+    },
+    {
+     "text": "cola.",
+     "start": 0.395,
+     "end": 0.848
+    },
+    {
+     "text": "É",
+     "start": 1.115,
+     "end": 1.173
+    },
+    {
+     "text": "vulcanização:",
+     "start": 1.3,
+     "end": 2.345
+    },
+    {
+     "text": "calor,",
+     "start": 2.717,
+     "end": 3.274
+    },
+    {
+     "text": "tempo",
+     "start": 3.448,
+     "end": 4.005
+    },
+    {
+     "text": "e",
+     "start": 4.052,
+     "end": 4.133
+    },
+    {
+     "text": "pressão.",
+     "start": 4.191,
+     "end": 4.818
+    },
+    {
+     "text": "Três",
+     "start": 5.317,
+     "end": 5.573
+    },
+    {
+     "text": "horas",
+     "start": 5.619,
+     "end": 5.805
+    },
+    {
+     "text": "na",
+     "start": 5.84,
+     "end": 5.898
+    },
+    {
+     "text": "máquina,",
+     "start": 5.956,
+     "end": 6.467
+    },
+    {
+     "text": "ligando",
+     "start": 6.664,
+     "end": 7.256
+    },
+    {
+     "text": "e",
+     "start": 7.338,
+     "end": 7.407
+    },
+    {
+     "text": "desligando",
+     "start": 7.465,
+     "end": 7.964
+    },
+    {
+     "text": "sozinha,",
+     "start": 8.011,
+     "end": 8.696
+    },
+    {
+     "text": "porque",
+     "start": 9.067,
+     "end": 9.334
+    },
+    {
+     "text": "se",
+     "start": 9.392,
+     "end": 9.451
+    },
+    {
+     "text": "esquentar",
+     "start": 9.474,
+     "end": 9.868
+    },
+    {
+     "text": "demais,",
+     "start": 9.915,
+     "end": 10.6
+    },
+    {
+     "text": "a",
+     "start": 10.658,
+     "end": 10.716
+    },
+    {
+     "text": "borracha",
+     "start": 10.774,
+     "end": 11.25
+    },
+    {
+     "text": "queima",
+     "start": 11.366,
+     "end": 11.819
+    },
+    {
+     "text": "em",
+     "start": 11.889,
+     "end": 12.005
+    },
+    {
+     "text": "vez",
+     "start": 12.051,
+     "end": 12.167
+    },
+    {
+     "text": "de",
+     "start": 12.202,
+     "end": 12.26
+    },
+    {
+     "text": "curar.",
+     "start": 12.307,
+     "end": 13.375
+    }
+   ]
+  },
+  "cena-07": {
+   "arquivo": "voz-borracharia/cena-07.mp3",
+   "texto": "Antes de tudo isso, mede. O tamanho do corte é que decide qual manchão entra. É tabela do fabricante, não é olhômetro.",
+   "velocidade": 1.03,
+   "duracao": 7.706,
+   "fala_fim": 7.663,
+   "palavras": [
+    {
+     "text": "Antes",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "de",
+     "start": 0.337,
+     "end": 0.383
+    },
+    {
+     "text": "tudo",
+     "start": 0.43,
+     "end": 0.639
+    },
+    {
+     "text": "isso,",
+     "start": 0.72,
+     "end": 0.964
+    },
+    {
+     "text": "mede.",
+     "start": 0.987,
+     "end": 1.416
+    },
+    {
+     "text": "O",
+     "start": 1.788,
+     "end": 1.858
+    },
+    {
+     "text": "tamanho",
+     "start": 1.95,
+     "end": 2.229
+    },
+    {
+     "text": "do",
+     "start": 2.252,
+     "end": 2.322
+    },
+    {
+     "text": "corte",
+     "start": 2.392,
+     "end": 2.717
+    },
+    {
+     "text": "é",
+     "start": 2.752,
+     "end": 2.775
+    },
+    {
+     "text": "que",
+     "start": 2.81,
+     "end": 2.879
+    },
+    {
+     "text": "decide",
+     "start": 2.937,
+     "end": 3.309
+    },
+    {
+     "text": "qual",
+     "start": 3.367,
+     "end": 3.529
+    },
+    {
+     "text": "manchão",
+     "start": 3.564,
+     "end": 3.878
+    },
+    {
+     "text": "entra.",
+     "start": 3.959,
+     "end": 4.342
+    },
+    {
+     "text": "É",
+     "start": 4.609,
+     "end": 4.667
+    },
+    {
+     "text": "tabela",
+     "start": 4.748,
+     "end": 5.074
+    },
+    {
+     "text": "do",
+     "start": 5.108,
+     "end": 5.166
+    },
+    {
+     "text": "fabricante,",
+     "start": 5.213,
+     "end": 6.002
+    },
+    {
+     "text": "não",
+     "start": 6.374,
+     "end": 6.536
+    },
+    {
+     "text": "é",
+     "start": 6.594,
+     "end": 6.641
+    },
+    {
+     "text": "olhômetro.",
+     "start": 6.687,
+     "end": 7.663
+    }
+   ]
+  },
+  "cena-08": {
+   "arquivo": "voz-borracharia/cena-08.mp3",
+   "texto": "E quando não dá, a gente fala que não dá. Corte que pega o aço da banda, avaria no talão, pneu que rodou vazio: esses a gente condena.",
+   "velocidade": 1.03,
+   "duracao": 9.691,
+   "fala_fim": 9.659,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.139
+    },
+    {
+     "text": "quando",
+     "start": 0.232,
+     "end": 0.441
+    },
+    {
+     "text": "não",
+     "start": 0.488,
+     "end": 0.604
+    },
+    {
+     "text": "dá,",
+     "start": 0.662,
+     "end": 0.952
+    },
+    {
+     "text": "a",
+     "start": 1.068,
+     "end": 1.126
+    },
+    {
+     "text": "gente",
+     "start": 1.184,
+     "end": 1.37
+    },
+    {
+     "text": "fala",
+     "start": 1.416,
+     "end": 1.602
+    },
+    {
+     "text": "que",
+     "start": 1.637,
+     "end": 1.707
+    },
+    {
+     "text": "não",
+     "start": 1.753,
+     "end": 1.858
+    },
+    {
+     "text": "dá.",
+     "start": 1.904,
+     "end": 2.218
+    },
+    {
+     "text": "Corte",
+     "start": 2.647,
+     "end": 3.042
+    },
+    {
+     "text": "que",
+     "start": 3.1,
+     "end": 3.17
+    },
+    {
+     "text": "pega",
+     "start": 3.216,
+     "end": 3.483
+    },
+    {
+     "text": "o",
+     "start": 3.529,
+     "end": 3.564
+    },
+    {
+     "text": "aço",
+     "start": 3.622,
+     "end": 3.796
+    },
+    {
+     "text": "da",
+     "start": 3.843,
+     "end": 3.913
+    },
+    {
+     "text": "banda,",
+     "start": 3.959,
+     "end": 4.505
+    },
+    {
+     "text": "avaria",
+     "start": 4.772,
+     "end": 5.213
+    },
+    {
+     "text": "no",
+     "start": 5.248,
+     "end": 5.317
+    },
+    {
+     "text": "talão,",
+     "start": 5.364,
+     "end": 5.933
+    },
+    {
+     "text": "pneu",
+     "start": 6.304,
+     "end": 6.664
+    },
+    {
+     "text": "que",
+     "start": 6.711,
+     "end": 6.78
+    },
+    {
+     "text": "rodou",
+     "start": 6.827,
+     "end": 7.07
+    },
+    {
+     "text": "vazio:",
+     "start": 7.105,
+     "end": 7.651
+    },
+    {
+     "text": "esses",
+     "start": 8.081,
+     "end": 8.348
+    },
+    {
+     "text": "a",
+     "start": 8.406,
+     "end": 8.429
+    },
+    {
+     "text": "gente",
+     "start": 8.464,
+     "end": 8.626
+    },
+    {
+     "text": "condena.",
+     "start": 8.661,
+     "end": 9.659
+    }
+   ]
+  },
+  "cena-09": {
+   "arquivo": "voz-borracharia/cena-09.mp3",
+   "texto": "Porque consertar é bom pro seu bolso. Mas ninguém aqui vai arriscar a sua família por um serviço.",
+   "velocidade": 1.03,
+   "duracao": 6.087,
+   "fala_fim": 6.037,
+   "palavras": [
+    {
+     "text": "Porque",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "consertar",
+     "start": 0.372,
+     "end": 0.952
+    },
+    {
+     "text": "é",
+     "start": 0.998,
+     "end": 1.022
+    },
+    {
+     "text": "bom",
+     "start": 1.068,
+     "end": 1.207
+    },
+    {
+     "text": "pro",
+     "start": 1.254,
+     "end": 1.358
+    },
+    {
+     "text": "seu",
+     "start": 1.393,
+     "end": 1.521
+    },
+    {
+     "text": "bolso.",
+     "start": 1.567,
+     "end": 2.067
+    },
+    {
+     "text": "Mas",
+     "start": 2.74,
+     "end": 2.961
+    },
+    {
+     "text": "ninguém",
+     "start": 3.019,
+     "end": 3.274
+    },
+    {
+     "text": "aqui",
+     "start": 3.32,
+     "end": 3.541
+    },
+    {
+     "text": "vai",
+     "start": 3.599,
+     "end": 3.727
+    },
+    {
+     "text": "arriscar",
+     "start": 3.75,
+     "end": 4.11
+    },
+    {
+     "text": "a",
+     "start": 4.156,
+     "end": 4.18
+    },
+    {
+     "text": "sua",
+     "start": 4.238,
+     "end": 4.377
+    },
+    {
+     "text": "família",
+     "start": 4.423,
+     "end": 4.748
+    },
+    {
+     "text": "por",
+     "start": 4.783,
+     "end": 4.899
+    },
+    {
+     "text": "um",
+     "start": 4.946,
+     "end": 4.992
+    },
+    {
+     "text": "serviço.",
+     "start": 5.039,
+     "end": 6.037
+    }
+   ]
+  },
+  "cena-10": {
+   "arquivo": "voz-borracharia/cena-10.mp3",
+   "texto": "Pai e Filhos. Em Crixás desde dois mil e treze.",
+   "velocidade": 1.03,
+   "duracao": 3.709,
+   "fala_fim": 3.669,
+   "palavras": [
+    {
+     "text": "Pai",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "e",
+     "start": 0.348,
+     "end": 0.395
+    },
+    {
+     "text": "Filhos.",
+     "start": 0.453,
+     "end": 1.091
+    },
+    {
+     "text": "Em",
+     "start": 1.289,
+     "end": 1.416
+    },
+    {
+     "text": "Crixás",
+     "start": 1.44,
+     "end": 1.962
+    },
+    {
+     "text": "desde",
+     "start": 1.997,
+     "end": 2.183
+    },
+    {
+     "text": "dois",
+     "start": 2.229,
+     "end": 2.438
+    },
+    {
+     "text": "mil",
+     "start": 2.496,
+     "end": 2.694
+    },
+    {
+     "text": "e",
+     "start": 2.81,
+     "end": 2.879
+    },
+    {
+     "text": "treze.",
+     "start": 2.937,
+     "end": 3.669
+    }
+   ]
+  }
+ },
+ "voz": "1Wn3G1nT8eJNmevoBjfu"
+}
