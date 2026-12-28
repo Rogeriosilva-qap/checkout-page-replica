@@ -12,9 +12,11 @@
 - Não dizer: "o STF liberou", "precisa de 100 mil habitantes", "precisa de convênio", "nenhuma cidade mudou".
 
 ## Instagram
-Nem toda GCM vira Polícia Municipal. 🚔 E agora a regra está na Constituição.
+Guarda municipal vira polícia municipal? Nem toda. 🚔
 
-A Emenda 142, de dezembro de 2026, diz que o município PODE criar a Polícia Municipal. Não é obrigado. Para isso, precisa:
+A Emenda Constitucional 142, de dezembro de 2026, colocou a polícia municipal na Constituição. Mas quem lê o texto descobre uma palavra que muda tudo: o município **pode** criar. Não é obrigado, e não é automático.
+
+Para criar, a cidade precisa:
 
 1️⃣ Provar que consegue manter a corporação com receita própria
 2️⃣ Cumprir toda a legislação das guardas, se já tiver guarda
@@ -22,24 +24,33 @@ A Emenda 142, de dezembro de 2026, diz que o município PODE criar a Polícia Mu
 4️⃣ Ter pactuado a integração do policiamento
 ➕ Passar por acreditação periódica do conselho estadual de segurança pública
 
-E o guarda já concursado? O cargo só pode ser transformado se a guarda já tiver atendido aos requisitos. O outro caminho é concurso público.
+**E o guarda que já é concursado?** O cargo só pode ser transformado se a guarda já tiver atendido aos requisitos. O outro caminho é concurso público.
 
-📚 Na plataforma já tem Ficha Tática sobre a Emenda 142. Revise no ônibus, na estrada ou no hotel antes da prova. Ou imprima e cole na parede. 3 dias grátis, sem cartão. Link na bio.
+**O que quase ninguém comentou:** a emenda também sujeitou as guardas e as polícias municipais ao controle externo do Ministério Público. Isso é § 8º-B, e é tema de prova.
 
-💬 Na sua cidade é Guarda ou Polícia Municipal? Comenta aqui.
+📚 A Ficha Tática da Emenda 142 já está na plataforma, com a acreditação e o controle do MP explicados do zero. Serve para revisar no ônibus, na estrada, no hotel antes da prova — ou imprimir e colar na parede. 3 dias grátis, sem cartão. Link na bio.
+
+💬 Na sua cidade é guarda municipal ou polícia municipal? Comenta aqui.
 📌 Salva para revisar e manda para um guarda que precisa saber disso.
 
-Fonte: EC 142/2026 (CF, art. 144, § 8º-A). Informações conferidas em 26/12/2026.
+Fonte: EC 142/2026 (CF, art. 144, § 8º-A e § 8º-B). Conferido no texto oficial em 26/12/2026.
 
-#guardamunicipal #policiamunicipal #gcm #concursogcm #concursopolicial
+#guardamunicipal #policiamunicipal #gcm #concursogcm #emenda142 #concursopolicial #segurancapublica
 
 ## TikTok
-GCM vira Polícia Municipal? Nem toda! 🚔 O que a Emenda 142/2026 exige do município e o que muda para o guarda concursado. 3 dias grátis na plataforma, link na bio. #guardamunicipal #policiamunicipal #gcm #concursogcm #concursopolicial
+guarda municipal vira polícia municipal? nem toda 🚔 o que a emenda 142 exige da cidade, o que muda pro guarda concursado e o controle do ministério público que ninguém comentou. ficha tática completa na plataforma, 3 dias grátis, link na bio #guardamunicipal #policiamunicipal #gcm #concursogcm #emenda142 #concursopolicial
 
 ## WhatsApp
-🚔 *Nem toda GCM vira Polícia Municipal*
+🚔 *Guarda municipal vira polícia municipal? Nem toda.*
 
-A Emenda 142/2026 colocou a regra na Constituição: o município *pode* criar, mas precisa cumprir requisitos. Veja quais são em 1 minuto.
+A Emenda 142/2026 colocou a regra na Constituição: o município *pode* criar, mas só cumprindo requisitos. E tem um ponto que quase ninguém comentou — agora as guardas estão sujeitas ao *controle externo do Ministério Público*.
 
-📚 Já tem Ficha Tática sobre isso na plataforma: revise no ônibus, no hotel antes da prova ou imprima e cole na parede. *3 dias grátis*, sem cartão:
+Em 1 minuto você entende os dois.
+
+📚 A Ficha Tática da Emenda 142 já está na plataforma, com acreditação e controle do MP explicados do zero. Revise no ônibus, no hotel antes da prova, ou imprima e cole na parede. *3 dias grátis*, sem cartão:
 👉 https://xn--simuladosoperaoaprovao-q4bh5gi.com.br
+
+## Nota de SEO
+Primeira linha e primeira frase do TikTok começam com "guarda municipal vira polícia
+municipal", que é como a pessoa digita a dúvida na busca — e não com "nem toda GCM", que
+ninguém procura. "GCM" fica nas hashtags, onde ainda pega quem usa a sigla.
