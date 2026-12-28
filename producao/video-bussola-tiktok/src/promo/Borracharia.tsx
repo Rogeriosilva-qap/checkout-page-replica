@@ -130,7 +130,7 @@ const C2: React.FC = () => {
     <Fundo>
       <Titulo top={250}>Aro 20<br />de Ranger</Titulo>
       <Card x={80} t="Vender novo" s={"A GENTE\nGANHARIA MAIS"} cor={K.vermelho} risc d={30} />
-      <Card x={580} t="Consertar" s={"FICA UM\nSERVICO BOM"} cor={K.verde} d={75} />
+      <Card x={580} t="Consertar" s={"FICA UM\nSERVIÇO BOM"} cor={K.verde} d={75} />
     </Fundo>
   );
 };
@@ -148,12 +148,12 @@ const C3: React.FC = () => {
       <div style={{ position: "absolute", left: 80, top: 230, opacity: ease(f, 100, 125, 0, 1) }}>
         <Etiqueta cor={K.aco === "#C2C7D0" ? "#4A4F5A" : K.verde}>banda de rodagem</Etiqueta>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.branco, marginTop: 14,
-          letterSpacing: -2, lineHeight: 1 }}>TEM CINTA<br />DE ACO</div>
+          letterSpacing: -2, lineHeight: 1 }}>TEM CINTA<br />DE AÇO</div>
       </div>
       <div style={{ position: "absolute", left: 80, top: 1320, opacity: ease(f, 210, 240, 0, 1) }}>
         <Etiqueta cor={K.vermelho}>flanco</Etiqueta>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.vermelho, marginTop: 14,
-          letterSpacing: -2, lineHeight: 1 }}>NAO TEM.<br />ELE DOBRA.</div>
+          letterSpacing: -2, lineHeight: 1 }}>NÃO TEM.<br />ELE DOBRA.</div>
       </div>
     </Fundo>
   );
@@ -201,9 +201,9 @@ const C4: React.FC = () => {
           <Manchao lonas={ease(f, 55, 110, 0, 1)} escala={1.45} />
         </group>
       </Palco>
-      <Titulo top={240} tam={78}>Nao e remendo<br />colado</Titulo>
+      <Titulo top={240} tam={78}>Não é remendo<br />colado</Titulo>
       <div style={{ position: "absolute", left: 80, right: 80, top: 1360, opacity: ease(f, 110, 140, 0, 1) }}>
-        <Etiqueta>manchao com lona</Etiqueta>
+        <Etiqueta>manchão com lona</Etiqueta>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 62, color: K.branco, marginTop: 16,
           letterSpacing: -2, lineHeight: 1.03 }}>A MESMA LINHAGEM<br />QUE O PNEU TEM</div>
       </div>
@@ -222,7 +222,7 @@ const C5: React.FC = () => {
           <Manchao lonas={1} setas={ease(f, 25, 70, 0, 1.5)} escala={1.45} />
         </group>
       </Palco>
-      <Titulo top={240} tam={80}>As setas apontam<br /><span style={{ color: K.vermelho }}>para o talao</span></Titulo>
+      <Titulo top={240} tam={80}>As setas apontam<br /><span style={{ color: K.vermelho }}>para o talão</span></Titulo>
       <div style={{ position: "absolute", left: 80, right: 80, top: 1380, opacity: ease(f, 160, 200, 0, 1),
         fontFamily: MONO, fontWeight: 700, fontSize: 38, color: K.branco, lineHeight: 1.4 }}>
         ELE DOBRA JUNTO COM O PNEU,<br />EM VEZ DE DESCOLAR NA BORDA
@@ -268,20 +268,20 @@ const C6: React.FC = () => {
           ) : null}
         </group>
       </Palco>
-      <Titulo top={230} tam={80}>Nao e cola.<br /><span style={{ color: K.verde }}>E vulcanizacao.</span></Titulo>
+      <Titulo top={230} tam={80}>Não é cola.<br /><span style={{ color: K.verde }}>É vulcanização.</span></Titulo>
       <div style={{ position: "absolute", left: 80, right: 80, top: 1180, display: "flex", gap: 18,
         opacity: ease(f, 80, 110, 0, 1) }}>
-        {["CALOR", "TEMPO", "PRESSAO"].map((t) => (
+        {["CALOR", "TEMPO", "PRESSÃO"].map((t) => (
           <span key={t} style={{ flex: 1, textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 34,
             color: K.branco, border: `3px solid ${K.verde}`, borderRadius: 10, padding: "16px 0" }}>{t}</span>
         ))}
       </div>
       <div style={{ position: "absolute", left: 80, right: 80, top: 1330, opacity: ease(f, 110, 140, 0, 1) }}>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 118, color: K.branco, lineHeight: 1,
-          letterSpacing: -4 }}>{horas}h <span style={{ fontSize: 48, color: K.verde }}>NA MAQUINA</span></div>
+          letterSpacing: -4 }}>{horas}h <span style={{ fontSize: 48, color: K.verde }}>NA MÁQUINA</span></div>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 32, color: ligado ? K.vermelho : "#6A6A74",
           marginTop: 14, letterSpacing: 2 }}>
-          {ligado ? "● AQUECENDO" : "○ DESLIGADA — PARA NAO QUEIMAR"}
+          {ligado ? "● AQUECENDO" : "○ DESLIGADA — PARA NÃO QUEIMAR"}
         </div>
       </div>
     </Fundo>
@@ -325,8 +325,8 @@ const C7: React.FC = () => {
           ))}
         </div>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 34, color: K.branco, marginTop: 22,
-          letterSpacing: 1 }}>O CORTE DECIDE O MANCHAO.<br />
-          <span style={{ color: K.vermelho }}>NAO E OLHOMETRO.</span></div>
+          letterSpacing: 1 }}>O CORTE DECIDE O MANCHÃO.<br />
+          <span style={{ color: K.vermelho }}>NÃO É OLHÔMETRO.</span></div>
       </div>
     </Fundo>
   );
@@ -336,13 +336,13 @@ const C7: React.FC = () => {
 const C8: React.FC = () => {
   const f = useCurrentFrame();
   const itens = [
-    ["Corte que pega", "o aco da banda"],
-    ["Avaria", "no talao"],
+    ["Corte que pega", "o aço da banda"],
+    ["Avaria", "no talão"],
     ["Pneu que", "rodou vazio"],
   ];
   return (
     <Fundo>
-      <Titulo top={230} tam={84}>Quando nao da,<br />a gente <span style={{ color: K.vermelho }}>fala que nao da.</span></Titulo>
+      <Titulo top={230} tam={84}>Quando não dá,<br />a gente <span style={{ color: K.vermelho }}>fala que não dá.</span></Titulo>
       <div style={{ position: "absolute", left: 80, right: 80, top: 640 }}>
         {itens.map(([a, b], i) => {
           const d = 70 + i * 55;
@@ -381,11 +381,11 @@ const C9: React.FC = () => {
       <div style={{ position: "absolute", left: 80, right: 80, top: 560 }}>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 88, color: K.branco, lineHeight: 1.0,
           letterSpacing: -3, textTransform: "uppercase", opacity: ease(f, 10, 40, 0, 1) }}>
-          Consertar e bom<br />pro seu bolso.
+          Consertar é bom<br />pro seu bolso.
         </div>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 88, lineHeight: 1.0, letterSpacing: -3,
           textTransform: "uppercase", marginTop: 44, color: K.vermelho, opacity: ease(f, 85, 125, 0, 1) }}>
-          Mas ninguem aqui<br />vai arriscar<br />a sua familia.
+          Mas ninguém aqui<br />vai arriscar<br />a sua família.
         </div>
       </div>
     </Fundo>
@@ -409,7 +409,7 @@ const C10: React.FC = () => {
           Centro automotivo<br />e borracharia
         </div>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 36, color: K.verde, marginTop: 26,
-          letterSpacing: 3 }}>CRIXAS · GO — DESDE 2013</div>
+          letterSpacing: 3 }}>CRIXÁS · GO — DESDE 2013</div>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.branco, marginTop: 34,
           letterSpacing: -1 }}>{WPP}</div>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: "#9A9AA4", marginTop: 14 }}>
@@ -486,3 +486,26 @@ export const Borracharia: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// ---------------------------------------------------------------- capa
+/** Capa do post: sem legenda queimada, com o gancho e a cidade, que e o que faz parar o rolagem. */
+export const CapaBorracharia: React.FC = () => (
+  <Fundo>
+    <Palco cam={[-0.26, 0, 4.3]}>
+      <GomoEmCorte incl={0.20} giroY={0.10} />
+    </Palco>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 150, display: "flex", justifyContent: "center" }}>
+      <Img src={staticFile("oficina/logo-pai-e-filhos.png")} style={{ width: 300 }} />
+    </div>
+    <AbsoluteFill style={{ background: "linear-gradient(to top, rgba(11,11,13,.94) 26%, transparent 52%)" }} />
+    <div style={{ position: "absolute", left: 80, right: 80, bottom: 190 }}>
+      <Etiqueta cor={K.vermelho}>conserto de pneu · crixás – go</Etiqueta>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 118, color: K.branco, lineHeight: 0.94,
+        letterSpacing: -5, textTransform: "uppercase", marginTop: 22 }}>
+        Esse pneu<br />ia pro <span style={{ color: K.vermelho }}>lixo</span>.
+      </div>
+      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 34, color: K.verde, marginTop: 26,
+        letterSpacing: 2 }}>POR QUE A LATERAL TEM CONSERTO</div>
+    </div>
+  </Fundo>
+);
