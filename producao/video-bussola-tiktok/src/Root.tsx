@@ -143,7 +143,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaJurisPMGO" component={CapaJurisPMGO} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="Borracharia" component={Borracharia} durationInFrames={TOTAL_BORRACHARIA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaBorracharia" component={CapaBorracharia} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
-      <Composition id="TestePneu" component={TestePneu} durationInFrames={4} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="TestePneu" component={TestePneu} durationInFrames={40} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryTiro1" component={StoryTiro1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryTiro2" component={StoryTiro2} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryOrdem1" component={StoryOrdem1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />

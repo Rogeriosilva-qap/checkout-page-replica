@@ -9,8 +9,9 @@
 // de verdade. Com phiLength < 2*PI ele abre uma fatia, e TampaCorte fecha as duas pontas com
 // a propria secao, que e onde o espectador ve as camadas.
 //
-// Medidas de um 265/55 R20 (Ford Ranger), escala 1 unidade = 200 mm:
-//   aro 20"  -> raio 1.27   |  flanco 146 mm -> raio externo 2.00  |  largura 265 mm -> meia 0.62
+// Medidas do pneu real do video, um 255/55 R20 (medida informada pela oficina),
+// escala 1 unidade = 200 mm:
+//   aro 20" -> raio 1.270 | flanco 140 mm -> raio externo 1.971 | largura 255 mm -> meia 0.637
 //
 // Paleta: verde e vermelho da logo Pai e Filhos. Nao e a paleta do perfil de concursos.
 import React from "react";
@@ -28,21 +29,21 @@ export const COR_OFICINA = {
  *  ate o talao direito; depois a pele interna de volta. */
 export const SECAO: [number, number][] = [
   // --- externo: talao esq -> flanco -> ombro -> banda -> ombro -> flanco -> talao dir
-  [1.27, -0.40], [1.34, -0.56], [1.50, -0.62], [1.70, -0.60], [1.86, -0.56],
-  [1.96, -0.52], [2.00, -0.44], [2.00, 0.44], [1.96, 0.52], [1.86, 0.56],
-  [1.70, 0.60], [1.50, 0.62], [1.34, 0.56], [1.27, 0.40],
+  [1.270, -0.411], [1.337, -0.575], [1.491, -0.637], [1.683, -0.616], [1.837, -0.575],
+  [1.933, -0.534], [1.971, -0.452], [1.971, 0.452], [1.933, 0.534], [1.837, 0.575],
+  [1.683, 0.616], [1.491, 0.637], [1.337, 0.575], [1.270, 0.411],
   // --- interno: volta por dentro, dando espessura (banda grossa, flanco fino)
-  [1.31, 0.36], [1.37, 0.50], [1.51, 0.56], [1.70, 0.54], [1.85, 0.50],
-  [1.92, 0.46], [1.91, 0.40], [1.91, -0.40], [1.92, -0.46], [1.85, -0.50],
-  [1.70, -0.54], [1.51, -0.56], [1.37, -0.50], [1.31, -0.36],
+  [1.308, 0.370], [1.366, 0.514], [1.500, 0.575], [1.683, 0.555], [1.827, 0.514],
+  [1.894, 0.473], [1.885, 0.411], [1.885, -0.411], [1.894, -0.473], [1.827, -0.514],
+  [1.683, -0.555], [1.500, -0.575], [1.366, -0.514], [1.308, -0.370],
 ];
 
 /** Caminho da lona da carcaca: passa no MEIO da espessura e vai de talao a talao,
  *  inclusive pelo flanco. E esse trajeto que o video precisa mostrar. */
 export const CARCACA: [number, number][] = [
-  [1.29, -0.38], [1.355, -0.53], [1.505, -0.59], [1.70, -0.57], [1.855, -0.53],
-  [1.94, -0.49], [1.955, -0.42], [1.955, 0.42], [1.94, 0.49], [1.855, 0.53],
-  [1.70, 0.57], [1.505, 0.59], [1.355, 0.53], [1.29, 0.38],
+  [1.289, -0.390], [1.352, -0.545], [1.496, -0.606], [1.683, -0.586], [1.832, -0.545],
+  [1.913, -0.503], [1.928, -0.432], [1.928, 0.432], [1.913, 0.503], [1.832, 0.545],
+  [1.683, 0.586], [1.496, 0.606], [1.352, 0.545], [1.289, 0.390],
 ];
 
 const v2 = (p: [number, number][]) => p.map(([x, y]) => new Vector2(x, y));
@@ -95,8 +96,8 @@ export const CintasAco: React.FC<{ corte?: number; intensidade?: number }> = ({
   corte = Math.PI * 2, intensidade = 0.3,
 }) => (
   <>
-    {[-0.24, 0, 0.24].map((y, i) => (
-      <Camada key={i} pontos={anel(1.945, y, 0.018)} cor={COR_OFICINA.aco} corte={corte}
+    {[-0.247, 0, 0.247].map((y, i) => (
+      <Camada key={i} pontos={anel(1.918, y, 0.018)} cor={COR_OFICINA.aco} corte={corte}
         metal={0.92} rugosidade={0.22} emissiva={COR_OFICINA.aco} intensidade={intensidade} />
     ))}
   </>
@@ -105,8 +106,8 @@ export const CintasAco: React.FC<{ corte?: number; intensidade?: number }> = ({
 /** Talao: o anel de aco que prende o pneu no aro. */
 export const Taloes: React.FC<{ corte?: number }> = ({ corte = Math.PI * 2 }) => (
   <>
-    {[-0.40, 0.40].map((y, i) => (
-      <Camada key={i} pontos={anel(1.305, y, 0.045)} cor={COR_OFICINA.aco} corte={corte}
+    {[-0.411, 0.411].map((y, i) => (
+      <Camada key={i} pontos={anel(1.304, y, 0.046)} cor={COR_OFICINA.aco} corte={corte}
         metal={0.9} rugosidade={0.3} />
     ))}
   </>
@@ -152,14 +153,115 @@ export const SecaoDidatica: React.FC<{ angulo?: number; recuo?: number }> = ({
   return (
     <group rotation={[0, angulo - Math.PI / 2, 0]} position={[0, 0, recuo]}>
       <mesh><shapeGeometry args={[faixaCarcaca]} />{mat(COR_OFICINA.lona)}</mesh>
-      {[-0.24, 0, 0.24].map((y, i) => (
-        <mesh key={i}><shapeGeometry args={[ret(1.945, y, 0.030, 0.019)]} />
+      {[-0.247, 0, 0.247].map((y, i) => (
+        <mesh key={i}><shapeGeometry args={[ret(1.918, y, 0.030, 0.019)]} />
           {mat(COR_OFICINA.aco, 0.5)}</mesh>
       ))}
-      {[-0.40, 0.40].map((y, i) => (
-        <mesh key={i}><shapeGeometry args={[ret(1.305, y, 0.048, 0.048)]} />
+      {[-0.411, 0.411].map((y, i) => (
+        <mesh key={i}><shapeGeometry args={[ret(1.304, y, 0.049, 0.049)]} />
           {mat(COR_OFICINA.aco, 0.25)}</mesh>
       ))}
     </group>
   );
 };
+
+// ---------------------------------------------------------------- pneu rodando
+// LatheGeometry revolve um perfil FIXO, entao nao serve para mostrar o pneu deformando:
+// a lateral so achata onde o pneu toca o chao. Aqui a malha e construida a mao, anel por
+// anel, para que a deformacao possa depender do angulo.
+//
+// Convencao: o perfil em phi=0 fica em +Z (igual ao lathe). Girando o grupo PI/2 em X,
+// o +Z local vira "para baixo" no mundo -- ou seja, phi=0 e exatamente o ponto de contato.
+import { BufferGeometry, Float32BufferAttribute } from "three";
+
+/** Quanto um ponto do perfil pertence ao flanco (1) ou a banda (0). */
+const flanco = (r: number, y: number) => {
+  const naBanda = Math.max(0, Math.min(1, (r - 1.779) / 0.134));
+  return (1 - naBanda) * Math.min(1, Math.abs(y) / 0.431);
+};
+
+/**
+ * Malha do pneu com achatamento no contato.
+ * @param carga 0 = sem peso; 1 = peso cheio (achata ~9% do raio no contato)
+ * @param arco  meia-largura angular da area de contato, em radianos
+ */
+export const malhaPneuRodando = (carga: number, arco = 0.44, nTheta = 150): BufferGeometry => {
+  const P = SECAO;
+  const pos: number[] = [];
+  const idx: number[] = [];
+  const R_ARO = 1.270, R_EXT = 1.971;
+
+  for (let i = 0; i <= nTheta; i++) {
+    const th = (i / nTheta) * Math.PI * 2;
+    // distancia angular ate o contato (phi = 0), no intervalo -PI..PI
+    const d = Math.abs(((th + Math.PI) % (Math.PI * 2)) - Math.PI);
+    const p = Math.max(0, 1 - d / arco);
+    const sq = p * p * (3 - 2 * p) * carga;          // suaviza a entrada e a saida do contato
+
+    for (const [r0, y0] of P) {
+      // a banda afunda; o talao, preso no aro, nao sai do lugar
+      const quanto = (r0 - R_ARO) / (R_EXT - R_ARO);
+      const r = r0 - sq * 0.175 * Math.max(0, quanto);
+      // o volume tem de ir para algum lugar: o flanco estufa para fora
+      const y = y0 * (1 + sq * 0.30 * flanco(r0, y0));
+      pos.push(r * Math.sin(th), y, r * Math.cos(th));
+    }
+  }
+  const n = P.length;
+  for (let i = 0; i < nTheta; i++) {
+    for (let j = 0; j < n; j++) {
+      const a = i * n + j, b = i * n + ((j + 1) % n);
+      const c = (i + 1) * n + j, d2 = (i + 1) * n + ((j + 1) % n);
+      idx.push(a, c, b, b, c, d2);
+    }
+  }
+  const g = new BufferGeometry();
+  g.setAttribute("position", new Float32BufferAttribute(pos, 3));
+  g.setIndex(idx);
+  g.computeVertexNormals();
+  return g;
+};
+
+/** Onde um ponto do flanco vai parar depois da deformacao: serve para grudar marcas e o
+ *  manchao na superficie, de modo que eles dobrem junto com o pneu. */
+export const pontoNoFlanco = (th: number, carga: number, arco = 0.44, r0 = 1.491, y0 = 0.637) => {
+  const d = Math.abs(((th + Math.PI) % (Math.PI * 2)) - Math.PI);
+  const p = Math.max(0, 1 - d / arco);
+  const sq = p * p * (3 - 2 * p) * carga;
+  const r = r0 - sq * 0.175 * ((r0 - 1.270) / 0.701);
+  const y = y0 * (1 + sq * 0.30 * flanco(r0, y0));
+  return [r * Math.sin(th), y, r * Math.cos(th)] as [number, number, number];
+};
+
+/** Roda de liga leve. Sem ela o pneu le como anel de borracha, nao como roda.
+ *  O eixo do pneu ja e o Y, entao o cilindro do aro e o cubo NAO levam rotacao: girados,
+ *  eles apontam para a camera e viram uma chapa clara atravessando a roda. Os raios ficam
+ *  no plano XZ, com o comprimento em X e giro em torno de Y. */
+export const Roda: React.FC<{ raios?: number }> = ({ raios = 5 }) => (
+  <group>
+    {/* aro: eixo Y, igual ao do pneu */}
+    <mesh>
+      <cylinderGeometry args={[1.270, 1.270, 1.06, 48, 1, true]} />
+      <meshStandardMaterial color="#70757E" metalness={0.85} roughness={0.34} />
+    </mesh>
+    {/* bordas do aro */}
+    {[-0.50, 0.50].map((y) => (
+      <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
+        <ringGeometry args={[1.14, 1.285, 48]} />
+        <meshStandardMaterial color="#8C929C" metalness={0.88} roughness={0.28} side={2} />
+      </mesh>
+    ))}
+    {/* raios no plano da roda */}
+    {Array.from({ length: raios }, (_, k) => (
+      <mesh key={k} position={[0, 0.30, 0]} rotation={[0, (k / raios) * Math.PI, 0]}>
+        <boxGeometry args={[2.30, 0.07, 0.22]} />
+        <meshStandardMaterial color="#848A95" metalness={0.86} roughness={0.3} />
+      </mesh>
+    ))}
+    {/* cubo */}
+    <mesh position={[0, 0.33, 0]}>
+      <cylinderGeometry args={[0.30, 0.30, 0.12, 24]} />
+      <meshStandardMaterial color="#5B606A" metalness={0.85} roughness={0.3} />
+    </mesh>
+  </group>
+);

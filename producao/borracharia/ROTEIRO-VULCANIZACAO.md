@@ -19,9 +19,12 @@ identidade da borracharia (vermelho e preto da logo deles), não a do @operacaoa
 
 ## Decisão de roteiro
 
-O vídeo ensina o MÉTODO e as REGRAS, não valida um reparo específico. Assim ele não depende
-das marcações daquele pneu da Ranger (a cliente levou o carro antes de fotografarmos a
-lateral) e continua verdadeiro seja qual for o caso.
+O vídeo ensina o MÉTODO e as REGRAS, não valida um reparo específico.
+
+As **fotos reais** do serviço entram em três pontos: o corte aberto abre o vídeo, o reparo
+pronto aparece atrás da frase final, e o corte é a capa do post. O 3D explica o que não dá
+para ver; a foto prova que o serviço foi feito. Sem a foto, o vídeo seria uma aula; com ela,
+é uma aula sobre um trabalho de vocês.
 
 ## Base técnica (conferida em 28/12/2026)
 
@@ -38,7 +41,12 @@ lateral) e continua verdadeiro seja qual for o caso.
 - Vipal declara que, seguidas as condições, os reparos *"suportam até duas vezes a pressão
   estabelecida pelo fabricante do pneu"*.
 - Limite de reparos por pneu: camionetas e derivados, 6; automóvel índice H ou superior, 1.
-- Ford Ranger aro 20 no Brasil: **265/55 R20** (conferir na etiqueta da porta).
+- Medida do pneu deste vídeo: **255/55 R20**, informada pela oficina em 28/12 e compatível
+  com o "55 R20" que se lê em relevo na foto do corte. Eu havia suposto 265/55 R20 por ser
+  a medida mais comum de Ranger aro 20; a oficina mediu, e vale a medida dela.
+- O **índice de carga e velocidade não é legível** em nenhuma das duas fotos, e é ele que
+  decide se o pneu entra na tabela de passeio ou na de carga/camionete. Por isso o vídeo
+  continua ensinando o critério, sem afirmar em que linha este reparo caiu.
 
 **Não afirmar no vídeo:** que a borracharia é "certificada pelo Inmetro" (a Portaria 433/2021
 regula reforma/recapagem, não conserto em borracharia); que reparo a quente tem "4x mais

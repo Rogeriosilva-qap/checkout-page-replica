@@ -4,7 +4,8 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { FONT, MONO } from "../theme";
-import { COR_OFICINA as K, Camada, CintasAco, SECAO, CARCACA, SecaoDidatica, TampaCorte, Taloes } from "../tres/pneu";
+import { COR_OFICINA as K, Camada, CintasAco, SECAO, CARCACA, malhaPneuRodando, pontoNoFlanco, Roda,
+  SecaoDidatica, TampaCorte, Taloes } from "../tres/pneu";
 
 const GOMO = Math.PI * 0.55;
 export const WPP = "(62) 98224-6014";
@@ -29,16 +30,6 @@ const Palco: React.FC<{ cam: [number, number, number]; children: React.ReactNode
     <Luz />
     {children}
   </ThreeCanvas>
-);
-
-/** Pneu inteiro, em pe como roda. */
-const PneuInteiro: React.FC<{ giro: number }> = ({ giro }) => (
-  <group rotation={[Math.PI / 2 - 0.40, 0, 0]}>
-    <group rotation={[0, giro, 0]}>
-      <Camada pontos={SECAO} cor={K.borracha} />
-      <Taloes />
-    </group>
-  </group>
 );
 
 /** Gomo em corte, ja centrado na propria secao e pronto para inclinar. */
@@ -85,27 +76,105 @@ export const Fundo: React.FC<{ children?: React.ReactNode }> = ({ children }) =>
   </AbsoluteFill>
 );
 
+
+/** Foto real da oficina, preenchendo o quadro, com aproximacao lenta. */
+const FotoReal: React.FC<{ arq: string; zoom?: [number, number]; dur?: number }> = ({
+  arq, zoom = [1.06, 1.18], dur = 200,
+}) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Img src={staticFile(arq)} style={{ width: "100%", height: "100%", objectFit: "cover",
+        transform: `scale(${interpolate(f, [0, dur], zoom, { extrapolateRight: "clamp" })})` }} />
+      <AbsoluteFill style={{ background:
+        "linear-gradient(to bottom, rgba(11,11,13,.82) 0%, rgba(11,11,13,.12) 34%, rgba(11,11,13,.18) 60%, rgba(11,11,13,.92) 100%)" }} />
+    </AbsoluteFill>
+  );
+};
+
+const CHAO = -1.80;
+
+/** Pneu rodando com o achatamento no contato. O achatamento fica parado no chao e a
+ *  borracha passa por ele -- que e o que acontece de verdade. */
+const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; marca?: boolean;
+  setas?: number }> = ({ giro, carga = 1, manchao = false, marca = true, setas = 0 }) => {
+  const malha = React.useMemo(() => malhaPneuRodando(carga), [carga]);
+  const naSuperficie = (th: number, r0: number, y0: number) => pontoNoFlanco(th, carga, 0.44, r0, y0);
+  return (
+    <group rotation={[Math.PI / 2, 0, 0]}>
+      <mesh geometry={malha}><meshStandardMaterial color={K.borracha} roughness={0.92} side={2} /></mesh>
+      <group rotation={[0, giro, 0]}><Roda /></group>
+      <Taloes />
+      {Array.from({ length: 30 }, (_, k) => {
+        const th = giro + (k / 30) * Math.PI * 2;
+        const [x, y, z] = naSuperficie(th, 1.971, 0);
+        return (
+          <mesh key={k} position={[x, y, z]} rotation={[0, -th, 0]}>
+            <boxGeometry args={[0.085, 0.44, 0.075]} />
+            <meshStandardMaterial color="#3C3C47" roughness={0.95} />
+          </mesh>
+        );
+      })}
+      {marca ? [-1, 1].map((lado) => {
+        const [x, y, z] = naSuperficie(giro, 1.491, lado * 0.637);
+        return (
+          <mesh key={lado} position={[x, y, z]}>
+            <sphereGeometry args={[0.07, 16, 16]} />
+            <meshStandardMaterial color={K.vermelho} emissive={K.vermelho} emissiveIntensity={1.5} />
+          </mesh>
+        );
+      }) : null}
+      {/* O manchao vai na face do flanco, que olha para o +Y local (a camera), e nao para
+          o +Z. Sem o giro de -PI/2 ele fica deitado para baixo e some. */}
+      {manchao ? (() => {
+        const [x, y, z] = naSuperficie(giro, 1.498, 0.637);
+        return (
+          <group position={[x, y, z]} rotation={[0, -giro, 0]}>
+            <group rotation={[-Math.PI / 2, 0, 0]}>
+              <mesh scale={[1.3, 1, 1]}>
+                <circleGeometry args={[0.29, 40]} />
+                <meshStandardMaterial color="#4E4E5A" roughness={0.72} side={2} />
+              </mesh>
+              {[-0.17, -0.06, 0.06, 0.17].map((d, i) => {
+                const meia = 0.29 * 1.3 * Math.sqrt(Math.max(0.05, 1 - (d / 0.29) ** 2));
+                return (
+                  <mesh key={i} position={[0, d, 0.008]}>
+                    <boxGeometry args={[meia * 2, 0.035, 0.006]} />
+                    <meshStandardMaterial color={K.lona} emissive={K.lona} emissiveIntensity={0.7} />
+                  </mesh>
+                );
+              })}
+              {/* setas apontando para os dois taloes */}
+              {setas > 0 ? [1, -1].map((ld) => (
+                <mesh key={ld} position={[0, ld * 0.255, 0.02]} rotation={[0, 0, ld > 0 ? 0 : Math.PI]}>
+                  <coneGeometry args={[0.055, 0.13, 3]} />
+                  <meshStandardMaterial color={K.vermelho} emissive={K.vermelho} emissiveIntensity={setas} />
+                </mesh>
+              )) : null}
+            </group>
+          </group>
+        );
+      })() : null}
+    </group>
+  );
+};
+
+const Chao: React.FC = () => (
+  <mesh position={[0, CHAO, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+    <planeGeometry args={[16, 9]} />
+    <meshStandardMaterial color="#0D0D10" roughness={1} />
+  </mesh>
+);
+
 // ---------------------------------------------------------------- cena 1
-/** O pneu girando no escuro e o corte vermelho aparecendo na lateral. */
+/** Abre com a foto real do corte. O 3D explica; a foto prova. */
 const C1: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <Fundo>
-      <Palco cam={[0, 0, 9.4]}>
-        <PneuInteiro giro={f * 0.010} />
-        {/* o corte: risco vermelho aceso sobre o flanco */}
-        <group rotation={[Math.PI / 2 - 0.40, 0, 0]}>
-          <group rotation={[0, f * 0.010 + 0.5, 0]}>
-            <mesh position={[0.26, 0.60, 1.58]} rotation={[0, 0, 0.5]}>
-              <boxGeometry args={[0.055, 0.015, 0.40]} />
-              <meshStandardMaterial color={K.vermelho} emissive={K.vermelho}
-                emissiveIntensity={1.6 + Math.sin(f / 5) * 0.5} />
-            </mesh>
-          </group>
-        </group>
-      </Palco>
-      <div style={{ position: "absolute", left: 80, top: 1180, opacity: ease(f, 10, 28, 0, 1) }}>
-        <Etiqueta cor={K.vermelho}>corte no flanco</Etiqueta>
+      <FotoReal arq="oficina/pneu-corte.jpg" zoom={[1.05, 1.16]} dur={62} />
+      <div style={{ position: "absolute", left: 80, bottom: 430, opacity: ease(f, 6, 24, 0, 1) }}>
+        <Etiqueta cor={K.vermelho}>corte no flanco · 255/55 R20</Etiqueta>
       </div>
     </Fundo>
   );
@@ -136,73 +205,87 @@ const C2: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- cena 3
-/** O corte transversal: cinta de aco SO na banda, cordonel em tudo. O coracao do video. */
+/** O coracao do video, em tres tempos: o pneu rodando (a lateral trabalha), o corte
+ *  transversal (a cinta de aco so existe na banda) e de novo rodando (dobra e desdobra). */
 const C3: React.FC = () => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [0, 120], [5.6, 3.9], { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  const noCorte = f >= 150 && f < 272;
+  const z = interpolate(f, [150, 272], [5.4, 4.2], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <Fundo>
-      <Palco cam={[-0.26, 0, z]}>
-        <GomoEmCorte incl={0.20} giroY={0.10} />
-      </Palco>
-      <div style={{ position: "absolute", left: 80, top: 230, opacity: ease(f, 100, 125, 0, 1) }}>
-        <Etiqueta cor={K.aco === "#C2C7D0" ? "#4A4F5A" : K.verde}>banda de rodagem</Etiqueta>
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.branco, marginTop: 14,
-          letterSpacing: -2, lineHeight: 1 }}>TEM CINTA<br />DE AÇO</div>
-      </div>
-      <div style={{ position: "absolute", left: 80, top: 1320, opacity: ease(f, 210, 240, 0, 1) }}>
-        <Etiqueta cor={K.vermelho}>flanco</Etiqueta>
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.vermelho, marginTop: 14,
-          letterSpacing: -2, lineHeight: 1 }}>NÃO TEM.<br />ELE DOBRA.</div>
-      </div>
+      {noCorte ? (
+        <Palco cam={[-0.26, 0, z]}>
+          <GomoEmCorte incl={0.20} giroY={0.10} />
+        </Palco>
+      ) : (
+        <Palco cam={[0, -0.10, 10.2]}>
+          <PneuRodando giro={f * 0.055} />
+          <Chao />
+        </Palco>
+      )}
+
+      {!noCorte && f < 150 ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 250, opacity: ease(f, 14, 40, 0, 1) }}>
+          <Etiqueta cor={K.vermelho}>flanco</Etiqueta>
+          <Titulo top={0} tam={74}><span style={{ position: "relative", top: 18 }}>
+            É a parte que<br />mais trabalha</span></Titulo>
+        </div>
+      ) : null}
+
+      {noCorte ? (
+        <>
+          <div style={{ position: "absolute", left: 80, top: 230, opacity: ease(f, 162, 186, 0, 1) }}>
+            <Etiqueta cor="#4A4F5A">banda de rodagem</Etiqueta>
+            <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.branco, marginTop: 14,
+              letterSpacing: -2, lineHeight: 1 }}>TEM CINTA<br />DE AÇO</div>
+          </div>
+          <div style={{ position: "absolute", left: 80, top: 1300, opacity: ease(f, 208, 236, 0, 1) }}>
+            <Etiqueta cor={K.vermelho}>flanco</Etiqueta>
+            <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.vermelho, marginTop: 14,
+              letterSpacing: -2, lineHeight: 1 }}>NÃO TEM.</div>
+          </div>
+        </>
+      ) : null}
+
+      {f >= 272 ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1270, opacity: ease(f, 278, 300, 0, 1) }}>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 72, color: K.branco,
+            letterSpacing: -2.5, lineHeight: 1, textTransform: "uppercase" }}>
+            Dobra e desdobra<br /><span style={{ color: K.vermelho }}>a cada volta</span>
+          </div>
+        </div>
+      ) : null}
     </Fundo>
   );
 };
 
-/** Manchao visto de frente: corpo de borracha, lonas por dentro e setas para os taloes. */
-const Manchao: React.FC<{ lonas?: number; setas?: number; escala?: number }> = ({
-  lonas = 1, setas = 0, escala = 1,
-}) => (
-  <group scale={[escala, escala, escala]}>
-    <mesh scale={[1.5, 1, 1]}>
-      <circleGeometry args={[1.05, 64]} />
-      <meshStandardMaterial color={K.borrachaClara} roughness={0.8} side={2} />
-    </mesh>
-    {/* lonas: a "linhagem" que faz o manchao trabalhar como carcaca, nao como remendo */}
-    {lonas > 0 ? [-0.72, -0.36, 0, 0.36, 0.72].map((y, i) => (
-      <mesh key={i} position={[0, y, 0.012]} scale={[1, 1, 1]}>
-        <boxGeometry args={[2.0 * Math.sqrt(Math.max(0.04, 1 - (y / 1.0) ** 2)), 0.055, 0.004]} />
-        <meshStandardMaterial color={K.lona} emissive={K.lona} emissiveIntensity={0.35 * lonas} />
-      </mesh>
-    )) : null}
-    {/* setas: apontam para os taloes, em cima e embaixo */}
-    {setas > 0 ? [1, -1].map((s) => (
-      <group key={s} position={[0, s * 0.45, 0.03]} scale={[1, s, 1]} >
-        <mesh position={[0, 0.22, 0]}>
-          <coneGeometry args={[0.13, 0.26, 4]} />
-          <meshStandardMaterial color={K.vermelho} emissive={K.vermelho} emissiveIntensity={setas} />
-        </mesh>
-        <mesh position={[0, -0.04, 0]}>
-          <boxGeometry args={[0.055, 0.30, 0.01]} />
-          <meshStandardMaterial color={K.vermelho} emissive={K.vermelho} emissiveIntensity={setas} />
-        </mesh>
-      </group>
-    )) : null}
-  </group>
-);
-
 // ---------------------------------------------------------------- cena 4
 const C4: React.FC = () => {
   const f = useCurrentFrame();
+  const acende = ease(f, 60, 120, 0, 1);
   return (
     <Fundo>
-      <Palco cam={[0, 0, 9.0]}>
-        <group rotation={[0, ease(f, 0, 90, -0.55, 0.12), 0]}>
-          <Manchao lonas={ease(f, 55, 110, 0, 1)} escala={1.45} />
+      <Palco cam={[0, 0, 9.2]}>
+        <group rotation={[ease(f, 0, 110, -0.75, -0.18), ease(f, 0, 110, -0.6, 0.22), 0]}>
+          {/* corpo do manchao, com espessura e bordo chanfrado */}
+          <mesh scale={[1.5, 1, 1]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[1.05, 1.18, 0.14, 48]} />
+            <meshStandardMaterial color={K.borrachaClara} roughness={0.82} />
+          </mesh>
+          {/* as lonas por dentro: a "linhagem" que faz dele carcaca, nao remendo */}
+          {[-0.76, -0.45, -0.15, 0.15, 0.45, 0.76].map((y, i) => {
+            const meia = 1.5 * Math.sqrt(Math.max(0.03, 1 - (y / 1.02) ** 2));
+            return (
+              <mesh key={i} position={[0, y, 0.076]}>
+                <boxGeometry args={[meia * 2, 0.048, 0.01]} />
+                <meshStandardMaterial color={K.lona} emissive={K.lona} emissiveIntensity={0.55 * acende} />
+              </mesh>
+            );
+          })}
         </group>
       </Palco>
-      <Titulo top={240} tam={78}>Não é remendo<br />colado</Titulo>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 1360, opacity: ease(f, 110, 140, 0, 1) }}>
+      <Titulo top={230} tam={78}>Não é remendo<br />colado</Titulo>
+      <div style={{ position: "absolute", left: 80, right: 80, top: 1360, opacity: ease(f, 115, 145, 0, 1) }}>
         <Etiqueta>manchão com lona</Etiqueta>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 62, color: K.branco, marginTop: 16,
           letterSpacing: -2, lineHeight: 1.03 }}>A MESMA LINHAGEM<br />QUE O PNEU TEM</div>
@@ -212,19 +295,22 @@ const C4: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- cena 5
+/** O manchao ja no flanco, passando pelo contato e dobrando junto com o pneu.
+ *  E esta a frase da narracao: "ele dobra junto, em vez de descolar na borda". */
 const C5: React.FC = () => {
   const f = useCurrentFrame();
-  const flex = Math.sin(f / 11) * 0.10 * ease(f, 150, 190, 0, 1);
   return (
     <Fundo>
-      <Palco cam={[0, 0, 9.0]}>
-        <group rotation={[flex, 0.12, 0]}>
-          <Manchao lonas={1} setas={ease(f, 25, 70, 0, 1.5)} escala={1.45} />
-        </group>
+      {/* o grupo sobe para que a area de contato, onde o manchao dobra, caia no meio do quadro */}
+      {/* o pneu inteiro no quadro: o espectador precisa acompanhar o manchao dando a volta
+          e afundando ao passar pelo chao */}
+      <Palco cam={[0, -0.10, 10.2]}>
+        <PneuRodando giro={f * 0.042} manchao marca={false} setas={ease(f, 30, 80, 0, 1.6)} />
+        <Chao />
       </Palco>
-      <Titulo top={240} tam={80}>As setas apontam<br /><span style={{ color: K.vermelho }}>para o talão</span></Titulo>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 1380, opacity: ease(f, 160, 200, 0, 1),
-        fontFamily: MONO, fontWeight: 700, fontSize: 38, color: K.branco, lineHeight: 1.4 }}>
+      <Titulo top={230} tam={78}>As setas apontam<br /><span style={{ color: K.vermelho }}>para o talão</span></Titulo>
+      <div style={{ position: "absolute", left: 80, right: 80, top: 1390, opacity: ease(f, 150, 190, 0, 1),
+        fontFamily: MONO, fontWeight: 700, fontSize: 36, color: K.branco, lineHeight: 1.4 }}>
         ELE DOBRA JUNTO COM O PNEU,<br />EM VEZ DE DESCOLAR NA BORDA
       </div>
     </Fundo>
@@ -364,12 +450,9 @@ const C9: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <Fundo>
-      <Palco cam={[0, 0, 11.5]}>
-        <group position={[0, -0.2, 0]}>
-          <PneuInteiro giro={f * 0.006} />
-        </group>
-      </Palco>
-      <AbsoluteFill style={{ background: "rgba(11,11,13,.62)" }} />
+      {/* o reparo de verdade, pronto, atras da frase */}
+      <FotoReal arq="oficina/pneu-reparado.jpg" zoom={[1.04, 1.14]} dur={194} />
+      <AbsoluteFill style={{ background: "rgba(11,11,13,.58)" }} />
       <div style={{ position: "absolute", left: 80, right: 80, top: 560 }}>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 88, color: K.branco, lineHeight: 1.0,
           letterSpacing: -3, textTransform: "uppercase", opacity: ease(f, 10, 40, 0, 1) }}>
@@ -383,6 +466,8 @@ const C9: React.FC = () => {
     </Fundo>
   );
 };
+
+
 
 // ---------------------------------------------------------------- cena 10
 const C10: React.FC = () => {
@@ -483,9 +568,11 @@ export const Borracharia: React.FC = () => {
 /** Capa do post: sem legenda queimada, com o gancho e a cidade, que e o que faz parar o rolagem. */
 export const CapaBorracharia: React.FC = () => (
   <Fundo>
-    <Palco cam={[-0.26, 0, 4.3]}>
-      <GomoEmCorte incl={0.20} giroY={0.10} />
-    </Palco>
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Img src={staticFile("oficina/pneu-corte.jpg")}
+        style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    </AbsoluteFill>
+    <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(11,11,13,.88) 0%, rgba(11,11,13,.25) 30%, transparent 46%)" }} />
     <div style={{ position: "absolute", left: 0, right: 0, top: 150, display: "flex", justifyContent: "center" }}>
       <Img src={staticFile("oficina/logo-pai-e-filhos.png")} style={{ width: 300 }} />
     </div>
@@ -497,7 +584,7 @@ export const CapaBorracharia: React.FC = () => (
         Esse pneu<br />ia pro <span style={{ color: K.vermelho }}>lixo</span>.
       </div>
       <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 34, color: K.verde, marginTop: 26,
-        letterSpacing: 2 }}>POR QUE A LATERAL TEM CONSERTO</div>
+        letterSpacing: 2 }}>255/55 R20 · A LATERAL TEM CONSERTO</div>
     </div>
   </Fundo>
 );

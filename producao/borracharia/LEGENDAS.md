@@ -12,7 +12,7 @@ legenda tem **o serviço + a cidade**: é o que o algoritmo lê e é o que a pes
 
 Conserto de pneu em Crixás: dá pra salvar um pneu cortado na lateral? 🔧
 
-Esse aqui é um aro 20 de Ranger. Chegou com um corte no flanco.
+Esse aqui é um 255/55 R20 de Ranger. Chegou com um corte no flanco.
 
 A gente podia simplesmente vender um pneu novo e ganhar mais. Mas dava pra consertar — e
 consertar direito não é passar cola.
@@ -41,7 +41,7 @@ Consertar é bom pro seu bolso. Mas ninguém aqui vai arriscar a sua família po
 
 ## TikTok (mais curta, gancho na primeira linha)
 
-Esse pneu ia pro lixo. Aro 20 de Ranger, cortado na lateral.
+Esse pneu ia pro lixo. Um 255/55 R20 de Ranger, cortado na lateral.
 
 A gente podia vender um novo e ganhar mais. Mas dava pra consertar.
 
@@ -58,7 +58,7 @@ Crixás – GO · (62) 98224-6014
 ## Status de WhatsApp (curta)
 
 Pneu cortado na lateral tem conserto? Tem — quando a medida do corte cabe na tabela.
-Esse é um aro 20 de Ranger que ia pro lixo.
+Esse é um 255/55 R20 de Ranger que ia pro lixo.
 Borracharia Pai e Filhos, Crixás. (62) 98224-6014
 
 ---
@@ -70,6 +70,7 @@ Primeiras cinco, sempre; as outras, variando:
 #borracharia #crixasgo #consertodepneu #vulcanizacao #pneu
 #borrachariacrixas #goias #caminhonete #ranger #aro20
 #centroautomotivo #pneus #mecanica #interiordegoias #servicoautomotivo
+#manchao #reparodepneu #pneucortado #oficina #goiasoficial
 
 ---
 
