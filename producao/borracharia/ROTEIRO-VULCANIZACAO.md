@@ -62,7 +62,7 @@ adesão" (alegação de fabricante de material, sem ensaio independente); nem us
 5. Repara nas setas. Elas apontam para o talão. É assim que o manchão dobra junto com o pneu, em vez de descolar na borda.
 6. E não é cola. É vulcanização: calor, tempo e pressão. Três horas na máquina, ligando e desligando sozinha — porque se esquentar demais, a borracha queima em vez de curar.
 7. Antes de tudo isso, mede. O tamanho do corte é que decide qual manchão entra. É tabela do fabricante, não é olhômetro.
-8. E quando não dá, a gente fala que não dá. Corte que pega o aço da banda, avaria no talão, pneu que rodou vazio: esses a gente condena.
+8. E quando não dá, a gente fala que não dá. Corte que pega o aço da banda e avaria no talão: esses a gente condena. Agora, pneu que rodou vazio nem sempre. A gente testa antes. Se a lona arrebentou, aparecem calombos na lateral. Aí sim, condena.
 9. Porque consertar é bom pro seu bolso. Mas ninguém aqui vai arriscar a sua família por um serviço.
 10. Pai e Filhos. Em Crixás desde dois mil e treze.
 
@@ -86,3 +86,46 @@ Vale fotografar, antes de começar: a lateral do pneu com a medida completa e as
 fim (ex.: `265/55 R20 113T`), e o corte com uma régua ou trena ao lado. Dois motivos:
 rende material de vídeo muito melhor, e documenta que o reparo coube na tabela — o que
 protege a borracharia se um dia alguém questionar.
+
+## Narração
+
+Voz escolhida pelo cliente em 28/12 entre três amostras lendo o mesmo trecho do roteiro.
+A primeira versão do Reel saiu com outra voz; as duas estão no histórico do git.
+
+O vídeo é ouvido mais do que lido pelo público que ele retrata, então a narração carrega a
+informação sozinha: toda frase precisa fazer sentido sem olhar para a tela.
+
+**Trocar de voz mexe no vídeo inteiro.** As cenas são dimensionadas a partir da duração real
+de cada fala (`frames()` em `src/promo/Borracharia.tsx`), então elas se reajustam sozinhas.
+Mas duas coisas NÃO se ajustam e precisam de mão:
+
+1. A trilha (`scripts/trilha_borracharia.py`) tem `DUR` casado com o total e o adensamento
+   da prensa casado com o início e o fim da cena 6. Rodar o script de novo com os valores
+   novos, senão a música acaba antes ou sobra no fim.
+2. Os cortes internos da cena 3 são ancorados em **palavras** da narração (`naPalavra`), não
+   em números de frame. Foi trocar de locutor para os números fixos saírem do lugar; com a
+   âncora na fala, a vista em corte entra sempre na frase da cinta de aço, em qualquer voz.
+
+
+## Duas correções da oficina em 28/12
+
+Ambas desfazem afirmações absolutas demais que eu tinha escrito, e as duas tornam o vídeo
+mais correto e mais útil para quem assiste.
+
+**Rodar vazio não condena sozinho.** Eu havia posto "pneu que rodou vazio" na mesma lista de
+descarte automático que o corte no aço da banda e a avaria no talão. Está errado. Rodar vazio
+é motivo para **inspecionar**, não para condenar: muitos pneus rodam vazios e seguem com a
+carcaça íntegra. O que condena é o **sinal** de que a lona arrebentou, e esse sinal são os
+calombos no flanco — a borracha estufa nos pontos onde os cordonéis romperam. Sem calombo,
+testa e segue; com calombo, condena.
+
+Na tela isso virou a diferença entre um ✕ e um "?": os dois primeiros itens continuam com ✕
+vermelho, "rodou vazio" ganha um "?" âmbar com "a gente testa antes", e o ✕ só aparece junto
+com os calombos, que são mostrados em 3D no flanco de um pneu rodando, marcados em vermelho.
+De frente a bolha aponta para a câmera e não quebra a silhueta, então ela precisa da marcação
+e de o pneu estar de três quartos, senão o espectador não acha o que deveria estar vendo.
+
+**A máquina importa.** Vulcanizar o manchão não é só aplicar calor: a máquina de remendar
+câmara de ar não dá conta do serviço num pneu. Tem que ser a máquina certa, com o controle
+que liga e desliga ao longo das três horas. Isso entrou na narração e ganhou um aviso na tela
+durante a frase, ancorado na palavra "qualquer".

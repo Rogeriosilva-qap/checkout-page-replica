@@ -7,6 +7,23 @@ import { FONT, MONO } from "../theme";
 import { COR_OFICINA as K, Camada, CintasAco, SECAO, CARCACA, malhaPneuRodando, pontoNoFlanco, Roda,
   SecaoDidatica, TampaCorte, Taloes } from "../tres/pneu";
 
+import { VOICE_DELAY, type Narr } from "../kit";
+import narrJson from "../data/narracao-borracharia.json";
+
+const narr = narrJson as unknown as Narr;
+const PAD = 8;   // respiro depois de cada fala
+/** Quantos frames uma cena ocupa, a partir da duracao real da narracao. */
+const frames = (voz: string) => Math.ceil(narr.cenas[voz].duracao * 30) + VOICE_DELAY + PAD;
+const semAcento = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+/** Frame em que uma palavra da narracao comeca a ser dita, dentro da cena.
+ *  Ancorar os cortes na fala, e nao em numeros fixos, faz a cena se ajustar sozinha a
+ *  qualquer voz: foi trocar de locutor para os numeros fixos saírem do lugar. */
+const naPalavra = (voz: string, palavra: string, respiro = 0) => {
+  const alvo = semAcento(palavra);
+  const w = narr.cenas[voz].palavras.find((x) => semAcento(x.text).replace(/[^a-z0-9]/g, "").includes(alvo));
+  return w ? Math.round(VOICE_DELAY + (w.start + respiro) * 30) : 0;
+};
+
 const GOMO = Math.PI * 0.55;
 export const WPP = "(62) 98224-6014";
 export const ARROBA = "@paiefilhoscentroautomotivo";
@@ -97,13 +114,33 @@ const CHAO = -1.80;
 /** Pneu rodando com o achatamento no contato. O achatamento fica parado no chao e a
  *  borracha passa por ele -- que e o que acontece de verdade. */
 const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; marca?: boolean;
-  setas?: number }> = ({ giro, carga = 1, manchao = false, marca = true, setas = 0 }) => {
+  setas?: number; calombos?: number }> = ({ giro, carga = 1, manchao = false, marca = true,
+  setas = 0, calombos = 0 }) => {
   const malha = React.useMemo(() => malhaPneuRodando(carga), [carga]);
   const naSuperficie = (th: number, r0: number, y0: number) => pontoNoFlanco(th, carga, 0.44, r0, y0);
   return (
     <group rotation={[Math.PI / 2, 0, 0]}>
       <mesh geometry={malha}><meshStandardMaterial color={K.borracha} roughness={0.92} side={2} /></mesh>
       <group rotation={[0, giro, 0]}><Roda /></group>
+      {/* Calombos: quando a lona arrebenta em varios pontos, a borracha do flanco estufa ali.
+          E esse o sinal que condena um pneu que rodou vazio, e nao o fato de ter rodado vazio. */}
+      {calombos > 0 ? Array.from({ length: 3 }, (_, k) => {
+        const th = giro + 0.9 + k * 1.7;
+        const [x, y, z] = naSuperficie(th, 1.60 + (k % 2) * 0.11, 0.637);
+        return (
+          <group key={k} position={[x, y, z]}>
+            <mesh scale={[1, 1, 0.6 * calombos]}>
+              <sphereGeometry args={[0.24 + (k % 2) * 0.05, 20, 14]} />
+              <meshStandardMaterial color="#4A4A56" roughness={0.88} />
+            </mesh>
+            <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.02, 0]}>
+              <ringGeometry args={[0.30 + (k % 2) * 0.05, 0.345 + (k % 2) * 0.05, 28]} />
+              <meshStandardMaterial color={K.vermelho} emissive={K.vermelho}
+                emissiveIntensity={1.3 * calombos} side={2} transparent opacity={calombos} />
+            </mesh>
+          </group>
+        );
+      }) : null}
       <Taloes />
       {Array.from({ length: 30 }, (_, k) => {
         const th = giro + (k / 30) * Math.PI * 2;
@@ -172,7 +209,7 @@ const C1: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <Fundo>
-      <FotoReal arq="oficina/pneu-corte.jpg" zoom={[1.05, 1.16]} dur={62} />
+      <FotoReal arq="oficina/pneu-corte.jpg" zoom={[1.05, 1.16]} dur={frames("cena-01")} />
       <div style={{ position: "absolute", left: 80, bottom: 430, opacity: ease(f, 6, 24, 0, 1) }}>
         <Etiqueta cor={K.vermelho}>corte no flanco · 255/55 R20</Etiqueta>
       </div>
@@ -209,8 +246,11 @@ const C2: React.FC = () => {
  *  transversal (a cinta de aco so existe na banda) e de novo rodando (dobra e desdobra). */
 const C3: React.FC = () => {
   const f = useCurrentFrame();
-  const noCorte = f >= 150 && f < 272;
-  const z = interpolate(f, [150, 272], [5.4, 4.2], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // entra no corte quando ele diz "cinta" e volta a rodar quando diz "dobra"
+  const aCinta = naPalavra("cena-03", "cinta", -0.7);
+  const aDobra = naPalavra("cena-03", "dobra", -0.5);
+  const noCorte = f >= aCinta && f < aDobra;
+  const z = interpolate(f, [aCinta, aDobra], [5.4, 4.2], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <Fundo>
       {noCorte ? (
@@ -224,7 +264,7 @@ const C3: React.FC = () => {
         </Palco>
       )}
 
-      {!noCorte && f < 150 ? (
+      {!noCorte && f < aCinta ? (
         <div style={{ position: "absolute", left: 80, right: 80, top: 250, opacity: ease(f, 14, 40, 0, 1) }}>
           <Etiqueta cor={K.vermelho}>flanco</Etiqueta>
           <Titulo top={0} tam={74}><span style={{ position: "relative", top: 18 }}>
@@ -234,12 +274,12 @@ const C3: React.FC = () => {
 
       {noCorte ? (
         <>
-          <div style={{ position: "absolute", left: 80, top: 230, opacity: ease(f, 162, 186, 0, 1) }}>
+          <div style={{ position: "absolute", left: 80, top: 230, opacity: ease(f, aCinta + 4, aCinta + 26, 0, 1) }}>
             <Etiqueta cor="#4A4F5A">banda de rodagem</Etiqueta>
             <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.branco, marginTop: 14,
               letterSpacing: -2, lineHeight: 1 }}>TEM CINTA<br />DE AÇO</div>
           </div>
-          <div style={{ position: "absolute", left: 80, top: 1300, opacity: ease(f, 208, 236, 0, 1) }}>
+          <div style={{ position: "absolute", left: 80, top: 1300, opacity: ease(f, naPalavra("cena-03", "rodagem", -0.3), naPalavra("cena-03", "rodagem", -0.3) + 24, 0, 1) }}>
             <Etiqueta cor={K.vermelho}>flanco</Etiqueta>
             <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, color: K.vermelho, marginTop: 14,
               letterSpacing: -2, lineHeight: 1 }}>NÃO TEM.</div>
@@ -247,8 +287,8 @@ const C3: React.FC = () => {
         </>
       ) : null}
 
-      {f >= 272 ? (
-        <div style={{ position: "absolute", left: 80, right: 80, top: 1270, opacity: ease(f, 278, 300, 0, 1) }}>
+      {f >= aDobra ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1270, opacity: ease(f, aDobra + 6, aDobra + 28, 0, 1) }}>
           <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 72, color: K.branco,
             letterSpacing: -2.5, lineHeight: 1, textTransform: "uppercase" }}>
             Dobra e desdobra<br /><span style={{ color: K.vermelho }}>a cada volta</span>
@@ -323,11 +363,18 @@ const C6: React.FC = () => {
   const f = useCurrentFrame();
   const fecha = ease(f, 10, 70, 1.5, 0.16);
   const ligado = Math.sin(f / 9) > 0 && f > 90;
-  const horas = Math.min(3, Math.floor(interpolate(f, [100, 380], [0, 3.999],
+  // o contador so comeca a andar quando ele diz "tres horas", e e linear: relogio com
+  // aceleracao de animacao marca hora errada
+  const aHoras = naPalavra("cena-06", "horas", -0.4);
+  const horas = Math.min(3, Math.floor(interpolate(f, [aHoras, frames("cena-06") - 30], [0, 3.999],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" })));
+  // trecho em que ele avisa que nao serve qualquer maquina
+  const aQualquer = naPalavra("cena-06", "qualquer", -0.5);
+  const aCerta = naPalavra("cena-06", "certa", 0.9);
+  const naMaquinaErrada = f >= aQualquer && f < aCerta;
   return (
     <Fundo>
-      <Palco cam={[0, 0, 8.6]}>
+      <Palco cam={[0, 0, 10.4]}>
         {/* vista de tres quartos: de frente a prensa fechada vira so uma barra chapada */}
         <group rotation={[0.26, 0.52, 0]}>
           {[1, -1].map((lado) => (
@@ -350,7 +397,7 @@ const C6: React.FC = () => {
           {ligado ? (
             <mesh><boxGeometry args={[1.95, 0.30, 1.45]} />
               <meshStandardMaterial color={K.vermelho} emissive={K.vermelho} emissiveIntensity={1.1}
-                transparent opacity={0.30} /></mesh>
+                transparent opacity={0.22} /></mesh>
           ) : null}
         </group>
       </Palco>
@@ -362,14 +409,26 @@ const C6: React.FC = () => {
             color: K.branco, border: `3px solid ${K.verde}`, borderRadius: 10, padding: "16px 0" }}>{t}</span>
         ))}
       </div>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 1330, opacity: ease(f, 110, 140, 0, 1) }}>
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 118, color: K.branco, lineHeight: 1,
-          letterSpacing: -4 }}>{horas}h <span style={{ fontSize: 48, color: K.verde }}>NA MÁQUINA</span></div>
-        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 32, color: ligado ? K.vermelho : "#6A6A74",
-          marginTop: 14, letterSpacing: 2 }}>
-          {ligado ? "● AQUECENDO" : "○ DESLIGADA — PARA NÃO QUEIMAR"}
+      {naMaquinaErrada ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1310,
+          opacity: ease(f, aQualquer, aQualquer + 18, 0, 1) }}>
+          <Etiqueta cor={K.vermelho}>não serve qualquer máquina</Etiqueta>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 62, color: K.branco, marginTop: 16,
+            letterSpacing: -2, lineHeight: 1.03 }}>
+            A DE <span style={{ color: K.vermelho }}>CÂMARA DE AR</span><br />NÃO AGUENTA
+          </div>
         </div>
-      </div>
+      ) : (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1330,
+          opacity: ease(f, 110, 140, 0, 1) * (f >= aCerta ? ease(f, aCerta, aCerta + 16, 0, 1) : 1) }}>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 118, color: K.branco, lineHeight: 1,
+            letterSpacing: -4 }}>{horas}h <span style={{ fontSize: 48, color: K.verde }}>NA MÁQUINA CERTA</span></div>
+          <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 32, color: ligado ? K.vermelho : "#6A6A74",
+            marginTop: 14, letterSpacing: 2 }}>
+            {ligado ? "● AQUECENDO" : "○ DESLIGADA — PARA NÃO QUEIMAR"}
+          </div>
+        </div>
+      )}
     </Fundo>
   );
 };
@@ -411,36 +470,76 @@ const C7: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- cena 8
+/** O que condena. Rodar vazio NAO condena sozinho: condena o sinal de que a lona
+ *  arrebentou, que sao os calombos no flanco. O cliente corrigiu isso em 28/12. */
 const C8: React.FC = () => {
   const f = useCurrentFrame();
-  const itens = [
-    ["Corte que pega", "o aço da banda"],
-    ["Avaria", "no talão"],
-    ["Pneu que", "rodou vazio"],
+  const aAco = naPalavra("cena-08", "aco", -0.5);
+  const aTalao = naPalavra("cena-08", "talao", -0.5);
+  const aVazio = naPalavra("cena-08", "vazio", -1.2);
+  const aCalombo = naPalavra("cena-08", "calombos", -1.6);
+
+  const itens: [number, string, string][] = [
+    [aAco, "Corte que pega", "o aço da banda"],
+    [aTalao, "Avaria", "no talão"],
   ];
   return (
     <Fundo>
+      {f >= aCalombo ? (
+        <Palco cam={[0, -0.10, 11.4]}>
+          <group rotation={[0, 0.5, 0]}>
+            <PneuRodando giro={f * 0.045} marca={false}
+              calombos={ease(f, aCalombo, aCalombo + 30, 0, 1)} />
+          </group>
+          <Chao />
+        </Palco>
+      ) : null}
+
       <Titulo top={230} tam={84}>Quando não dá,<br />a gente <span style={{ color: K.vermelho }}>fala que não dá.</span></Titulo>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 640 }}>
-        {itens.map(([a, b], i) => {
-          const d = 70 + i * 55;
-          return (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: 28, marginBottom: 30,
-              opacity: ease(f, d, d + 20, 0, 1), transform: `translateX(${ease(f, d, d + 20, -40, 0)}px)` }}>
+
+      {f < aVazio ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 700 }}>
+          {itens.map(([q, a1, b1], i) => (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 28, marginBottom: 34,
+              opacity: ease(f, q, q + 18, 0, 1), transform: `translateX(${ease(f, q, q + 18, -40, 0)}px)` }}>
               <div style={{ width: 92, height: 92, borderRadius: 14, background: "rgba(211,32,39,.16)",
                 border: `4px solid ${K.vermelho}`, display: "flex", alignItems: "center",
                 justifyContent: "center", fontFamily: FONT, fontWeight: 900, fontSize: 56, color: K.vermelho,
                 flexShrink: 0 }}>✕</div>
               <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 56, color: K.branco, lineHeight: 1.02,
-                letterSpacing: -1.6, textTransform: "uppercase" }}>{a}<br />{b}</div>
+                letterSpacing: -1.6, textTransform: "uppercase" }}>{a1}<br />{b1}</div>
             </div>
-          );
-        })}
-      </div>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 1400, opacity: ease(f, 240, 275, 0, 1),
-        fontFamily: MONO, fontWeight: 700, fontSize: 36, color: K.verde, letterSpacing: 2 }}>
-        ESSES A GENTE CONDENA.
-      </div>
+          ))}
+        </div>
+      ) : null}
+
+      {/* rodou vazio nao e um X: e um ponto de interrogacao, que o teste responde */}
+      {f >= aVazio && f < aCalombo ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 760,
+          opacity: ease(f, aVazio, aVazio + 18, 0, 1) }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 28 }}>
+            <div style={{ width: 92, height: 92, borderRadius: 14, background: "rgba(216,169,63,.16)",
+              border: `4px solid ${K.lona}`, display: "flex", alignItems: "center",
+              justifyContent: "center", fontFamily: FONT, fontWeight: 900, fontSize: 56, color: K.lona,
+              flexShrink: 0 }}>?</div>
+            <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 56, color: K.branco, lineHeight: 1.02,
+              letterSpacing: -1.6, textTransform: "uppercase" }}>Rodou vazio<br />nem sempre condena</div>
+          </div>
+          <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 38, color: K.lona, marginTop: 40,
+            letterSpacing: 2 }}>A GENTE TESTA ANTES.</div>
+        </div>
+      ) : null}
+
+      {f >= aCalombo ? (
+        <div style={{ position: "absolute", left: 80, right: 80, top: 1290,
+          opacity: ease(f, aCalombo + 10, aCalombo + 34, 0, 1) }}>
+          <Etiqueta cor={K.vermelho}>a lona arrebentou</Etiqueta>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: K.branco, marginTop: 16,
+            letterSpacing: -2.4, lineHeight: 1.02 }}>
+            CALOMBO NA LATERAL:<br /><span style={{ color: K.vermelho }}>AÍ CONDENA.</span>
+          </div>
+        </div>
+      ) : null}
     </Fundo>
   );
 };
@@ -451,7 +550,7 @@ const C9: React.FC = () => {
   return (
     <Fundo>
       {/* o reparo de verdade, pronto, atras da frase */}
-      <FotoReal arq="oficina/pneu-reparado.jpg" zoom={[1.04, 1.14]} dur={194} />
+      <FotoReal arq="oficina/pneu-reparado.jpg" zoom={[1.04, 1.14]} dur={frames("cena-09")} />
       <AbsoluteFill style={{ background: "rgba(11,11,13,.58)" }} />
       <div style={{ position: "absolute", left: 80, right: 80, top: 560 }}>
         <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 88, color: K.branco, lineHeight: 1.0,
@@ -499,14 +598,9 @@ const C10: React.FC = () => {
 
 // ---------------------------------------------------------------- montagem
 import { Audio } from "remotion";
-import { buildCaps, Captions, starts, total, VOICE_DELAY, type Narr, type Scene } from "../kit";
-import narrJson from "../data/narracao-borracharia.json";
+import { buildCaps, Captions, starts, total, type Scene } from "../kit";
 
-const narr = narrJson as unknown as Narr;
-const PAD = 8;   // respiro depois de cada fala
-const cena = (id: string, voz: string): Scene => ({
-  id, voz, frames: Math.ceil(narr.cenas[voz].duracao * 30) + VOICE_DELAY + PAD,
-});
+const cena = (id: string, voz: string): Scene => ({ id, voz, frames: frames(voz) });
 
 export const CENAS_BORRACHARIA: Scene[] = [
   cena("c1", "cena-01"), cena("c2", "cena-02"), cena("c3", "cena-03"), cena("c4", "cena-04"),

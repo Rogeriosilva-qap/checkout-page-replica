@@ -29,7 +29,7 @@ Antes de tudo isso, mede. O tamanho do corte é que decide qual manchão entra. 
 fabricante, não é olhômetro.
 
 E quando não dá, a gente fala que não dá. Corte que pega o aço da banda, avaria no talão,
-pneu que rodou vazio: esses a gente condena, e explica o porquê.
+e explica o porquê. Rodou vazio nem sempre condena: testa antes, e é o calombo na lateral que condena.
 
 Consertar é bom pro seu bolso. Mas ninguém aqui vai arriscar a sua família por um serviço.
 

@@ -9,7 +9,7 @@ import os, wave
 import numpy as np
 
 SR = 48000
-DUR = 81.7
+DUR = 102.9  # casado com a narracao; refazer sempre que uma fala mudar
 BPM = 92
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -54,8 +54,8 @@ for p in np.arange(bat / 2, DUR, bat):
     x = np.arange(L) / SR
     tique[i0:i0 + L] += ruido[i0:i0 + L] * np.exp(-x / 0.008) * 0.30
 
-# --- trecho da prensa (cena 6, ~39s a 53s): adensa um pouco
-pren = np.clip((t - 39) / 2, 0, 1) * np.clip((53 - t) / 2, 0, 1)
+# --- trecho da prensa (cena 6, 42,4s a 62,6s): adensa um pouco
+pren = np.clip((t - 42.4) / 2, 0, 1) * np.clip((62.6 - t) / 2, 0, 1)
 baixo *= 1 + 0.35 * pren
 
 mix = baixo + pad + tique
