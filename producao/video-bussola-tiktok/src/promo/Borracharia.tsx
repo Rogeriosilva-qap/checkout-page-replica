@@ -298,16 +298,8 @@ const C7: React.FC = () => {
     <Fundo>
       <Palco cam={[-0.26, 0, 4.4]}>
         <GomoEmCorte incl={0.18} giroY={0.10} />
-        {/* cotas C e R sobre o corte */}
-        <group position={[0.42, 0, 0.1]}>
-          {[["C", 0.52, 0, 0.9, 0.05], ["R", 0, -0.46, 0.05, 0.62]].map(([t, x, y, w, h], i) => (
-            <mesh key={i} position={[Number(x), Number(y), 0.2]} scale={[1, 1, 1]}
-              visible={f > 30 + i * 28}>
-              <boxGeometry args={[Number(w), Number(h), 0.02]} />
-              <meshStandardMaterial color={K.verde} emissive={K.verde} emissiveIntensity={0.8} />
-            </mesh>
-          ))}
-        </group>
+        {/* As cotas C x R foram removidas: soltas ao lado do corte e sem rotulo,
+            liam como falha de render. O titulo e a tabela ja dizem que se mede antes. */}
       </Palco>
       <Titulo top={220} tam={82}>Primeiro<br /><span style={{ color: K.verde }}>mede.</span></Titulo>
       <div style={{ position: "absolute", left: 80, right: 80, top: 1140, opacity: ease(f, 100, 130, 0, 1) }}>
