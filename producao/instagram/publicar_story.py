@@ -130,6 +130,11 @@ def main():
             item["media_id"] = r["media_id"]
             item["publicado_em"] = agora.isoformat(timespec="seconds")
             print(f"   publicado: {r['media_id']}")
+        elif "api access blocked" in r["erro"].lower() or "5258005" in r["erro"]:
+            # Bloqueio no aplicativo, do lado da Meta: nao e defeito do story nem da
+            # arte, e nada aqui conserta. Nao gasta tentativa — espera passar.
+            item["erro"] = r["erro"]
+            print(f"   aplicativo bloqueado pela Meta, nao conta como tentativa")
         else:
             item["tentativas"] = item.get("tentativas", 0) + 1
             item["erro"] = r["erro"]
