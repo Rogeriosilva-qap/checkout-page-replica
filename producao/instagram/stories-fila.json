@@ -5,13 +5,13 @@
       "id": "tiro-1",
       "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryTiro1.jpg",
       "publicar_em": "2026-12-27T19:00:00-03:00",
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "tiro-2",
       "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryTiro2.jpg",
       "publicar_em": "2026-12-27T20:30:00-03:00",
-      "status": "pendente"
+      "status": "perdido"
     },
     {
       "id": "ordem-2",
