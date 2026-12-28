@@ -1,7 +1,18 @@
 # Reel 3D — "Esse pneu ia pro lixo" (Pai e Filhos Centro Automotivo)
 
 Cliente: Pai e Filhos Centro Automotivo & Borracharia — Rua 2006, Crixás (GO), desde 2013.
-Instagram @paiefilhoscentroautomotivo · WhatsApp 55 62 98234-8908
+Instagram @paiefilhoscentroautomotivo · WhatsApp **(62) 98224-6014**
+
+> Atenção ao telefone: a bio do Instagram mostra 55 62 98234-8908, mas o número que vale
+> para o vídeo é o **(62) 98224-6014**, o mesmo usado no material de 24/12, confirmado
+> pelo cliente em 28/12.
+
+Identidade: **verde e vermelho** (logo com pneu e ferramenta), definida na sessão
+"Plataforma simulados operação-aprovação" em 24/12/2026.
+
+Frases da casa, já aprovadas naquela sessão:
+- "Pai e Filhos: aqui o cuidado passa de pai para filho, como o amor de Deus passa para nós."
+- "Pai e Filhos: uma família cuidando da sua, como o Pai cuida de nós." 
 
 **Não usa a paleta do perfil de concursos.** Este vídeo é de outro negócio: segue a
 identidade da borracharia (vermelho e preto da logo deles), não a do @operacaoaprovacaoconcursos.
