@@ -137,11 +137,6 @@ const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; m
           normalMap={TEX.normal} normalScale={TEX.escala} roughnessMap={TEX.rugo} />
       </mesh>
       <group rotation={[0, giro, 0]}><Roda /></group>
-      {/* escurecimento onde o pneu encosta no chao */}
-      <mesh position={[0, CHAO + 0.012, 0.0]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={2}>
-        <planeGeometry args={[3.4, 2.6]} />
-        <meshBasicMaterial map={TEX.contato} transparent opacity={0.85} depthWrite={false} />
-      </mesh>
       {/* Calombos: quando a lona arrebenta em varios pontos, a borracha do flanco estufa ali.
           E esse o sinal que condena um pneu que rodou vazio, e nao o fato de ter rodado vazio. */}
       {calombos > 0 ? Array.from({ length: Math.round(calombos) }, (_, k) => {

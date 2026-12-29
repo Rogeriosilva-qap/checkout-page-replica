@@ -7,7 +7,7 @@ recebe um monte de caixa. Ele lista 12 termos de computação gráfica que mudam
 A crítica se aplicava direto ao que eu tinha feito aqui. O diagnóstico do projeto antes:
 
 - **nenhuma sombra** — `shadows` desligado no canvas
-- **nenhum tone mapping** — saída linear, tudo lavado
+- **tone mapping na curva padrão, sem exposição ajustada**
 - **nenhum mapa de textura** — borracha era cor chapada
 - **nenhuma luz de contorno**
 - **`ambientLight` em 0.85** — a causa raiz
@@ -21,8 +21,11 @@ há nem contraste de cor para salvar a leitura, e nenhuma quantidade de textura 
 **2. Derrubar a luz ambiente de 0.85 para 0.16.** Luz ambiente ilumina toda face por igual,
 então a forma some e sobra silhueta chapada. Era a causa raiz do visual de "monte de caixa".
 
-**3. Tone mapping ACES, exposição 1.25.** A saída era linear. ACES dá a curva de câmera que
-o olho espera, e com ambiente baixo é ele que segura os realces sem estourar.
+**3. Exposição.** Aqui eu me enganei e vale registrar: eu disse que a cena não tinha tone
+mapping e que a saída era linear. **Está errado.** O `@react-three/fiber` 9.8.2 já liga
+`ACESFilmicToneMapping` por padrão quando `toneMapping` não é passado — confere-se em
+`node_modules/@react-three/fiber/dist/events-*.js`. ACES já estava ligado o tempo todo. O que
+de fato mudou foi a **exposição** (1.3), que compensa a queda da luz ambiente.
 
 **4. Ruído procedural → normal map + mapa de rugosidade.** Gerados em código, sem arquivo:
 o bundle roda no browser, sem disco. Dois detalhes que custaram tempo:
@@ -62,3 +65,29 @@ bloco cinza aceitável, virou um tijolo vermelho: o brilho de calor que cobria a
 inteira ficou forte demais na nova iluminação. A correção não foi baixar o brilho, foi mudar
 onde ele fica — o calor sai pela **junção dos pratos**, que é por onde se vê numa prensa de
 verdade.
+
+
+## O quinto erro do mesmo tipo
+
+A sombra de contato não aparecia, e eu atribuí à câmera quase horizontal. Estava errado: o
+plano da mancha estava **dentro** do `<group rotation={[Math.PI / 2, 0, 0]}>` do pneu. Com
+isso ele herdava a rotação e virava um disco **vertical**, atrás da roda, de frente para a
+câmera — não encostava no chão em lugar nenhum.
+
+É o quinto erro do mesmo tipo nesta série: peça colocada dentro de um grupo girado, ou
+girada para o eixo errado. Os anteriores foram as cintas de aço (torus começa o arco no +X,
+lathe no +Z), o cilindro do aro e o cubo (não precisavam de rotação), os raios (tinham de
+ficar no plano XZ) e o manchão (olhava para o +Z quando a face do flanco olha para o +Y).
+
+**A regra que fica:** antes de culpar a câmera, a luz ou o material por uma peça que não
+aparece, imprimir a posição e a normal dela **em coordenadas de mundo**. As cinco vezes o
+sintoma pareceu outra coisa, e as cinco vezes a causa era a mesma.
+
+A mancha agora mora no `Chao`, fora do grupo do pneu, alongada no sentido do rolamento e
+estreita na largura do pneu, que é o formato real de uma pegada.
+
+## Um alarme falso
+
+Também foi levantado que o pneu atravessaria o chão, porque o raio externo é 1,971 e o chão
+está em −1,80. Conferi: no ponto de contato a carga achata o raio para 1,796, então sobra
+folga de 0,004. Não atravessa.
