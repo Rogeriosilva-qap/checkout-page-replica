@@ -3,7 +3,9 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
+import { Vector2 } from "three";
 import { FONT, MONO } from "../theme";
+import { manchaDeContato, mapaNormal, mapaRugosidade } from "../tres/texturas";
 import { COR_OFICINA as K, Camada, CintasAco, SECAO, CARCACA, malhaPneuRodando, pontoNoFlanco, Roda,
   SecaoDidatica, TampaCorte, Taloes } from "../tres/pneu";
 
@@ -111,6 +113,16 @@ const FotoReal: React.FC<{ arq: string; zoom?: [number, number]; dur?: number }>
 
 const CHAO = -1.80;
 
+/** Texturas geradas uma vez por processo. Sem isso cada frame refaz 512x512 pixels de
+ *  ruido quatro vezes, o que custa mais que a propria cena. */
+const TEX = {
+  normal: mapaNormal(512, 22, 2.6, 4, 11, 18, 3),
+  rugo: mapaRugosidade(512, 6, 0.58, 0.99, 3, 29, 9, 2),
+  escala: new Vector2(0.4, 0.4),
+  contato: manchaDeContato(256, 2.4),
+  escalaMetal: new Vector2(0.18, 0.18),
+};
+
 /** Pneu rodando com o achatamento no contato. O achatamento fica parado no chao e a
  *  borracha passa por ele -- que e o que acontece de verdade. */
 const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; marca?: boolean;
@@ -120,8 +132,16 @@ const PneuRodando: React.FC<{ giro: number; carga?: number; manchao?: boolean; m
   const naSuperficie = (th: number, r0: number, y0: number) => pontoNoFlanco(th, carga, 0.44, r0, y0);
   return (
     <group rotation={[Math.PI / 2, 0, 0]}>
-      <mesh geometry={malha}><meshStandardMaterial color={K.borracha} roughness={0.92} side={2} /></mesh>
+      <mesh geometry={malha}>
+        <meshStandardMaterial color={K.borracha} roughness={0.92} side={2}
+          normalMap={TEX.normal} normalScale={TEX.escala} roughnessMap={TEX.rugo} />
+      </mesh>
       <group rotation={[0, giro, 0]}><Roda /></group>
+      {/* escurecimento onde o pneu encosta no chao */}
+      <mesh position={[0, CHAO + 0.012, 0.0]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={2}>
+        <planeGeometry args={[3.4, 2.6]} />
+        <meshBasicMaterial map={TEX.contato} transparent opacity={0.85} depthWrite={false} />
+      </mesh>
       {/* Calombos: quando a lona arrebenta em varios pontos, a borracha do flanco estufa ali.
           E esse o sinal que condena um pneu que rodou vazio, e nao o fato de ter rodado vazio. */}
       {calombos > 0 ? Array.from({ length: Math.round(calombos) }, (_, k) => {
@@ -379,9 +399,9 @@ const C6: React.FC = () => {
         <group rotation={[0.26, 0.52, 0]}>
           {[1, -1].map((lado) => (
             <group key={lado} position={[0, lado * fecha, 0]}>
-              <mesh><boxGeometry args={[3.0, 0.5, 2.0]} />
-                <meshStandardMaterial color="#3A3A44" metalness={0.78} roughness={0.33}
-                  emissive={ligado ? K.vermelho : "#000000"} emissiveIntensity={ligado ? 0.14 : 0} /></mesh>
+              <mesh castShadow receiveShadow><boxGeometry args={[3.0, 0.5, 2.0]} />
+                <meshStandardMaterial color="#44444F" metalness={0.82} roughness={0.29}
+                  normalMap={TEX.normal} normalScale={TEX.escalaMetal} /></mesh>
               {/* colunas da prensa, para ler como maquina e nao como bloco */}
               {[-1.25, 1.25].map((x) => (
                 <mesh key={x} position={[x, -lado * 0.5, -0.8]}>
@@ -391,13 +411,17 @@ const C6: React.FC = () => {
             </group>
           ))}
           {/* o pedaco do pneu entre os pratos */}
-          <mesh><boxGeometry args={[1.8, 0.26, 1.3]} />
-            <meshStandardMaterial color={K.borrachaClara} roughness={0.9} /></mesh>
-          {/* calor saindo pelas bordas */}
+          <mesh castShadow receiveShadow><boxGeometry args={[1.8, 0.26, 1.3]} />
+            <meshStandardMaterial color={K.borrachaClara} roughness={0.92}
+              normalMap={TEX.normal} normalScale={TEX.escala}
+              emissive={ligado ? "#5A1008" : "#000000"} emissiveIntensity={ligado ? 0.5 : 0} /></mesh>
+          {/* O calor nao pinta a maquina inteira de vermelho: ele sai pela juncao dos
+              pratos, que e por onde se ve de verdade. Antes o brilho cobria tudo e a
+              prensa lia como um tijolo vermelho. */}
           {ligado ? (
-            <mesh><boxGeometry args={[1.95, 0.30, 1.45]} />
-              <meshStandardMaterial color={K.vermelho} emissive={K.vermelho} emissiveIntensity={1.1}
-                transparent opacity={0.22} /></mesh>
+            <mesh><boxGeometry args={[3.04, 0.10, 2.04]} />
+              <meshStandardMaterial color={K.vermelho} emissive={K.vermelho}
+                emissiveIntensity={2.2} transparent opacity={0.55} /></mesh>
           ) : null}
         </group>
       </Palco>

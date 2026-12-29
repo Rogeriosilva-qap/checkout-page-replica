@@ -173,6 +173,7 @@ export const SecaoDidatica: React.FC<{ angulo?: number; recuo?: number }> = ({
 // Convencao: o perfil em phi=0 fica em +Z (igual ao lathe). Girando o grupo PI/2 em X,
 // o +Z local vira "para baixo" no mundo -- ou seja, phi=0 e exatamente o ponto de contato.
 import { BufferGeometry, Float32BufferAttribute } from "three";
+import { mapaNormal, mapaRugosidade } from "./texturas";
 
 /** Quanto um ponto do perfil pertence ao flanco (1) ou a banda (0). */
 const flanco = (r: number, y: number) => {
@@ -188,6 +189,7 @@ const flanco = (r: number, y: number) => {
 export const malhaPneuRodando = (carga: number, arco = 0.44, nTheta = 150): BufferGeometry => {
   const P = SECAO;
   const pos: number[] = [];
+  const uv: number[] = [];
   const idx: number[] = [];
   const R_ARO = 1.270, R_EXT = 1.971;
 
@@ -198,13 +200,17 @@ export const malhaPneuRodando = (carga: number, arco = 0.44, nTheta = 150): Buff
     const p = Math.max(0, 1 - d / arco);
     const sq = p * p * (3 - 2 * p) * carga;          // suaviza a entrada e a saida do contato
 
-    for (const [r0, y0] of P) {
+    for (let j = 0; j < P.length; j++) {
+      const [r0, y0] = P[j];
       // a banda afunda; o talao, preso no aro, nao sai do lugar
       const quanto = (r0 - R_ARO) / (R_EXT - R_ARO);
       const r = r0 - sq * 0.175 * Math.max(0, quanto);
       // o volume tem de ir para algum lugar: o flanco estufa para fora
       const y = y0 * (1 + sq * 0.30 * flanco(r0, y0));
       pos.push(r * Math.sin(th), y, r * Math.cos(th));
+      // UV: u da a volta na circunferencia, v percorre o perfil. Sem isso o normal map e o
+      // mapa de rugosidade nao tem onde ser amostrados e a textura simplesmente nao aparece.
+      uv.push(i / nTheta, j / (P.length - 1));
     }
   }
   const n = P.length;
@@ -217,6 +223,7 @@ export const malhaPneuRodando = (carga: number, arco = 0.44, nTheta = 150): Buff
   }
   const g = new BufferGeometry();
   g.setAttribute("position", new Float32BufferAttribute(pos, 3));
+  g.setAttribute("uv", new Float32BufferAttribute(uv, 2));
   g.setIndex(idx);
   g.computeVertexNormals();
   return g;
@@ -237,31 +244,43 @@ export const pontoNoFlanco = (th: number, carga: number, arco = 0.44, r0 = 1.491
  *  O eixo do pneu ja e o Y, entao o cilindro do aro e o cubo NAO levam rotacao: girados,
  *  eles apontam para a camera e viram uma chapa clara atravessando a roda. Os raios ficam
  *  no plano XZ, com o comprimento em X e giro em torno de Y. */
+/** Mapas do metal: a liga nao e espelho, e uma peca usada. Sem variacao de rugosidade o
+ *  reflexo fica igual em toda a superficie, e e isso que faz metal parecer plastico. */
+const MET = {
+  normal: mapaNormal(256, 40, 0.9, 3, 53, 4, 4),
+  rugo: mapaRugosidade(256, 9, 0.22, 0.52, 3, 71, 3, 3),
+  escala: new Vector2(0.3, 0.3),
+};
+
 export const Roda: React.FC<{ raios?: number }> = ({ raios = 5 }) => (
   <group>
     {/* aro: eixo Y, igual ao do pneu */}
-    <mesh>
+    <mesh castShadow receiveShadow>
       <cylinderGeometry args={[1.270, 1.270, 1.06, 48, 1, true]} />
-      <meshStandardMaterial color="#70757E" metalness={0.85} roughness={0.34} />
+      <meshStandardMaterial color="#70757E" metalness={0.85} roughness={0.34}
+        normalMap={MET.normal} normalScale={MET.escala} roughnessMap={MET.rugo} />
     </mesh>
     {/* bordas do aro */}
     {[-0.50, 0.50].map((y) => (
       <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
         <ringGeometry args={[1.14, 1.285, 48]} />
-        <meshStandardMaterial color="#8C929C" metalness={0.88} roughness={0.28} side={2} />
+        <meshStandardMaterial color="#8C929C" metalness={0.88} roughness={0.28}
+        normalMap={MET.normal} normalScale={MET.escala} roughnessMap={MET.rugo} side={2} />
       </mesh>
     ))}
     {/* raios no plano da roda */}
     {Array.from({ length: raios }, (_, k) => (
       <mesh key={k} position={[0, 0.30, 0]} rotation={[0, (k / raios) * Math.PI, 0]}>
         <boxGeometry args={[2.30, 0.07, 0.22]} />
-        <meshStandardMaterial color="#848A95" metalness={0.86} roughness={0.3} />
+        <meshStandardMaterial color="#848A95" metalness={0.86} roughness={0.3}
+        normalMap={MET.normal} normalScale={MET.escala} roughnessMap={MET.rugo} />
       </mesh>
     ))}
     {/* cubo */}
     <mesh position={[0, 0.33, 0]}>
       <cylinderGeometry args={[0.30, 0.30, 0.12, 24]} />
-      <meshStandardMaterial color="#5B606A" metalness={0.85} roughness={0.3} />
+      <meshStandardMaterial color="#5B606A" metalness={0.85} roughness={0.3}
+        normalMap={MET.normal} normalScale={MET.escala} roughnessMap={MET.rugo} />
     </mesh>
   </group>
 );
