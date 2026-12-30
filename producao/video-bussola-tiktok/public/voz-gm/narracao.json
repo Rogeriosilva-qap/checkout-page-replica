@@ -1,0 +1,776 @@
+{
+ "cenas": {
+  "cena-01": {
+   "arquivo": "voz-gm/cena-01.mp3",
+   "texto": "Quer carreira policial e acha que não tem concurso abrindo? Olha pro seu município.",
+   "velocidade": 1.1,
+   "duracao": 3.997,
+   "fala_fim": 3.947,
+   "palavras": [
+    {
+     "text": "Quer",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "carreira",
+     "start": 0.232,
+     "end": 0.476
+    },
+    {
+     "text": "policial",
+     "start": 0.511,
+     "end": 0.882
+    },
+    {
+     "text": "e",
+     "start": 0.917,
+     "end": 0.964
+    },
+    {
+     "text": "acha",
+     "start": 1.022,
+     "end": 1.161
+    },
+    {
+     "text": "que",
+     "start": 1.184,
+     "end": 1.254
+    },
+    {
+     "text": "não",
+     "start": 1.277,
+     "end": 1.358
+    },
+    {
+     "text": "tem",
+     "start": 1.393,
+     "end": 1.498
+    },
+    {
+     "text": "concurso",
+     "start": 1.533,
+     "end": 1.927
+    },
+    {
+     "text": "abrindo?",
+     "start": 1.95,
+     "end": 2.334
+    },
+    {
+     "text": "Olha",
+     "start": 2.589,
+     "end": 2.775
+    },
+    {
+     "text": "pro",
+     "start": 2.798,
+     "end": 2.868
+    },
+    {
+     "text": "seu",
+     "start": 2.914,
+     "end": 3.019
+    },
+    {
+     "text": "município.",
+     "start": 3.053,
+     "end": 3.947
+    }
+   ]
+  },
+  "cena-02": {
+   "arquivo": "voz-gm/cena-02.mp3",
+   "texto": "Guarda municipal. Tem mais de dez com inscrição aberta agora.",
+   "velocidade": 1.1,
+   "duracao": 3.527,
+   "fala_fim": 3.483,
+   "palavras": [
+    {
+     "text": "Guarda",
+     "start": 0.0,
+     "end": 0.313
+    },
+    {
+     "text": "municipal.",
+     "start": 0.348,
+     "end": 0.859
+    },
+    {
+     "text": "Tem",
+     "start": 1.08,
+     "end": 1.242
+    },
+    {
+     "text": "mais",
+     "start": 1.265,
+     "end": 1.463
+    },
+    {
+     "text": "de",
+     "start": 1.486,
+     "end": 1.544
+    },
+    {
+     "text": "dez",
+     "start": 1.602,
+     "end": 1.811
+    },
+    {
+     "text": "com",
+     "start": 1.869,
+     "end": 1.974
+    },
+    {
+     "text": "inscrição",
+     "start": 2.02,
+     "end": 2.426
+    },
+    {
+     "text": "aberta",
+     "start": 2.461,
+     "end": 2.763
+    },
+    {
+     "text": "agora.",
+     "start": 2.786,
+     "end": 3.483
+    }
+   ]
+  },
+  "cena-03": {
+   "arquivo": "voz-gm/cena-03.mp3",
+   "texto": "Campinas, cem vagas, banca Vunesp. Balneário Camboriú, noventa vagas.",
+   "velocidade": 1.1,
+   "duracao": 5.616,
+   "fala_fim": 5.573,
+   "palavras": [
+    {
+     "text": "Campinas,",
+     "start": 0.0,
+     "end": 0.685
+    },
+    {
+     "text": "cem",
+     "start": 0.789,
+     "end": 1.033
+    },
+    {
+     "text": "vagas,",
+     "start": 1.103,
+     "end": 1.683
+    },
+    {
+     "text": "banca",
+     "start": 1.823,
+     "end": 2.101
+    },
+    {
+     "text": "Vunesp.",
+     "start": 2.148,
+     "end": 2.67
+    },
+    {
+     "text": "Balneário",
+     "start": 3.019,
+     "end": 3.46
+    },
+    {
+     "text": "Camboriú,",
+     "start": 3.495,
+     "end": 4.052
+    },
+    {
+     "text": "noventa",
+     "start": 4.272,
+     "end": 4.667
+    },
+    {
+     "text": "vagas.",
+     "start": 4.725,
+     "end": 5.573
+    }
+   ]
+  },
+  "cena-04": {
+   "arquivo": "voz-gm/cena-04.mp3",
+   "texto": "Parnaíba, Imperatriz, Campina Grande, Tanquinho, Sengés, Monte Mor.",
+   "velocidade": 1.1,
+   "duracao": 6.217,
+   "fala_fim": 6.177,
+   "palavras": [
+    {
+     "text": "Parnaíba,",
+     "start": 0.0,
+     "end": 0.789
+    },
+    {
+     "text": "Imperatriz,",
+     "start": 1.01,
+     "end": 1.962
+    },
+    {
+     "text": "Campina",
+     "start": 2.043,
+     "end": 2.415
+    },
+    {
+     "text": "Grande,",
+     "start": 2.473,
+     "end": 2.984
+    },
+    {
+     "text": "Tanquinho,",
+     "start": 3.239,
+     "end": 3.936
+    },
+    {
+     "text": "Sengés,",
+     "start": 4.226,
+     "end": 5.039
+    },
+    {
+     "text": "Monte",
+     "start": 5.201,
+     "end": 5.48
+    },
+    {
+     "text": "Mor.",
+     "start": 5.538,
+     "end": 6.177
+    }
+   ]
+  },
+  "cena-05": {
+   "arquivo": "voz-gm/cena-05.mp3",
+   "texto": "E tão previstos pra dois mil e vinte e sete: Goiânia, Recife, Belém, Teresina, Belo Horizonte e Fortaleza.",
+   "velocidade": 1.1,
+   "duracao": 7.419,
+   "fala_fim": 7.384,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "tão",
+     "start": 0.174,
+     "end": 0.302
+    },
+    {
+     "text": "previstos",
+     "start": 0.325,
+     "end": 0.778
+    },
+    {
+     "text": "pra",
+     "start": 0.836,
+     "end": 0.975
+    },
+    {
+     "text": "dois",
+     "start": 1.022,
+     "end": 1.196
+    },
+    {
+     "text": "mil",
+     "start": 1.254,
+     "end": 1.382
+    },
+    {
+     "text": "e",
+     "start": 1.416,
+     "end": 1.451
+    },
+    {
+     "text": "vinte",
+     "start": 1.486,
+     "end": 1.672
+    },
+    {
+     "text": "e",
+     "start": 1.695,
+     "end": 1.718
+    },
+    {
+     "text": "sete:",
+     "start": 1.776,
+     "end": 2.241
+    },
+    {
+     "text": "Goiânia,",
+     "start": 2.38,
+     "end": 2.914
+    },
+    {
+     "text": "Recife,",
+     "start": 3.03,
+     "end": 3.634
+    },
+    {
+     "text": "Belém,",
+     "start": 3.773,
+     "end": 4.307
+    },
+    {
+     "text": "Teresina,",
+     "start": 4.493,
+     "end": 5.143
+    },
+    {
+     "text": "Belo",
+     "start": 5.248,
+     "end": 5.457
+    },
+    {
+     "text": "Horizonte",
+     "start": 5.48,
+     "end": 6.107
+    },
+    {
+     "text": "e",
+     "start": 6.188,
+     "end": 6.304
+    },
+    {
+     "text": "Fortaleza.",
+     "start": 6.362,
+     "end": 7.384
+    }
+   ]
+  },
+  "cena-06": {
+   "arquivo": "voz-gm/cena-06.mp3",
+   "texto": "E desde dezembro, polícia municipal entrou na Constituição. Quem entra hoje pela guarda tá entrando por essa porta.",
+   "velocidade": 1.1,
+   "duracao": 5.93,
+   "fala_fim": 5.898,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "desde",
+     "start": 0.174,
+     "end": 0.36
+    },
+    {
+     "text": "dezembro,",
+     "start": 0.418,
+     "end": 0.882
+    },
+    {
+     "text": "polícia",
+     "start": 0.906,
+     "end": 1.161
+    },
+    {
+     "text": "municipal",
+     "start": 1.196,
+     "end": 1.556
+    },
+    {
+     "text": "entrou",
+     "start": 1.591,
+     "end": 1.823
+    },
+    {
+     "text": "na",
+     "start": 1.858,
+     "end": 1.927
+    },
+    {
+     "text": "Constituição.",
+     "start": 1.962,
+     "end": 2.635
+    },
+    {
+     "text": "Quem",
+     "start": 3.042,
+     "end": 3.228
+    },
+    {
+     "text": "entra",
+     "start": 3.286,
+     "end": 3.495
+    },
+    {
+     "text": "hoje",
+     "start": 3.529,
+     "end": 3.68
+    },
+    {
+     "text": "pela",
+     "start": 3.704,
+     "end": 3.878
+    },
+    {
+     "text": "guarda",
+     "start": 3.936,
+     "end": 4.249
+    },
+    {
+     "text": "tá",
+     "start": 4.296,
+     "end": 4.377
+    },
+    {
+     "text": "entrando",
+     "start": 4.423,
+     "end": 4.737
+    },
+    {
+     "text": "por",
+     "start": 4.76,
+     "end": 4.865
+    },
+    {
+     "text": "essa",
+     "start": 4.899,
+     "end": 5.05
+    },
+    {
+     "text": "porta.",
+     "start": 5.108,
+     "end": 5.898
+    }
+   ]
+  },
+  "cena-07": {
+   "arquivo": "voz-gm/cena-07.mp3",
+   "texto": "Em Caldas Novas, prova de seis de dezembro, dezesseis das sessenta questões caíram praticamente iguais às do nosso simulado.",
+   "velocidade": 1.1,
+   "duracao": 7.34,
+   "fala_fim": 7.291,
+   "palavras": [
+    {
+     "text": "Em",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "Caldas",
+     "start": 0.163,
+     "end": 0.418
+    },
+    {
+     "text": "Novas,",
+     "start": 0.476,
+     "end": 0.987
+    },
+    {
+     "text": "prova",
+     "start": 1.173,
+     "end": 1.428
+    },
+    {
+     "text": "de",
+     "start": 1.463,
+     "end": 1.509
+    },
+    {
+     "text": "seis",
+     "start": 1.567,
+     "end": 1.776
+    },
+    {
+     "text": "de",
+     "start": 1.823,
+     "end": 1.881
+    },
+    {
+     "text": "dezembro,",
+     "start": 1.939,
+     "end": 2.473
+    },
+    {
+     "text": "dezesseis",
+     "start": 2.879,
+     "end": 3.425
+    },
+    {
+     "text": "das",
+     "start": 3.483,
+     "end": 3.599
+    },
+    {
+     "text": "sessenta",
+     "start": 3.622,
+     "end": 4.087
+    },
+    {
+     "text": "questões",
+     "start": 4.122,
+     "end": 4.493
+    },
+    {
+     "text": "caíram",
+     "start": 4.551,
+     "end": 4.841
+    },
+    {
+     "text": "praticamente",
+     "start": 4.888,
+     "end": 5.422
+    },
+    {
+     "text": "iguais",
+     "start": 5.445,
+     "end": 5.747
+    },
+    {
+     "text": "às",
+     "start": 5.805,
+     "end": 5.875
+    },
+    {
+     "text": "do",
+     "start": 5.921,
+     "end": 5.979
+    },
+    {
+     "text": "nosso",
+     "start": 6.026,
+     "end": 6.246
+    },
+    {
+     "text": "simulado.",
+     "start": 6.293,
+     "end": 7.291
+    }
+   ]
+  },
+  "cena-08": {
+   "arquivo": "voz-gm/cena-08.mp3",
+   "texto": "Lá dentro tem simulado montado pelo último edital, mais de cinquenta e três mil questões comentadas, caderno de erros, ficha tática e dossiê em pê dê éfe.",
+   "velocidade": 1.1,
+   "duracao": 10.945,
+   "fala_fim": 10.913,
+   "palavras": [
+    {
+     "text": "Lá",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "dentro",
+     "start": 0.209,
+     "end": 0.511
+    },
+    {
+     "text": "tem",
+     "start": 0.557,
+     "end": 0.685
+    },
+    {
+     "text": "simulado",
+     "start": 0.755,
+     "end": 1.3
+    },
+    {
+     "text": "montado",
+     "start": 1.358,
+     "end": 1.834
+    },
+    {
+     "text": "pelo",
+     "start": 1.881,
+     "end": 2.067
+    },
+    {
+     "text": "último",
+     "start": 2.125,
+     "end": 2.392
+    },
+    {
+     "text": "edital,",
+     "start": 2.415,
+     "end": 2.914
+    },
+    {
+     "text": "mais",
+     "start": 3.262,
+     "end": 3.529
+    },
+    {
+     "text": "de",
+     "start": 3.576,
+     "end": 3.646
+    },
+    {
+     "text": "cinquenta",
+     "start": 3.692,
+     "end": 4.238
+    },
+    {
+     "text": "e",
+     "start": 4.272,
+     "end": 4.296
+    },
+    {
+     "text": "três",
+     "start": 4.354,
+     "end": 4.609
+    },
+    {
+     "text": "mil",
+     "start": 4.667,
+     "end": 4.818
+    },
+    {
+     "text": "questões",
+     "start": 4.865,
+     "end": 5.236
+    },
+    {
+     "text": "comentadas,",
+     "start": 5.283,
+     "end": 6.06
+    },
+    {
+     "text": "caderno",
+     "start": 6.351,
+     "end": 6.838
+    },
+    {
+     "text": "de",
+     "start": 6.896,
+     "end": 7.001
+    },
+    {
+     "text": "erros,",
+     "start": 7.07,
+     "end": 7.581
+    },
+    {
+     "text": "ficha",
+     "start": 7.837,
+     "end": 8.197
+    },
+    {
+     "text": "tática",
+     "start": 8.255,
+     "end": 8.742
+    },
+    {
+     "text": "e",
+     "start": 8.824,
+     "end": 8.928
+    },
+    {
+     "text": "dossiê",
+     "start": 8.986,
+     "end": 9.451
+    },
+    {
+     "text": "em",
+     "start": 9.671,
+     "end": 9.81
+    },
+    {
+     "text": "pê",
+     "start": 9.892,
+     "end": 10.054
+    },
+    {
+     "text": "dê",
+     "start": 10.101,
+     "end": 10.24
+    },
+    {
+     "text": "éfe.",
+     "start": 10.263,
+     "end": 10.913
+    }
+   ]
+  },
+  "cena-09": {
+   "arquivo": "voz-gm/cena-09.mp3",
+   "texto": "E tem grupo de estudo de polícia municipal, de graça. O link tá na bio.",
+   "velocidade": 1.1,
+   "duracao": 3.762,
+   "fala_fim": 3.715,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "tem",
+     "start": 0.151,
+     "end": 0.255
+    },
+    {
+     "text": "grupo",
+     "start": 0.29,
+     "end": 0.476
+    },
+    {
+     "text": "de",
+     "start": 0.511,
+     "end": 0.569
+    },
+    {
+     "text": "estudo",
+     "start": 0.592,
+     "end": 0.859
+    },
+    {
+     "text": "de",
+     "start": 0.882,
+     "end": 0.94
+    },
+    {
+     "text": "polícia",
+     "start": 0.987,
+     "end": 1.277
+    },
+    {
+     "text": "municipal,",
+     "start": 1.312,
+     "end": 1.892
+    },
+    {
+     "text": "de",
+     "start": 2.241,
+     "end": 2.322
+    },
+    {
+     "text": "graça.",
+     "start": 2.38,
+     "end": 2.717
+    },
+    {
+     "text": "O",
+     "start": 2.763,
+     "end": 2.833
+    },
+    {
+     "text": "link",
+     "start": 2.891,
+     "end": 3.03
+    },
+    {
+     "text": "tá",
+     "start": 3.065,
+     "end": 3.135
+    },
+    {
+     "text": "na",
+     "start": 3.181,
+     "end": 3.239
+    },
+    {
+     "text": "bio.",
+     "start": 3.286,
+     "end": 3.715
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
