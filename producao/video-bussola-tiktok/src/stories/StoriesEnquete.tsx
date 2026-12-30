@@ -75,3 +75,58 @@ export const StoryEnquete2: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+// --- Resposta da enquete (dia seguinte) ---------------------------------------
+// A enquete prometeu mostrar o resultado. O resultado de verdade so existe no aplicativo,
+// e so o dono do perfil tem os numeros: por isso a arte NAO afirma percentual nenhum.
+// Ela repete a mecanica da faixa vazia: no lugar dela entra o print do resultado da
+// propria enquete, recompartilhado pelo aplicativo. Assim a promessa e cumprida sem que
+// ninguem precise inventar numero.
+
+/** Faixa reservada para o print do resultado da enquete, encaixado na hora de postar. */
+const VagaResultado: React.FC = () => null;
+
+export const StoryResultado1: React.FC = () => (
+  <AbsoluteFill>
+    <Fundo />
+    <div style={{ position: "absolute", left: 80, right: 80, top: 300 }}>
+      <Tag t="// O RESULTADO" />
+      <Grande>Vocês<br />responderam<br /><Em>assim…</Em></Grande>
+      <Sub>E tem uma coisa em comum em quase todo erro.</Sub>
+    </div>
+    <VagaResultado />
+    <div style={{ position: "absolute", left: 80, right: 80, top: 1470 }}>
+      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: C.gray, letterSpacing: 1 }}>
+        ARRASTA PRO LADO 👉 O QUE FAZER COM O ERRO
+      </div>
+    </div>
+  </AbsoluteFill>
+);
+
+const Passo: React.FC<{ n: string; t: string; d: string }> = ({ n, t, d }) => (
+  <div style={{ display: "flex", gap: 26, alignItems: "flex-start", marginTop: 42 }}>
+    <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 40, color: C.red, marginTop: 6 }}>{n}</div>
+    <div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 52, lineHeight: 1.04, color: "#fff" }}>{t}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 36, lineHeight: 1.22, color: C.gray, marginTop: 10 }}>{d}</div>
+    </div>
+  </div>
+);
+
+export const StoryResultado2: React.FC = () => (
+  <AbsoluteFill>
+    <Fundo />
+    <div style={{ position: "absolute", left: 80, right: 80, top: 250 }}>
+      <Tag t="// CADERNO DE ERROS" />
+      <Grande size={88}>Errar não<br />ensina.<br /><Em>Anotar ensina.</Em></Grande>
+      <Passo n="01" t="Anota o porquê" d="Não a alternativa certa: o motivo de você ter caído." />
+      <Passo n="02" t="Separa o tipo" d="Falta de base, desatenção ou pegadinha da banca. São doenças diferentes." />
+      <Passo n="03" t="Revisa antes da próxima" d="Erro que você não relê, você repete na prova." />
+    </div>
+    <div style={{ position: "absolute", left: 80, right: 80, top: 1500 }}>
+      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: C.gray, letterSpacing: 1 }}>
+        LINK NA BIO 👆
+      </div>
+    </div>
+  </AbsoluteFill>
+);

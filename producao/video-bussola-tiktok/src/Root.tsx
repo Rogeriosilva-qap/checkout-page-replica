@@ -37,7 +37,7 @@ import { TestePneu } from "./promo/TestePneu";
 import { Borracharia, CapaBorracharia, TOTAL_BORRACHARIA } from "./promo/Borracharia";
 import { StoryPat1, StoryPat2, StoryPat3, StoryPat4 } from "./quiz/StoriesPatrimonio";
 import { StoryOrdem1, StoryOrdem2, StoryOrdem3, StoryTiro1, StoryTiro2 } from "./stories/StoriesAuto";
-import { StoryEnquete1, StoryEnquete2 } from "./stories/StoriesEnquete";
+import { StoryEnquete1, StoryEnquete2, StoryResultado1, StoryResultado2 } from "./stories/StoriesEnquete";
 import { CapaQuizPatrimonio, QuizPatrimonioVideo, TOTAL_QUIZ_PATRIMONIO } from "./quiz/QuizPatrimonio";
 import { CapaQuizConstDificil, QuizConstDificilVideo, TOTAL_QUIZ_CONST_DIFICIL } from "./quiz/QuizConstDificil";
 import { CapaQuizPenalDificil, QuizPenalDificilVideo, TOTAL_QUIZ_PENAL_DIFICIL } from "./quiz/QuizPenalDificil";
@@ -145,6 +145,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Borracharia" component={Borracharia} durationInFrames={TOTAL_BORRACHARIA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaBorracharia" component={CapaBorracharia} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="TestePneu" component={TestePneu} durationInFrames={40} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryResultado1" component={StoryResultado1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="StoryResultado2" component={StoryResultado2} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryTiro1" component={StoryTiro1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryTiro2" component={StoryTiro2} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="StoryEnquete1" component={StoryEnquete1} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
