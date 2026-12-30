@@ -44,8 +44,17 @@ def main():
     buf = buf[:int(total * SR)]
     # saida bem discreta: a trilha e cama, nao protagonista
     buf = buf / max(1e-9, np.abs(buf).max()) * 0.5
-    # fade final
-    fim = int(2.5 * SR)
+    # Fim. Por padrao some em 2,5 s. Com --levanta T a trilha NAO morre: de T ate o
+    # fim ela ganha corpo e so corta num fade curto. E o que um final de piada pede —
+    # a musica sumindo junto com a brincadeira entrega a piada no vazio.
+    if "--levanta" in sys.argv:
+        T = float(sys.argv[sys.argv.index("--levanta")+1])
+        a = int(T * SR)
+        buf[a:] *= np.linspace(1.0, 1.3, len(buf) - a)
+        buf = buf / max(1e-9, np.abs(buf).max()) * 0.5
+        fim = int(0.45 * SR)
+    else:
+        fim = int(2.5 * SR)
     buf[-fim:] *= np.linspace(1, 0, fim)
     pcm = (buf * 32767).astype(np.int16)
     w = wave.open(saida, "w"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)

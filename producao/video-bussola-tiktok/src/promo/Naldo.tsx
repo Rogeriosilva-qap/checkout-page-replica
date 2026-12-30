@@ -23,7 +23,8 @@ type V3 = [number, number, number];
 const CENAS = [
   { id: "cena-01", base: 3.2 }, { id: "cena-02", base: 2.4 }, { id: "cena-03", base: 3.2 },
   { id: "cena-04", base: 3.0 }, { id: "cena-05", base: 3.0 }, { id: "cena-06", base: 3.0 },
-  { id: "cena-07", base: 3.0 }, { id: "cena-08", base: 3.2 }, { id: "cena-09", base: 3.4 },
+  { id: "cena-07", base: 3.0 }, { id: "cena-08", base: 3.2 }, { id: "cena-09", base: 5.4 },
+  { id: "cena-10", base: 3.4 },
 ];
 const TL = linhaDoTempo(CENAS, N as never);
 export const TOTAL_NALDO = Math.round(fim(TL) * FPS);
@@ -59,6 +60,7 @@ const OLHO: Record<string, {
   "cena-08": { de: [1.4, 2.0, 6.0], para: [1.0, 1.95, 5.5], alvo: [0, 1.25, 0], aurora: 1.0, bracos: 0, giroA: 0.12, giroB: -0.12, acesa: false },
   // a piada dos sete picoles
   "cena-09": { de: [1.0, 1.95, 5.4], para: [1.5, 2.0, 5.8], alvo: [0, 1.25, 0], aurora: 1.0, bracos: 0, giroA: 0.12, giroB: -0.12, acesa: false },
+  "cena-10": { de: [1.5, 2.0, 5.8], para: [1.8, 2.05, 6.1], alvo: [0, 1.25, 0], aurora: 1.0, bracos: 0, giroA: 0.12, giroB: -0.12, acesa: false },
 };
 
 const Camera: React.FC<{ id: string }> = ({ id }) => {
@@ -158,9 +160,9 @@ export const Naldo: React.FC = () => {
       {id === "cena-03" ? (
         <Foto arquivo="familia/pescaria.jpg" ini={S["cena-03"].ini} dur={S["cena-03"].dur}
           zoom={[1.22, 1.40]} desloca={-30} sobe={-120} />
-      ) : id === "cena-08" || id === "cena-09" ? (
+      ) : id === "cena-09" || id === "cena-10" ? (
         <Foto arquivo="familia/naldo.jpg"
-          ini={S["cena-08"].ini} dur={S["cena-08"].dur + S["cena-09"].dur}
+          ini={S["cena-09"].ini} dur={S["cena-09"].dur + S["cena-10"].dur}
           zoom={[1.03, 1.14]} desloca={18} />
       ) : (
         <Cena id={id} />
@@ -168,10 +170,16 @@ export const Naldo: React.FC = () => {
       {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={t.fala} />)}
       <Trilha arquivo="trilha-naldo.wav" total={TOTAL_NALDO} vol={0.11} />
 
-      {id === "cena-08" ? (
-        <Titulo t={"PARABÉNS, *NALDO*"} size={110} at={f(S["cena-08"].ini) + 6}
+      {id === "cena-09" ? (
+        <Titulo t={"PARABÉNS, *NALDO*"} size={110} at={f(S["cena-09"].ini) + 6}
           destaque="#FFC46B"
           style={{ position: "absolute", left: 70, right: 70, top: 220 }} />
+      ) : null}
+      {/* a piada precisa de marca na tela: sem isso ela so existe no audio */}
+      {id === "cena-10" ? (
+        <Titulo t={"SÓ *SETE PICOLÉ* 🍦"} size={104} at={f(S["cena-10"].fala) + 10}
+          destaque="#FFC46B"
+          style={{ position: "absolute", left: 60, right: 60, top: 250 }} />
       ) : null}
 
       <Legenda N={N as never} tl={TL} y={1430} destaque="#FFC46B" />
