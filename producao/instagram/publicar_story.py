@@ -5,8 +5,15 @@ Roda no agendador do GitHub. Le producao/instagram/stories-fila.json, publica o 
 ja venceu e grava o resultado de volta no proprio arquivo, que por isso e tambem o
 historico: nada e publicado duas vezes porque a entrada muda de estado.
 
-Nao recebe nada por argumento a nao ser --simular. O token vem da variavel de
-ambiente IG_TOKEN, guardada nos Secrets do repositorio, e nunca e impresso.
+Argumentos:
+  --simular  nao chama a API; so imprime o que mandaria.
+  --testar   CHAMA a API e cria o container, mas NAO publica, e nao mexe na fila.
+             Serve para saber se um bloqueio do aplicativo na Meta caiu, sem gastar
+             um story da fila e sem risco de publicar o mesmo story duas vezes
+             (a fila da main e a mesma, e o agendador continua rodando em paralelo).
+
+O token vem da variavel de ambiente IG_TOKEN, guardada nos Secrets do repositorio,
+e nunca e impresso.
 """
 import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -57,7 +64,7 @@ def cota_livre():
     except Exception:
         return True  # sem leitura de cota, segue: o media_publish e quem aplica o limite
 
-def publicar(item, simular):
+def publicar(item, simular, so_testar=False):
     url = url_publica(item["imagem"])
     video = item["imagem"].lower().endswith((".mp4", ".mov"))
     campos = {"media_type": "STORIES", ("video_url" if video else "image_url"): url}
@@ -69,6 +76,11 @@ def publicar(item, simular):
     if "error" in r:
         return {"ok": False, "erro": r["error"].get("message", "")[:300]}
     cid = r["id"]
+    if so_testar:
+        # E aqui que o bloqueio do aplicativo aparece: se o container foi criado, a
+        # conta esta liberada. Para por aqui, sem publicar.
+        print(f"   [teste] container criado: {cid} — a API aceitou, nao vou publicar")
+        return {"ok": True, "media_id": None, "teste": True}
 
     # Imagem fica pronta quase na hora; video exige espera. A doc recomenda ate 5 min.
     limite = time.time() + (300 if video else 60)
@@ -89,6 +101,7 @@ def publicar(item, simular):
 
 def main():
     simular = "--simular" in sys.argv
+    so_testar = "--testar" in sys.argv
     agora = datetime.now(timezone.utc)
     fila = json.load(open(FILA, encoding="utf-8"))
     mudou = False
@@ -121,9 +134,14 @@ def main():
             print("   cota cheia, fica para a proxima rodada")
             continue
 
-        r = publicar(item, simular)
+        r = publicar(item, simular, so_testar)
         if simular:
             continue
+        if so_testar:
+            # modo teste nao grava nada: a fila fica como estava
+            print("   [teste] " + ("API LIBERADA" if r["ok"] else f"AINDA BLOQUEADA: {r['erro']}"))
+            print("ALTEROU=0")
+            return
         mudou = True
         if r["ok"]:
             item["status"] = "publicado"
