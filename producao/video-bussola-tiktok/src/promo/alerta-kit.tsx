@@ -49,19 +49,19 @@ export const Handle: React.FC = () => (
 );
 
 /** Título Inter 900 em caixa alta; trechos entre *asteriscos* saem em vermelho itálico. */
-export const Titulo: React.FC<{ t: string; size?: number; at?: number; style?: React.CSSProperties; center?: boolean }> = ({ t, size = 110, at = 0, style, center = true }) => {
+export const Titulo: React.FC<{ t: string; size?: number; at?: number; style?: React.CSSProperties; center?: boolean; destaque?: string }> = ({ t, size = 110, at = 0, style, center = true, destaque = C.red }) => {
   const fr = useCurrentFrame();
   const { fps } = useVideoConfig();
   const s = spring({ frame: fr - at, fps, config: { damping: 14, stiffness: 220, mass: 0.6 } });
   return (
     <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 0.95, letterSpacing: -size * 0.035, textTransform: "uppercase", color: C.white, textAlign: center ? "center" : "left", opacity: s, transform: `translateY(${(1 - s) * 50}px) scale(${0.9 + 0.1 * s})`, ...style }}>
-      {t.split(/(\*[^*]+\*)/).map((p, i) => (p.startsWith("*") ? <span key={i} style={{ color: C.red, fontStyle: "italic", paddingRight: "0.05em" }}>{p.slice(1, -1)}</span> : <span key={i}>{p}</span>))}
+      {t.split(/(\*[^*]+\*)/).map((p, i) => (p.startsWith("*") ? <span key={i} style={{ color: destaque, fontStyle: "italic", paddingRight: "0.05em" }}>{p.slice(1, -1)}</span> : <span key={i}>{p}</span>))}
     </div>
   );
 };
 
 /** Legenda grande queimada: blocos de até 4 palavras, palavra falada em vermelho. */
-export const Legenda: React.FC<{ N: Narr; tl: TL; y?: number | ((id: string) => number) }> = ({ N, tl, y = 1400 }) => {
+export const Legenda: React.FC<{ N: Narr; tl: TL; y?: number | ((id: string) => number); destaque?: string }> = ({ N, tl, y = 1400, destaque = C.red }) => {
   const fr = useCurrentFrame();
   const t = fr / FPS;
   const blocos: { id: string; from: number; to: number; ws: Palavra[] }[] = [];
@@ -82,7 +82,7 @@ export const Legenda: React.FC<{ N: Narr; tl: TL; y?: number | ((id: string) => 
     <div style={{ position: "absolute", left: 70, right: 150, top: yy, transform: "translateY(-50%)", display: "flex", justifyContent: "center", zIndex: 60 }}>
       <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, lineHeight: 1.04, letterSpacing: -1.5, textAlign: "center", textTransform: "uppercase", color: C.white, WebkitTextStroke: "14px #000", paintOrder: "stroke fill" }}>
         {b.ws.map((w, i) => (
-          <span key={i} style={{ color: t >= w.start - 0.02 && t < (b.ws[i + 1]?.start ?? b.to) ? C.red : C.white }}>{w.text.replace(/[,.:…!]+$/, "")}{i < b.ws.length - 1 ? " " : ""}</span>
+          <span key={i} style={{ color: t >= w.start - 0.02 && t < (b.ws[i + 1]?.start ?? b.to) ? destaque : C.white }}>{w.text.replace(/[,.:…!]+$/, "")}{i < b.ws.length - 1 ? " " : ""}</span>
         ))}
       </div>
     </div>
