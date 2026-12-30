@@ -2,7 +2,7 @@
 #
 # O agendador do GitHub so dispara a partir da branch principal, por isso este
 # arquivo precisa estar na main. Os horarios do cron sao sempre em UTC; a janela
-# abaixo cobre das 9h as 23h de Brasilia.
+# abaixo cobre das 8h as 22h30 de Brasilia.
 name: Stories automáticos
 
 on:
@@ -10,7 +10,7 @@ on:
     branches: [main]      # qualquer commit na main tambem dispara uma rodada
     paths: ["producao/instagram/stories-fila.json"]
   schedule:
-    - cron: "0,30 12-23,0-1 * * *"
+    - cron: "0,30 11-23,0-1 * * *"
   workflow_dispatch:        # permite disparar na mao pela aba Actions
     inputs:
       modo:
