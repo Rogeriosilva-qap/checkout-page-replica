@@ -29,6 +29,8 @@ import { AnuncioNacionalH1, AnuncioNacionalH2, AnuncioNacionalH3, CapaNacional, 
 import { CapaQuizGcmFolha, QuizGcmFolhaVideo, TOTAL_QUIZ_GCM_2 } from "./quiz/QuizGcmFolha";
 import { CapaQuizGcm, QuizGcmVideo, TOTAL_QUIZ_GCM } from "./quiz/QuizGcm";
 import { CapaPM3D, PoliciaMunicipal3D, TOTAL_PM3D } from "./promo/PoliciaMunicipal3D";
+import { TesteVigia } from "./promo/TesteVigia";
+import { TOTAL_VIGIA, Vigia } from "./promo/Vigia";
 import { CapaTiro, TiroAoAlvo, TOTAL_TIRO } from "./promo/TiroAoAlvo";
 import { CapaOrdem, OrdemDeEstudo, TOTAL_ORDEM } from "./promo/OrdemDeEstudo";
 import { CapaVirada2027, TOTAL_VIRADA, Virada2027Video } from "./promo/Virada2027";
@@ -134,6 +136,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="QuizPatrimonio" component={QuizPatrimonioVideo} durationInFrames={TOTAL_QUIZ_PATRIMONIO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="PoliciaMunicipal3D" component={PoliciaMunicipal3D} durationInFrames={TOTAL_PM3D} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaPM3D" component={CapaPM3D} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="TesteVigia" component={TesteVigia} durationInFrames={120} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="Vigia" component={Vigia} durationInFrames={TOTAL_VIGIA} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="TiroAoAlvo" component={TiroAoAlvo} durationInFrames={TOTAL_TIRO} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaTiro" component={CapaTiro} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="OrdemDeEstudo" component={OrdemDeEstudo} durationInFrames={TOTAL_ORDEM} fps={FPS} width={WIDTH} height={HEIGHT} />
