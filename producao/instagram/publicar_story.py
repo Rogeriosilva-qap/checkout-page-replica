@@ -6,7 +6,9 @@ ja venceu e grava o resultado de volta no proprio arquivo, que por isso e tambem
 historico: nada e publicado duas vezes porque a entrada muda de estado.
 
 Argumentos:
-  --simular  nao chama a API; so imprime o que mandaria.
+Cada entrada da fila publica um story. Uma entrada com "tipo": "reel" publica um
+Reel no feed, com a legenda do campo "legenda".
+
   --testar   CHAMA a API e cria o container, mas NAO publica, e nao mexe na fila.
              Serve para saber se um bloqueio do aplicativo na Meta caiu, sem gastar
              um story da fila e sem risco de publicar o mesmo story duas vezes
@@ -67,7 +69,16 @@ def cota_livre():
 def publicar(item, simular, so_testar=False):
     url = url_publica(item["imagem"])
     video = item["imagem"].lower().endswith((".mp4", ".mov"))
-    campos = {"media_type": "STORIES", ("video_url" if video else "image_url"): url}
+    reel = item.get("tipo") == "reel"
+    if reel:
+        # Reel e outro tipo de publicacao: vai no feed, aceita legenda e precisa ser
+        # video. Story nao aceita legenda nenhuma, por isso os campos sao separados.
+        if not video:
+            return {"ok": False, "erro": "reel exige arquivo de video"}
+        campos = {"media_type": "REELS", "video_url": url,
+                  "caption": item.get("legenda", ""), "share_to_feed": "true"}
+    else:
+        campos = {"media_type": "STORIES", ("video_url" if video else "image_url"): url}
     if simular:
         print(f"   [simulacao] POST {IG}/media  {campos}")
         return {"ok": True, "media_id": "simulado"}
@@ -83,7 +94,7 @@ def publicar(item, simular, so_testar=False):
         return {"ok": True, "media_id": None, "teste": True}
 
     # Imagem fica pronta quase na hora; video exige espera. A doc recomenda ate 5 min.
-    limite = time.time() + (300 if video else 60)
+    limite = time.time() + (600 if reel else 300 if video else 60)
     while time.time() < limite:
         s = chamar("GET", cid, {"fields": "status_code"}).get("status_code")
         if s == "FINISHED":
