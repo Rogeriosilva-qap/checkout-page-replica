@@ -12,6 +12,11 @@ on:
   schedule:
     - cron: "0,30 12-23,0-1 * * *"
   workflow_dispatch:        # permite disparar na mao pela aba Actions
+    inputs:
+      modo:
+        description: "vazio = publica de verdade; --testar = so checa se a API aceita, sem publicar"
+        required: false
+        default: ""
 
 concurrency:
   group: stories            # nunca duas rodadas ao mesmo tempo: evita story repetido
@@ -29,7 +34,7 @@ jobs:
       - name: Publicar o que venceu
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: python3 producao/instagram/publicar_story.py
+        run: python3 producao/instagram/publicar_story.py ${{ inputs.modo }}
 
       - name: Gravar o resultado na fila
         run: |
