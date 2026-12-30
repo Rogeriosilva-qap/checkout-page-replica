@@ -91,3 +91,31 @@ estreita na largura do pneu, que é o formato real de uma pegada.
 Também foi levantado que o pneu atravessaria o chão, porque o raio externo é 1,971 e o chão
 está em −1,80. Conferi: no ponto de contato a carga achata o raio para 1,796, então sobra
 folga de 0,004. Não atravessa.
+
+## Virou padrão das outras cenas (30/12)
+
+A mesma receita foi para `maquete`, `obra` e `estande`, que servem o Tiro ao alvo, a Ordem
+de estudo e a Polícia Municipal 3D.
+
+**Correção de uma coisa que eu disse.** Falei que a sombra estava desligada nessas cenas.
+**Não estava:** as três já abriam o `ThreeCanvas` com `shadows`, e as luzes já tinham
+`castShadow`. Quem estava sem o interruptor era só a borracharia. O que de fato faltava ali
+era outra coisa: luz de contorno, grão e luz ambiente alta demais.
+
+O que mudou:
+
+- **`src/tres/luz.tsx`** (novo) — `Contorno`, o par de luzes de trás, com escala por cena
+  (a maquete é grande, o estande é médio). É a peça que mais rende sobre fundo escuro.
+- **Grão no `mat()`** de `maquete.tsx`, que é a fábrica de materiais usada pelas três cenas.
+  Um ponto só e as três ganham normal map e mapa de rugosidade. `Caixa` e `Cil` já tinham
+  `castShadow`/`receiveShadow`, e `RoundedBoxGeometry` e `CylinderGeometry` já trazem UV,
+  então aqui não houve o problema de mapa sem UV que atrapalhou no pneu.
+- **Luz ambiente** de 0,55 para 0,22 (estande), 0,52 para 0,20 (obra), 1,25 para 0,55 no
+  hemisférico da maquete e 0,8 para 0,25 na Polícia Municipal.
+- **Exposição** 1,3 nas três.
+
+`mat(cor, { liso: true })` desliga o grão onde a superfície tiver de ficar espelhada. As
+janelas dos prédios não passam pelo `mat()`: usam textura de canvas e seguem iguais.
+
+**Limite:** isso vale para renders novos. Os três vídeos já entregues foram renderizados com
+a aparência antiga e continuam como estavam, a não ser que sejam renderizados de novo.

@@ -1,7 +1,9 @@
 // Kit 3D "cidade em miniatura" (three.js + @remotion/three), tudo procedural e determinístico por quadro.
 // Unidades: quarteirão de 8, rua de 2,6. Praça no centro (0,0), prefeitura ao norte (0,-10.6), base da guarda a leste (10.6,0).
+import { Contorno } from "./luz";
 import React, { useMemo } from "react";
 import * as THREE from "three";
+import { mapaNormal, mapaRugosidade } from "./texturas";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { useCurrentFrame } from "remotion";
 
@@ -9,10 +11,25 @@ export const COR = { base: "#1D1D23", calcada: "#4A4B55", rua: "#1C1C22", faixa:
 export const PASSO = 10.6;
 const rnd = (s: number) => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
+// Grao procedural compartilhado. Fabrica uma vez so e serve todos os materiais: sem ele
+// toda superficie le como plastico liso, que e o que mais denuncia 3D feito as pressas.
+// O ruido e deterministico (hash inteiro, nao Math.random), senao cada processo de render
+// sorteia um grao diferente e o video pisca.
+const GRAO = {
+  normal: mapaNormal(512, 26, 1.1, 4, 23, 3, 3),
+  rugo: mapaRugosidade(512, 7, 0.78, 1.0, 3, 41, 3, 3),
+  escala: new THREE.Vector2(0.32, 0.32),
+};
+
 const M = new Map<string, THREE.MeshStandardMaterial>();
-export const mat = (color: string, o: { rough?: number; metal?: number; em?: string; emi?: number } = {}) => {
+/** `liso` desliga o grao: use em vidro, agua e qualquer superficie que deva ficar espelhada. */
+export const mat = (color: string, o: { rough?: number; metal?: number; em?: string; emi?: number; liso?: boolean } = {}) => {
   const k = JSON.stringify([color, o]);
-  if (!M.has(k)) M.set(k, new THREE.MeshStandardMaterial({ color, roughness: o.rough ?? 0.75, metalness: o.metal ?? 0.05, emissive: o.em ?? "#000", emissiveIntensity: o.emi ?? 0 }));
+  if (!M.has(k)) M.set(k, new THREE.MeshStandardMaterial({
+    color, roughness: o.rough ?? 0.75, metalness: o.metal ?? 0.05,
+    emissive: o.em ?? "#000", emissiveIntensity: o.emi ?? 0,
+    ...(o.liso ? {} : { normalMap: GRAO.normal, normalScale: GRAO.escala, roughnessMap: GRAO.rugo }),
+  }));
   return M.get(k)!;
 };
 const G = new Map<string, THREE.BufferGeometry>();
@@ -148,7 +165,7 @@ export const Cidade: React.FC<{ placaBase?: string; carros?: boolean; base?: Rea
 /** Luz de estúdio noturno: principal com sombra, recorte vermelho e preenchimento frio. */
 export const Luzes: React.FC<{ alvo?: V3 }> = ({ alvo = [0, 0, 0] }) => {
   const t = useMemo(() => new THREE.Object3D(), []); t.position.set(...alvo);
-  return <><hemisphereLight args={["#DDE3F5", "#2A1D20", 1.25]} /><primitive object={t} />
+  return <><hemisphereLight args={["#DDE3F5", "#2A1D20", 0.55]} /><Contorno escala={6} forca={2.2} /><primitive object={t} />
     <directionalLight position={[alvo[0] + 12, 22, alvo[2] + 14]} target={t} intensity={3.3} color="#FFF3E2" castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-20} shadow-camera-right={20} shadow-camera-top={20} shadow-camera-bottom={-20} shadow-camera-far={70} shadow-bias={-0.0004} shadow-normalBias={0.03} />
     <directionalLight position={[alvo[0] - 16, 9, alvo[2] - 14]} intensity={0.9} color="#FF3044" /></>;
 };

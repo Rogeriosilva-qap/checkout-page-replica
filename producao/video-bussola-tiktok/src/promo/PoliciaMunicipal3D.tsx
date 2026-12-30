@@ -252,8 +252,8 @@ const useFonte = () => {
   useEffect(() => { Promise.all([document.fonts.load("900 100px Inter", "AÇÃO"), carregarPags()]).then(() => { setOk(true); continueRender(h); }).catch((e) => cancelRender(e)); }, [h]);
   return ok;
 };
-const Palco: React.FC<{ children: React.ReactNode }> = ({ children }) => <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.4, far: 160 }} gl={{ antialias: true }}>
-  <color attach="background" args={["#0E0E11"]} /><fog attach="fog" args={["#0E0E11", 26, 70]} /><ambientLight intensity={0.8} /><Luzes />{children}</ThreeCanvas>;
+const Palco: React.FC<{ children: React.ReactNode }> = ({ children }) => <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.4, far: 160 }} gl={{ antialias: true, toneMappingExposure: 1.3 }}>
+  <color attach="background" args={["#0E0E11"]} /><fog attach="fog" args={["#0E0E11", 26, 70]} /><ambientLight intensity={0.25} /><Luzes />{children}</ThreeCanvas>;
 
 export const PoliciaMunicipal3D: React.FC = () => {
   const fr = useCurrentFrame(), ok = useFonte();

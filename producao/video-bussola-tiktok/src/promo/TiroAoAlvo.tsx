@@ -202,7 +202,7 @@ const useFonte = () => {
   useEffect(() => { Promise.all([document.fonts.load(`900 100px ${FONT}`, "AÇÃO"), document.fonts.load(`700 60px ${MONO}`, "AÇÃO")]).then(() => { setOk(true); continueRender(h); }).catch((e) => cancelRender(e)); }, [h]);
   return ok;
 };
-const Palco: React.FC<{ children: React.ReactNode }> = ({ children }) => <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.3, far: 120 }} gl={{ antialias: true }}>
+const Palco: React.FC<{ children: React.ReactNode }> = ({ children }) => <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.3, far: 120 }} gl={{ antialias: true, toneMappingExposure: 1.3 }}>
   <color attach="background" args={["#0E0E11"]} /><fog attach="fog" args={["#0E0E11", 22, 46]} /><LuzesEstande />{children}</ThreeCanvas>;
 
 export const TiroAoAlvo: React.FC = () => {

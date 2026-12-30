@@ -1,5 +1,6 @@
 // Kit 3D "estande de tiro" (three.js + @remotion/three), procedural e determinístico por quadro.
 // A raia corre em -z: o alvo fica no fundo (z = -Z_ALVO) e a câmera na posição de tiro.
+import { Contorno } from "./luz";
 import React, { useMemo } from "react";
 import * as THREE from "three";
 import { Caixa, Cil, COR, mat } from "./maquete";
@@ -62,7 +63,8 @@ export const Raia: React.FC = () => <group>
 </group>;
 
 export const LuzesEstande: React.FC = () => <>
-  <ambientLight intensity={0.55} />
+  <ambientLight intensity={0.22} />
+  <Contorno escala={1.6} forca={2.6} />
   <hemisphereLight args={["#AFC3E0", "#15151A", 0.5]} />
   <directionalLight position={[3, 9, 6]} intensity={1.5} castShadow />
   <pointLight position={[0, 4, Z_ALVO + 2.4]} intensity={55} distance={18} color="#FFF1D6" />

@@ -229,7 +229,7 @@ const useFonte = () => {
   return ok;
 };
 const Palco: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.3, far: 140 }} gl={{ antialias: true }}>
+  <ThreeCanvas width={1080} height={1920} shadows camera={{ fov: 42, near: 0.3, far: 140 }} gl={{ antialias: true, toneMappingExposure: 1.3 }}>
     <color attach="background" args={["#0E0E11"]} />
     <fog attach="fog" args={["#0E0E11", 20, 44]} />
     <LuzesObra />

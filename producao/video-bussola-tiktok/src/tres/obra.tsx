@@ -3,6 +3,7 @@
 // Tijolo claro = matéria que a base já cobre. Tijolo vermelho = matéria que falta estudar.
 // Os nomes das matérias e os números ficam na camada 2D do Reel, não aqui: em tela de celular,
 // texto colado em geometria 3D fica pequeno demais para ler.
+import { Contorno } from "./luz";
 import React, { useMemo } from "react";
 import * as THREE from "three";
 import { useCurrentFrame } from "remotion";
@@ -138,7 +139,8 @@ export const Canteiro: React.FC<{ z?: number }> = ({ z = 0 }) => (
 /** Luzes do canteiro: direcional forte, com dois refletores quentes e um frio ao fundo. */
 export const LuzesObra: React.FC = () => (
   <>
-    <ambientLight intensity={0.52} />
+    <ambientLight intensity={0.20} />
+    <Contorno escala={1.5} forca={2.6} />
     <hemisphereLight args={["#AFC3E0", "#15151A", 0.48]} />
     <directionalLight position={[4, 10, 7]} intensity={1.55} castShadow />
     <pointLight position={[-3.2, 4.4, 3.2]} intensity={42} distance={16} color="#FFF1D6" />
