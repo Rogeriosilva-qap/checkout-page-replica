@@ -165,7 +165,7 @@ export const Naldo: React.FC = () => {
       ) : (
         <Cena id={id} />
       )}
-      {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={f(t.fala)} />)}
+      {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={t.fala} />)}
       <Trilha arquivo="trilha-naldo.wav" total={TOTAL_NALDO} vol={0.11} />
 
       {id === "cena-01" ? (
