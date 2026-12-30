@@ -3,6 +3,14 @@
 # O agendador do GitHub so dispara a partir da branch principal, por isso este
 # arquivo precisa estar na main. Os horarios do cron sao sempre em UTC; a janela
 # abaixo cobre das 8h as 22h30 de Brasilia.
+#
+# Os minutos (7, 22, 37, 52) sao de proposito. A documentacao do GitHub diz que o
+# evento schedule pode atrasar sob carga, que "os horarios de carga alta incluem o
+# inicio de cada hora" e que, se a carga for alta o bastante, "algumas tarefas na
+# fila podem ser descartadas" - sem erro e sem aviso. Medimos isso aqui: com o cron
+# em 0 e 30, foram 3 disparos em 48 horas no lugar de 96. Por isso: fora do minuto
+# cheio, e 4 tentativas por hora em vez de 2. Como o publicar_story.py publica "o
+# que venceu", qualquer rodada que escape recupera sozinha o que ficou para tras.
 name: Stories automáticos
 
 on:
@@ -10,7 +18,7 @@ on:
     branches: [main]      # qualquer commit na main tambem dispara uma rodada
     paths: ["producao/instagram/stories-fila.json"]
   schedule:
-    - cron: "0,30 11-23,0-1 * * *"
+    - cron: "7,22,37,52 11-23,0-1 * * *"
   workflow_dispatch:        # permite disparar na mao pela aba Actions
     inputs:
       modo:
@@ -30,6 +38,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # o repositorio tem 3,1 GB de video; a rodada so precisa desta pasta
+          sparse-checkout: producao/instagram
+          fetch-depth: 1
 
       - name: Publicar o que venceu
         env:
