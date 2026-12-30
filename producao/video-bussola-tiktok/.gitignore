@@ -8,3 +8,6 @@ public/operacao/musica-natal.mp3
 public/familia/
 out/familia/*-fotos*
 out/familia/narracao-*
+# Roteiro falado e narracao do video pessoal: texto e voz sobre pessoas reais.
+public/voz-naldo/
+src/data/narracao-naldo.json

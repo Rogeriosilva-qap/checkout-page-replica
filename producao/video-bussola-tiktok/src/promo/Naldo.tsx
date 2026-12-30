@@ -1,13 +1,13 @@
-// Video de aniversario do Naldo (Reginaldo), irmao do Rogerio. Pessoal, nao e conteudo
-// do perfil: sem marca d'agua do @, sem CTA, sem link, e com paleta propria de
-// madrugada virando dia — a mesma licenca que o Reel da borracharia tomou.
+// Composicao pessoal, fora do perfil de concursos: sem marca d'agua do @, sem CTA,
+// sem link, e com paleta propria de madrugada virando dia — a mesma licenca que a
+// composicao da borracharia tomou.
 //
-// O arco veio do que o Rogerio contou: a roca, acordar de madrugada para estudar, as
-// brigas e a impaciencia dos dois, nunca terem se separado, e hoje nao brigarem mais.
-// O fecho sao os sete picoles, piada que so os dois entendem.
+// O roteiro e as fotos ficam fora deste repositorio, que e publico. Esta composicao
+// so descreve cenas, camera e tempo; o texto falado vem de src/data/narracao-naldo.json
+// e as imagens de public/familia, ambos nao versionados.
 //
-// A cena conta isso com UMA figura repetida: `bracos`=1 cruza os bracos (a briga) e
-// `giro` vira as costas. Sao os mesmos dois irmaos o filme inteiro, mudando de postura.
+// A cena usa UMA figura repetida: `bracos`=1 cruza os bracos e `giro` vira as costas.
+// Sao as mesmas duas figuras o filme inteiro, mudando de postura.
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
@@ -168,11 +168,6 @@ export const Naldo: React.FC = () => {
       {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={t.fala} />)}
       <Trilha arquivo="trilha-naldo.wav" total={TOTAL_NALDO} vol={0.11} />
 
-      {id === "cena-01" ? (
-        <Titulo t={"ONTEM FOI SEU *ANIVERSÁRIO*"} size={82} at={f(S["cena-01"].ini) + 8}
-          destaque="#FFC46B"
-          style={{ position: "absolute", left: 70, right: 70, top: 220 }} />
-      ) : null}
       {id === "cena-08" ? (
         <Titulo t={"PARABÉNS, *NALDO*"} size={110} at={f(S["cena-08"].ini) + 6}
           destaque="#FFC46B"
