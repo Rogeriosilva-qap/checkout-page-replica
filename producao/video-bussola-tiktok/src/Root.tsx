@@ -32,6 +32,7 @@ import { CapaPM3D, PoliciaMunicipal3D, TOTAL_PM3D } from "./promo/PoliciaMunicip
 import { TesteVigia } from "./promo/TesteVigia";
 import { TOTAL_VIGIA, Vigia } from "./promo/Vigia";
 import { Naldo, TOTAL_NALDO } from "./promo/Naldo";
+import { Idade35, TOTAL_IDADE } from "./promo/Idade35";
 import { CapaTiro, TiroAoAlvo, TOTAL_TIRO } from "./promo/TiroAoAlvo";
 import { CapaOrdem, OrdemDeEstudo, TOTAL_ORDEM } from "./promo/OrdemDeEstudo";
 import { CapaVirada2027, TOTAL_VIRADA, Virada2027Video } from "./promo/Virada2027";
@@ -85,6 +86,7 @@ import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO
 export const RemotionRoot: React.FC = () => (
   <>
   <Composition id="Naldo" component={Naldo} durationInFrames={TOTAL_NALDO} fps={30} width={1080} height={1920} />
+  <Composition id="Idade35" component={Idade35} durationInFrames={TOTAL_IDADE} fps={30} width={1080} height={1920} />
   <Composition
     id="BussolaTikTok"
     component={BussolaVideo}
