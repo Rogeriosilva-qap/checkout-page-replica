@@ -9,7 +9,7 @@
 // A cena conta isso com UMA figura repetida: `bracos`=1 cruza os bracos (a briga) e
 // `giro` vira as costas. Sao os mesmos dois irmaos o filme inteiro, mudando de postura.
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
@@ -106,6 +106,39 @@ const Palco: React.FC<{ id: string }> = ({ id }) => {
   );
 };
 
+/**
+ * Foto real com movimento lento de camera (zoom e deriva). As fotos da familia NAO
+ * entram no repositorio, que e publico: ficam em public/familia, que esta no .gitignore,
+ * e o video que as contem tambem. `de` e `ate` vao de 0 a 1 e descrevem o trecho do
+ * movimento que ESTA cena ocupa, para duas cenas seguidas lerem como um plano so.
+ */
+const Foto: React.FC<{ arquivo: string; ini: number; dur: number; zoom?: [number, number]; desloca?: number; sobe?: number }> = ({
+  arquivo, ini, dur, zoom = [1.06, 1.16], desloca = 0, sobe = 0,
+}) => {
+  const fr = useCurrentFrame();
+  const t = interpolate(fr, [f(ini), f(ini + dur)], [0, 1], {
+    extrapolateLeft: "clamp", extrapolateRight: "clamp",
+  });
+  const z = zoom[0] + (zoom[1] - zoom[0]) * t;
+  const op = interpolate(fr, [f(ini), f(ini) + 9], [0, 1], {
+    extrapolateLeft: "clamp", extrapolateRight: "clamp",
+  });
+  return (
+    <AbsoluteFill style={{ background: "#0E1017", opacity: op }}>
+      <AbsoluteFill style={{ overflow: "hidden" }}>
+        <Img src={staticFile(arquivo)} style={{
+          width: "100%", height: "100%", objectFit: "cover",
+          transform: `scale(${z}) translate(${desloca * t}px, ${sobe}px)`,
+        }} />
+      </AbsoluteFill>
+      {/* escurece topo e base: sem isso o titulo e a legenda somem sobre a foto */}
+      <AbsoluteFill style={{
+        background: "linear-gradient(to bottom, rgba(10,12,18,.72) 0%, rgba(10,12,18,0) 26%, rgba(10,12,18,0) 56%, rgba(10,12,18,.80) 86%)",
+      }} />
+    </AbsoluteFill>
+  );
+};
+
 const Cena: React.FC<{ id: string }> = ({ id }) => (
   <AbsoluteFill style={{ background: "#0E1017" }}>
     <ThreeCanvas width={1080} height={1920} shadows
@@ -122,7 +155,16 @@ export const Naldo: React.FC = () => {
   const id = atual.id;
   return (
     <AbsoluteFill style={{ background: "#0E1017" }}>
-      <Cena id={id} />
+      {id === "cena-03" ? (
+        <Foto arquivo="familia/pescaria.jpg" ini={S["cena-03"].ini} dur={S["cena-03"].dur}
+          zoom={[1.22, 1.40]} desloca={-30} sobe={-120} />
+      ) : id === "cena-08" || id === "cena-09" ? (
+        <Foto arquivo="familia/naldo.jpg"
+          ini={S["cena-08"].ini} dur={S["cena-08"].dur + S["cena-09"].dur}
+          zoom={[1.03, 1.14]} desloca={18} />
+      ) : (
+        <Cena id={id} />
+      )}
       {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={f(t.fala)} />)}
       <Trilha arquivo="trilha-naldo.wav" total={TOTAL_NALDO} vol={0.11} />
 

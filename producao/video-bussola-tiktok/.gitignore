@@ -2,3 +2,8 @@ node_modules/
 .cache/
 brutos-plataforma/
 public/operacao/musica-natal.mp3
+
+# Fotos de familia e videos que as contenham: o repositorio e publico e estas imagens
+# sao de pessoas reais. Ficam so na maquina e sao entregues direto ao Rogerio.
+public/familia/
+out/familia/*-fotos*
