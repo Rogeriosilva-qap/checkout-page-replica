@@ -90,8 +90,21 @@ def publicar(item, simular, so_testar=False):
     if so_testar:
         # E aqui que o bloqueio do aplicativo aparece: se o container foi criado, a
         # conta esta liberada. Para por aqui, sem publicar.
-        print(f"   [teste] container criado: {cid} — a API aceitou, nao vou publicar")
-        return {"ok": True, "media_id": None, "teste": True}
+        print(f"   [teste] container criado: {cid} — a API aceitou")
+        # Criar o container so prova que a URL foi aceita. Quem diz se o arquivo
+        # presta e o status: FINISHED significa que a Meta baixou e processou o
+        # video. Esperamos por ele e paramos aqui, sem publicar.
+        limite = time.time() + (600 if reel else 120)
+        while time.time() < limite:
+            st = chamar("GET", cid, {"fields": "status_code,status"})
+            sc = st.get("status_code")
+            if sc == "FINISHED":
+                print("   [teste] arquivo processado: FINISHED — pronto para publicar")
+                return {"ok": True, "media_id": None, "teste": True}
+            if sc in ("ERROR", "EXPIRED"):
+                return {"ok": False, "erro": f"container {sc}: {st.get('status','')[:200]}"}
+            time.sleep(15)
+        return {"ok": False, "erro": "container nao ficou pronto a tempo"}
 
     # Imagem fica pronta quase na hora; video exige espera. A doc recomenda ate 5 min.
     limite = time.time() + (600 if reel else 300 if video else 60)
