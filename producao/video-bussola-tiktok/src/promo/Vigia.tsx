@@ -4,8 +4,12 @@
 // Cuidados de conteúdo, que valem mais que a piada:
 // - A piada é com o NÍVEL DE EXIGÊNCIA DA BANCA, nunca com quem presta concurso para
 //   vigia. Nenhuma linha trata o cargo ou o candidato como menor.
-// - Não imita pessoa real, não usa nome e não reproduz fala do áudio que viralizou. A
-//   frase da questão é nossa ("Tenho medo de que a prova seja difícil"), não a do áudio.
+// - O vídeo USA um trecho do áudio que viralizou, a pedido do Rogerio: 9,4 s, de 15,05 s
+//   a 24,40 s do arquivo que ele mandou. O corte foi escolhido pelos vales de silêncio,
+//   para não cortar palavra pela metade, e fica ENTRE os dois palavrões do áudio (há um
+//   em 13–15 s e outro a partir de 35 s). Só o áudio é usado: a edição em vídeo que ele
+//   mandou tem marca d'água de outra conta (@maguiladoportugues) e não entra.
+// - Ninguém é identificável no áudio e o vídeo não atribui a fala a nenhuma pessoa.
 // - O áudio original não tem autenticidade confirmada: a coluna do Jornal da USP que o
 //   analisou admite que pode ser ficção. Por isso o vídeo diz apenas "um áudio que
 //   viralizou", sem afirmar que existiu concurso com essa questão, sem banca e sem ano.
@@ -43,13 +47,15 @@ const cena = (t: number) => {
 // Câmeras. A TELA fica no lado -Z do monitor. Então câmera em +Z vê as costas do
 // monitor, e nunca o rosto nem a tela. Para ver o rosto, a pessoa gira a cabeça.
 const OLHO: Record<string, { de: V3; para: V3; alvo: V3; susto: number; giro: number }> = {
-  "cena-01": { de: [4.6, 3.1, -4.6], para: [4.0, 2.9, -4.2], alvo: [0, 1.3, 0.3], susto: 0, giro: 0 },
-  "cena-02": { de: [3.9, 2.05, 2.5], para: [3.5, 2.0, 2.3], alvo: [0.1, 1.70, 0.05], susto: 0, giro: 1.05 },
-  "cena-03": { de: [3.5, 2.0, 2.3], para: [3.3, 1.98, 2.2], alvo: [0.1, 1.70, 0.05], susto: 1, giro: 1.05 },
-  "cena-04": { de: [4.6, 2.95, -6.1], para: [4.3, 2.85, -5.7], alvo: [0.9, 1.9, 0.6], susto: 1, giro: 0.5 },
-  "cena-05": { de: [3.1, 3.25, -4.1], para: [2.9, 3.2, -3.9], alvo: [1.0, 2.05, 1.05], susto: 0.5, giro: 0 },
-  "cena-06": { de: [3.1, 3.25, -4.1], para: [2.9, 3.2, -3.9], alvo: [1.0, 2.05, 1.05], susto: 0.5, giro: 0 },
-  "cena-07": { de: [3.0, 3.2, -4.0], para: [2.7, 3.15, -3.7], alvo: [1.0, 2.05, 1.05], susto: 0, giro: 0 },
+  // cena-01 é o áudio original: a câmera abre no plano aberto e fecha no rosto enquanto
+  // ele lê a questão, para o susto bater junto com a última alternativa.
+  "cena-01": { de: [5.2, 3.25, -6.7], para: [4.5, 3.05, -6.0], alvo: [0.95, 1.92, 0.7], susto: 1, giro: 0.45 },
+  "cena-02": { de: [3.3, 3.3, -4.3], para: [3.0, 3.2, -4.0], alvo: [1.0, 2.05, 1.05], susto: 0.4, giro: 0 },
+  "cena-03": { de: [3.1, 3.25, -4.1], para: [2.9, 3.2, -3.9], alvo: [1.0, 2.05, 1.05], susto: 0, giro: 0 },
+  "cena-04": { de: [3.1, 3.25, -4.1], para: [2.9, 3.2, -3.9], alvo: [1.0, 2.05, 1.05], susto: 0, giro: 0 },
+  "cena-05": { de: [3.0, 3.2, -4.0], para: [2.8, 3.15, -3.8], alvo: [1.0, 2.05, 1.05], susto: 0, giro: 0 },
+  "cena-06": { de: [3.0, 3.2, -4.0], para: [2.7, 3.15, -3.7], alvo: [1.0, 2.05, 1.05], susto: 0, giro: 0 },
+  "cena-07": { de: [3.9, 2.05, 2.5], para: [3.5, 2.0, 2.3], alvo: [0.1, 1.70, 0.05], susto: 0, giro: 1.05 },
   "cena-08": { de: [3.7, 2.05, 2.4], para: [3.4, 2.0, 2.2], alvo: [0.1, 1.70, 0.05], susto: 0, giro: 1.0 },
   "cena-09": { de: [4.5, 3.0, -5.9], para: [4.9, 3.1, -6.3], alvo: [0.9, 1.85, 0.6], susto: 0, giro: 0.4 },
 };
@@ -71,13 +77,13 @@ const Camera: React.FC = () => {
 
 /** Conteúdo da tela do monitor, por cena. */
 const TELA: Record<string, { txt: string; bg: string; cor: string }> = {
-  "cena-01": { txt: "QUESTÃO 14\n\nclassifique a oração\ndestacada", bg: "#11131A", cor: "#F4F4F6" },
-  "cena-02": { txt: "PROVA DE\nPORTUGUÊS", bg: "#11131A", cor: "#F4F4F6" },
-  "cena-03": { txt: "PROVA DE\nPORTUGUÊS", bg: "#11131A", cor: "#F4F4F6" },
-  "cena-04": { txt: "Tenho medo de que\na prova seja difícil.", bg: "#11131A", cor: "#F4F4F6" },
-  "cena-05": { txt: "Quero que você passe.\n\ncompleta o VERBO\n= objetiva", bg: "#11131A", cor: "#F4F4F6" },
-  "cena-06": { txt: "Tenho MEDO de que\na prova seja difícil.\n\nmedo = nome", bg: "#11131A", cor: "#F4F4F6" },
-  "cena-07": { txt: "ORAÇÃO SUBORDINADA\nSUBSTANTIVA\nCOMPLETIVA NOMINAL", bg: "#0F2418", cor: "#6BE49A" },
+  "cena-01": { txt: "Tenho certeza de que\nseremos felizes.", bg: "#11131A", cor: "#F4F4F6" },
+  "cena-02": { txt: "de que seremos felizes\n\noração subordinada\nsubstantiva — qual?", bg: "#11131A", cor: "#F4F4F6" },
+  "cena-03": { txt: "Quero que você passe.\n\ncompleta o VERBO\n= objetiva", bg: "#11131A", cor: "#F4F4F6" },
+  "cena-04": { txt: "completa um NOME\ncom preposição\n\n= completiva nominal", bg: "#11131A", cor: "#F4F4F6" },
+  "cena-05": { txt: "Tenho CERTEZA de que\nseremos felizes.\n\ncerteza = nome", bg: "#11131A", cor: "#F4F4F6" },
+  "cena-06": { txt: "ORAÇÃO SUBORDINADA\nSUBSTANTIVA\nCOMPLETIVA NOMINAL", bg: "#0F2418", cor: "#6BE49A" },
+  "cena-07": { txt: "TREINO", bg: "#11131A", cor: "#F4F4F6" },
   "cena-08": { txt: "TREINO", bg: "#11131A", cor: "#F4F4F6" },
   "cena-09": { txt: "SIMULADO NO\nESTILO DA BANCA", bg: "#2A0B0F", cor: "#F4F4F6" },
 };
@@ -97,7 +103,7 @@ const Palco: React.FC = () => {
       <Contorno escala={2} forca={2.8} />
       <Cadeira p={[0, 0, -0.5]} />
       <Pessoa susto={o.susto} digita={t * 7} giroCabeca={o.giro} />
-      <Mesa xMonitor={["cena-04","cena-05","cena-06","cena-07","cena-09"].includes(id) ? 1.0 : 0} brilhoTela={id === "cena-07" ? "#1E4A32" : id === "cena-09" ? "#3A1118" : "#1C2740"} tela={
+      <Mesa xMonitor={["cena-01","cena-02","cena-03","cena-04","cena-05","cena-06","cena-09"].includes(id) ? 1.0 : 0} brilhoTela={id === "cena-06" ? "#1E4A32" : id === "cena-09" ? "#3A1118" : "#1C2740"} tela={
         <Placa texto={tela.txt} w={2.15} h={1.26} p={[0, 0, -0.06]} r={[0, Math.PI, 0]}
           bg={tela.bg} cor={tela.cor} px={96} brilho={0.55} />
       } />
@@ -123,24 +129,24 @@ export const Vigia: React.FC = () => {
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(14,14,17,.92) 0%, rgba(14,14,17,0) 26%, rgba(14,14,17,0) 68%, rgba(14,14,17,.95) 100%)" }} />
       <Handle />
       {id === "cena-01" ? (<>
-        <Etiqueta t="// CARGO: VIGIA" top={230} />
-        <Titulo t={"CAI *ANÁLISE SINTÁTICA*"} size={92} at={f(em("cena-01", /banca/))}
+        <Etiqueta t="// ÁUDIO QUE VIRALIZOU" top={230} />
+        <Titulo t={"ALGUÉM SABE A *RESPOSTA*?"} size={86} at={f(S["cena-01"].ini) + 10}
           style={{ position: "absolute", left: 60, right: 60, top: 282 }} />
       </>) : null}
-      {id === "cena-03" ? (
-        <Titulo t={"A PIADA É COM A *BANCA*"} size={86} at={f(em("cena-03", /piada/))}
-          style={{ position: "absolute", left: 60, right: 60, top: 250 }} />
-      ) : null}
-      {id === "cena-07" ? (
-        <Titulo t={"COMPLETIVA NOMINAL"} size={90} at={f(em("cena-07", /completiva/i))}
+      {id === "cena-06" ? (
+        <Titulo t={"COMPLETIVA NOMINAL"} size={90} at={f(em("cena-06", /completiva/i))}
           style={{ position: "absolute", left: 60, right: 60, top: 250, color: "#22B35E" }} />
       ) : null}
-      {id === "cena-09" ? (
-        <Titulo t={"GABARITO *COMENTADO*"} size={84} at={f(em("cena-09", /gabarito/i))}
+      {id === "cena-07" ? (
+        <Titulo t={"A PIADA É COM A *BANCA*"} size={86} at={f(em("cena-07", /piada/))}
           style={{ position: "absolute", left: 60, right: 60, top: 250 }} />
       ) : null}
       {id === "cena-08" ? (
         <Titulo t={"QUEM PASSA *TREINOU* ISSO"} size={82} at={f(em("cena-08", /treinou/))}
+          style={{ position: "absolute", left: 60, right: 60, top: 250 }} />
+      ) : null}
+      {id === "cena-09" ? (
+        <Titulo t={"GABARITO *COMENTADO*"} size={84} at={f(em("cena-09", /gabarito/i))}
           style={{ position: "absolute", left: 60, right: 60, top: 250 }} />
       ) : null}
       <Legenda N={N} tl={TL} y={1430} />

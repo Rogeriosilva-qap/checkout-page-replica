@@ -1,303 +1,157 @@
 {
  "cenas": {
   "cena-01": {
-   "arquivo": "voz-vigia/cena-01.mp3",
-   "texto": "Cargo de vigia. Prova de português. E a banca cobra classificação de oração.",
+   "arquivo": "meme-vigia/pergunta.mp3",
+   "texto": "(audio que viralizou)",
+   "duracao": 9.378,
+   "fala_fim": 9.3,
+   "palavras": []
+  },
+  "cena-02": {
+   "arquivo": "voz-vigia/cena-02.mp3",
+   "texto": "Essa é a questão do áudio. Tenho certeza de que seremos felizes. O trecho, de que seremos felizes, é uma oração subordinada substantiva. Falta dizer qual.",
    "velocidade": 1.08,
-   "duracao": 4.362,
-   "fala_fim": 4.319,
+   "duracao": 10.109,
+   "fala_fim": 10.077,
    "palavras": [
     {
-     "text": "Cargo",
+     "text": "Essa",
      "start": 0.0,
-     "end": 0.313
+     "end": 0.255
+    },
+    {
+     "text": "é",
+     "start": 0.279,
+     "end": 0.302
+    },
+    {
+     "text": "a",
+     "start": 0.325,
+     "end": 0.348
+    },
+    {
+     "text": "questão",
+     "start": 0.395,
+     "end": 0.731
+    },
+    {
+     "text": "do",
+     "start": 0.766,
+     "end": 0.848
+    },
+    {
+     "text": "áudio.",
+     "start": 0.917,
+     "end": 1.289
+    },
+    {
+     "text": "Tenho",
+     "start": 1.591,
+     "end": 1.811
+    },
+    {
+     "text": "certeza",
+     "start": 1.834,
+     "end": 2.264
     },
     {
      "text": "de",
-     "start": 0.348,
-     "end": 0.395
+     "start": 2.287,
+     "end": 2.345
     },
     {
-     "text": "vigia.",
-     "start": 0.441,
-     "end": 0.836
-    },
-    {
-     "text": "Prova",
-     "start": 1.138,
-     "end": 1.393
-    },
-    {
-     "text": "de",
-     "start": 1.428,
-     "end": 1.486
-    },
-    {
-     "text": "português.",
-     "start": 1.533,
-     "end": 2.125
-    },
-    {
-     "text": "E",
+     "text": "que",
      "start": 2.38,
      "end": 2.45
     },
     {
-     "text": "a",
-     "start": 2.508,
-     "end": 2.531
+     "text": "seremos",
+     "start": 2.473,
+     "end": 2.833
     },
     {
-     "text": "banca",
-     "start": 2.589,
-     "end": 2.844
+     "text": "felizes.",
+     "start": 2.879,
+     "end": 3.553
     },
     {
-     "text": "cobra",
-     "start": 2.891,
-     "end": 3.111
+     "text": "O",
+     "start": 3.959,
+     "end": 4.029
     },
     {
-     "text": "classificação",
-     "start": 3.146,
-     "end": 3.669
+     "text": "trecho,",
+     "start": 4.133,
+     "end": 4.481
     },
     {
      "text": "de",
-     "start": 3.704,
-     "end": 3.75
-    },
-    {
-     "text": "oração.",
-     "start": 3.773,
-     "end": 4.319
-    }
-   ]
-  },
-  "cena-02": {
-   "arquivo": "voz-vigia/cena-02.mp3",
-   "texto": "Teve um áudio que viralizou com exatamente essa revolta, e todo concurseiro se viu ali.",
-   "velocidade": 1.08,
-   "duracao": 5.016,
-   "fala_fim": 4.969,
-   "palavras": [
-    {
-     "text": "Teve",
-     "start": 0.0,
-     "end": 0.244
-    },
-    {
-     "text": "um",
-     "start": 0.267,
-     "end": 0.313
-    },
-    {
-     "text": "áudio",
-     "start": 0.372,
-     "end": 0.592
+     "start": 4.505,
+     "end": 4.574
     },
     {
      "text": "que",
-     "start": 0.615,
-     "end": 0.697
+     "start": 4.644,
+     "end": 4.725
     },
     {
-     "text": "viralizou",
-     "start": 0.755,
-     "end": 1.3
+     "text": "seremos",
+     "start": 4.783,
+     "end": 5.12
     },
     {
-     "text": "com",
-     "start": 1.347,
-     "end": 1.474
+     "text": "felizes,",
+     "start": 5.178,
+     "end": 5.875
     },
     {
-     "text": "exatamente",
-     "start": 1.544,
-     "end": 2.113
+     "text": "é",
+     "start": 5.979,
+     "end": 6.049
     },
     {
-     "text": "essa",
-     "start": 2.148,
-     "end": 2.299
+     "text": "uma",
+     "start": 6.072,
+     "end": 6.177
     },
     {
-     "text": "revolta,",
-     "start": 2.357,
-     "end": 2.821
+     "text": "oração",
+     "start": 6.2,
+     "end": 6.594
     },
     {
-     "text": "e",
-     "start": 2.844,
-     "end": 2.879
+     "text": "subordinada",
+     "start": 6.653,
+     "end": 7.384
     },
     {
-     "text": "todo",
-     "start": 2.937,
-     "end": 3.17
+     "text": "substantiva.",
+     "start": 7.43,
+     "end": 8.278
     },
     {
-     "text": "concurseiro",
-     "start": 3.204,
-     "end": 3.773
+     "text": "Falta",
+     "start": 8.835,
+     "end": 9.125
     },
     {
-     "text": "se",
-     "start": 3.82,
-     "end": 3.901
+     "text": "dizer",
+     "start": 9.172,
+     "end": 9.439
     },
     {
-     "text": "viu",
-     "start": 3.947,
-     "end": 4.075
-    },
-    {
-     "text": "ali.",
-     "start": 4.133,
-     "end": 4.969
+     "text": "qual.",
+     "start": 9.509,
+     "end": 10.077
     }
    ]
   },
   "cena-03": {
    "arquivo": "voz-vigia/cena-03.mp3",
-   "texto": "Mas repara numa coisa: a piada nunca foi com o cargo. A piada é com o tamanho da exigência que a banca coloca na prova.",
+   "texto": "E o truque é um só: olha o que a oração está completando. Se ela completa um verbo, é objetiva. Quero que você passe: completa o verbo querer.",
    "velocidade": 1.08,
-   "duracao": 6.818,
-   "fala_fim": 6.78,
-   "palavras": [
-    {
-     "text": "Mas",
-     "start": 0.0,
-     "end": 0.186
-    },
-    {
-     "text": "repara",
-     "start": 0.221,
-     "end": 0.499
-    },
-    {
-     "text": "numa",
-     "start": 0.534,
-     "end": 0.697
-    },
-    {
-     "text": "coisa:",
-     "start": 0.743,
-     "end": 1.126
-    },
-    {
-     "text": "a",
-     "start": 1.242,
-     "end": 1.312
-    },
-    {
-     "text": "piada",
-     "start": 1.37,
-     "end": 1.625
-    },
-    {
-     "text": "nunca",
-     "start": 1.683,
-     "end": 1.962
-    },
-    {
-     "text": "foi",
-     "start": 2.009,
-     "end": 2.159
-    },
-    {
-     "text": "com",
-     "start": 2.206,
-     "end": 2.345
-    },
-    {
-     "text": "o",
-     "start": 2.368,
-     "end": 2.392
-    },
-    {
-     "text": "cargo.",
-     "start": 2.426,
-     "end": 2.879
-    },
-    {
-     "text": "A",
-     "start": 3.181,
-     "end": 3.251
-    },
-    {
-     "text": "piada",
-     "start": 3.32,
-     "end": 3.599
-    },
-    {
-     "text": "é",
-     "start": 3.622,
-     "end": 3.646
-    },
-    {
-     "text": "com",
-     "start": 3.704,
-     "end": 3.831
-    },
-    {
-     "text": "o",
-     "start": 3.866,
-     "end": 3.889
-    },
-    {
-     "text": "tamanho",
-     "start": 3.936,
-     "end": 4.331
-    },
-    {
-     "text": "da",
-     "start": 4.365,
-     "end": 4.435
-    },
-    {
-     "text": "exigência",
-     "start": 4.47,
-     "end": 5.027
-    },
-    {
-     "text": "que",
-     "start": 5.062,
-     "end": 5.132
-    },
-    {
-     "text": "a",
-     "start": 5.166,
-     "end": 5.19
-    },
-    {
-     "text": "banca",
-     "start": 5.248,
-     "end": 5.503
-    },
-    {
-     "text": "coloca",
-     "start": 5.55,
-     "end": 5.863
-    },
-    {
-     "text": "na",
-     "start": 5.898,
-     "end": 5.968
-    },
-    {
-     "text": "prova.",
-     "start": 6.026,
-     "end": 6.78
-    }
-   ]
-  },
-  "cena-04": {
-   "arquivo": "voz-vigia/cena-04.mp3",
-   "texto": "E a pergunta que derruba é essa. Tenho medo de que a prova seja difícil. Que tipo de oração é esse trecho, que a prova seja difícil?",
-   "velocidade": 1.08,
-   "duracao": 7.053,
-   "fala_fim": 7.012,
+   "duracao": 9.038,
+   "fala_fim": 9.009,
    "palavras": [
     {
      "text": "E",
@@ -305,406 +159,326 @@
      "end": 0.104
     },
     {
-     "text": "a",
+     "text": "o",
      "start": 0.163,
-     "end": 0.186
+     "end": 0.197
     },
     {
-     "text": "pergunta",
-     "start": 0.221,
-     "end": 0.592
-    },
-    {
-     "text": "que",
-     "start": 0.627,
-     "end": 0.697
-    },
-    {
-     "text": "derruba",
-     "start": 0.743,
-     "end": 1.115
+     "text": "truque",
+     "start": 0.244,
+     "end": 0.604
     },
     {
      "text": "é",
-     "start": 1.196,
+     "start": 0.627,
+     "end": 0.662
+    },
+    {
+     "text": "um",
+     "start": 0.72,
+     "end": 0.778
+    },
+    {
+     "text": "só:",
+     "start": 0.848,
      "end": 1.231
     },
     {
-     "text": "essa.",
-     "start": 1.265,
-     "end": 1.544
+     "text": "olha",
+     "start": 1.533,
+     "end": 1.741
     },
     {
-     "text": "Tenho",
-     "start": 1.741,
-     "end": 1.962
-    },
-    {
-     "text": "medo",
-     "start": 2.009,
-     "end": 2.241
-    },
-    {
-     "text": "de",
-     "start": 2.264,
-     "end": 2.31
+     "text": "o",
+     "start": 1.765,
+     "end": 1.788
     },
     {
      "text": "que",
-     "start": 2.345,
-     "end": 2.415
+     "start": 1.834,
+     "end": 1.904
     },
     {
      "text": "a",
-     "start": 2.438,
-     "end": 2.461
-    },
-    {
-     "text": "prova",
-     "start": 2.496,
-     "end": 2.728
-    },
-    {
-     "text": "seja",
-     "start": 2.763,
-     "end": 2.984
-    },
-    {
-     "text": "difícil.",
-     "start": 3.019,
-     "end": 3.541
-    },
-    {
-     "text": "Que",
-     "start": 3.947,
-     "end": 4.063
-    },
-    {
-     "text": "tipo",
-     "start": 4.098,
-     "end": 4.307
-    },
-    {
-     "text": "de",
-     "start": 4.342,
-     "end": 4.389
+     "start": 1.927,
+     "end": 1.95
     },
     {
      "text": "oração",
-     "start": 4.423,
-     "end": 4.783
+     "start": 1.985,
+     "end": 2.345
+    },
+    {
+     "text": "está",
+     "start": 2.368,
+     "end": 2.519
+    },
+    {
+     "text": "completando.",
+     "start": 2.577,
+     "end": 3.135
+    },
+    {
+     "text": "Se",
+     "start": 3.437,
+     "end": 3.541
+    },
+    {
+     "text": "ela",
+     "start": 3.564,
+     "end": 3.646
+    },
+    {
+     "text": "completa",
+     "start": 3.692,
+     "end": 4.017
+    },
+    {
+     "text": "um",
+     "start": 4.04,
+     "end": 4.087
+    },
+    {
+     "text": "verbo,",
+     "start": 4.145,
+     "end": 4.574
     },
     {
      "text": "é",
-     "start": 4.841,
-     "end": 4.865
+     "start": 4.644,
+     "end": 4.702
     },
     {
-     "text": "esse",
-     "start": 4.899,
-     "end": 5.062
+     "text": "objetiva.",
+     "start": 4.76,
+     "end": 5.364
     },
     {
-     "text": "trecho,",
-     "start": 5.108,
-     "end": 5.457
+     "text": "Quero",
+     "start": 5.77,
+     "end": 5.968
     },
     {
      "text": "que",
-     "start": 5.48,
-     "end": 5.55
+     "start": 5.991,
+     "end": 6.06
     },
     {
-     "text": "a",
-     "start": 5.573,
-     "end": 5.596
+     "text": "você",
+     "start": 6.095,
+     "end": 6.293
     },
     {
-     "text": "prova",
-     "start": 5.631,
-     "end": 5.851
+     "text": "passe:",
+     "start": 6.362,
+     "end": 6.838
     },
     {
-     "text": "seja",
-     "start": 5.898,
-     "end": 6.095
+     "text": "completa",
+     "start": 7.396,
+     "end": 7.755
     },
     {
-     "text": "difícil?",
-     "start": 6.13,
-     "end": 7.012
+     "text": "o",
+     "start": 7.779,
+     "end": 7.802
+    },
+    {
+     "text": "verbo",
+     "start": 7.848,
+     "end": 8.127
+    },
+    {
+     "text": "querer.",
+     "start": 8.162,
+     "end": 9.009
+    }
+   ]
+  },
+  "cena-04": {
+   "arquivo": "voz-vigia/cena-04.mp3",
+   "texto": "Agora, se ela completa um nome, com preposição no meio, aí é completiva nominal.",
+   "velocidade": 1.08,
+   "duracao": 4.624,
+   "fala_fim": 4.598,
+   "palavras": [
+    {
+     "text": "Agora,",
+     "start": 0.0,
+     "end": 0.325
+    },
+    {
+     "text": "se",
+     "start": 0.348,
+     "end": 0.418
+    },
+    {
+     "text": "ela",
+     "start": 0.441,
+     "end": 0.546
+    },
+    {
+     "text": "completa",
+     "start": 0.58,
+     "end": 0.987
+    },
+    {
+     "text": "um",
+     "start": 1.022,
+     "end": 1.068
+    },
+    {
+     "text": "nome,",
+     "start": 1.126,
+     "end": 1.393
+    },
+    {
+     "text": "com",
+     "start": 1.416,
+     "end": 1.533
+    },
+    {
+     "text": "preposição",
+     "start": 1.567,
+     "end": 2.067
+    },
+    {
+     "text": "no",
+     "start": 2.101,
+     "end": 2.171
+    },
+    {
+     "text": "meio,",
+     "start": 2.229,
+     "end": 2.647
+    },
+    {
+     "text": "aí",
+     "start": 2.949,
+     "end": 3.123
+    },
+    {
+     "text": "é",
+     "start": 3.158,
+     "end": 3.181
+    },
+    {
+     "text": "completiva",
+     "start": 3.228,
+     "end": 3.692
+    },
+    {
+     "text": "nominal.",
+     "start": 3.727,
+     "end": 4.598
     }
    ]
   },
   "cena-05": {
    "arquivo": "voz-vigia/cena-05.mp3",
-   "texto": "O truque é um só: olha o que ela está completando. Se ela completa um verbo, é objetiva. Quero que você passe: completa o verbo querer.",
+   "texto": "E aqui ela completa a palavra certeza, que é nome. Tenho certeza de quê? De que seremos felizes.",
    "velocidade": 1.08,
-   "duracao": 7.967,
-   "fala_fim": 7.941,
+   "duracao": 7.001,
+   "fala_fim": 6.966,
    "palavras": [
     {
-     "text": "O",
+     "text": "E",
      "start": 0.0,
      "end": 0.128
     },
     {
-     "text": "truque",
-     "start": 0.197,
-     "end": 0.43
+     "text": "aqui",
+     "start": 0.174,
+     "end": 0.337
     },
     {
-     "text": "é",
-     "start": 0.453,
+     "text": "ela",
+     "start": 0.36,
      "end": 0.476
     },
     {
-     "text": "um",
-     "start": 0.534,
-     "end": 0.604
+     "text": "completa",
+     "start": 0.522,
+     "end": 0.952
     },
     {
-     "text": "só:",
-     "start": 0.662,
-     "end": 0.94
+     "text": "a",
+     "start": 0.975,
+     "end": 0.998
     },
     {
-     "text": "olha",
-     "start": 1.138,
-     "end": 1.335
+     "text": "palavra",
+     "start": 1.045,
+     "end": 1.509
     },
     {
-     "text": "o",
-     "start": 1.358,
-     "end": 1.382
+     "text": "certeza,",
+     "start": 1.649,
+     "end": 2.357
     },
     {
      "text": "que",
-     "start": 1.428,
-     "end": 1.498
-    },
-    {
-     "text": "ela",
-     "start": 1.521,
-     "end": 1.614
-    },
-    {
-     "text": "está",
-     "start": 1.637,
-     "end": 1.8
-    },
-    {
-     "text": "completando.",
-     "start": 1.858,
-     "end": 2.45
-    },
-    {
-     "text": "Se",
-     "start": 2.856,
-     "end": 2.972
-    },
-    {
-     "text": "ela",
-     "start": 2.995,
-     "end": 3.088
-    },
-    {
-     "text": "completa",
-     "start": 3.123,
-     "end": 3.437
-    },
-    {
-     "text": "um",
-     "start": 3.46,
-     "end": 3.506
-    },
-    {
-     "text": "verbo,",
-     "start": 3.553,
-     "end": 3.889
+     "start": 2.659,
+     "end": 2.763
     },
     {
      "text": "é",
-     "start": 3.959,
-     "end": 4.017
+     "start": 2.786,
+     "end": 2.81
     },
     {
-     "text": "objetiva.",
-     "start": 4.075,
-     "end": 4.69
+     "text": "nome.",
+     "start": 2.868,
+     "end": 3.251
     },
     {
-     "text": "Quero",
-     "start": 5.097,
-     "end": 5.306
+     "text": "Tenho",
+     "start": 3.901,
+     "end": 4.122
+    },
+    {
+     "text": "certeza",
+     "start": 4.145,
+     "end": 4.516
+    },
+    {
+     "text": "de",
+     "start": 4.551,
+     "end": 4.621
+    },
+    {
+     "text": "quê?",
+     "start": 4.667,
+     "end": 4.981
+    },
+    {
+     "text": "De",
+     "start": 5.538,
+     "end": 5.642
     },
     {
      "text": "que",
-     "start": 5.329,
-     "end": 5.399
+     "start": 5.689,
+     "end": 5.759
     },
     {
-     "text": "você",
-     "start": 5.433,
-     "end": 5.619
+     "text": "seremos",
+     "start": 5.805,
+     "end": 6.165
     },
     {
-     "text": "passe:",
-     "start": 5.677,
-     "end": 6.072
-    },
-    {
-     "text": "completa",
-     "start": 6.293,
-     "end": 6.745
-    },
-    {
-     "text": "o",
-     "start": 6.78,
-     "end": 6.803
-    },
-    {
-     "text": "verbo",
-     "start": 6.85,
-     "end": 7.105
-    },
-    {
-     "text": "querer.",
-     "start": 7.14,
-     "end": 7.941
+     "text": "felizes.",
+     "start": 6.211,
+     "end": 6.966
     }
    ]
   },
   "cena-06": {
    "arquivo": "voz-vigia/cena-06.mp3",
-   "texto": "Agora, se ela completa um nome, com preposição no meio, é completiva nominal. E aqui ela completa a palavra medo, que é nome.",
-   "velocidade": 1.08,
-   "duracao": 7.367,
-   "fala_fim": 7.338,
-   "palavras": [
-    {
-     "text": "Agora,",
-     "start": 0.0,
-     "end": 0.372
-    },
-    {
-     "text": "se",
-     "start": 0.395,
-     "end": 0.476
-    },
-    {
-     "text": "ela",
-     "start": 0.499,
-     "end": 0.604
-    },
-    {
-     "text": "completa",
-     "start": 0.65,
-     "end": 1.01
-    },
-    {
-     "text": "um",
-     "start": 1.045,
-     "end": 1.091
-    },
-    {
-     "text": "nome,",
-     "start": 1.138,
-     "end": 1.591
-    },
-    {
-     "text": "com",
-     "start": 1.846,
-     "end": 1.974
-    },
-    {
-     "text": "preposição",
-     "start": 1.997,
-     "end": 2.438
-    },
-    {
-     "text": "no",
-     "start": 2.461,
-     "end": 2.531
-    },
-    {
-     "text": "meio,",
-     "start": 2.589,
-     "end": 2.937
-    },
-    {
-     "text": "é",
-     "start": 3.007,
-     "end": 3.065
-    },
-    {
-     "text": "completiva",
-     "start": 3.135,
-     "end": 3.564
-    },
-    {
-     "text": "nominal.",
-     "start": 3.599,
-     "end": 4.052
-    },
-    {
-     "text": "E",
-     "start": 4.412,
-     "end": 4.493
-    },
-    {
-     "text": "aqui",
-     "start": 4.54,
-     "end": 4.702
-    },
-    {
-     "text": "ela",
-     "start": 4.725,
-     "end": 4.83
-    },
-    {
-     "text": "completa",
-     "start": 4.876,
-     "end": 5.213
-    },
-    {
-     "text": "a",
-     "start": 5.271,
-     "end": 5.317
-    },
-    {
-     "text": "palavra",
-     "start": 5.375,
-     "end": 5.7
-    },
-    {
-     "text": "medo,",
-     "start": 5.759,
-     "end": 6.165
-    },
-    {
-     "text": "que",
-     "start": 6.327,
-     "end": 6.432
-    },
-    {
-     "text": "é",
-     "start": 6.455,
-     "end": 6.478
-    },
-    {
-     "text": "nome.",
-     "start": 6.548,
-     "end": 7.338
-    }
-   ]
-  },
-  "cena-07": {
-   "arquivo": "voz-vigia/cena-07.mp3",
    "texto": "Então a resposta é: oração subordinada substantiva completiva nominal. Esse é o nome inteiro, e é esse que cai na prova.",
    "velocidade": 1.08,
-   "duracao": 7.889,
-   "fala_fim": 7.848,
+   "duracao": 8.438,
+   "fala_fim": 8.406,
    "palavras": [
     {
      "text": "Então",
@@ -718,98 +492,232 @@
     },
     {
      "text": "resposta",
-     "start": 0.395,
-     "end": 0.906
+     "start": 0.383,
+     "end": 0.929
     },
     {
      "text": "é:",
-     "start": 0.975,
-     "end": 1.219
+     "start": 0.998,
+     "end": 1.254
     },
     {
      "text": "oração",
-     "start": 1.579,
-     "end": 2.067
+     "start": 1.556,
+     "end": 2.055
     },
     {
      "text": "subordinada",
      "start": 2.09,
-     "end": 2.775
+     "end": 2.74
     },
     {
      "text": "substantiva",
-     "start": 2.821,
-     "end": 3.506
+     "start": 2.786,
+     "end": 3.622
     },
     {
      "text": "completiva",
-     "start": 3.564,
-     "end": 4.122
+     "start": 3.878,
+     "end": 4.563
     },
     {
      "text": "nominal.",
-     "start": 4.156,
-     "end": 4.632
+     "start": 4.632,
+     "end": 5.166
     },
     {
      "text": "Esse",
-     "start": 5.039,
-     "end": 5.294
+     "start": 5.573,
+     "end": 5.817
     },
     {
      "text": "é",
-     "start": 5.317,
-     "end": 5.341
+     "start": 5.84,
+     "end": 5.863
     },
     {
      "text": "o",
-     "start": 5.364,
-     "end": 5.387
+     "start": 5.898,
+     "end": 5.921
     },
     {
      "text": "nome",
-     "start": 5.422,
-     "end": 5.584
+     "start": 5.956,
+     "end": 6.142
     },
     {
      "text": "inteiro,",
-     "start": 5.608,
-     "end": 6.095
+     "start": 6.165,
+     "end": 6.699
     },
     {
      "text": "e",
-     "start": 6.235,
-     "end": 6.374
+     "start": 6.803,
+     "end": 6.92
     },
     {
      "text": "é",
-     "start": 6.432,
-     "end": 6.467
+     "start": 6.978,
+     "end": 7.036
     },
     {
      "text": "esse",
-     "start": 6.513,
-     "end": 6.664
+     "start": 7.117,
+     "end": 7.279
     },
     {
      "text": "que",
-     "start": 6.722,
-     "end": 6.792
+     "start": 7.338,
+     "end": 7.419
     },
     {
      "text": "cai",
-     "start": 6.838,
-     "end": 6.966
+     "start": 7.477,
+     "end": 7.605
     },
     {
      "text": "na",
-     "start": 7.001,
-     "end": 7.07
+     "start": 7.639,
+     "end": 7.721
     },
     {
      "text": "prova.",
-     "start": 7.117,
-     "end": 7.848
+     "start": 7.767,
+     "end": 8.406
+    }
+   ]
+  },
+  "cena-07": {
+   "arquivo": "voz-vigia/cena-07.mp3",
+   "texto": "E repara numa coisa: a piada nunca foi com o cargo. A piada é com o tamanho da exigência que a banca coloca na prova.",
+   "velocidade": 1.08,
+   "duracao": 6.504,
+   "fala_fim": 6.455,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "repara",
+     "start": 0.151,
+     "end": 0.418
+    },
+    {
+     "text": "numa",
+     "start": 0.464,
+     "end": 0.65
+    },
+    {
+     "text": "coisa:",
+     "start": 0.697,
+     "end": 1.103
+    },
+    {
+     "text": "a",
+     "start": 1.405,
+     "end": 1.463
+    },
+    {
+     "text": "piada",
+     "start": 1.521,
+     "end": 1.741
+    },
+    {
+     "text": "nunca",
+     "start": 1.776,
+     "end": 1.974
+    },
+    {
+     "text": "foi",
+     "start": 2.02,
+     "end": 2.148
+    },
+    {
+     "text": "com",
+     "start": 2.183,
+     "end": 2.31
+    },
+    {
+     "text": "o",
+     "start": 2.334,
+     "end": 2.357
+    },
+    {
+     "text": "cargo.",
+     "start": 2.392,
+     "end": 2.821
+    },
+    {
+     "text": "A",
+     "start": 3.123,
+     "end": 3.193
+    },
+    {
+     "text": "piada",
+     "start": 3.262,
+     "end": 3.495
+    },
+    {
+     "text": "é",
+     "start": 3.518,
+     "end": 3.541
+    },
+    {
+     "text": "com",
+     "start": 3.599,
+     "end": 3.715
+    },
+    {
+     "text": "o",
+     "start": 3.75,
+     "end": 3.773
+    },
+    {
+     "text": "tamanho",
+     "start": 3.82,
+     "end": 4.168
+    },
+    {
+     "text": "da",
+     "start": 4.191,
+     "end": 4.261
+    },
+    {
+     "text": "exigência",
+     "start": 4.307,
+     "end": 4.83
+    },
+    {
+     "text": "que",
+     "start": 4.865,
+     "end": 4.934
+    },
+    {
+     "text": "a",
+     "start": 4.957,
+     "end": 4.981
+    },
+    {
+     "text": "banca",
+     "start": 5.016,
+     "end": 5.236
+    },
+    {
+     "text": "coloca",
+     "start": 5.283,
+     "end": 5.55
+    },
+    {
+     "text": "na",
+     "start": 5.584,
+     "end": 5.654
+    },
+    {
+     "text": "prova.",
+     "start": 5.7,
+     "end": 6.455
     }
    ]
   },
@@ -817,8 +725,8 @@
    "arquivo": "voz-vigia/cena-08.mp3",
    "texto": "Rir do absurdo é fácil. Agora, quem passa é quem treinou esse tipo de pegadinha até virar automático na hora da prova.",
    "velocidade": 1.08,
-   "duracao": 5.799,
-   "fala_fim": 5.759,
+   "duracao": 6.452,
+   "fala_fim": 6.409,
    "palavras": [
     {
      "text": "Rir",
@@ -827,108 +735,108 @@
     },
     {
      "text": "do",
-     "start": 0.255,
-     "end": 0.313
+     "start": 0.267,
+     "end": 0.325
     },
     {
      "text": "absurdo",
-     "start": 0.337,
-     "end": 0.662
+     "start": 0.36,
+     "end": 0.755
     },
     {
      "text": "é",
-     "start": 0.685,
-     "end": 0.708
+     "start": 0.789,
+     "end": 0.813
     },
     {
      "text": "fácil.",
-     "start": 0.755,
-     "end": 1.115
+     "start": 0.871,
+     "end": 1.335
     },
     {
      "text": "Agora,",
-     "start": 1.149,
-     "end": 1.463
-    },
-    {
-     "text": "quem",
-     "start": 1.486,
-     "end": 1.649
-    },
-    {
-     "text": "passa",
-     "start": 1.718,
-     "end": 1.962
-    },
-    {
-     "text": "é",
-     "start": 1.985,
+     "start": 1.695,
      "end": 2.009
     },
     {
      "text": "quem",
-     "start": 2.067,
-     "end": 2.206
+     "start": 2.032,
+     "end": 2.183
     },
     {
-     "text": "treinou",
+     "text": "passa",
      "start": 2.252,
-     "end": 2.589
+     "end": 2.635
     },
     {
-     "text": "esse",
-     "start": 2.635,
-     "end": 2.775
+     "text": "é",
+     "start": 2.74,
+     "end": 2.81
     },
     {
-     "text": "tipo",
-     "start": 2.81,
+     "text": "quem",
+     "start": 2.879,
      "end": 3.007
     },
     {
+     "text": "treinou",
+     "start": 3.053,
+     "end": 3.355
+    },
+    {
+     "text": "esse",
+     "start": 3.402,
+     "end": 3.518
+    },
+    {
+     "text": "tipo",
+     "start": 3.553,
+     "end": 3.727
+    },
+    {
      "text": "de",
-     "start": 3.03,
-     "end": 3.088
-    },
-    {
-     "text": "pegadinha",
-     "start": 3.135,
-     "end": 3.599
-    },
-    {
-     "text": "até",
-     "start": 3.622,
+     "start": 3.75,
      "end": 3.808
     },
     {
+     "text": "pegadinha",
+     "start": 3.855,
+     "end": 4.296
+    },
+    {
+     "text": "até",
+     "start": 4.319,
+     "end": 4.481
+    },
+    {
      "text": "virar",
-     "start": 3.866,
-     "end": 4.087
+     "start": 4.528,
+     "end": 4.737
     },
     {
      "text": "automático",
-     "start": 4.11,
-     "end": 4.598
+     "start": 4.772,
+     "end": 5.248
     },
     {
      "text": "na",
-     "start": 4.632,
-     "end": 4.679
+     "start": 5.294,
+     "end": 5.352
     },
     {
      "text": "hora",
-     "start": 4.714,
-     "end": 4.841
+     "start": 5.375,
+     "end": 5.515
     },
     {
      "text": "da",
-     "start": 4.876,
-     "end": 4.957
+     "start": 5.55,
+     "end": 5.619
     },
     {
      "text": "prova.",
-     "start": 5.004,
-     "end": 5.759
+     "start": 5.666,
+     "end": 6.409
     }
    ]
   },
@@ -936,103 +844,103 @@
    "arquivo": "voz-vigia/cena-09.mp3",
    "texto": "A gente monta simulado no estilo da banca, com gabarito comentado questão por questão. O link está na bio.",
    "velocidade": 1.08,
-   "duracao": 6.034,
-   "fala_fim": 5.991,
+   "duracao": 5.616,
+   "fala_fim": 5.573,
    "palavras": [
     {
      "text": "A",
      "start": 0.0,
-     "end": 0.093
+     "end": 0.081
     },
     {
      "text": "gente",
-     "start": 0.151,
-     "end": 0.348
+     "start": 0.139,
+     "end": 0.325
     },
     {
      "text": "monta",
-     "start": 0.395,
-     "end": 0.639
+     "start": 0.383,
+     "end": 0.65
     },
     {
      "text": "simulado",
      "start": 0.685,
-     "end": 1.126
+     "end": 1.173
     },
     {
      "text": "no",
-     "start": 1.161,
-     "end": 1.207
+     "start": 1.207,
+     "end": 1.265
     },
     {
      "text": "estilo",
-     "start": 1.231,
-     "end": 1.498
+     "start": 1.3,
+     "end": 1.591
     },
     {
      "text": "da",
-     "start": 1.533,
-     "end": 1.614
+     "start": 1.625,
+     "end": 1.707
     },
     {
      "text": "banca,",
-     "start": 1.672,
-     "end": 2.032
+     "start": 1.753,
+     "end": 2.067
     },
     {
      "text": "com",
-     "start": 2.334,
-     "end": 2.496
+     "start": 2.473,
+     "end": 2.589
     },
     {
      "text": "gabarito",
-     "start": 2.566,
-     "end": 2.949
+     "start": 2.635,
+     "end": 3.007
     },
     {
      "text": "comentado",
-     "start": 2.972,
-     "end": 3.448
+     "start": 3.03,
+     "end": 3.425
     },
     {
      "text": "questão",
-     "start": 3.495,
-     "end": 3.796
+     "start": 3.448,
+     "end": 3.75
     },
     {
      "text": "por",
-     "start": 3.831,
-     "end": 3.936
+     "start": 3.785,
+     "end": 3.866
     },
     {
      "text": "questão.",
-     "start": 3.982,
-     "end": 4.423
+     "start": 3.913,
+     "end": 4.377
     },
     {
      "text": "O",
-     "start": 4.783,
-     "end": 4.853
+     "start": 4.412,
+     "end": 4.481
     },
     {
      "text": "link",
-     "start": 4.923,
-     "end": 5.097
+     "start": 4.563,
+     "end": 4.737
     },
     {
      "text": "está",
-     "start": 5.132,
-     "end": 5.306
+     "start": 4.76,
+     "end": 4.911
     },
     {
      "text": "na",
-     "start": 5.352,
-     "end": 5.422
+     "start": 4.957,
+     "end": 5.016
     },
     {
      "text": "bio.",
-     "start": 5.48,
-     "end": 5.991
+     "start": 5.062,
+     "end": 5.573
     }
    ]
   }

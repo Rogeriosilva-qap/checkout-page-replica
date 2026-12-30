@@ -1,4 +1,4 @@
-# Reel "Cargo de vigia, prova de português" (~63 s)
+# Reel "Alguém sabe a resposta?" (~72 s)
 
 Ideia do Rogerio: pegar o meme do candidato revoltado com análise sintática na prova e
 virar aula. Personagem 3D sentado ao computador, com cara de susto.
@@ -107,3 +107,35 @@ simulado no estilo da banca, com gabarito comentado questão por questão. link 
 - oração subordinada substantiva completiva nominal exemplo
 - análise sintática para concurso policial
 - português para concurso que mais cai
+
+
+## Versão 2 (30/12): com o áudio original
+
+O Rogerio mandou o vídeo do meme e pediu para usar o áudio de verdade, mudar o início e
+explicar a pergunta inteira.
+
+**O áudio.** Trecho de **9,4 s**, de 15,05 s a 24,40 s do arquivo que ele mandou. Os
+pontos de corte foram escolhidos pelos **vales de silêncio** do próprio áudio, medidos com
+`silencedetect` e por energia RMS a cada 0,1 s, para não cortar palavra pela metade.
+
+**Por que esse trecho e não os 6 s que ele pediu antes da pergunta.** O áudio tem
+palavrão em dois lugares: por volta de **13 a 15 s** e de **35 s em diante**. Seis segundos
+antes da pergunta cairia em cima do primeiro. O trecho escolhido fica **entre os dois** e
+ainda assim pega a pergunta inteira com as alternativas, que é a parte engraçada.
+
+**Só o áudio entra.** A edição em vídeo que ele mandou tem legenda queimada e marca d'água
+de outra conta (`@maguiladoportugues`). Nada disso é usado: o vídeo mostra a nossa cena 3D.
+
+**A pergunta inteira.** A coluna do Jornal da USP **não** traz o enunciado, as alternativas
+nem o gabarito — só a frase analisada e a observação dos autores de que é completiva
+nominal. A pergunta completa foi reconstruída lendo as **legendas queimadas** do vídeo,
+quadro a quadro:
+
+> "Tem uma questão aqui, não sei o quê: *Tenho certeza de que seremos felizes*. Aí essa
+> parte, *de que seremos felizes*, de que é uma oração subordinada substantiva objetiva
+> indireta, ou ela é uma oração subordinada substantiva completiva nominal, ou é uma
+> oração subordinada substantiva subjetiva…"
+
+Agora o exemplo do vídeo é a frase real do áudio (**certeza**), e não mais a nossa
+("medo"). A explicação é a mesma: a oração completa o nome *certeza*, com a preposição
+*de* no meio, logo é **completiva nominal**.
