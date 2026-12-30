@@ -23,7 +23,9 @@
       "id": "tiro-2",
       "imagem": "producao/video-bussola-tiktok/out/stories/auto/StoryTiro2.jpg",
       "publicar_em": "2026-12-30T12:40:00-03:00",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18110112956364466",
+      "publicado_em": "2026-12-30T15:45:55+00:00"
     },
     {
       "id": "ordem-2",
