@@ -320,7 +320,7 @@ function Index() {
             <span className="free-tool-tag"><Sparkles aria-hidden="true" /> Ferramenta gratuita</span>
             <div className="free-tool-copy">
               <h2 id="t-freetool">Travou em uma questão de prova?</h2>
-              <p>Cole a questão na nossa ferramenta e receba a explicação do raciocínio da resposta, com os pontos para conferir no seu material. Grátis, sem cadastro.</p>
+              <p>Cole a questão na nossa ferramenta e receba a explicação do raciocínio da resposta, com os pontos para conferir no seu material. Grátis — uma explicação por e-mail.</p>
             </div>
             <Link to="/explicar-questao" className="btn free-tool-btn">
               Explicar uma questão agora <ArrowRight aria-hidden="true" />
