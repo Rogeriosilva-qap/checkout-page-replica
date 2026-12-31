@@ -109,6 +109,14 @@ const Camera: React.FC<{ id: string }> = ({ id }) => {
   } else {
     camera.lookAt(o.alvo[0], o.alvo[1], o.alvo[2]);
   }
+  // Tremor de mao: somas de senos em frequencias que nao fecham entre si, para o
+  // padrao nao repetir no olho. Vem do numero do quadro, nunca de sorteio, senao
+  // cada quadro renderizado em paralelo tremeria para um lado.
+  const seg = fr / FPS;
+  const A = 0.028;
+  camera.position.x += Math.sin(seg * 2.9) * A + Math.sin(seg * 6.7 + 1.3) * A * 0.45;
+  camera.position.y += Math.sin(seg * 2.3 + 1.1) * A * 0.85 + Math.sin(seg * 5.3 + 0.4) * A * 0.35;
+  camera.position.z += Math.sin(seg * 1.9 + 2.2) * A * 0.5;
   camera.updateProjectionMatrix();
   return null;
 };
@@ -173,6 +181,27 @@ const Cena3D: React.FC<{ id: string }> = ({ id }) => (
     }} />
   </AbsoluteFill>
 );
+
+/** Grao de pelicula e vinheta. O grao muda de desenho a cada quadro, pelo numero
+    do quadro, para nao congelar como sujeira na lente. */
+const Pelicula: React.FC = () => {
+  const fr = useCurrentFrame();
+  const semente = fr % 13;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <svg width="1080" height="1920" style={{ position: "absolute", inset: 0, opacity: 0.09 }}>
+        <filter id={`grao${semente}`}>
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={semente} />
+          <feColorMatrix type="saturate" values="0" />
+        </filter>
+        <rect width="1080" height="1920" filter={`url(#grao${semente})`} />
+      </svg>
+      <AbsoluteFill style={{
+        background: "radial-gradient(ellipse 74% 60% at 50% 46%, rgba(0,0,0,0) 56%, rgba(0,0,0,.38) 100%)",
+      }} />
+    </AbsoluteFill>
+  );
+};
 
 export const Idade35: React.FC = () => {
   const fr = useCurrentFrame();
@@ -258,6 +287,8 @@ export const Idade35: React.FC = () => {
       ) : null}
 
       </AbsoluteFill>
+
+      <Pelicula />
 
       {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={t.fala} />)}
       <Trilha arquivo="trilha-virada-2027.wav" total={TOTAL_IDADE} vol={0.1} />

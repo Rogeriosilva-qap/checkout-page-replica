@@ -167,16 +167,26 @@ export const Atleta: React.FC<{ p: V3; giro?: number; passo?: number; corre?: nu
       </group>
     );
   };
+  // O tronco gira ao contrario dos bracos, o corpo sobe no meio da passada e a
+  // cabeca fica quase parada: e isso que faz a silhueta ler como gente correndo,
+  // e nao como manequim empurrado para a frente.
+  const sobe = Math.abs(passo) * 0.055 * corre;
+  const torcao = -0.2 * passo * corre;
   return (
-    <group position={p} rotation={[0, giro, 0]} scale={e}>
-      <group rotation={[0.1 * corre, 0, 0]}>
+    <group position={[p[0], p[1] + sobe, p[2]]} rotation={[0, giro, 0]} scale={e}>
+      <group rotation={[0.16 * corre, torcao, 0]}>
         {/* tronco em duas partes: regata por cima, cos do calcao embaixo */}
         <Cil r1={0.168} r2={0.14} h={0.4} p={[0, QUADRIL + 0.32, 0]} m={CAMISA} seg={18} />
         <Cil r1={0.14} r2={0.125} h={0.14} p={[0, QUADRIL + 0.07, 0]} m={CALCAO} seg={18} />
         {/* gola e cavas: o pescoco e os ombros saindo da regata */}
         <Cil r1={0.052} h={0.11} p={[0, OMBRO + 0.055, 0]} m={PELE} seg={12} />
-        <mesh position={[0, OMBRO + 0.2, 0]} castShadow material={PELE} scale={[1, 1.12, 1.04]}
-          geometry={geo("cab", () => new THREE.SphereGeometry(0.108, 20, 16))} />
+        <group rotation={[0, -torcao * 0.8, 0]}>
+          <mesh position={[0, OMBRO + 0.2, 0]} castShadow material={PELE} scale={[1, 1.12, 1.04]}
+            geometry={geo("cab", () => new THREE.SphereGeometry(0.108, 20, 16))} />
+          {/* volume atras: so a calota deixava a nuca reta e o perfil nao lia */}
+          <mesh position={[0, OMBRO + 0.185, -0.055]} material={CABELO} scale={[0.95, 1.0, 0.8]}
+            geometry={geo("nuca", () => new THREE.SphereGeometry(0.1, 16, 12))} />
+        </group>
         {/* cabelo: calota um pouco maior que o cranio, aberta na frente */}
         <mesh position={[0, OMBRO + 0.235, -0.012]} material={CABELO} scale={[1.03, 0.78, 1.03]}
           geometry={geo("cbl", () => new THREE.SphereGeometry(0.112, 18, 14, 0, Math.PI * 2, 0, Math.PI / 1.85))} />
