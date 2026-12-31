@@ -25,7 +25,7 @@ import {
   FPS, f, fim, linhaDoTempo, Voz, Trilha, Titulo, Legenda, Handle, Fundo,
 } from "./alerta-kit";
 import N from "../data/narracao-idade.json";
-import { Diorama, LuzPista, PISTA, raiaZ, Cancela, Cronometro, EspelhoPista } from "../tres/pista-maquete";
+import { Diorama, LuzPista, PISTA, raiaZ, Cancela, Cronometro, EspelhoPista, Atleta } from "../tres/pista-maquete";
 import { COR } from "../tres/maquete";
 
 type V3 = [number, number, number];
@@ -38,7 +38,8 @@ type V3 = [number, number, number];
 const CENAS = [
   { id: "cena-01", base: 2.6 }, { id: "cena-02", base: 0 }, { id: "cena-03", base: 0 },
   { id: "cena-04", base: 0 }, { id: "cena-05", base: 0 }, { id: "cena-06", base: 2.0 },
-  { id: "cena-07", base: 0 }, { id: "cena-08", base: 0 }, { id: "cena-09", base: 3.0 },
+  { id: "cena-07", base: 0 }, { id: "cena-08", base: 0 }, { id: "cena-09", base: 2.4 },
+  { id: "cena-10", base: 3.4 },
 ];
 const TL = linhaDoTempo(CENAS, N as never, 0.12, 0.22);
 export const TOTAL_IDADE = Math.round(fim(TL) * FPS);
@@ -57,17 +58,38 @@ const OLHO: Record<string, Olho> = {
   // rente aos blocos de partida, raia por raia: "vai ter mais gente na disputa"
   // de lado e um pouco acima, para a FILEIRA de blocos aparecer: rente a raia so se
   // via um bloco, e a fala e "vai ter mais gente na disputa".
-  "cena-03": { de: [-12.8, 2.3, 7.4], para: [-10.6, 1.8, 5.8], alvo: [-8.0, 0.4, 0] },
+  "cena-03": { de: [-14.2, 3.0, 9.2], para: [-12.2, 2.5, 7.8], alvo: [-8.2, 0.6, 0] },
   // a cancela abrindo sobre a raia: a chance que ontem nao existia
-  "cena-04": { de: [-7.4, 2.7, 6.6], para: [-5.2, 2.2, 5.2], alvo: [-1.4, 1.0, 0] },
+  "cena-04": { de: [-10.2, 3.6, 12.2], para: [-7.0, 3.2, 11.2], alvo: [-1.4, 1.0, 0] },
   // o cronometro deitado na raia: o prazo que o aluno de 25 ganhou
-  "cena-05": { de: [-2.8, 2.4, 5.4], para: [-0.8, 1.9, 4.0], alvo: [1.8, 0.6, 0] },
+  "cena-05": { de: [-3.8, 3.5, 13.0], para: [0.8, 3.1, 11.8], alvo: [1.6, 0.9, 0.5] },
   // plano de maquete, com a borda da base a vista: o sol brilha pra todo mundo
   "cena-06": { de: [-15.5, 9.4, 12.6], para: [-12.2, 8.0, 10.4], alvo: [0, 0.4, 0] },
   // travelling lateral atravessando as raias: "olha pro lado o quanto voce quiser"
-  "cena-07": { de: [-4.6, 1.5, 6.2], para: [3.4, 1.5, 6.2], alvo: [-3.2, 0.55, 0] },
+  "cena-07": { de: [-6.4, 2.8, 11.8], para: [1.6, 2.8, 11.8], alvo: [-3.2, 0.55, 0] },
   // o espelho sozinho na raia em destaque
-  "cena-08": { de: [-6.0, 2.1, 4.8], para: [-4.0, 1.7, 3.6], alvo: [0, 1.2, 0] },
+  "cena-08": { de: [-9.6, 3.0, 8.2], para: [-7.6, 2.5, 7.0], alvo: [-0.2, 1.1, 0] },
+};
+
+// Uma figura so, do tamanho de figura de maquete, na raia em destaque. Onde ela
+// corre, a posicao em X vem do tempo da cena; onde ela espera, fica parada.
+const PERCURSO: Record<string, [number, number]> = {
+  "cena-04": [-6.2, 0.6],   // atravessa a cancela quando ela abre
+  "cena-05": [-1.6, 5.0],   // passa pelo cronometro
+  "cena-06": [-5.0, 2.0],   // ao longe, no plano de maquete
+  "cena-07": [-4.6, -1.4],  // enquanto a camera corre de lado
+};
+
+const RAIA = 2; // a raia em destaque, a do aluno
+
+// Em 1080x1920 a largura visivel e so 0,432 x a distancia: a 8,5 de distancia cabem
+// 3,7 de largura. Com alvo fixo, o atleta correndo saia de quadro em poucos quadros.
+// Nas cenas de corrida a camera PERSEGUE ele; o plano aberto da cena 06 mantem alvo
+// fixo, porque ali o assunto e a maquete inteira, nao a figura.
+const SEGUE = ["cena-04", "cena-07"];
+const xAtleta = (id: string, t: number) => {
+  const c = PERCURSO[id];
+  return c ? c[0] + (c[1] - c[0]) * t : 0;
 };
 
 const Camera: React.FC<{ id: string }> = ({ id }) => {
@@ -82,19 +104,26 @@ const Camera: React.FC<{ id: string }> = ({ id }) => {
     o.de[1] + (o.para[1] - o.de[1]) * t,
     o.de[2] + (o.para[2] - o.de[2]) * t,
   );
-  camera.lookAt(o.alvo[0], o.alvo[1], o.alvo[2]);
+  if (SEGUE.includes(id)) {
+    camera.lookAt(xAtleta(id, t), 0.95, raiaZ(RAIA));
+  } else {
+    camera.lookAt(o.alvo[0], o.alvo[1], o.alvo[2]);
+  }
   camera.updateProjectionMatrix();
   return null;
 };
 
-const RAIA = 2; // a raia em destaque, a do aluno
-
 const Palco: React.FC<{ id: string }> = ({ id }) => {
   const fr = useCurrentFrame();
   const seg = (fr - f(S[id].ini)) / FPS;
+  const t = interpolate(fr, [f(S[id].ini), f(S[id].ini + S[id].dur)], [0, 1], {
+    extrapolateLeft: "clamp", extrapolateRight: "clamp",
+  });
   const abre = id === "cena-04"
-    ? interpolate(seg, [0.6, 2.2], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    ? interpolate(seg, [0.5, 1.8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : id === "cena-03" ? 0 : 1;
+  const corrida = PERCURSO[id];
+  const passo = Math.sin(seg * 7.2);
   return (
     <>
       <Camera id={id} />
@@ -104,8 +133,22 @@ const Palco: React.FC<{ id: string }> = ({ id }) => {
       {(id === "cena-03" || id === "cena-04") && (
         <Cancela p={[-2.2, 0.015, raiaZ(RAIA) - PISTA.passo / 2]} abre={abre} />
       )}
-      {id === "cena-05" && <Cronometro p={[2.0, 0.015, raiaZ(RAIA)]} e={0.95} t={seg} />}
-      {id === "cena-08" && <EspelhoPista p={[0.4, 0.015, raiaZ(RAIA)]} giro={-Math.PI / 2} larg={1.3} alt={2.3} />}
+      {/* fora da raia do atleta: na raia dele, o corredor passava por cima */}
+      {id === "cena-05" && <Cronometro p={[2.6, 0.015, raiaZ(RAIA) + 2.5]} e={0.95} t={seg} />}
+      {id === "cena-08" && <EspelhoPista p={[0.6, 0.015, raiaZ(RAIA)]} giro={-Math.PI / 2} larg={1.3} alt={2.3} />}
+
+      {/* parada nos blocos, esperando a largada */}
+      {id === "cena-03" && (
+        <Atleta p={[-8.1, 0.015, raiaZ(RAIA)]} giro={Math.PI / 2} passo={0.12} corre={0.15} />
+      )}
+      {/* de frente para o espelho */}
+      {id === "cena-08" && (
+        <Atleta p={[-1.0, 0.015, raiaZ(RAIA)]} giro={Math.PI / 2} passo={0} corre={0} />
+      )}
+      {corrida && (
+        <Atleta p={[xAtleta(id, t), 0.015, raiaZ(RAIA)]}
+          giro={Math.PI / 2} passo={passo} corre={1} />
+      )}
     </>
   );
 };
@@ -192,6 +235,20 @@ export const Idade35: React.FC = () => {
         <div style={{ position: "absolute", left: 60, right: 60, top: 760 }}>
           <Titulo t={"ESTUDA. *ATÉ PASSAR.*"} size={126} at={f(S["cena-09"].ini) + 4} />
         </div>
+      ) : null}
+
+      {id === "cena-10" ? (
+        <>
+          <div style={{ position: "absolute", left: 60, right: 60, top: 620 }}>
+            <Titulo t={"VOCÊ NÃO PRECISA FAZER ISSO *SOZINHO*"} size={88} at={f(S["cena-10"].ini) + 4} />
+          </div>
+          <div style={{
+            position: "absolute", left: 0, right: 0, top: 980, textAlign: "center",
+            fontFamily: "JetBrains Mono", fontWeight: 700, fontSize: 46, letterSpacing: 1,
+            color: "#E3192B",
+            opacity: interpolate(fr, [f(S["cena-10"].fala) + 54, f(S["cena-10"].fala) + 66], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+          }}>link na bio</div>
+        </>
       ) : null}
 
       </AbsoluteFill>

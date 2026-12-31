@@ -4,43 +4,43 @@
    "arquivo": "voz-idade/cena-01.mp3",
    "texto": "Mudou. Agora é trinta e cinco anos.",
    "velocidade": 1.1,
-   "duracao": 1.698,
-   "fala_fim": 1.672,
+   "duracao": 2.325,
+   "fala_fim": 2.276,
    "palavras": [
     {
      "text": "Mudou.",
      "start": 0.0,
-     "end": 0.406
+     "end": 0.441
     },
     {
      "text": "Agora",
-     "start": 0.43,
-     "end": 0.662
+     "start": 0.546,
+     "end": 0.813
     },
     {
      "text": "é",
-     "start": 0.685,
-     "end": 0.708
+     "start": 0.836,
+     "end": 0.859
     },
     {
      "text": "trinta",
-     "start": 0.743,
-     "end": 0.975
+     "start": 0.929,
+     "end": 1.207
     },
     {
      "text": "e",
-     "start": 0.998,
-     "end": 1.022
+     "start": 1.242,
+     "end": 1.265
     },
     {
      "text": "cinco",
-     "start": 1.045,
-     "end": 1.3
+     "start": 1.3,
+     "end": 1.591
     },
     {
      "text": "anos.",
-     "start": 1.358,
-     "end": 1.672
+     "start": 1.625,
+     "end": 2.276
     }
    ]
   },
@@ -54,91 +54,91 @@
     {
      "text": "Lei",
      "start": 0.0,
-     "end": 0.186
+     "end": 0.151
     },
     {
      "text": "nova,",
-     "start": 0.232,
-     "end": 0.522
+     "start": 0.197,
+     "end": 0.511
     },
     {
      "text": "de",
-     "start": 0.546,
-     "end": 0.604
+     "start": 0.615,
+     "end": 0.697
     },
     {
      "text": "vinte",
-     "start": 0.662,
-     "end": 0.836
+     "start": 0.755,
+     "end": 0.929
     },
     {
      "text": "e",
-     "start": 0.859,
-     "end": 0.894
+     "start": 0.952,
+     "end": 0.975
     },
     {
      "text": "três",
-     "start": 0.929,
-     "end": 1.173
+     "start": 1.022,
+     "end": 1.219
     },
     {
      "text": "de",
-     "start": 1.207,
-     "end": 1.254
+     "start": 1.242,
+     "end": 1.3
     },
     {
      "text": "dezembro.",
-     "start": 1.312,
-     "end": 1.823
+     "start": 1.347,
+     "end": 1.811
     },
     {
      "text": "Vale",
-     "start": 2.287,
-     "end": 2.519
+     "start": 2.276,
+     "end": 2.461
     },
     {
      "text": "pra",
-     "start": 2.566,
-     "end": 2.67
+     "start": 2.496,
+     "end": 2.589
     },
     {
      "text": "Polícia",
-     "start": 2.717,
-     "end": 2.972
+     "start": 2.624,
+     "end": 2.844
     },
     {
      "text": "Militar",
-     "start": 3.019,
-     "end": 3.413
+     "start": 2.879,
+     "end": 3.286
     },
     {
      "text": "e",
      "start": 3.448,
-     "end": 3.471
+     "end": 3.553
     },
     {
      "text": "pro",
-     "start": 3.506,
-     "end": 3.622
+     "start": 3.611,
+     "end": 3.727
     },
     {
      "text": "Corpo",
-     "start": 3.657,
-     "end": 3.878
-    },
-    {
-     "text": "de",
-     "start": 3.913,
+     "start": 3.75,
      "end": 3.959
     },
     {
+     "text": "de",
+     "start": 3.982,
+     "end": 4.029
+    },
+    {
      "text": "Bombeiros",
-     "start": 4.005,
-     "end": 4.342
+     "start": 4.075,
+     "end": 4.389
     },
     {
      "text": "Militar.",
-     "start": 4.389,
+     "start": 4.447,
      "end": 5.294
     }
    ]
@@ -147,73 +147,73 @@
    "arquivo": "voz-idade/cena-03.mp3",
    "texto": "E já tem bisonho reclamando que agora vai ter mais gente na disputa.",
    "velocidade": 1.1,
-   "duracao": 3.579,
-   "fala_fim": 3.529,
+   "duracao": 3.187,
+   "fala_fim": 3.158,
    "palavras": [
     {
      "text": "E",
      "start": 0.0,
-     "end": 0.104
+     "end": 0.058
     },
     {
      "text": "já",
-     "start": 0.163,
-     "end": 0.244
+     "start": 0.116,
+     "end": 0.197
     },
     {
      "text": "tem",
-     "start": 0.302,
-     "end": 0.418
+     "start": 0.244,
+     "end": 0.36
     },
     {
      "text": "bisonho",
-     "start": 0.453,
-     "end": 0.766
+     "start": 0.406,
+     "end": 0.72
     },
     {
      "text": "reclamando",
-     "start": 0.789,
-     "end": 1.231
+     "start": 0.755,
+     "end": 1.161
     },
     {
      "text": "que",
-     "start": 1.265,
-     "end": 1.335
+     "start": 1.184,
+     "end": 1.254
     },
     {
      "text": "agora",
-     "start": 1.358,
-     "end": 1.625
+     "start": 1.277,
+     "end": 1.486
     },
     {
      "text": "vai",
-     "start": 1.66,
-     "end": 1.753
+     "start": 1.521,
+     "end": 1.614
     },
     {
      "text": "ter",
-     "start": 1.776,
-     "end": 1.904
+     "start": 1.649,
+     "end": 1.765
     },
     {
      "text": "mais",
-     "start": 1.962,
-     "end": 2.171
+     "start": 1.811,
+     "end": 1.95
     },
     {
      "text": "gente",
-     "start": 2.194,
-     "end": 2.403
+     "start": 1.974,
+     "end": 2.171
     },
     {
      "text": "na",
-     "start": 2.45,
-     "end": 2.519
+     "start": 2.206,
+     "end": 2.276
     },
     {
      "text": "disputa.",
-     "start": 2.554,
-     "end": 3.529
+     "start": 2.31,
+     "end": 3.158
     }
    ]
   },
@@ -221,78 +221,78 @@
    "arquivo": "voz-idade/cena-04.mp3",
    "texto": "Pensa um pouco. Quem passou dos trinta ganhou uma chance que ontem não existia.",
    "velocidade": 1.1,
-   "duracao": 4.18,
-   "fala_fim": 4.133,
+   "duracao": 4.415,
+   "fala_fim": 4.365,
    "palavras": [
     {
      "text": "Pensa",
      "start": 0.0,
-     "end": 0.313
+     "end": 0.29
     },
     {
      "text": "um",
-     "start": 0.337,
-     "end": 0.383
+     "start": 0.313,
+     "end": 0.36
     },
     {
      "text": "pouco.",
-     "start": 0.441,
-     "end": 0.813
+     "start": 0.418,
+     "end": 0.789
     },
     {
      "text": "Quem",
-     "start": 0.998,
-     "end": 1.161
+     "start": 1.138,
+     "end": 1.289
     },
     {
      "text": "passou",
-     "start": 1.207,
-     "end": 1.44
-    },
-    {
-     "text": "dos",
-     "start": 1.486,
+     "start": 1.335,
      "end": 1.602
     },
     {
-     "text": "trinta",
+     "text": "dos",
      "start": 1.649,
-     "end": 1.962
+     "end": 1.753
+    },
+    {
+     "text": "trinta",
+     "start": 1.811,
+     "end": 2.136
     },
     {
      "text": "ganhou",
-     "start": 1.997,
-     "end": 2.194
+     "start": 2.171,
+     "end": 2.357
     },
     {
      "text": "uma",
-     "start": 2.218,
-     "end": 2.368
+     "start": 2.38,
+     "end": 2.519
     },
     {
      "text": "chance",
-     "start": 2.403,
-     "end": 2.694
+     "start": 2.577,
+     "end": 2.926
     },
     {
      "text": "que",
-     "start": 2.74,
-     "end": 2.821
+     "start": 2.984,
+     "end": 3.065
     },
     {
      "text": "ontem",
-     "start": 2.856,
-     "end": 3.088
+     "start": 3.111,
+     "end": 3.332
     },
     {
      "text": "não",
-     "start": 3.111,
-     "end": 3.216
+     "start": 3.355,
+     "end": 3.448
     },
     {
      "text": "existia.",
-     "start": 3.251,
-     "end": 4.133
+     "start": 3.483,
+     "end": 4.365
     }
    ]
   },
@@ -300,88 +300,88 @@
    "arquivo": "voz-idade/cena-05.mp3",
    "texto": "E quem é mais novo ganhou prazo até os trinta e cinco. Mais tempo. Mais tentativa.",
    "velocidade": 1.1,
-   "duracao": 4.911,
-   "fala_fim": 4.876,
+   "duracao": 5.433,
+   "fala_fim": 5.387,
    "palavras": [
     {
      "text": "E",
      "start": 0.0,
-     "end": 0.104
+     "end": 0.139
     },
     {
      "text": "quem",
-     "start": 0.174,
+     "start": 0.197,
      "end": 0.313
     },
     {
      "text": "é",
-     "start": 0.372,
-     "end": 0.406
+     "start": 0.36,
+     "end": 0.383
     },
     {
      "text": "mais",
-     "start": 0.453,
-     "end": 0.615
+     "start": 0.43,
+     "end": 0.592
     },
     {
      "text": "novo",
-     "start": 0.673,
-     "end": 0.894
+     "start": 0.65,
+     "end": 0.917
     },
     {
      "text": "ganhou",
-     "start": 0.929,
-     "end": 1.149
+     "start": 0.952,
+     "end": 1.173
     },
     {
      "text": "prazo",
-     "start": 1.196,
-     "end": 1.474
+     "start": 1.231,
+     "end": 1.672
     },
     {
      "text": "até",
-     "start": 1.498,
-     "end": 1.625
+     "start": 1.962,
+     "end": 2.159
     },
     {
      "text": "os",
-     "start": 1.672,
-     "end": 1.741
+     "start": 2.206,
+     "end": 2.264
     },
     {
      "text": "trinta",
-     "start": 1.788,
-     "end": 2.043
+     "start": 2.31,
+     "end": 2.554
     },
     {
      "text": "e",
-     "start": 2.078,
-     "end": 2.101
+     "start": 2.589,
+     "end": 2.612
     },
     {
      "text": "cinco.",
-     "start": 2.136,
-     "end": 2.531
-    },
-    {
-     "text": "Mais",
-     "start": 2.879,
+     "start": 2.647,
      "end": 3.077
     },
     {
+     "text": "Mais",
+     "start": 3.181,
+     "end": 3.379
+    },
+    {
      "text": "tempo.",
-     "start": 3.123,
-     "end": 3.471
+     "start": 3.425,
+     "end": 3.762
     },
     {
      "text": "Mais",
-     "start": 3.878,
-     "end": 4.063
+     "start": 4.168,
+     "end": 4.365
     },
     {
      "text": "tentativa.",
-     "start": 4.098,
-     "end": 4.876
+     "start": 4.389,
+     "end": 5.387
     }
    ]
   },
@@ -389,8 +389,8 @@
    "arquivo": "voz-idade/cena-06.mp3",
    "texto": "O sol brilha pra todo mundo.",
    "velocidade": 1.1,
-   "duracao": 1.62,
-   "fala_fim": 1.579,
+   "duracao": 1.489,
+   "fala_fim": 1.44,
    "palavras": [
     {
      "text": "O",
@@ -399,28 +399,28 @@
     },
     {
      "text": "sol",
-     "start": 0.186,
-     "end": 0.36
+     "start": 0.163,
+     "end": 0.29
     },
     {
      "text": "brilha",
-     "start": 0.418,
-     "end": 0.673
+     "start": 0.337,
+     "end": 0.592
     },
     {
      "text": "pra",
-     "start": 0.708,
-     "end": 0.813
+     "start": 0.627,
+     "end": 0.731
     },
     {
      "text": "todo",
-     "start": 0.859,
-     "end": 1.022
+     "start": 0.778,
+     "end": 0.952
     },
     {
      "text": "mundo.",
-     "start": 1.068,
-     "end": 1.579
+     "start": 0.998,
+     "end": 1.44
     }
    ]
   },
@@ -434,76 +434,76 @@
     {
      "text": "Olha",
      "start": 0.0,
-     "end": 0.255
+     "end": 0.209
     },
     {
      "text": "pro",
-     "start": 0.29,
-     "end": 0.43
+     "start": 0.244,
+     "end": 0.36
     },
     {
      "text": "lado",
-     "start": 0.464,
-     "end": 0.685
+     "start": 0.395,
+     "end": 0.592
     },
     {
      "text": "o",
-     "start": 0.708,
-     "end": 0.731
+     "start": 0.615,
+     "end": 0.639
     },
     {
      "text": "quanto",
-     "start": 0.778,
-     "end": 0.987
+     "start": 0.685,
+     "end": 0.94
     },
     {
      "text": "você",
-     "start": 1.01,
-     "end": 1.161
+     "start": 0.975,
+     "end": 1.149
     },
     {
      "text": "quiser.",
-     "start": 1.231,
-     "end": 1.649
+     "start": 1.219,
+     "end": 1.625
     },
     {
      "text": "Não",
-     "start": 1.997,
-     "end": 2.148
+     "start": 2.032,
+     "end": 2.171
     },
     {
      "text": "é",
-     "start": 2.183,
-     "end": 2.229
+     "start": 2.229,
+     "end": 2.276
     },
     {
      "text": "o",
-     "start": 2.287,
-     "end": 2.31
+     "start": 2.334,
+     "end": 2.368
     },
     {
      "text": "outro",
-     "start": 2.345,
-     "end": 2.566
+     "start": 2.392,
+     "end": 2.612
     },
     {
      "text": "aluno",
-     "start": 2.589,
-     "end": 2.81
-    },
-    {
-     "text": "que",
-     "start": 2.844,
+     "start": 2.635,
      "end": 2.926
     },
     {
-     "text": "te",
+     "text": "que",
      "start": 2.961,
-     "end": 3.042
+     "end": 3.03
+    },
+    {
+     "text": "te",
+     "start": 3.065,
+     "end": 3.158
     },
     {
      "text": "segura.",
-     "start": 3.077,
+     "start": 3.204,
      "end": 3.947
     }
    ]
@@ -512,68 +512,68 @@
    "arquivo": "voz-idade/cena-08.mp3",
    "texto": "Quem te segura é você. E quem te aprova é você também.",
    "velocidade": 1.1,
-   "duracao": 3.579,
-   "fala_fim": 3.529,
+   "duracao": 3.37,
+   "fala_fim": 3.344,
    "palavras": [
     {
      "text": "Quem",
      "start": 0.0,
-     "end": 0.163
+     "end": 0.209
     },
     {
      "text": "te",
-     "start": 0.186,
-     "end": 0.255
+     "start": 0.244,
+     "end": 0.325
     },
     {
      "text": "segura",
-     "start": 0.302,
-     "end": 0.627
-    },
-    {
-     "text": "é",
-     "start": 0.65,
+     "start": 0.372,
      "end": 0.673
     },
     {
+     "text": "é",
+     "start": 0.697,
+     "end": 0.72
+    },
+    {
      "text": "você.",
-     "start": 0.708,
-     "end": 1.138
+     "start": 0.778,
+     "end": 1.265
     },
     {
      "text": "E",
-     "start": 1.428,
-     "end": 1.498
+     "start": 1.672,
+     "end": 1.741
     },
     {
      "text": "quem",
-     "start": 1.556,
-     "end": 1.683
+     "start": 1.8,
+     "end": 1.916
     },
     {
      "text": "te",
-     "start": 1.718,
-     "end": 1.776
+     "start": 1.962,
+     "end": 2.02
     },
     {
      "text": "aprova",
-     "start": 1.811,
-     "end": 2.252
+     "start": 2.043,
+     "end": 2.345
     },
     {
      "text": "é",
-     "start": 2.357,
-     "end": 2.426
+     "start": 2.368,
+     "end": 2.392
     },
     {
      "text": "você",
-     "start": 2.485,
-     "end": 2.682
+     "start": 2.426,
+     "end": 2.659
     },
     {
      "text": "também.",
-     "start": 2.752,
-     "end": 3.529
+     "start": 2.74,
+     "end": 3.344
     }
    ]
   },
@@ -581,28 +581,142 @@
    "arquivo": "voz-idade/cena-09.mp3",
    "texto": "Então estuda. Até passar.",
    "velocidade": 1.1,
-   "duracao": 2.116,
-   "fala_fim": 2.09,
+   "duracao": 1.62,
+   "fala_fim": 1.579,
    "palavras": [
     {
      "text": "Então",
      "start": 0.0,
-     "end": 0.302
+     "end": 0.325
     },
     {
      "text": "estuda.",
-     "start": 0.337,
-     "end": 0.755
+     "start": 0.36,
+     "end": 0.801
     },
     {
      "text": "Até",
-     "start": 1.161,
-     "end": 1.358
+     "start": 0.871,
+     "end": 1.068
     },
     {
      "text": "passar.",
-     "start": 1.416,
-     "end": 2.09
+     "start": 1.115,
+     "end": 1.579
+    }
+   ]
+  },
+  "cena-10": {
+   "arquivo": "voz-idade/cena-10.mp3",
+   "texto": "E você não precisa fazer isso sozinho. Tem material pronto e tem gente pra te ajudar. O link tá na bio.",
+   "velocidade": 1.1,
+   "duracao": 4.78,
+   "fala_fim": 4.737,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "você",
+     "start": 0.151,
+     "end": 0.29
+    },
+    {
+     "text": "não",
+     "start": 0.325,
+     "end": 0.406
+    },
+    {
+     "text": "precisa",
+     "start": 0.43,
+     "end": 0.708
+    },
+    {
+     "text": "fazer",
+     "start": 0.755,
+     "end": 0.987
+    },
+    {
+     "text": "isso",
+     "start": 1.033,
+     "end": 1.138
+    },
+    {
+     "text": "sozinho.",
+     "start": 1.173,
+     "end": 1.602
+    },
+    {
+     "text": "Tem",
+     "start": 1.672,
+     "end": 1.811
+    },
+    {
+     "text": "material",
+     "start": 1.846,
+     "end": 2.159
+    },
+    {
+     "text": "pronto",
+     "start": 2.218,
+     "end": 2.543
+    },
+    {
+     "text": "e",
+     "start": 2.577,
+     "end": 2.601
+    },
+    {
+     "text": "tem",
+     "start": 2.635,
+     "end": 2.763
+    },
+    {
+     "text": "gente",
+     "start": 2.81,
+     "end": 2.984
+    },
+    {
+     "text": "pra",
+     "start": 3.019,
+     "end": 3.111
+    },
+    {
+     "text": "te",
+     "start": 3.146,
+     "end": 3.216
+    },
+    {
+     "text": "ajudar.",
+     "start": 3.239,
+     "end": 3.576
+    },
+    {
+     "text": "O",
+     "start": 3.622,
+     "end": 3.68
+    },
+    {
+     "text": "link",
+     "start": 3.738,
+     "end": 3.913
+    },
+    {
+     "text": "tá",
+     "start": 3.971,
+     "end": 4.04
+    },
+    {
+     "text": "na",
+     "start": 4.087,
+     "end": 4.156
+    },
+    {
+     "text": "bio.",
+     "start": 4.203,
+     "end": 4.737
     }
    ]
   }
