@@ -73,11 +73,15 @@ const OLHO: Record<string, Olho> = {
 
 // Uma figura so, do tamanho de figura de maquete, na raia em destaque. Onde ela
 // corre, a posicao em X vem do tempo da cena; onde ela espera, fica parada.
-const PERCURSO: Record<string, [number, number]> = {
-  "cena-04": [-6.2, 0.6],   // atravessa a cancela quando ela abre
-  "cena-05": [-1.6, 5.0],   // passa pelo cronometro
-  "cena-06": [-5.0, 2.0],   // ao longe, no plano de maquete
-  "cena-07": [-4.6, -1.4],  // enquanto a camera corre de lado
+// Agora o percurso sai da VELOCIDADE, nao o contrario. Antes eu escolhia dois
+// pontos, e a distancia dividida pelo tempo dava velocidades de 0,74 a 3,50 por
+// segundo enquanto a perna balancava sempre na mesma cadencia - a definicao de
+// patinar. Cada cena ganha a velocidade que a fala pede, e o trecho vem dela.
+const PERCURSO: Record<string, { de: number; v: number }> = {
+  "cena-04": { de: -6.2, v: 3.0 },  // atravessa a cancela correndo
+  "cena-05": { de: -3.0, v: 1.5 },  // passa pelo cronometro num passo firme
+  "cena-06": { de: -5.0, v: 3.5 },  // plano aberto, corrida de verdade
+  "cena-07": { de: -4.6, v: 1.4 },  // olhando para o lado, entao anda
 };
 
 const RAIA = 2; // a raia em destaque, a do aluno
@@ -87,9 +91,13 @@ const RAIA = 2; // a raia em destaque, a do aluno
 // Nas cenas de corrida a camera PERSEGUE ele; o plano aberto da cena 06 mantem alvo
 // fixo, porque ali o assunto e a maquete inteira, nao a figura.
 const SEGUE = ["cena-04", "cena-07"];
+const andado = (id: string, t: number) => {
+  const c = PERCURSO[id];
+  return c ? c.v * S[id].dur * t : 0;
+};
 const xAtleta = (id: string, t: number) => {
   const c = PERCURSO[id];
-  return c ? c[0] + (c[1] - c[0]) * t : 0;
+  return c ? c.de + andado(id, t) : 0;
 };
 
 const Camera: React.FC<{ id: string }> = ({ id }) => {
@@ -131,7 +139,6 @@ const Palco: React.FC<{ id: string }> = ({ id }) => {
     ? interpolate(seg, [0.5, 1.8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : id === "cena-03" ? 0 : 1;
   const corrida = PERCURSO[id];
-  const passo = Math.sin(seg * 7.2);
   return (
     <>
       <Camera id={id} />
@@ -147,7 +154,7 @@ const Palco: React.FC<{ id: string }> = ({ id }) => {
 
       {/* parada nos blocos, esperando a largada */}
       {id === "cena-03" && (
-        <Atleta p={[-8.1, 0.015, raiaZ(RAIA)]} giro={Math.PI / 2} passo={0.12} corre={0.15} />
+        <Atleta p={[-8.1, 0.015, raiaZ(RAIA)]} giro={Math.PI / 2} v={0} />
       )}
       {/* De frente para o espelho, e o reflexo dele do outro lado do vidro.
           O espelho esta em x = 0,6, entao a imagem de quem esta em x = -1,0 cai
@@ -155,13 +162,13 @@ const Palco: React.FC<{ id: string }> = ({ id }) => {
           e ela le como reflexo, nao como segunda pessoa. */}
       {id === "cena-08" && (
         <>
-          <Atleta p={[-1.2, 0.015, raiaZ(RAIA) - 1.0]} giro={Math.PI / 2} passo={0} corre={0} />
-          <Atleta p={[2.4, 0.015, raiaZ(RAIA) - 1.0]} giro={-Math.PI / 2} passo={0} corre={0} />
+          <Atleta p={[-1.2, 0.015, raiaZ(RAIA) - 1.0]} giro={Math.PI / 2} v={0} />
+          <Atleta p={[2.4, 0.015, raiaZ(RAIA) - 1.0]} giro={-Math.PI / 2} v={0} />
         </>
       )}
       {corrida && (
-        <Atleta p={[xAtleta(id, t), 0.015, raiaZ(RAIA)]}
-          giro={Math.PI / 2} passo={passo} corre={1} />
+        <Atleta p={[xAtleta(id, t), 0.015, raiaZ(RAIA)]} giro={Math.PI / 2}
+          v={corrida.v} dist={andado(id, t)} />
       )}
     </>
   );

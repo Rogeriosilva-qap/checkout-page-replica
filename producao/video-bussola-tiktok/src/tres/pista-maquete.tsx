@@ -7,8 +7,9 @@
 // de fora do quadro, que e onde ela nao atrapalha.
 import React, { useMemo } from "react";
 import * as THREE from "three";
-import { useCurrentFrame, interpolate } from "remotion";
+import { useCurrentFrame, useVideoConfig, interpolate } from "remotion";
 import { Caixa, Cil, COR, mat } from "./maquete";
+import { alturaQuadril, ik2, marcha, pePorFase } from "./marcha";
 
 type V3 = [number, number, number];
 
@@ -121,60 +122,106 @@ export const EspelhoPista: React.FC<{ p: V3; larg?: number; alt?: number; giro?:
  * `passo` vai de -1 a 1 e abre pernas e bracos em oposicao; `corre` dobra o
  * joelho da perna de tras e inclina o tronco.
  */
-export const Atleta: React.FC<{ p: V3; giro?: number; passo?: number; corre?: number; e?: number }> = ({
-  p, giro = 0, passo = 0, corre = 0, e = 1,
-}) => {
+export const Atleta: React.FC<{
+  p: V3;
+  giro?: number;
+  /** velocidade em unidades de cena por segundo; 0 = parado em pe */
+  v?: number;
+  /** distancia ja percorrida; e ela que define a fase, nao o relogio */
+  dist?: number;
+  e?: number;
+}> = ({ p, giro = 0, v = 0, dist = 0, e = 1 }) => {
   const PELE = mat("#C9A68A", { rough: 0.72 });
   const CAMISA = mat("#23242B", { rough: 0.8 });
   const CALCAO = mat("#15161B", { rough: 0.85 });
   const TENIS = mat(COR.vermelho, { rough: 0.5 });
+  const SOLA = mat("#E6E7EC", { rough: 0.6 });
   const CABELO = mat("#17181C", { rough: 0.9 });
+
   const QUADRIL = 0.9, OMBRO = 1.42;
+  const COXA = 0.44, CANELA = 0.44;
+  /** altura do tornozelo com a sola no chao */
+  const CHAO = 0.09;
+
+  const fr = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const m = marcha(v);
+  const parado = v < 0.06;
+  // Parado nao e estatua: respira e troca o peso de perna devagar. Duas ondas
+  // de periodo diferente, para a volta nao cair sempre no mesmo lugar.
+  const tp = fr / fps;
+  const respira = parado ? Math.sin(tp * 1.45) : 0;
+  const peso = parado ? Math.sin(tp * 0.62 + 0.8) : 0;
+  // A FASE VEM DA DISTANCIA, nao do relogio: assim o pe fica preso no chao
+  // mesmo que a velocidade mude, que e o ponto todo do foot locking.
+  const passada = Math.max(1e-6, m.passo * 2);
+  const fase = parado ? 0 : ((dist / passada) % 1 + 1) % 1;
+
+  const alturaBase = parado ? CHAO + (COXA + CANELA) * 0.985 : alturaQuadril(m, COXA + CANELA, CHAO);
+  // Andando o quadril sobe no meio do apoio (o corpo passa por cima da perna);
+  // correndo ele AFUNDA no apoio e sobe no voo. Dai o sinal trocado.
+  const osc = parado ? 0 : (m.osc / 2) * (m.anda ? 1 : -1) * Math.cos(4 * Math.PI * (fase - m.D / 2));
+  const quadrilY = alturaBase + osc + respira * 0.008;
+
+  const balanco = parado ? peso * 0.09 : Math.sin(2 * Math.PI * fase);
+  const torcao = -0.2 * balanco * (m.anda ? 0.6 : 1);
+  // Overlapping action: o cabelo chega atrasado. Nao ha numero publicado de
+  // quantos quadros - a conferencia do levantamento marcou isso como lacuna -
+  // entao 0,09 s e escolha minha, nao dado.
+  const atrasoFase = parado ? 0 : 0.09 / m.T;
+  const torcaoAtras = parado ? 0 : -0.2 * Math.sin(2 * Math.PI * (fase - atrasoFase)) * (m.anda ? 0.6 : 1);
+  const arrasto = torcaoAtras - torcao;
+
   const perna = (lado: number) => {
-    const giroCoxa = 0.62 * passo * lado + 0.1 * corre;
-    const joelho = Math.max(0, -passo * lado) * (0.5 + 0.7 * corre);
+    const f = fase + (lado > 0 ? 0 : 0.5);
+    const pe = parado
+      ? { z: 0, y: CHAO, tornozelo: 0, apoio: 1 }
+      : pePorFase(m, f, CHAO);
+    const r = ik2(COXA, CANELA, pe.z, pe.y - quadrilY);
     return (
-      <group position={[0.085 * lado, QUADRIL, 0]} rotation={[giroCoxa, 0, 0]}>
+      <group position={[0.085 * lado, QUADRIL, 0]} rotation={[r.coxa, 0, 0]}>
         {/* calcao cobrindo o alto da coxa */}
         <Cil r1={0.1} r2={0.082} h={0.2} p={[0, -0.1, 0]} m={CALCAO} seg={14} />
         <Cil r1={0.072} r2={0.055} h={0.26} p={[0, -0.31, 0]} m={PELE} seg={14} />
-        <group position={[0, -0.44, 0]} rotation={[joelho, 0, 0]}>
+        <group position={[0, -COXA, 0]} rotation={[r.joelho, 0, 0]}>
+          <mesh position={[0, -0.02, 0]} material={PELE}
+            geometry={geo("jol", () => new THREE.SphereGeometry(0.058, 12, 10))} />
           {/* panturrilha mais cheia em cima que no tornozelo */}
           <Cil r1={0.056} r2={0.038} h={0.42} p={[0, -0.21, 0]} m={PELE} seg={14} />
-          <Caixa s={[0.105, 0.075, 0.19]} p={[0, -0.455, 0.035]} m={TENIS} canto={0.03} />
-          <Caixa s={[0.1, 0.055, 0.1]} p={[0, -0.465, 0.15]} m={TENIS} canto={0.035} />
-          {/* solado: a faixa clara embaixo e o que faz ler tenis, e nao pe pintado */}
-          <Caixa s={[0.112, 0.028, 0.29]} p={[0, -0.487, 0.07]} m={mat("#E6E7EC", { rough: 0.6 })} canto={0.012} />
+          {/* tornozelo de verdade: o pe pousa de calcanhar e sai pela ponta */}
+          <group position={[0, -CANELA, 0]} rotation={[pe.tornozelo, 0, 0]}>
+            <Caixa s={[0.105, 0.075, 0.19]} p={[0, -0.0245, 0.035]} m={TENIS} canto={0.03} />
+            <Caixa s={[0.1, 0.055, 0.1]} p={[0, -0.0375, 0.15]} m={TENIS} canto={0.035} />
+            {/* solado: a faixa clara embaixo e o que faz ler tenis */}
+            <Caixa s={[0.112, 0.028, 0.29]} p={[0, -0.076, 0.07]} m={SOLA} canto={0.012} />
+          </group>
         </group>
       </group>
     );
   };
+
   const braco = (lado: number) => {
-    const giroOmbro = -0.62 * passo * lado - 0.2 * corre;
-    // braco de corrida fica dobrado perto de 90 graus o tempo todo; antes ele
-    // esticava na frente e lia como se estivesse apontando.
-    const cotovelo = 0.3 + corre * (0.95 + 0.45 * Math.max(0, passo * lado));
+    const giroOmbro = -0.62 * balanco * lado - (m.anda ? 0.05 : 0.2);
+    const cotovelo = m.anda
+      ? 0.25 + 0.35 * Math.max(0, balanco * lado)
+      : 0.3 + 0.95 + 0.45 * Math.max(0, balanco * lado);
     return (
-      <group position={[0.17 * lado, OMBRO - 0.02, 0]} rotation={[giroOmbro, 0, 0.12 * lado]}>
-        {/* ombro arredondado: sem ele o braco saia do tronco em aresta */}
-        <mesh material={PELE} geometry={geo("omb", () => new THREE.SphereGeometry(0.062, 14, 10))} />
-        <Cil r1={0.055} r2={0.044} h={0.34} p={[0, -0.17, 0]} m={PELE} seg={12} />
-        <group position={[0, -0.34, 0]} rotation={[-cotovelo, 0, 0]}>
-          <Cil r1={0.044} r2={0.034} h={0.32} p={[0, -0.16, 0]} m={PELE} seg={12} />
-          <mesh position={[0, -0.35, 0.01]} material={PELE} scale={[1, 1.25, 0.6]}
-            geometry={geo("mao", () => new THREE.SphereGeometry(0.045, 12, 10))} />
+      <group position={[lado * 0.175, OMBRO, 0]} rotation={[giroOmbro, 0, lado * 0.12]}>
+        <mesh material={PELE} geometry={geo("omb", () => new THREE.SphereGeometry(0.056, 12, 10))} />
+        <Cil r1={0.052} r2={0.042} h={0.28} p={[0, -0.15, 0]} m={PELE} seg={12} />
+        <group position={[0, -0.3, 0]} rotation={[-cotovelo, 0, 0]}>
+          <mesh material={PELE} geometry={geo("cot", () => new THREE.SphereGeometry(0.042, 10, 8))} />
+          <Cil r1={0.04} r2={0.032} h={0.26} p={[0, -0.14, 0]} m={PELE} seg={12} />
+          <mesh position={[0, -0.3, 0]} material={PELE} scale={[0.8, 1.15, 0.6]}
+            geometry={geo("mao", () => new THREE.SphereGeometry(0.044, 10, 8))} />
         </group>
       </group>
     );
   };
-  // O tronco gira ao contrario dos bracos, o corpo sobe no meio da passada e a
-  // cabeca fica quase parada: e isso que faz a silhueta ler como gente correndo,
-  // e nao como manequim empurrado para a frente.
-  const sobe = Math.abs(passo) * 0.055 * corre;
-  const torcao = -0.2 * passo * corre;
+
   return (
-    <group position={[p[0], p[1] + sobe, p[2]]} rotation={[0, giro, 0]} scale={e}>
-      <group rotation={[0.16 * corre, torcao, 0]}>
+    <group position={[p[0], p[1] + quadrilY - QUADRIL, p[2]]} rotation={[0, giro, 0]} scale={e}>
+      <group rotation={[m.inclina + respira * 0.012, torcao, parado ? peso * 0.022 : 0]}>
         {/* tronco em duas partes: regata por cima, cos do calcao embaixo */}
         <Cil r1={0.168} r2={0.14} h={0.4} p={[0, QUADRIL + 0.32, 0]} m={CAMISA} seg={18} />
         <Cil r1={0.14} r2={0.125} h={0.14} p={[0, QUADRIL + 0.07, 0]} m={CALCAO} seg={18} />
@@ -183,18 +230,21 @@ export const Atleta: React.FC<{ p: V3; giro?: number; passo?: number; corre?: nu
         <group rotation={[0, -torcao * 0.8, 0]}>
           <mesh position={[0, OMBRO + 0.2, 0]} castShadow material={PELE} scale={[1, 1.12, 1.04]}
             geometry={geo("cab", () => new THREE.SphereGeometry(0.108, 20, 16))} />
-          {/* volume atras: so a calota deixava a nuca reta e o perfil nao lia */}
-          <mesh position={[0, OMBRO + 0.185, -0.055]} material={CABELO} scale={[0.95, 1.0, 0.8]}
-            geometry={geo("nuca", () => new THREE.SphereGeometry(0.1, 16, 12))} />
+          {/* o cabelo chega atrasado em relacao a cabeca: overlapping action */}
+          <group rotation={[0, arrasto * 2.2, arrasto * 1.1]}>
+            {/* volume atras: so a calota deixava a nuca reta e o perfil nao lia */}
+            <mesh position={[0, OMBRO + 0.185, -0.055]} material={CABELO} scale={[0.95, 1.0, 0.8]}
+              geometry={geo("nuca", () => new THREE.SphereGeometry(0.1, 16, 12))} />
+            {/* cabelo: calota um pouco maior que o cranio, aberta na frente */}
+            <mesh position={[0, OMBRO + 0.235, -0.012]} material={CABELO} scale={[1.03, 0.78, 1.03]}
+              geometry={geo("cbl", () => new THREE.SphereGeometry(0.112, 18, 14, 0, Math.PI * 2, 0, Math.PI / 1.85))} />
+          </group>
+          {/* orelhas: dois pontos pequenos que ajudam a ler o perfil de lado */}
+          {[-1, 1].map((l) => (
+            <mesh key={l} position={[l * 0.105, OMBRO + 0.2, -0.005]} material={PELE} scale={[0.5, 1, 0.8]}
+              geometry={geo("ore", () => new THREE.SphereGeometry(0.032, 10, 8))} />
+          ))}
         </group>
-        {/* cabelo: calota um pouco maior que o cranio, aberta na frente */}
-        <mesh position={[0, OMBRO + 0.235, -0.012]} material={CABELO} scale={[1.03, 0.78, 1.03]}
-          geometry={geo("cbl", () => new THREE.SphereGeometry(0.112, 18, 14, 0, Math.PI * 2, 0, Math.PI / 1.85))} />
-        {/* orelhas: dois pontos pequenos que ajudam a ler o perfil de lado */}
-        {[-1, 1].map((l) => (
-          <mesh key={l} position={[l * 0.105, OMBRO + 0.2, -0.005]} material={PELE} scale={[0.5, 1, 0.8]}
-            geometry={geo("ore", () => new THREE.SphereGeometry(0.032, 10, 8))} />
-        ))}
         {braco(1)}{braco(-1)}
       </group>
       {perna(1)}{perna(-1)}
