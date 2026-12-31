@@ -75,6 +75,24 @@ export const Cronometro: React.FC<{ p: V3; e?: number; t: number }> = ({ p, e = 
   </group>
 );
 
+/**
+ * O vidro do espelho: escuro e translucido, para a copia espelhada que fica
+ * atras dele aparecer tingida, como reflexo.
+ *
+ * Duas tentativas anteriores falharam. Plano metalico opaco saia chapado de
+ * preto, porque a cena nao tem mapa de ambiente e nao havia o que refletir. O
+ * Reflector do three, que faz uma segunda passada de render, saiu transparente
+ * aqui: dava para ver a arquibancada atravessando o espelho. O reflexo e
+ * geometria: uma segunda figura do outro lado do vidro, virada ao contrario.
+ */
+const Vidro: React.FC<{ larg: number; alt: number }> = ({ larg, alt }) => (
+  <mesh position={[0, alt / 2, 0]} scale={[larg, alt, 1]}
+    geometry={geo("esp", () => new THREE.PlaneGeometry(1, 1))}>
+    <meshStandardMaterial color="#0C0F16" metalness={0.85} roughness={0.14}
+      transparent opacity={0.52} side={THREE.DoubleSide} />
+  </mesh>
+);
+
 /** Espelho de corpo inteiro em pe sobre a pista, com moldura vermelha. */
 export const EspelhoPista: React.FC<{ p: V3; larg?: number; alt?: number; giro?: number }> = ({
   p, larg = 1.5, alt = 2.6, giro = 0,
@@ -85,8 +103,7 @@ export const EspelhoPista: React.FC<{ p: V3; larg?: number; alt?: number; giro?:
     {[-1, 1].map((s) => (
       <Caixa key={s} s={[0.08, alt, 0.12]} p={[(s * (larg + 0.04)) / 2, alt / 2, 0]} m={mat(COR.vermelho, { em: COR.vermelho, emi: 0.4 })} canto={0.03} />
     ))}
-    <mesh position={[0, alt / 2, 0]} material={mat(COR.vidro, { metal: 0.95, rough: 0.08, liso: true })}
-      geometry={geo("esp", () => new THREE.PlaneGeometry(1, 1))} scale={[larg, alt, 1]} />
+    <Vidro larg={larg} alt={alt} />
   </group>
 );
 

@@ -68,7 +68,7 @@ const OLHO: Record<string, Olho> = {
   // travelling lateral atravessando as raias: "olha pro lado o quanto voce quiser"
   "cena-07": { de: [-6.4, 2.8, 11.8], para: [1.6, 2.8, 11.8], alvo: [-3.2, 0.55, 0] },
   // o espelho sozinho na raia em destaque
-  "cena-08": { de: [-9.6, 3.0, 8.2], para: [-7.6, 2.5, 7.0], alvo: [-0.2, 1.1, 0] },
+  "cena-08": { de: [-10.5, 2.9, 2.9], para: [-8.5, 2.5, 2.3], alvo: [0.6, 1.15, -0.725] },
 };
 
 // Uma figura so, do tamanho de figura de maquete, na raia em destaque. Onde ela
@@ -135,15 +135,21 @@ const Palco: React.FC<{ id: string }> = ({ id }) => {
       )}
       {/* fora da raia do atleta: na raia dele, o corredor passava por cima */}
       {id === "cena-05" && <Cronometro p={[2.6, 0.015, raiaZ(RAIA) + 2.5]} e={0.95} t={seg} />}
-      {id === "cena-08" && <EspelhoPista p={[0.6, 0.015, raiaZ(RAIA)]} giro={-Math.PI / 2} larg={1.3} alt={2.3} />}
+      {id === "cena-08" && <EspelhoPista p={[0.6, 0.015, raiaZ(RAIA)]} giro={-Math.PI / 2} larg={1.5} alt={2.4} />}
 
       {/* parada nos blocos, esperando a largada */}
       {id === "cena-03" && (
         <Atleta p={[-8.1, 0.015, raiaZ(RAIA)]} giro={Math.PI / 2} passo={0.12} corre={0.15} />
       )}
-      {/* de frente para o espelho */}
+      {/* De frente para o espelho, e o reflexo dele do outro lado do vidro.
+          O espelho esta em x = 0,6, entao a imagem de quem esta em x = -1,0 cai
+          em x = 2,2, virada ao contrario. O vidro escuro por cima tinge a copia
+          e ela le como reflexo, nao como segunda pessoa. */}
       {id === "cena-08" && (
-        <Atleta p={[-1.0, 0.015, raiaZ(RAIA)]} giro={Math.PI / 2} passo={0} corre={0} />
+        <>
+          <Atleta p={[-1.2, 0.015, raiaZ(RAIA) - 1.0]} giro={Math.PI / 2} passo={0} corre={0} />
+          <Atleta p={[2.4, 0.015, raiaZ(RAIA) - 1.0]} giro={-Math.PI / 2} passo={0} corre={0} />
+        </>
       )}
       {corrida && (
         <Atleta p={[xAtleta(id, t), 0.015, raiaZ(RAIA)]}
