@@ -230,13 +230,17 @@ export const Atleta: React.FC<{
         <group rotation={[0, -torcao * 0.8, 0]}>
           <mesh position={[0, OMBRO + 0.2, 0]} castShadow material={PELE} scale={[1, 1.12, 1.04]}
             geometry={geo("cab", () => new THREE.SphereGeometry(0.108, 20, 16))} />
-          {/* o cabelo chega atrasado em relacao a cabeca: overlapping action */}
-          <group rotation={[0, arrasto * 2.2, arrasto * 1.1]}>
+          {/* O cabelo chega atrasado em relacao a cabeca: overlapping action.
+              O PIVO TEM DE SER A CABECA. Estava no centro do grupo do corpo, la
+              embaixo: com a calota a 1,6 de altura, um giro de 0,11 radiano
+              jogava o cabelo 17 cm para o lado, e a cabeca toda tem 21 cm de
+              largura. Lia como peruca escorregando, nao como cabelo. */}
+          <group position={[0, OMBRO + 0.2, 0]} rotation={[0, arrasto * 2.0, arrasto * 1.0]}>
             {/* volume atras: so a calota deixava a nuca reta e o perfil nao lia */}
-            <mesh position={[0, OMBRO + 0.185, -0.055]} material={CABELO} scale={[0.95, 1.0, 0.8]}
+            <mesh position={[0, -0.015, -0.055]} material={CABELO} scale={[0.95, 1.0, 0.8]}
               geometry={geo("nuca", () => new THREE.SphereGeometry(0.1, 16, 12))} />
             {/* cabelo: calota um pouco maior que o cranio, aberta na frente */}
-            <mesh position={[0, OMBRO + 0.235, -0.012]} material={CABELO} scale={[1.03, 0.78, 1.03]}
+            <mesh position={[0, 0.035, -0.012]} material={CABELO} scale={[1.03, 0.78, 1.03]}
               geometry={geo("cbl", () => new THREE.SphereGeometry(0.112, 18, 14, 0, Math.PI * 2, 0, Math.PI / 1.85))} />
           </group>
           {/* orelhas: dois pontos pequenos que ajudam a ler o perfil de lado */}

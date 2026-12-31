@@ -123,7 +123,7 @@ const Camera: React.FC<{ id: string }> = ({ id }) => {
   const seg = fr / FPS;
   const A = 0.028;
   camera.position.x += Math.sin(seg * 2.9) * A + Math.sin(seg * 6.7 + 1.3) * A * 0.45;
-  camera.position.y += Math.sin(seg * 2.3 + 1.1) * A * 0.85 + Math.sin(seg * 5.3 + 0.4) * A * 0.35;
+  camera.position.y += Math.sin(seg * 2.3 + 1.1) * A * 0.38 + Math.sin(seg * 5.3 + 0.4) * A * 0.14;
   camera.position.z += Math.sin(seg * 1.9 + 2.2) * A * 0.5;
   camera.updateProjectionMatrix();
   return null;
