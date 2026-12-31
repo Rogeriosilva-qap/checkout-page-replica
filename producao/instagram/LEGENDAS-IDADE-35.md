@@ -1,6 +1,6 @@
 # Legendas — "Mudou a idade: 35 anos" (Lei 15.598/2026)
 
-Vídeo: `producao/video-bussola-tiktok/out/promo/idade-35.mp4` · 43,8 s · 1080×1920
+Vídeo: `producao/video-bussola-tiktok/out/promo/idade-35.mp4` · 40 s · 1080×1920
 
 ---
 
@@ -120,7 +120,7 @@ Dois pontos que mais geram dúvida:
 - O fecho ganhou uma **décima cena de chamada**: *"Você não precisa fazer isso
   sozinho. Tem material pronto e tem gente pra te ajudar. O link tá na bio."*
   Nada de preço, plano ou promessa de aprovação.
-- Pausa média entre falas: **0,44 s** (a primeira versão tinha 1,26 s e arrastava).
+- Pausa média entre falas: **0,41 s** (a primeira versão tinha 1,26 s e arrastava).
 - O alcance (PM e Bombeiros) aparece **na fala e na tela**, não só aqui na
   legenda. É o que evita o comentário corrigindo o perfil.
 - A tese do vídeo é do Rogerio: a mudança é boa para quem passou dos 30 e também
