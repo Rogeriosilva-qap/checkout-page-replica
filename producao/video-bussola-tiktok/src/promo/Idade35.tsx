@@ -25,45 +25,49 @@ import {
   FPS, f, fim, linhaDoTempo, Voz, Trilha, Titulo, Legenda, Handle, Fundo,
 } from "./alerta-kit";
 import N from "../data/narracao-idade.json";
-import { ARENA, Piso, Raias, raiaX, Figura, Espelho, LuzArena } from "../tres/arena";
+import { Diorama, LuzPista, PISTA, raiaZ, Cancela, Cronometro, EspelhoPista } from "../tres/pista-maquete";
+import { COR } from "../tres/maquete";
 
 type V3 = [number, number, number];
 
-const LARG = 1.2;          // largura da raia
-const EU = raiaX(2, 5, LARG); // raia do aluno: a do meio
-
+// RITMO: a primeira versao deixava 1,26 s de silencio medio entre uma fala e a
+// seguinte, e 2,15 s no pior caso. Para Reel isso arrasta. As duracoes minimas
+// foram quase todas a zero, para a cena durar o tamanho da fala, e a entrada e a
+// sobra cairam para 0,12 s e 0,22 s: cerca de um terco de segundo entre falas.
+// Ficam com minimo so a abertura e o fecho, que precisam de ar para o cartao ler.
 const CENAS = [
-  { id: "cena-01", base: 3.6 }, { id: "cena-02", base: 3.0 }, { id: "cena-03", base: 3.0 },
-  { id: "cena-04", base: 3.0 }, { id: "cena-05", base: 3.0 }, { id: "cena-06", base: 3.4 },
-  { id: "cena-07", base: 3.0 }, { id: "cena-08", base: 3.0 }, { id: "cena-09", base: 4.0 },
+  { id: "cena-01", base: 2.6 }, { id: "cena-02", base: 0 }, { id: "cena-03", base: 0 },
+  { id: "cena-04", base: 0 }, { id: "cena-05", base: 0 }, { id: "cena-06", base: 2.0 },
+  { id: "cena-07", base: 0 }, { id: "cena-08", base: 0 }, { id: "cena-09", base: 3.0 },
 ];
-const TL = linhaDoTempo(CENAS, N as never, 0.25, 0.75);
+const TL = linhaDoTempo(CENAS, N as never, 0.12, 0.22);
 export const TOTAL_IDADE = Math.round(fim(TL) * FPS);
 const S: Record<string, { ini: number; dur: number; fala: number }> = Object.fromEntries(
   TL.map((t) => [t.id, t]),
 );
 
 const TRES = ["cena-03", "cena-04", "cena-05", "cena-06", "cena-07", "cena-08"];
-const PISTA = ["cena-03", "cena-04", "cena-05", "cena-06"];
 
-type Olho = { de: V3; para: V3; alvo: V3; quente: number };
+type Olho = { de: V3; para: V3; alvo: V3 };
+// Camera sempre ao longo da pista, nao atravessada: em 1080x1920 a largura visivel
+// e so 0,432 x a distancia, entao o que cabe no quadro vertical e a PROFUNDIDADE.
+// De lado, a maquete de 20 de comprimento so caberia inteira a 46 de distancia, e
+// ai ja nao se le como maquete, se le como mapa.
 const OLHO: Record<string, Olho> = {
-  // Camera afastada: a 7 de distancia a figura saia cortada na coxa. Pela regra do
-  // enquadramento (altura visivel ~0,768 x distancia) uma figura de 1,8 so sobra espaco
-  // em volta a partir de uns 9.
-  // olhando para a raia do lado, que e o gesto de quem reclama da concorrencia
-  "cena-03": { de: [1.7, 3.0, 9.8], para: [1.2, 2.95, 8.9], alvo: [0, 1.0, -2.2], quente: 0.1 },
-  // os vizinhos de raia
-  "cena-04": { de: [-2.0, 2.8, 9.4], para: [-1.4, 2.75, 8.5], alvo: [0, 1.0, -2.2], quente: 0.15 },
-  // a pista aberta a frente: o "prazo" de que a narracao fala
-  "cena-05": { de: [0, 3.2, 10.8], para: [0, 3.1, 9.7], alvo: [0, 1.0, -5.0], quente: 0.2 },
-  // plano aberto, todas as raias: o sol brilha para todo mundo
-  "cena-06": { de: [0, 5.2, 13.4], para: [0, 5.0, 12.4], alvo: [0, 0.7, -7.0], quente: 0.3 },
-  // Espelho visto POR TRAS DO OMBRO: a camera fica atras do aluno e olha para dentro do
-  // espelho, onde o reflexo encara de volta. De lado, como estava antes, o reflexo lia
-  // como uma segunda pessoa ao lado, e nao como reflexo.
-  "cena-07": { de: [0.2, 1.95, 7.1], para: [0.1, 1.9, 6.6], alvo: [0, 1.15, 0], quente: 0.75 },
-  "cena-08": { de: [0.1, 1.85, 6.6], para: [0, 1.8, 6.2], alvo: [0, 1.2, 0], quente: 1.0 },
+  // rente aos blocos de partida, raia por raia: "vai ter mais gente na disputa"
+  // de lado e um pouco acima, para a FILEIRA de blocos aparecer: rente a raia so se
+  // via um bloco, e a fala e "vai ter mais gente na disputa".
+  "cena-03": { de: [-12.8, 2.3, 7.4], para: [-10.6, 1.8, 5.8], alvo: [-8.0, 0.4, 0] },
+  // a cancela abrindo sobre a raia: a chance que ontem nao existia
+  "cena-04": { de: [-7.4, 2.7, 6.6], para: [-5.2, 2.2, 5.2], alvo: [-1.4, 1.0, 0] },
+  // o cronometro deitado na raia: o prazo que o aluno de 25 ganhou
+  "cena-05": { de: [-2.8, 2.4, 5.4], para: [-0.8, 1.9, 4.0], alvo: [1.8, 0.6, 0] },
+  // plano de maquete, com a borda da base a vista: o sol brilha pra todo mundo
+  "cena-06": { de: [-15.5, 9.4, 12.6], para: [-12.2, 8.0, 10.4], alvo: [0, 0.4, 0] },
+  // travelling lateral atravessando as raias: "olha pro lado o quanto voce quiser"
+  "cena-07": { de: [-4.6, 1.5, 6.2], para: [3.4, 1.5, 6.2], alvo: [-3.2, 0.55, 0] },
+  // o espelho sozinho na raia em destaque
+  "cena-08": { de: [-6.0, 2.1, 4.8], para: [-4.0, 1.7, 3.6], alvo: [0, 1.2, 0] },
 };
 
 const Camera: React.FC<{ id: string }> = ({ id }) => {
@@ -79,73 +83,63 @@ const Camera: React.FC<{ id: string }> = ({ id }) => {
     o.de[2] + (o.para[2] - o.de[2]) * t,
   );
   camera.lookAt(o.alvo[0], o.alvo[1], o.alvo[2]);
+  camera.updateProjectionMatrix();
   return null;
 };
 
+const RAIA = 2; // a raia em destaque, a do aluno
+
 const Palco: React.FC<{ id: string }> = ({ id }) => {
   const fr = useCurrentFrame();
-  const o = OLHO[id];
-  const naPista = PISTA.includes(id);
-  // passada: oscila as pernas e os bracos para a figura nao ficar parada feito estatua
-  const passo = Math.sin((fr / FPS) * 5.4);
-  // na cena 03 a cabeca vira para a raia do lado e volta devagar
-  const vira = id === "cena-03"
-    ? interpolate(fr, [f(S["cena-03"].ini), f(S["cena-03"].ini + 1.2)], [0, -0.85], {
-        extrapolateLeft: "clamp", extrapolateRight: "clamp",
-      })
-    : 0;
+  const seg = (fr - f(S[id].ini)) / FPS;
+  const abre = id === "cena-04"
+    ? interpolate(seg, [0.6, 2.2], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    : id === "cena-03" ? 0 : 1;
   return (
     <>
       <Camera id={id} />
-      <fog attach="fog" args={[ARENA.chaoLonge, 7, 26]} />
-      <LuzArena quente={o.quente} />
-      <Piso />
-      {naPista ? (
-        <>
-          <Raias n={5} larg={LARG} destaque={2} />
-          {/* o aluno, de costas, correndo para o fundo da pista */}
-          <Figura p={[EU, 0, 0]} giro={Math.PI} cabeca={vira} passo={passo} />
-          {/* concorrentes, mais escuras: estao na cena, mas nao sao o assunto */}
-          <Figura p={[raiaX(1, 5, LARG), 0, -0.9]} giro={Math.PI} tom={0.52} passo={Math.sin((fr / FPS) * 5.4 + 1.1)} />
-          <Figura p={[raiaX(3, 5, LARG), 0, -0.4]} giro={Math.PI} tom={0.52} passo={Math.sin((fr / FPS) * 5.4 + 2.3)} />
-          <Figura p={[raiaX(0, 5, LARG), 0, -1.8]} giro={Math.PI} tom={0.34} passo={Math.sin((fr / FPS) * 5.4 + 0.4)} />
-          <Figura p={[raiaX(4, 5, LARG), 0, -1.4]} giro={Math.PI} tom={0.34} passo={Math.sin((fr / FPS) * 5.4 + 3.0)} />
-        </>
-      ) : (
-        <>
-          {/* O espelho de perfil, visto de lado, com as duas figuras SIMETRICAS em volta.
-              E a simetria que o olho le como reflexo: por tras do ombro, ou de lado com
-              as figuras desalinhadas, as duas liam como duas pessoas diferentes. Aqui o
-              espelho fica de fio, virado 90 graus, e aparece como uma linha vermelha
-              vertical exatamente no meio das duas. */}
-          <group rotation={[0, Math.PI / 2, 0]}>
-            <Espelho p={[0, 0, 0]} larg={1.9} alt={2.8} />
-          </group>
-          <Figura p={[0.92, 0, 0]} giro={-Math.PI / 2} />
-          <Figura p={[-0.92, 0, 0]} giro={Math.PI / 2} tom={0.82} />
-        </>
+      <fog attach="fog" args={["#0E0E11", 22, 64]} />
+      <LuzPista />
+      <Diorama livre={RAIA} blocos={id !== "cena-08"} />
+      {(id === "cena-03" || id === "cena-04") && (
+        <Cancela p={[-2.2, 0.015, raiaZ(RAIA) - PISTA.passo / 2]} abre={abre} />
       )}
+      {id === "cena-05" && <Cronometro p={[2.0, 0.015, raiaZ(RAIA)]} e={0.95} t={seg} />}
+      {id === "cena-08" && <EspelhoPista p={[0.4, 0.015, raiaZ(RAIA)]} giro={-Math.PI / 2} larg={1.3} alt={2.3} />}
     </>
   );
 };
 
 const Cena3D: React.FC<{ id: string }> = ({ id }) => (
-  <AbsoluteFill style={{ background: ARENA.chaoLonge }}>
+  <AbsoluteFill style={{ background: "#0E0E11" }}>
     <ThreeCanvas width={1080} height={1920} shadows
-      camera={{ fov: 42, position: [0, 2.5, 7] }}
-      gl={{ toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.3 }}>
+      camera={{ fov: 42, near: 0.3, far: 140, position: [0, 2.5, 7] }}
+      gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.3 }}>
+      <color attach="background" args={["#0E0E11"]} />
       <Palco id={id} />
     </ThreeCanvas>
+    {/* escurece topo e rodape para o texto respirar sobre a maquete */}
+    <AbsoluteFill style={{
+      background: "linear-gradient(rgba(14,14,17,.92) 15%, rgba(14,14,17,.3) 38%, transparent 54%, transparent 72%, rgba(14,14,17,.9) 90%)",
+    }} />
   </AbsoluteFill>
 );
 
 export const Idade35: React.FC = () => {
   const fr = useCurrentFrame();
   const id = TL.find((t) => fr < f(t.ini + t.dur))?.id ?? TL[TL.length - 1].id;
+  const prog = Math.min(1, Math.max(0, (fr - f(S[id].ini)) / Math.max(1, f(S[id].dur))));
   return (
     <AbsoluteFill>
       {TRES.includes(id) ? <Cena3D id={id} /> : <Fundo />}
       <Handle />
+
+      {/* Avanco lento sobre o texto da cena. Sem isso os cartoes ficavam imoveis
+          entre uma cena e outra, que foi a outra queixa do ritmo. */}
+      <AbsoluteFill style={{
+        transform: `scale(${1 + 0.055 * prog}) translateY(${-20 * prog}px)`,
+        transformOrigin: "50% 45%",
+      }}>
 
       {id === "cena-01" ? (
         <>
@@ -199,6 +193,8 @@ export const Idade35: React.FC = () => {
           <Titulo t={"ESTUDA. *ATÉ PASSAR.*"} size={126} at={f(S["cena-09"].ini) + 4} />
         </div>
       ) : null}
+
+      </AbsoluteFill>
 
       {TL.map((t) => <Voz key={t.id} N={N as never} id={t.id} at={t.fala} />)}
       <Trilha arquivo="trilha-virada-2027.wav" total={TOTAL_IDADE} vol={0.1} />
