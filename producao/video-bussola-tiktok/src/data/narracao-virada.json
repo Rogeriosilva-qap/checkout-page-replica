@@ -1,0 +1,530 @@
+{
+ "cenas": {
+  "cena-01": {
+   "arquivo": "voz-virada/cena-01.mp3",
+   "texto": "Meia-noite e cinco.",
+   "velocidade": 1.1,
+   "duracao": 1.202,
+   "fala_fim": 1.161,
+   "palavras": [
+    {
+     "text": "Meia-noite",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "e",
+     "start": 0.488,
+     "end": 0.511
+    },
+    {
+     "text": "cinco.",
+     "start": 0.546,
+     "end": 1.161
+    }
+   ]
+  },
+  "cena-02": {
+   "arquivo": "voz-virada/cena-02.mp3",
+   "texto": "Lá fora, a cidade inteira olhando pro céu.",
+   "velocidade": 1.1,
+   "duracao": 2.508,
+   "fala_fim": 2.461,
+   "palavras": [
+    {
+     "text": "Lá",
+     "start": 0.0,
+     "end": 0.128
+    },
+    {
+     "text": "fora,",
+     "start": 0.186,
+     "end": 0.476
+    },
+    {
+     "text": "a",
+     "start": 0.557,
+     "end": 0.615
+    },
+    {
+     "text": "cidade",
+     "start": 0.662,
+     "end": 0.929
+    },
+    {
+     "text": "inteira",
+     "start": 0.952,
+     "end": 1.277
+    },
+    {
+     "text": "olhando",
+     "start": 1.3,
+     "end": 1.509
+    },
+    {
+     "text": "pro",
+     "start": 1.544,
+     "end": 1.66
+    },
+    {
+     "text": "céu.",
+     "start": 1.695,
+     "end": 2.461
+    }
+   ]
+  },
+  "cena-03": {
+   "arquivo": "voz-virada/cena-03.mp3",
+   "texto": "Aqui dentro, uma luminária acesa e um caderno aberto.",
+   "velocidade": 1.1,
+   "duracao": 3.657,
+   "fala_fim": 3.622,
+   "palavras": [
+    {
+     "text": "Aqui",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "dentro,",
+     "start": 0.279,
+     "end": 0.627
+    },
+    {
+     "text": "uma",
+     "start": 0.813,
+     "end": 0.975
+    },
+    {
+     "text": "luminária",
+     "start": 1.01,
+     "end": 1.416
+    },
+    {
+     "text": "acesa",
+     "start": 1.44,
+     "end": 1.939
+    },
+    {
+     "text": "e",
+     "start": 2.078,
+     "end": 2.264
+    },
+    {
+     "text": "um",
+     "start": 2.31,
+     "end": 2.357
+    },
+    {
+     "text": "caderno",
+     "start": 2.403,
+     "end": 2.74
+    },
+    {
+     "text": "aberto.",
+     "start": 2.763,
+     "end": 3.622
+    }
+   ]
+  },
+  "cena-04": {
+   "arquivo": "voz-virada/cena-04.mp3",
+   "texto": "Ninguém vai ver isso. Não tem foto, não tem story.",
+   "velocidade": 1.1,
+   "duracao": 3.657,
+   "fala_fim": 3.622,
+   "palavras": [
+    {
+     "text": "Ninguém",
+     "start": 0.0,
+     "end": 0.267
+    },
+    {
+     "text": "vai",
+     "start": 0.29,
+     "end": 0.383
+    },
+    {
+     "text": "ver",
+     "start": 0.418,
+     "end": 0.546
+    },
+    {
+     "text": "isso.",
+     "start": 0.592,
+     "end": 0.871
+    },
+    {
+     "text": "Não",
+     "start": 1.416,
+     "end": 1.556
+    },
+    {
+     "text": "tem",
+     "start": 1.602,
+     "end": 1.718
+    },
+    {
+     "text": "foto,",
+     "start": 1.776,
+     "end": 2.218
+    },
+    {
+     "text": "não",
+     "start": 2.357,
+     "end": 2.496
+    },
+    {
+     "text": "tem",
+     "start": 2.543,
+     "end": 2.67
+    },
+    {
+     "text": "story.",
+     "start": 2.728,
+     "end": 3.622
+    }
+   ]
+  },
+  "cena-05": {
+   "arquivo": "voz-virada/cena-05.mp3",
+   "texto": "Mas é isso que separa quem diz que vai da quem vai.",
+   "velocidade": 1.1,
+   "duracao": 2.638,
+   "fala_fim": 2.601,
+   "palavras": [
+    {
+     "text": "Mas",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "é",
+     "start": 0.232,
+     "end": 0.255
+    },
+    {
+     "text": "isso",
+     "start": 0.313,
+     "end": 0.476
+    },
+    {
+     "text": "que",
+     "start": 0.499,
+     "end": 0.569
+    },
+    {
+     "text": "separa",
+     "start": 0.592,
+     "end": 0.94
+    },
+    {
+     "text": "quem",
+     "start": 0.987,
+     "end": 1.115
+    },
+    {
+     "text": "diz",
+     "start": 1.173,
+     "end": 1.312
+    },
+    {
+     "text": "que",
+     "start": 1.37,
+     "end": 1.451
+    },
+    {
+     "text": "vai",
+     "start": 1.498,
+     "end": 1.649
+    },
+    {
+     "text": "da",
+     "start": 1.695,
+     "end": 1.776
+    },
+    {
+     "text": "quem",
+     "start": 1.823,
+     "end": 1.95
+    },
+    {
+     "text": "vai.",
+     "start": 2.009,
+     "end": 2.601
+    }
+   ]
+  },
+  "cena-06": {
+   "arquivo": "voz-virada/cena-06.mp3",
+   "texto": "Porque primeiro de janeiro não aprova ninguém.",
+   "velocidade": 1.1,
+   "duracao": 2.273,
+   "fala_fim": 2.229,
+   "palavras": [
+    {
+     "text": "Porque",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "primeiro",
+     "start": 0.29,
+     "end": 0.569
+    },
+    {
+     "text": "de",
+     "start": 0.604,
+     "end": 0.673
+    },
+    {
+     "text": "janeiro",
+     "start": 0.731,
+     "end": 1.08
+    },
+    {
+     "text": "não",
+     "start": 1.138,
+     "end": 1.231
+    },
+    {
+     "text": "aprova",
+     "start": 1.265,
+     "end": 1.533
+    },
+    {
+     "text": "ninguém.",
+     "start": 1.567,
+     "end": 2.229
+    }
+   ]
+  },
+  "cena-07": {
+   "arquivo": "voz-virada/cena-07.mp3",
+   "texto": "Quem aprova é o dia dois. E o dia três.",
+   "velocidade": 1.1,
+   "duracao": 2.638,
+   "fala_fim": 2.601,
+   "palavras": [
+    {
+     "text": "Quem",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "aprova",
+     "start": 0.244,
+     "end": 0.604
+    },
+    {
+     "text": "é",
+     "start": 0.639,
+     "end": 0.662
+    },
+    {
+     "text": "o",
+     "start": 0.72,
+     "end": 0.755
+    },
+    {
+     "text": "dia",
+     "start": 0.801,
+     "end": 0.906
+    },
+    {
+     "text": "dois.",
+     "start": 0.952,
+     "end": 1.382
+    },
+    {
+     "text": "E",
+     "start": 1.73,
+     "end": 1.811
+    },
+    {
+     "text": "o",
+     "start": 1.858,
+     "end": 1.881
+    },
+    {
+     "text": "dia",
+     "start": 1.927,
+     "end": 2.032
+    },
+    {
+     "text": "três.",
+     "start": 2.078,
+     "end": 2.601
+    }
+   ]
+  },
+  "cena-08": {
+   "arquivo": "voz-virada/cena-08.mp3",
+   "texto": "E principalmente o dia que você não tá a fim.",
+   "velocidade": 1.1,
+   "duracao": 2.273,
+   "fala_fim": 2.229,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.151
+    },
+    {
+     "text": "principalmente",
+     "start": 0.209,
+     "end": 0.789
+    },
+    {
+     "text": "o",
+     "start": 0.813,
+     "end": 0.836
+    },
+    {
+     "text": "dia",
+     "start": 0.882,
+     "end": 1.01
+    },
+    {
+     "text": "que",
+     "start": 1.045,
+     "end": 1.115
+    },
+    {
+     "text": "você",
+     "start": 1.138,
+     "end": 1.312
+    },
+    {
+     "text": "não",
+     "start": 1.358,
+     "end": 1.451
+    },
+    {
+     "text": "tá",
+     "start": 1.486,
+     "end": 1.567
+    },
+    {
+     "text": "a",
+     "start": 1.614,
+     "end": 1.637
+    },
+    {
+     "text": "fim.",
+     "start": 1.683,
+     "end": 2.229
+    }
+   ]
+  },
+  "cena-09": {
+   "arquivo": "voz-virada/cena-09.mp3",
+   "texto": "Feliz ano novo. E bons estudos.",
+   "velocidade": 1.1,
+   "duracao": 2.273,
+   "fala_fim": 2.229,
+   "palavras": [
+    {
+     "text": "Feliz",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "ano",
+     "start": 0.337,
+     "end": 0.453
+    },
+    {
+     "text": "novo.",
+     "start": 0.499,
+     "end": 0.824
+    },
+    {
+     "text": "E",
+     "start": 1.231,
+     "end": 1.3
+    },
+    {
+     "text": "bons",
+     "start": 1.358,
+     "end": 1.533
+    },
+    {
+     "text": "estudos.",
+     "start": 1.591,
+     "end": 2.229
+    }
+   ]
+  },
+  "cena-10": {
+   "arquivo": "voz-virada/cena-10.mp3",
+   "texto": "Se você quer começar com material pronto, o link tá na bio.",
+   "velocidade": 1.1,
+   "duracao": 3.056,
+   "fala_fim": 3.019,
+   "palavras": [
+    {
+     "text": "Se",
+     "start": 0.0,
+     "end": 0.104
+    },
+    {
+     "text": "você",
+     "start": 0.128,
+     "end": 0.279
+    },
+    {
+     "text": "quer",
+     "start": 0.337,
+     "end": 0.441
+    },
+    {
+     "text": "começar",
+     "start": 0.499,
+     "end": 0.836
+    },
+    {
+     "text": "com",
+     "start": 0.894,
+     "end": 0.975
+    },
+    {
+     "text": "material",
+     "start": 0.998,
+     "end": 1.335
+    },
+    {
+     "text": "pronto,",
+     "start": 1.393,
+     "end": 1.823
+    },
+    {
+     "text": "o",
+     "start": 1.927,
+     "end": 1.974
+    },
+    {
+     "text": "link",
+     "start": 2.02,
+     "end": 2.194
+    },
+    {
+     "text": "tá",
+     "start": 2.252,
+     "end": 2.322
+    },
+    {
+     "text": "na",
+     "start": 2.368,
+     "end": 2.426
+    },
+    {
+     "text": "bio.",
+     "start": 2.485,
+     "end": 3.019
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
