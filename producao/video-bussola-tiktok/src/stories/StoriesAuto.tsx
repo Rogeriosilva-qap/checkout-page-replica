@@ -152,3 +152,68 @@ export const StoryOrdem3: React.FC = () => (
     <LinkNaBio texto="3 dias grátis, sem cartão" />
   </Fundo>
 );
+
+// ── Virada 2027 ───────────────────────────────────────────────────────────────
+// Publicados A MAO enquanto o robo esta parado, entao o StoryVirada3 abre uma
+// faixa vazia de proposito: e onde entra a figurinha de enquete, que a API nao
+// consegue por sozinha.
+
+/** Variante do Fundo alinhada ao topo, deixando o rodape livre para figurinha. */
+const FundoTopo: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <AbsoluteFill>
+    <AbsoluteFill style={{ background: C.bg }} />
+    <AbsoluteFill style={{ backgroundImage: `linear-gradient(${C.grid} 2px, transparent 2px), linear-gradient(90deg, ${C.grid} 2px, transparent 2px)`, backgroundSize: "60px 60px" }} />
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 34%, ${C.glow} 0%, rgba(14,14,17,0) 62%)` }} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 10, background: C.red }} />
+    <AbsoluteFill style={{ display: "flex", flexDirection: "column", justifyContent: "flex-start", padding: "330px 80px 0" }}>
+      {children}
+    </AbsoluteFill>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1512, display: "flex", justifyContent: "center", alignItems: "center", gap: 14 }}>
+      <Selo size={54} />
+      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 27, color: C.gray }}>{HANDLE}</div>
+    </div>
+  </AbsoluteFill>
+);
+
+export const StoryVirada1: React.FC = () => (
+  <Fundo>
+    <div>
+      <Tag t="// 01 . 01 . 2027" />
+      <Grande size={106}>00H05<br />e a luz<br /><Em>ainda acesa</Em></Grande>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 48, lineHeight: 1.18, color: C.gray, marginTop: 36 }}>
+        Cinco minutos depois da virada,<br />enquanto a cidade ainda estoura<br />lá fora, tem gente sentando.
+      </div>
+    </div>
+    <LinkNaBio texto="Vídeo novo no perfil" />
+  </Fundo>
+);
+
+export const StoryVirada2: React.FC = () => (
+  <Fundo>
+    <div>
+      <Tag t="// A META DE VERDADE" />
+      <Grande size={100}>Dia 1<br />todo mundo<br /><Em>estuda.</Em></Grande>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 50, lineHeight: 1.18, color: C.gray, marginTop: 36 }}>
+        A meta não é começar hoje.<br />
+        <span style={{ color: "#fff" }}>É não sumir no dia 4.</span>
+      </div>
+      <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, lineHeight: 1.22, color: C.gray, marginTop: 40, borderLeft: `6px solid ${C.red}`, paddingLeft: 26 }}>
+        Nenhum ano te deu a vaga.<br />Todos te deram o hábito.
+      </div>
+    </div>
+    <LinkNaBio texto="O Reel da virada está no perfil" />
+  </Fundo>
+);
+
+export const StoryVirada3: React.FC = () => (
+  <FundoTopo>
+    <div>
+      <Tag t="// ME CONTA AÍ" />
+      <Grande size={96}>Quando você<br />volta a <Em>estudar?</Em></Grande>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 46, lineHeight: 1.2, color: C.gray, marginTop: 34 }}>
+        Sem julgamento. Só pra eu saber<br />pra quando preparar os simulados.
+      </div>
+    </div>
+    {/* faixa vazia proposital: a enquete vai aqui */}
+  </FundoTopo>
+);
