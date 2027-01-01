@@ -84,6 +84,7 @@ import { CentralChamando, INTRO_A, OperacaoNatalA, OperacaoNatalAnuncio, Operaca
 import { scenesGabarito, scenesQuestao, totalFrames } from "./port/serie-data";
 import { GabaritoPortVideo, QuestaoPortVideo, TOTAL_GABARITO_PORT, TOTAL_QUESTAO_PORT } from "./patentes/QuestaoPort";
 import { Virada00h05, TOTAL_00H05 } from "./promo/Virada00h05";
+import { ViradaFundo, ViradaFundoAlto, LARG_FUNDO, ALT_FUNDO } from "./promo/ViradaFundo";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -150,6 +151,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="OrdemDeEstudo" component={OrdemDeEstudo} durationInFrames={TOTAL_ORDEM} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaOrdem" component={CapaOrdem} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="Virada2027" component={Virada2027Video} durationInFrames={TOTAL_VIRADA} fps={FPS} width={WIDTH} height={HEIGHT} />
+      <Composition id="ViradaFundoAlto" component={ViradaFundoAlto} durationInFrames={1} fps={FPS} width={1080} height={1920} />
+      <Composition id="ViradaFundo" component={ViradaFundo} durationInFrames={1} fps={FPS} width={LARG_FUNDO} height={ALT_FUNDO} />
       <Composition id="Virada00h05" component={Virada00h05} durationInFrames={TOTAL_00H05} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="CapaVirada2027" component={CapaVirada2027} durationInFrames={1} fps={FPS} width={WIDTH} height={HEIGHT} />
       <Composition id="JurisPMGO" component={JurisPMGOVideo} durationInFrames={TOTAL_JURIS_PMGO} fps={FPS} width={WIDTH} height={HEIGHT} />

@@ -270,7 +270,7 @@ export const Luminaria: React.FC<{ p: V3; alvo?: V3; forca?: number }> = ({
       <Cil r1={0.1} r2={0.115} h={0.018} p={[0, 0.009, 0]} m={met} seg={20} />
       <Cil r1={0.013} h={0.26} p={[0, 0.14, 0]} r={[0.16, 0, 0]} m={met} seg={8} />
       <Cil r1={0.012} h={0.2} p={[0, 0.28, -0.075]} r={[-0.95, 0, 0]} m={met} seg={8} />
-      <group position={[0, 0.33, -0.15]} rotation={[-0.68, 0, 0]}>
+      <group position={[0, 0.33, -0.15]} rotation={[0.62, 0, 0]}>
         <Cil r1={0.042} r2={0.12} h={0.12} m={cup} seg={20} />
         <mesh position={[0, -0.052, 0]} rotation={[Math.PI / 2, 0, 0]}
           geometry={geo("miolo", () => new THREE.CircleGeometry(0.108, 20))}>
@@ -467,9 +467,9 @@ export const Estudante: React.FC<{ p: V3; t: number; incl?: number }> = ({ p, t,
   const sz = oy * Math.sin(inclT) + oz * Math.cos(inclT);
 
   const perna = (lado: number) => (
-    <group position={[0.085 * lado, A, 0]} rotation={[Math.PI / 2 - 0.1, 0, 0]}>
+    <group position={[0.085 * lado, A, 0]} rotation={[-(Math.PI / 2 - 0.1), 0, 0]}>
       <Cil r1={0.097} r2={0.073} h={COXA} p={[0, -COXA / 2, 0]} m={CALCA} seg={14} />
-      <group position={[0, -COXA, 0]} rotation={[-(Math.PI / 2 - 0.1) - 0.08, 0, 0]}>
+      <group position={[0, -COXA, 0]} rotation={[(Math.PI / 2 - 0.1) - 0.08, 0, 0]}>
         <mesh position={[0, -0.02, 0]} material={CALCA}
           geometry={geo("jol", () => new THREE.SphereGeometry(0.06, 12, 10))} />
         <Cil r1={0.057} r2={0.041} h={CANELA} p={[0, -CANELA / 2, 0]} m={CALCA} seg={14} />
