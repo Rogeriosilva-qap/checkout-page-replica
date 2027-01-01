@@ -58,7 +58,7 @@ type Olho = { de: V3; para: V3; alvo: V3 };
 // janela ou a silhueta, nunca o meio do quarto.
 const OLHO: Record<string, Olho> = {
   // 1. abre no detalhe: so a luminaria e o caderno. Distancia de 0,55 m.
-  "cena-01": { de: [0.88, 1.22, 0.26], para: [0.79, 1.15, 0.40], alvo: [0.10, 0.80, 0.92] },
+  "cena-01": { de: [-0.50, 1.50, -1.34], para: [-0.44, 1.45, -1.14], alvo: [0.06, 1.18, 1.06] },
   // 2. de baixo para a janela: "a cidade inteira olhando pro ceu"
   "cena-02": { de: [0.82, 1.38, 0.28], para: [0.72, 1.45, 0.44], alvo: [-0.10, 1.82, 1.30] },
   // 3. o plano que resume tudo: nuca, mesa, luminaria, janela, nessa ordem.
@@ -71,7 +71,7 @@ const OLHO: Record<string, Olho> = {
   // 6. a janela no estouro grande
   "cena-06": { de: [-0.10, 1.25, -0.50], para: [0.02, 1.30, -0.20], alvo: [0, 1.80, 1.30] },
   // 7. volta para a poca de luz no caderno
-  "cena-07": { de: [0.82, 1.12, 0.32], para: [0.72, 1.06, 0.45], alvo: [0.10, 0.78, 0.88] },
+  "cena-07": { de: [0.42, 1.52, -1.40], para: [0.32, 1.46, -1.14], alvo: [0.02, 1.10, 1.12] },
   // 8. o mais aberto que o quarto permite
   "cena-08": { de: [-1.35, 1.75, -1.55], para: [-1.15, 1.68, -1.40], alvo: [0.05, 1.05, 0.95] },
   // 9. aproximacao lenta por tras, para o fecho

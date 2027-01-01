@@ -461,9 +461,13 @@ export const Estudante: React.FC<{ p: V3; t: number; incl?: number }> = ({ p, t,
   const escreve = Math.sin(t * 2.1) * 0.016 + Math.sin(t * 0.79) * 0.011;
   const inclT = incl + resp * 0.5;
 
-  // ombro recalculado a mao, porque o braco vive FORA do grupo que inclina
+  // Ombro recalculado a mao, porque o braco vive FORA do grupo que inclina o tronco.
+  // O "+ A" e indispensavel: o tronco esta dentro de um grupo deslocado para a altura
+  // do assento, mas o braco nao esta. Sem somar A aqui, ombro e mao nascem 45,5 cm
+  // abaixo do lugar e o braco fica pendurado ao lado da cadeira, que era o membro
+  // claro que aparecia solto no rodape das cenas abertas.
   const oy = OMBRO - 0.02, oz = 0.02;
-  const sy = oy * Math.cos(inclT) - oz * Math.sin(inclT);
+  const sy = A + oy * Math.cos(inclT) - oz * Math.sin(inclT);
   const sz = oy * Math.sin(inclT) + oz * Math.cos(inclT);
 
   const perna = (lado: number) => (
@@ -491,17 +495,22 @@ export const Estudante: React.FC<{ p: V3; t: number; incl?: number }> = ({ p, t,
         <Osso a={S} b={E} r1={0.051} r2={0.039} m={CAMISA} />
         <mesh position={E} material={CAMISA}
           geometry={geo("cot", () => new THREE.SphereGeometry(0.041, 12, 10))} />
-        <Osso a={E} b={mao} r1={0.039} r2={0.031} m={PELE} />
+        <Osso a={E} b={mao} r1={0.039} r2={0.030} m={CAMISA} />
+        {/* punho: o pouco de pele que aparece entre a manga e a mao */}
+        <mesh position={[(E[0] + mao[0] * 3) / 4, (E[1] + mao[1] * 3) / 4, (E[2] + mao[2] * 3) / 4]}
+          material={PELE} geometry={geo("punho", () => new THREE.SphereGeometry(0.031, 10, 8))} />
         <mesh position={mao} material={PELE} scale={[0.85, 0.62, 1.2]}
-          geometry={geo("mao", () => new THREE.SphereGeometry(0.043, 12, 10))} />
+          geometry={geo("mao", () => new THREE.SphereGeometry(0.047, 14, 11))} />
       </group>
     );
   };
 
-  // maos no tampo. A direita escreve e passeia um pouco; a esquerda segura a folha.
-  const maoY = TOPO - A + 0.025;
+  // Maos no tampo. A direita escreve e passeia um pouco; a esquerda segura a folha.
+  // TOPO ja esta em altura de mundo e o grupo da pessoa nao desloca em Y, entao aqui
+  // nao se subtrai A: subtrair era o que enterrava a mao na altura do assento.
+  const maoY = TOPO + 0.042;
   const maoDir: V3 = [0.10 + escreve * 1.6, maoY, 0.60 + escreve * 0.9];
-  const maoEsq: V3 = [-0.20, maoY, 0.54];
+  const maoEsq: V3 = [-0.32, maoY, 0.52];
 
   return (
     <group position={p}>
