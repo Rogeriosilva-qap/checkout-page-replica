@@ -28,11 +28,11 @@ FALAS = [
 ]
 
 
-def tts(text, voice, speed, prev, nxt):
+def tts(text, voice, speed, prev, nxt, estab=0.45, estilo=0.25):
     body = {
         "text": text, "model_id": "eleven_multilingual_v2", "language_code": "pt",
         "apply_text_normalization": "on",
-        "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25,
+        "voice_settings": {"stability": estab, "similarity_boost": 0.8, "style": estilo,
                            "use_speaker_boost": True, "speed": speed},
     }
     if prev: body["previous_text"] = prev
@@ -72,6 +72,8 @@ def main():
     ap.add_argument("--so", action="append", help="gera só estas cenas (pode repetir)")
     ap.add_argument("--vel-cena", action="append", default=[], help="cena=velocidade, ex.: cena-08=1.2")
     ap.add_argument("--roteiro", help="JSON com [[id, texto], ...] (outros vídeos); padrão: roteiro do vídeo Bússola")
+    ap.add_argument("--estabilidade", type=float, default=0.45, help="menor = mais variacao e emocao")
+    ap.add_argument("--estilo", type=float, default=0.25, help="maior = mais entonacao")
     ap.add_argument("--pasta", default="voz", help="subpasta de public/ onde salvar (ex.: voz-patentes)")
     a = ap.parse_args()
     global OUT
@@ -91,7 +93,7 @@ def main():
         prev = " ".join(t for _, t in main_seq[max(0, idx - 2):idx]) or None
         nxt = main_seq[idx + 1][1] if idx + 1 < len(main_seq) else None
         speed = vel.get(cid, a.velocidade)
-        r = tts(text, a.voz, speed, prev, nxt)
+        r = tts(text, a.voz, speed, prev, nxt, a.estabilidade, a.estilo)
         path = os.path.join(OUT, cid + ".mp3")
         open(path, "wb").write(base64.b64decode(r["audio_base64"]))
         w = words_from(r["alignment"])  # tempos sobre o texto original (204, 22, IA)

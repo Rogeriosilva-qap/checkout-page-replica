@@ -1,0 +1,1142 @@
+{
+ "cenas": {
+  "cena-01": {
+   "arquivo": "voz-hiv/cena-01.mp3",
+   "texto": "Fim da noite na delegacia. Chega uma ocorrência que parece simples.",
+   "velocidade": 1.18,
+   "duracao": 3.527,
+   "fala_fim": 3.483,
+   "palavras": [
+    {
+     "text": "Fim",
+     "start": 0.0,
+     "end": 0.186
+    },
+    {
+     "text": "da",
+     "start": 0.221,
+     "end": 0.279
+    },
+    {
+     "text": "noite",
+     "start": 0.313,
+     "end": 0.499
+    },
+    {
+     "text": "na",
+     "start": 0.534,
+     "end": 0.592
+    },
+    {
+     "text": "delegacia.",
+     "start": 0.627,
+     "end": 1.173
+    },
+    {
+     "text": "Chega",
+     "start": 1.451,
+     "end": 1.649
+    },
+    {
+     "text": "uma",
+     "start": 1.672,
+     "end": 1.765
+    },
+    {
+     "text": "ocorrência",
+     "start": 1.788,
+     "end": 2.276
+    },
+    {
+     "text": "que",
+     "start": 2.31,
+     "end": 2.38
+    },
+    {
+     "text": "parece",
+     "start": 2.415,
+     "end": 2.659
+    },
+    {
+     "text": "simples.",
+     "start": 2.694,
+     "end": 3.483
+    }
+   ]
+  },
+  "cena-02": {
+   "arquivo": "voz-hiv/cena-02.mp3",
+   "texto": "Felipe foi diagnosticado com agá i vê. E decidiu, por vingança, infectar a ex-namorada. Relação sem preservativo, diagnóstico escondido, sem tratamento. O exame confirmou: Mariana foi infectada.",
+   "velocidade": 1.18,
+   "duracao": 10.945,
+   "fala_fim": 10.913,
+   "palavras": [
+    {
+     "text": "Felipe",
+     "start": 0.0,
+     "end": 0.337
+    },
+    {
+     "text": "foi",
+     "start": 0.372,
+     "end": 0.488
+    },
+    {
+     "text": "diagnosticado",
+     "start": 0.511,
+     "end": 1.057
+    },
+    {
+     "text": "com",
+     "start": 1.091,
+     "end": 1.196
+    },
+    {
+     "text": "agá",
+     "start": 1.242,
+     "end": 1.498
+    },
+    {
+     "text": "i",
+     "start": 1.649,
+     "end": 1.741
+    },
+    {
+     "text": "vê.",
+     "start": 1.823,
+     "end": 2.101
+    },
+    {
+     "text": "E",
+     "start": 2.426,
+     "end": 2.496
+    },
+    {
+     "text": "decidiu,",
+     "start": 2.566,
+     "end": 2.926
+    },
+    {
+     "text": "por",
+     "start": 2.949,
+     "end": 3.077
+    },
+    {
+     "text": "vingança,",
+     "start": 3.123,
+     "end": 3.564
+    },
+    {
+     "text": "infectar",
+     "start": 3.738,
+     "end": 4.191
+    },
+    {
+     "text": "a",
+     "start": 4.214,
+     "end": 4.238
+    },
+    {
+     "text": "ex-namorada.",
+     "start": 4.296,
+     "end": 4.876
+    },
+    {
+     "text": "Relação",
+     "start": 5.05,
+     "end": 5.364
+    },
+    {
+     "text": "sem",
+     "start": 5.399,
+     "end": 5.526
+    },
+    {
+     "text": "preservativo,",
+     "start": 5.561,
+     "end": 6.235
+    },
+    {
+     "text": "diagnóstico",
+     "start": 6.385,
+     "end": 6.803
+    },
+    {
+     "text": "escondido,",
+     "start": 6.827,
+     "end": 7.43
+    },
+    {
+     "text": "sem",
+     "start": 7.663,
+     "end": 7.814
+    },
+    {
+     "text": "tratamento.",
+     "start": 7.848,
+     "end": 8.406
+    },
+    {
+     "text": "O",
+     "start": 8.684,
+     "end": 8.742
+    },
+    {
+     "text": "exame",
+     "start": 8.789,
+     "end": 8.986
+    },
+    {
+     "text": "confirmou:",
+     "start": 9.021,
+     "end": 9.543
+    },
+    {
+     "text": "Mariana",
+     "start": 9.718,
+     "end": 9.985
+    },
+    {
+     "text": "foi",
+     "start": 10.019,
+     "end": 10.112
+    },
+    {
+     "text": "infectada.",
+     "start": 10.136,
+     "end": 10.913
+    }
+   ]
+  },
+  "cena-03": {
+   "arquivo": "voz-hiv/cena-03.mp3",
+   "texto": "Qual o crime? Contágio venéreo? Moléstia grave? Lesão corporal gravíssima? Ou tentativa de homicídio? Para e responde.",
+   "velocidade": 1.18,
+   "duracao": 7.784,
+   "fala_fim": 7.755,
+   "palavras": [
+    {
+     "text": "Qual",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "text": "o",
+     "start": 0.197,
+     "end": 0.221
+    },
+    {
+     "text": "crime?",
+     "start": 0.255,
+     "end": 0.592
+    },
+    {
+     "text": "Contágio",
+     "start": 0.964,
+     "end": 1.289
+    },
+    {
+     "text": "venéreo?",
+     "start": 1.324,
+     "end": 1.8
+    },
+    {
+     "text": "Moléstia",
+     "start": 2.125,
+     "end": 2.485
+    },
+    {
+     "text": "grave?",
+     "start": 2.519,
+     "end": 2.937
+    },
+    {
+     "text": "Lesão",
+     "start": 3.309,
+     "end": 3.576
+    },
+    {
+     "text": "corporal",
+     "start": 3.611,
+     "end": 3.971
+    },
+    {
+     "text": "gravíssima?",
+     "start": 4.005,
+     "end": 4.609
+    },
+    {
+     "text": "Ou",
+     "start": 4.981,
+     "end": 5.097
+    },
+    {
+     "text": "tentativa",
+     "start": 5.132,
+     "end": 5.48
+    },
+    {
+     "text": "de",
+     "start": 5.515,
+     "end": 5.561
+    },
+    {
+     "text": "homicídio?",
+     "start": 5.584,
+     "end": 6.107
+    },
+    {
+     "text": "Para",
+     "start": 6.536,
+     "end": 6.757
+    },
+    {
+     "text": "e",
+     "start": 6.78,
+     "end": 6.803
+    },
+    {
+     "text": "responde.",
+     "start": 6.838,
+     "end": 7.755
+    }
+   ]
+  },
+  "cena-04": {
+   "arquivo": "voz-hiv/cena-04.mp3",
+   "texto": "A maioria marca contágio venéreo, por causa de uma palavra: sexual. Mas venérea é a que se transmite por sexo. O agá i vê também vai por sangue, por agulha, e da mãe pro filho.",
+   "velocidade": 1.18,
+   "duracao": 10.527,
+   "fala_fim": 10.495,
+   "palavras": [
+    {
+     "text": "A",
+     "start": 0.0,
+     "end": 0.058
+    },
+    {
+     "text": "maioria",
+     "start": 0.128,
+     "end": 0.43
+    },
+    {
+     "text": "marca",
+     "start": 0.476,
+     "end": 0.685
+    },
+    {
+     "text": "contágio",
+     "start": 0.72,
+     "end": 1.057
+    },
+    {
+     "text": "venéreo,",
+     "start": 1.091,
+     "end": 1.614
+    },
+    {
+     "text": "por",
+     "start": 1.788,
+     "end": 1.904
+    },
+    {
+     "text": "causa",
+     "start": 1.939,
+     "end": 2.101
+    },
+    {
+     "text": "de",
+     "start": 2.136,
+     "end": 2.183
+    },
+    {
+     "text": "uma",
+     "start": 2.206,
+     "end": 2.299
+    },
+    {
+     "text": "palavra:",
+     "start": 2.334,
+     "end": 2.752
+    },
+    {
+     "text": "sexual.",
+     "start": 3.03,
+     "end": 3.611
+    },
+    {
+     "text": "Mas",
+     "start": 3.936,
+     "end": 4.075
+    },
+    {
+     "text": "venérea",
+     "start": 4.122,
+     "end": 4.505
+    },
+    {
+     "text": "é",
+     "start": 4.632,
+     "end": 4.725
+    },
+    {
+     "text": "a",
+     "start": 4.772,
+     "end": 4.795
+    },
+    {
+     "text": "que",
+     "start": 4.83,
+     "end": 4.911
+    },
+    {
+     "text": "se",
+     "start": 4.946,
+     "end": 5.016
+    },
+    {
+     "text": "transmite",
+     "start": 5.05,
+     "end": 5.41
+    },
+    {
+     "text": "por",
+     "start": 5.445,
+     "end": 5.55
+    },
+    {
+     "text": "sexo.",
+     "start": 5.596,
+     "end": 6.002
+    },
+    {
+     "text": "O",
+     "start": 6.281,
+     "end": 6.327
+    },
+    {
+     "text": "agá",
+     "start": 6.397,
+     "end": 6.606
+    },
+    {
+     "text": "i",
+     "start": 6.641,
+     "end": 6.792
+    },
+    {
+     "text": "vê",
+     "start": 7.07,
+     "end": 7.233
+    },
+    {
+     "text": "também",
+     "start": 7.279,
+     "end": 7.628
+    },
+    {
+     "text": "vai",
+     "start": 7.709,
+     "end": 7.837
+    },
+    {
+     "text": "por",
+     "start": 7.872,
+     "end": 7.988
+    },
+    {
+     "text": "sangue,",
+     "start": 8.034,
+     "end": 8.417
+    },
+    {
+     "text": "por",
+     "start": 8.626,
+     "end": 8.754
+    },
+    {
+     "text": "agulha,",
+     "start": 8.789,
+     "end": 9.183
+    },
+    {
+     "text": "e",
+     "start": 9.242,
+     "end": 9.323
+    },
+    {
+     "text": "da",
+     "start": 9.381,
+     "end": 9.451
+    },
+    {
+     "text": "mãe",
+     "start": 9.497,
+     "end": 9.671
+    },
+    {
+     "text": "pro",
+     "start": 9.694,
+     "end": 9.799
+    },
+    {
+     "text": "filho.",
+     "start": 9.845,
+     "end": 10.495
+    }
+   ]
+  },
+  "cena-05": {
+   "arquivo": "voz-hiv/cena-05.mp3",
+   "texto": "É lesão corporal gravíssima. Artigo cento e vinte e nove, parágrafo segundo, inciso dois. Ele quis transmitir, transmitiu, e é doença sem cura disponível. Foi o que o Superior Tribunal de Justiça decidiu.",
+   "velocidade": 1.18,
+   "duracao": 11.964,
+   "fala_fim": 11.935,
+   "palavras": [
+    {
+     "text": "É",
+     "start": 0.0,
+     "end": 0.093
+    },
+    {
+     "text": "lesão",
+     "start": 0.151,
+     "end": 0.348
+    },
+    {
+     "text": "corporal",
+     "start": 0.383,
+     "end": 0.766
+    },
+    {
+     "text": "gravíssima.",
+     "start": 0.801,
+     "end": 1.405
+    },
+    {
+     "text": "Artigo",
+     "start": 1.73,
+     "end": 2.009
+    },
+    {
+     "text": "cento",
+     "start": 2.043,
+     "end": 2.287
+    },
+    {
+     "text": "e",
+     "start": 2.31,
+     "end": 2.345
+    },
+    {
+     "text": "vinte",
+     "start": 2.38,
+     "end": 2.589
+    },
+    {
+     "text": "e",
+     "start": 2.612,
+     "end": 2.635
+    },
+    {
+     "text": "nove,",
+     "start": 2.67,
+     "end": 3.123
+    },
+    {
+     "text": "parágrafo",
+     "start": 3.634,
+     "end": 4.04
+    },
+    {
+     "text": "segundo,",
+     "start": 4.075,
+     "end": 4.586
+    },
+    {
+     "text": "inciso",
+     "start": 4.911,
+     "end": 5.306
+    },
+    {
+     "text": "dois.",
+     "start": 5.341,
+     "end": 5.759
+    },
+    {
+     "text": "Ele",
+     "start": 6.037,
+     "end": 6.177
+    },
+    {
+     "text": "quis",
+     "start": 6.211,
+     "end": 6.327
+    },
+    {
+     "text": "transmitir,",
+     "start": 6.362,
+     "end": 6.908
+    },
+    {
+     "text": "transmitiu,",
+     "start": 7.059,
+     "end": 7.663
+    },
+    {
+     "text": "e",
+     "start": 7.895,
+     "end": 7.988
+    },
+    {
+     "text": "é",
+     "start": 8.011,
+     "end": 8.046
+    },
+    {
+     "text": "doença",
+     "start": 8.081,
+     "end": 8.324
+    },
+    {
+     "text": "sem",
+     "start": 8.359,
+     "end": 8.487
+    },
+    {
+     "text": "cura",
+     "start": 8.522,
+     "end": 8.673
+    },
+    {
+     "text": "disponível.",
+     "start": 8.696,
+     "end": 9.16
+    },
+    {
+     "text": "Foi",
+     "start": 9.532,
+     "end": 9.671
+    },
+    {
+     "text": "o",
+     "start": 9.694,
+     "end": 9.718
+    },
+    {
+     "text": "que",
+     "start": 9.741,
+     "end": 9.81
+    },
+    {
+     "text": "o",
+     "start": 9.834,
+     "end": 9.857
+    },
+    {
+     "text": "Superior",
+     "start": 9.892,
+     "end": 10.24
+    },
+    {
+     "text": "Tribunal",
+     "start": 10.286,
+     "end": 10.577
+    },
+    {
+     "text": "de",
+     "start": 10.612,
+     "end": 10.67
+    },
+    {
+     "text": "Justiça",
+     "start": 10.704,
+     "end": 11.053
+    },
+    {
+     "text": "decidiu.",
+     "start": 11.088,
+     "end": 11.935
+    }
+   ]
+  },
+  "cena-06": {
+   "arquivo": "voz-hiv/cena-06.mp3",
+   "texto": "Agora muda uma coisa só: ele quis transmitir, mas não transmitiu. Cai pro artigo cento e trinta e um. Esse se consuma com o ato, mesmo sem contágio.",
+   "velocidade": 1.18,
+   "duracao": 8.777,
+   "fala_fim": 8.731,
+   "palavras": [
+    {
+     "text": "Agora",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "muda",
+     "start": 0.29,
+     "end": 0.499
+    },
+    {
+     "text": "uma",
+     "start": 0.522,
+     "end": 0.627
+    },
+    {
+     "text": "coisa",
+     "start": 0.662,
+     "end": 0.859
+    },
+    {
+     "text": "só:",
+     "start": 0.906,
+     "end": 1.242
+    },
+    {
+     "text": "ele",
+     "start": 1.614,
+     "end": 1.765
+    },
+    {
+     "text": "quis",
+     "start": 1.8,
+     "end": 1.939
+    },
+    {
+     "text": "transmitir,",
+     "start": 1.974,
+     "end": 2.682
+    },
+    {
+     "text": "mas",
+     "start": 2.891,
+     "end": 3.019
+    },
+    {
+     "text": "não",
+     "start": 3.065,
+     "end": 3.17
+    },
+    {
+     "text": "transmitiu.",
+     "start": 3.204,
+     "end": 3.762
+    },
+    {
+     "text": "Cai",
+     "start": 4.191,
+     "end": 4.389
+    },
+    {
+     "text": "pro",
+     "start": 4.423,
+     "end": 4.54
+    },
+    {
+     "text": "artigo",
+     "start": 4.563,
+     "end": 4.934
+    },
+    {
+     "text": "cento",
+     "start": 4.969,
+     "end": 5.224
+    },
+    {
+     "text": "e",
+     "start": 5.248,
+     "end": 5.271
+    },
+    {
+     "text": "trinta",
+     "start": 5.306,
+     "end": 5.55
+    },
+    {
+     "text": "e",
+     "start": 5.584,
+     "end": 5.619
+    },
+    {
+     "text": "um.",
+     "start": 5.677,
+     "end": 5.898
+    },
+    {
+     "text": "Esse",
+     "start": 6.269,
+     "end": 6.478
+    },
+    {
+     "text": "se",
+     "start": 6.513,
+     "end": 6.583
+    },
+    {
+     "text": "consuma",
+     "start": 6.618,
+     "end": 6.978
+    },
+    {
+     "text": "com",
+     "start": 7.012,
+     "end": 7.129
+    },
+    {
+     "text": "o",
+     "start": 7.21,
+     "end": 7.233
+    },
+    {
+     "text": "ato,",
+     "start": 7.291,
+     "end": 7.512
+    },
+    {
+     "text": "mesmo",
+     "start": 7.546,
+     "end": 7.802
+    },
+    {
+     "text": "sem",
+     "start": 7.837,
+     "end": 7.953
+    },
+    {
+     "text": "contágio.",
+     "start": 7.988,
+     "end": 8.731
+    }
+   ]
+  },
+  "cena-07": {
+   "arquivo": "voz-hiv/cena-07.mp3",
+   "texto": "E se ele nem quisesse transmitir, só expôs? Aí abre discussão, e nem a doutrina fecha. O que decide é isso: o que ele queria, e o que aconteceu.",
+   "velocidade": 1.18,
+   "duracao": 9.038,
+   "fala_fim": 9.009,
+   "palavras": [
+    {
+     "text": "E",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "se",
+     "start": 0.174,
+     "end": 0.244
+    },
+    {
+     "text": "ele",
+     "start": 0.267,
+     "end": 0.348
+    },
+    {
+     "text": "nem",
+     "start": 0.383,
+     "end": 0.476
+    },
+    {
+     "text": "quisesse",
+     "start": 0.499,
+     "end": 0.766
+    },
+    {
+     "text": "transmitir,",
+     "start": 0.789,
+     "end": 1.37
+    },
+    {
+     "text": "só",
+     "start": 1.962,
+     "end": 2.101
+    },
+    {
+     "text": "expôs?",
+     "start": 2.148,
+     "end": 2.612
+    },
+    {
+     "text": "Aí",
+     "start": 3.297,
+     "end": 3.46
+    },
+    {
+     "text": "abre",
+     "start": 3.483,
+     "end": 3.634
+    },
+    {
+     "text": "discussão,",
+     "start": 3.669,
+     "end": 4.249
+    },
+    {
+     "text": "e",
+     "start": 4.319,
+     "end": 4.389
+    },
+    {
+     "text": "nem",
+     "start": 4.423,
+     "end": 4.516
+    },
+    {
+     "text": "a",
+     "start": 4.551,
+     "end": 4.574
+    },
+    {
+     "text": "doutrina",
+     "start": 4.609,
+     "end": 4.969
+    },
+    {
+     "text": "fecha.",
+     "start": 5.016,
+     "end": 5.364
+    },
+    {
+     "text": "O",
+     "start": 5.515,
+     "end": 5.596
+    },
+    {
+     "text": "que",
+     "start": 5.654,
+     "end": 5.735
+    },
+    {
+     "text": "decide",
+     "start": 5.782,
+     "end": 6.107
+    },
+    {
+     "text": "é",
+     "start": 6.13,
+     "end": 6.153
+    },
+    {
+     "text": "isso:",
+     "start": 6.223,
+     "end": 6.536
+    },
+    {
+     "text": "o",
+     "start": 6.966,
+     "end": 7.024
+    },
+    {
+     "text": "que",
+     "start": 7.082,
+     "end": 7.175
+    },
+    {
+     "text": "ele",
+     "start": 7.198,
+     "end": 7.303
+    },
+    {
+     "text": "queria,",
+     "start": 7.338,
+     "end": 7.732
+    },
+    {
+     "text": "e",
+     "start": 7.767,
+     "end": 7.86
+    },
+    {
+     "text": "o",
+     "start": 7.895,
+     "end": 7.93
+    },
+    {
+     "text": "que",
+     "start": 7.964,
+     "end": 8.034
+    },
+    {
+     "text": "aconteceu.",
+     "start": 8.057,
+     "end": 9.009
+    }
+   ]
+  },
+  "cena-08": {
+   "arquivo": "voz-hiv/cena-08.mp3",
+   "texto": "Fica o registro: ter agá i vê e ter relação não é crime. Quem trata e está indetectável não transmite. O que pune é a intenção. Questão comentada toda semana, link na bio.",
+   "velocidade": 1.18,
+   "duracao": 10.057,
+   "fala_fim": 10.031,
+   "palavras": [
+    {
+     "text": "Fica",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "o",
+     "start": 0.279,
+     "end": 0.302
+    },
+    {
+     "text": "registro:",
+     "start": 0.337,
+     "end": 0.882
+    },
+    {
+     "text": "ter",
+     "start": 1.057,
+     "end": 1.184
+    },
+    {
+     "text": "agá",
+     "start": 1.219,
+     "end": 1.382
+    },
+    {
+     "text": "i",
+     "start": 1.416,
+     "end": 1.44
+    },
+    {
+     "text": "vê",
+     "start": 1.509,
+     "end": 1.683
+    },
+    {
+     "text": "e",
+     "start": 1.776,
+     "end": 1.869
+    },
+    {
+     "text": "ter",
+     "start": 1.927,
+     "end": 2.043
+    },
+    {
+     "text": "relação",
+     "start": 2.09,
+     "end": 2.496
+    },
+    {
+     "text": "não",
+     "start": 2.543,
+     "end": 2.647
+    },
+    {
+     "text": "é",
+     "start": 2.694,
+     "end": 2.717
+    },
+    {
+     "text": "crime.",
+     "start": 2.752,
+     "end": 3.135
+    },
+    {
+     "text": "Quem",
+     "start": 3.413,
+     "end": 3.587
+    },
+    {
+     "text": "trata",
+     "start": 3.622,
+     "end": 3.889
+    },
+    {
+     "text": "e",
+     "start": 3.913,
+     "end": 3.936
+    },
+    {
+     "text": "está",
+     "start": 3.971,
+     "end": 4.133
+    },
+    {
+     "text": "indetectável",
+     "start": 4.168,
+     "end": 4.772
+    },
+    {
+     "text": "não",
+     "start": 4.807,
+     "end": 4.911
+    },
+    {
+     "text": "transmite.",
+     "start": 4.946,
+     "end": 5.48
+    },
+    {
+     "text": "O",
+     "start": 5.654,
+     "end": 5.712
+    },
+    {
+     "text": "que",
+     "start": 5.77,
+     "end": 5.851
+    },
+    {
+     "text": "pune",
+     "start": 5.886,
+     "end": 6.188
+    },
+    {
+     "text": "é",
+     "start": 6.397,
+     "end": 6.49
+    },
+    {
+     "text": "a",
+     "start": 6.525,
+     "end": 6.548
+    },
+    {
+     "text": "intenção.",
+     "start": 6.583,
+     "end": 7.152
+    },
+    {
+     "text": "Questão",
+     "start": 7.523,
+     "end": 7.767
+    },
+    {
+     "text": "comentada",
+     "start": 7.79,
+     "end": 8.208
+    },
+    {
+     "text": "toda",
+     "start": 8.243,
+     "end": 8.429
+    },
+    {
+     "text": "semana,",
+     "start": 8.464,
+     "end": 8.998
+    },
+    {
+     "text": "link",
+     "start": 9.149,
+     "end": 9.323
+    },
+    {
+     "text": "na",
+     "start": 9.381,
+     "end": 9.451
+    },
+    {
+     "text": "bio.",
+     "start": 9.497,
+     "end": 10.031
+    }
+   ]
+  }
+ },
+ "voz": "4J31DrhygVjvFsoj7BsM"
+}
