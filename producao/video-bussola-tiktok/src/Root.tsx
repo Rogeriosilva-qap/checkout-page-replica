@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { TesteCabelo } from "./tres/TesteCabelo";
+import { TesteRosto } from "./tres/TesteRosto";
 import { BussolaVideo, VideoProps } from "./Video";
 import { FPS, HEIGHT, TOTAL_FRAMES, WIDTH } from "./timing";
 import { PatentesVideo, TOTAL_PATENTES } from "./patentes/Patentes";
@@ -89,6 +90,7 @@ import { ViradaFundo, ViradaFundoAlto, LARG_FUNDO, ALT_FUNDO } from "./promo/Vir
 
 export const RemotionRoot: React.FC = () => (
   <>
+  <Composition id="TesteRosto" component={TesteRosto} durationInFrames={2} fps={30} width={1080} height={1920} />
   <Composition id="TesteCabelo" component={TesteCabelo} durationInFrames={2} fps={30} width={1080} height={1920} />
   <Composition id="Naldo" component={Naldo} durationInFrames={TOTAL_NALDO} fps={30} width={1080} height={1920} />
   <Composition id="Idade35" component={Idade35} durationInFrames={TOTAL_IDADE} fps={30} width={1080} height={1920} />

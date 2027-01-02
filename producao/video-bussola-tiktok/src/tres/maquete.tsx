@@ -23,12 +23,15 @@ const GRAO = {
 
 const M = new Map<string, THREE.MeshStandardMaterial>();
 /** `liso` desliga o grao: use em vidro, agua e qualquer superficie que deva ficar espelhada. */
-export const mat = (color: string, o: { rough?: number; metal?: number; em?: string; emi?: number; liso?: boolean } = {}) => {
+export const mat = (color: string, o: { rough?: number; metal?: number; em?: string; emi?: number; liso?: boolean; semTom?: boolean } = {}) => {
   const k = JSON.stringify([color, o]);
   if (!M.has(k)) M.set(k, new THREE.MeshStandardMaterial({
     color, roughness: o.rough ?? 0.75, metalness: o.metal ?? 0.05,
     emissive: o.em ?? "#000", emissiveIntensity: o.emi ?? 0,
     ...(o.liso ? {} : { normalMap: GRAO.normal, normalScale: GRAO.escala, roughnessMap: GRAO.rugo }),
+    // semTom: tira a peca do mapeamento de tons. O brilho do olho precisa disto:
+    // sob AgX/ACES um emissivo forte e comprimido e o realce sai cinza, nao branco.
+    ...(o.semTom ? { toneMapped: false } : {}),
   }));
   return M.get(k)!;
 };

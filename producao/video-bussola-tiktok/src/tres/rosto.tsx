@@ -56,10 +56,15 @@ const normalY = (x: number, y: number) =>
 /**
  * Tudo em metros, no espaco LOCAL do grupo da cabeca (origem no centro do cranio).
  * Os Y saem dos tercos canonicos; os X, de Farkas multiplicados por K.
- * K = 1,06: as medidas reais ficam 6% mais largas para nao lerem apertadas num cranio
- * 42% mais largo que o humano. Acima de 1,15 o rosto vira mascara de desenho.
+ * K = 1,30: o cranio e 42% mais largo que o humano, entao a feicao de tamanho real
+ * fica espremida no centro e sobra bochecha dos dois lados. Cabeca grande com olho
+ * pequeno le como manequim; cabeca grande com olho grande le como boneco.
  */
-const K = 1.06;
+// As POSICOES seguem K, mas os TAMANHOS das pecas tambem precisam: nariz e bochecha
+// de tamanho humano real num cranio 42% maior leem como miniatura colada no rosto.
+const K = 1.30;
+/** O olho leva um fator maior que o resto: cabeca grande pede olho grande. */
+const K_OLHO = 1.40;
 export const F = {
   vertex: +0.1210,
   trichion: +0.0740,   // 45 mm abaixo do vertex
@@ -74,7 +79,7 @@ export const F = {
 
   ipd: 0.063 * K / 2,          // 0.0334  -> pupila em x = +/- 0.0334
   intercantal: 0.033 * K / 2,  // 0.0175  -> canto interno
-  fenda: 0.031 * K,            // 0.0329  -> comprimento da fenda palpebral
+  fenda: 0.031 * K_OLHO,       // 0.0434  -> comprimento da fenda palpebral
   alar: 0.034 * K / 2,         // 0.0180  -> asa do nariz
   boca: 0.052 * K / 2,         // 0.0276  -> canto da boca
   orelhaY: -0.0200,            // centro entre sobrancelha (+0.0115) e subnasale (-0.0560)
@@ -82,10 +87,10 @@ export const F = {
 };
 
 // globo ocular
-const R_GLOBO = 0.0120;   // 24 mm de diametro
-const R_IRIS = 0.0060;    // 12 mm de iris visivel
-const R_PUPILA = 0.00235; // 4,7 mm, mesopico (delegacia a noite)
-const R_PALP = 0.01285;   // palpebra: casca 0,85 mm maior que o globo
+const R_GLOBO = 0.0144;   // 24 mm reais, ampliado para o cranio de maquete
+const R_IRIS = 0.0076;    // a iris cresce junto, senao some dentro da esclera
+const R_PUPILA = 0.0029;  // 4,7 mm mesopico (delegacia a noite), na mesma proporcao
+const R_PALP = 0.01525;   // palpebra: casca 0,85 mm maior que o globo
 
 // ---------------------------------------------------------------- piscar
 /**
@@ -213,9 +218,9 @@ const Olho: React.FC<{
   const LIMBO = mat("#2A1A10", { rough: 0.3, liso: true });
   const IRIS = mat(iris, { rough: 0.18, liso: true });
   const PUPILA = mat("#090608", { rough: 0.1, liso: true });
-  const BRILHO = mat("#FFFFFF", { rough: 0.1, liso: true, em: "#FFF6E2", emi: 2.4 });
-  const MARGEM = mat("#34201A", { rough: 0.85 });
-  const PALP = mat("#B5927A", { rough: 0.78 });                    // pele da palpebra, 12% mais escura: e a sombra da orbita que o render nao calcula
+  const BRILHO = mat("#FFFFFF", { rough: 0.1, liso: true, em: "#FFF6E2", emi: 2.4, semTom: true });
+  const MARGEM = mat("#34201A", { rough: 0.85, liso: true });
+  const PALP = mat("#B5927A", { rough: 0.78, liso: true });                    // pele da palpebra, 12% mais escura: e a sombra da orbita que o render nao calcula
 
   return (
     <group position={[ox, oy, oz]}>
@@ -282,10 +287,10 @@ export const Rosto: React.FC<{
   const as2 = (h(semente * 29.1) - 0.5) * 0.0014;
 
   const OSSO = pele;
-  const SOMBRA = mat("#9C7A64", { rough: 0.86 });   // pele rebaixada: sulcos e fundo de narina
-  const LABIO = mat("#A86F62", { rough: 0.6 });     // vermelhao, nunca vermelho de batom
-  const FENDA = mat("#3A251E", { rough: 0.9 });     // a linha da boca; #000 le como buraco furado
-  const NARINA = mat("#2A1C16", { rough: 0.95 });
+  const SOMBRA = mat("#9C7A64", { rough: 0.86, liso: true });   // pele rebaixada: sulcos e fundo de narina
+  const LABIO = mat("#A86F62", { rough: 0.6, liso: true });     // vermelhao, nunca vermelho de batom
+  const FENDA = mat("#3A251E", { rough: 0.9, liso: true });     // a linha da boca; #000 le como buraco furado
+  const NARINA = mat("#2A1C16", { rough: 0.95, liso: true });
 
   return (
     <group>
@@ -297,29 +302,29 @@ export const Rosto: React.FC<{
         geometry={geo("mand", () => new THREE.SphereGeometry(0.078, 20, 14))} />
       {/* mento: o osso do queixo, 5 mm proud da mandibula */}
       <mesh position={[0, F.pogonion + 0.0015, 0.0877]} material={OSSO} scale={[1.05, 0.8, 0.75]}
-        geometry={geo("mento", () => new THREE.SphereGeometry(0.020, 14, 10))} />
+        geometry={geo("mento", () => new THREE.SphereGeometry(0.025, 14, 10))} />
       {/* sulco mentual: 1,5 mm afundado. Sem ele o queixo e uma bola na bola. */}
-      <Arco y={F.labioMental} meia={0.0225} n={4} alt={0.0045} prof={0.008} folga={-0.0062} arco={0.0014} m={SOMBRA} />
+      <Arco y={F.labioMental} meia={0.0292} n={11} alt={0.0058} prof={0.0104} folga={-0.0062} arco={0.0014} m={SOMBRA} />
 
       {/* ======== MALAR: a luz de delegacia vem de cima; sem zigomatico a face e um ovo.
            5,8 mm proud, que e o que pega a luz chave e desenha a bochecha. */}
       {[1, -1].map((l) => (
-        <mesh key={l} position={[l * 0.052, -0.020, 0.086]} material={OSSO} scale={[1.0, 0.62, 0.55]}
-          geometry={geo("malar", () => new THREE.SphereGeometry(0.030, 14, 10))} />
+        <mesh key={l} position={[l * 0.065, -0.020, 0.082]} material={OSSO} scale={[1.0, 0.62, 0.55]}
+          geometry={geo("malar", () => new THREE.SphereGeometry(0.0375, 14, 10))} />
       ))}
 
       {/* ======== ARCO SUPERCILIAR (osso): 3 mm proud. Esta aresta e a que mais
            trabalha - ela que poe a orbita na sombra e cria o OLHO sem carvar nada. */}
       {[1, -1].map((l) => (
-        <Arco key={l} lado={l} cx={l * (F.intercantal + F.fenda / 2)} y={F.glabela} meia={F.fenda * 0.62} n={4}
-          alt={0.0105} prof={0.0135} folga={-0.0038} arco={0.0012} incl={0.0016} m={OSSO} />
+        <Arco key={l} lado={l} cx={l * (F.intercantal + F.fenda / 2)} y={F.glabela} meia={F.fenda * 0.62} n={11}
+          alt={0.0137} prof={0.0176} folga={-0.0038} arco={0.0012} incl={0.0016} m={OSSO} />
       ))}
 
       {/* ======== SOBRANCELHA (pelo): maior contraste do rosto. A 3 m ela le antes do olho.
            Do canto interno ate pouco alem do externo: ~50 mm. */}
       {[1, -1].map((l) => (
-        <Arco key={l} lado={l} cx={l * 0.0358} y={F.sobrancelha + (l > 0 ? as1 : -as1)} meia={0.0196} n={5}
-          alt={0.0072} prof={0.0090} folga={-0.0020} arco={0.0010} incl={0.0020} m={cabelo} canto={0.0030} />
+        <Arco key={l} lado={l} cx={l * 0.0452} y={F.sobrancelha + (l > 0 ? as1 : -as1)} meia={0.0262} n={13}
+          alt={0.0094} prof={0.0117} folga={-0.0020} arco={0.0010} incl={0.0020} m={cabelo} canto={0.0030} />
       ))}
 
       {/* ======== OLHOS */}
@@ -328,16 +333,16 @@ export const Rosto: React.FC<{
 
       {/* ======== NARIZ: 5 pecas. Dorso + ponta + 2 asas + 2 narinas.
            Projecao da ponta: 21 mm alem do subnasale (sn-prn de Farkas). */}
-      <Caixa s={[0.0172, 0.0505, 0.0200]} p={[0, -0.0215, 0.1072]} r={[-0.173, 0, 0]} m={OSSO} canto={0.0078} />
+      <Caixa s={[0.0224, 0.0657, 0.0260]} p={[0, -0.0215, 0.1064]} r={[-0.173, 0, 0]} m={OSSO} canto={0.0101} />
       <mesh position={[0, -0.0442, 0.1121]} material={OSSO} scale={[1.0, 0.9, 1.0]}
-        geometry={geo("pta", () => new THREE.SphereGeometry(0.0095, 14, 10))} />
+        geometry={geo("pta", () => new THREE.SphereGeometry(0.0124, 14, 10))} />
       {[1, -1].map((l) => (
-        <mesh key={l} position={[l * 0.0099, -0.0528, 0.1048]} material={OSSO} scale={[0.95, 0.82, 1.05]}
-          geometry={geo("asa", () => new THREE.SphereGeometry(0.0078, 12, 9))} />
+        <mesh key={l} position={[l * 0.0129, -0.0528, 0.1040]} material={OSSO} scale={[0.95, 0.82, 1.05]}
+          geometry={geo("asa", () => new THREE.SphereGeometry(0.0101, 12, 9))} />
       ))}
       {[1, -1].map((l) => (
-        <mesh key={l} position={[l * 0.0072, -0.0566, 0.1062]} material={NARINA} scale={[1, 0.55, 1.25]}
-          geometry={geo("nar", () => new THREE.SphereGeometry(0.0030, 8, 6))} />
+        <mesh key={l} position={[l * 0.0094, -0.0566, 0.1054]} material={NARINA} scale={[1, 0.55, 1.25]}
+          geometry={geo("nar", () => new THREE.SphereGeometry(0.0039, 8, 6))} />
       ))}
 
       {/* ======== BOCA: fenda escura + vermelhao de cima e de baixo. Sem dente nenhum,
