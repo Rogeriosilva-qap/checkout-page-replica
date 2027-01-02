@@ -24,7 +24,7 @@ const geo = (k: string, f: () => THREE.BufferGeometry) => { if (!G.has(k)) G.set
 
 export const SALA = {
   larg: 5.0, fundo: -3.0, frente: 1.7, teto: 2.70,
-  jan: { larg: 1.6, alt: 1.25, peitoril: 1.05, cx: 0 },
+  jan: { larg: 1.05, alt: 1.25, peitoril: 1.05, cx: 0 },
 };
 export const COR_D = {
   parede: "#3A3E46",      // verde-acinzentado de reparticao
@@ -245,7 +245,7 @@ export const CadeiraDeleg: React.FC<{ p: V3; giro?: number }> = ({ p, giro = 0 }
   return (
     <group position={p} rotation={[0, giro, 0]}>
       <Caixa s={[0.45, 0.07, 0.45]} p={[0, A, 0]} m={est} canto={0.02} />
-      <Caixa s={[0.43, 0.48, 0.06]} p={[0, A + 0.27, -0.20]} r={[-0.11, 0, 0]} m={est} canto={0.02} />
+      <Caixa s={[0.43, 0.27, 0.06]} p={[0, A + 0.175, -0.20]} r={[-0.11, 0, 0]} m={est} canto={0.02} />
       <Cil r1={0.03} h={A - 0.06} p={[0, (A - 0.06) / 2 + 0.03, 0]} m={met} seg={12} />
       {[0, 1, 2, 3, 4].map((i) => {
         const a = (i / 5) * Math.PI * 2;
@@ -417,9 +417,206 @@ export const Mural: React.FC<{ p: V3; giro?: number }> = ({ p, giro = 0 }) => {
 /** Placa de setor, parafusada na parede. Texto generico: nenhuma unidade real. */
 export const PlacaSetor: React.FC<{ p: V3; giro?: number }> = ({ p, giro = 0 }) => (
   <group position={p} rotation={[0, giro, 0]}>
-    <Caixa s={[1.02, 0.25, 0.022]} m={mat("#1E2128", { rough: 0.55 })} canto={0.006} />
-    <Placa texto="DELEGACIA DE POLICIA" w={0.96} h={0.20} p={[0, 0, 0.013]}
-      bg="#1E2128" cor="#D8DEE9" px={112} brilho={0.12} />
-    <Caixa s={[0.98, 0.028, 0.012]} p={[0, -0.145, 0.004]} m={mat("#8E949E", { rough: 0.45, metal: 0.4 })} canto={0.004} />
+    <Caixa s={[0.64, 0.175, 0.022]} m={mat("#1E2128", { rough: 0.55 })} canto={0.006} />
+    <Placa texto="DELEGACIA DE POLICIA" w={0.60} h={0.135} p={[0, 0, 0.013]}
+      bg="#1E2128" cor="#D8DEE9" px={96} brilho={0.12} />
+    <Caixa s={[0.61, 0.022, 0.012]} p={[0, -0.104, 0.004]} m={mat("#8E949E", { rough: 0.45, metal: 0.4 })} canto={0.004} />
   </group>
 );
+
+// ---------------------------------------------------------------- o dossie
+/**
+ * O DOSSIE DO CASO, desenhado em canvas e colado na pasta como textura.
+ *
+ * Por que canvas e nao geometria: texto de verdade. Linhas de caixinha na pasta
+ * parecem documento de longe, mas nos planos de cima a camera chega a meio metro da
+ * folha, e ali o olho quer LER. Canvas da tipo, cabecalho, foto e caixa de marcar.
+ *
+ * A foto e uma silhueta, nao um rosto. Duas razoes: o modelo nao sustenta rosto, e
+ * a pessoa do caso e ficticia — dar feicao a ela seria inventar alguem.
+ *
+ * O dossie MUDA durante o video: `marca` poe o X na alternativa, `riscos` risca as
+ * linhas do fato que a narracao acabou de tirar. E o que deixa as cenas 6 e 7
+ * ("tira o resultado", "tira o dolo") acontecerem na tela, e nao so na fala.
+ */
+const PAPEL = "#BCB5A2", TINTA = "#171C26", FRACO = "#59606E", VERM = "#B41826";
+
+const FATOS = [
+  "Diagnosticado com HIV em exame",
+  "de rotina, o indiciado ocultou o",
+  "resultado à ex-companheira.",          // 2 — o dolo mora aqui
+  "Manteve com ela relação sexual",
+  "sem preservativo e sem iniciar",
+  "tratamento antirretroviral.",
+  "Exame laboratorial confirmou a",        // 6 — o resultado mora aqui
+  "transmissão do vírus à vítima.",        // 7
+];
+const OPCOES: [string, string, string][] = [
+  ["A", "Contágio venéreo", "art. 130"],
+  ["B", "Contágio de moléstia grave", "art. 131"],
+  ["C", "Lesão corporal gravíssima", "art. 129, § 2º, II"],
+  ["D", "Tentativa de homicídio", "art. 121 c/c 14, II"],
+];
+
+const desenhaFicha = (c: HTMLCanvasElement, riscos: number[]) => {
+  const g = c.getContext("2d")!;
+  const W = c.width, H = c.height;
+  g.fillStyle = PAPEL; g.fillRect(0, 0, W, H);
+  // cabecalho
+  g.fillStyle = TINTA; g.fillRect(44, 48, W - 88, 54);
+  g.fillStyle = PAPEL; g.font = "700 30px sans-serif"; g.textBaseline = "middle";
+  g.fillText("BOLETIM DE OCORRÊNCIA", 62, 76);
+  g.fillStyle = FRACO; g.font = "24px monospace";
+  g.fillText("N. 0417 / PLANTÃO NOTURNO", 44, 130);
+  // Foto 3x4 do lado da DOBRA, nao da borda externa: na borda externa ela cai
+  // exatamente onde a mao esquerda dele repousa, e some atras da mao nos planos de
+  // cima. Silhueta, nunca um rosto — a pessoa do caso e ficticia.
+  const fw = 186, fh = 248, fx = W - 44 - fw, fy = 162;
+  g.fillStyle = "#9AA0AC"; g.fillRect(fx, fy, fw, fh);
+  g.fillStyle = "#6E747F";
+  g.beginPath(); g.arc(fx + fw / 2, fy + 96, 52, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.ellipse(fx + fw / 2, fy + fh + 26, 86, 80, 0, Math.PI, 0); g.fill();
+  g.strokeStyle = TINTA; g.lineWidth = 3; g.strokeRect(fx, fy, fw, fh);
+  // qualificacao, a esquerda da foto
+  const qx = 44;
+  const campos: [string, string][] = [
+    ["INDICIADO", "FELIPE M."], ["IDADE", "29 anos"],
+    ["VÍTIMA", "MARIANA S."], ["VÍNCULO", "ex-companheira"],
+  ];
+  campos.forEach(([r, v], i) => {
+    const y = fy + 26 + i * 62;
+    g.fillStyle = FRACO; g.font = "20px monospace"; g.fillText(r, qx, y);
+    g.fillStyle = TINTA; g.font = "700 28px sans-serif"; g.fillText(v, qx, y + 30);
+  });
+  // dos fatos
+  g.fillStyle = TINTA; g.font = "700 30px sans-serif";
+  g.fillText("DOS FATOS", 44, fy + fh + 76);
+  g.fillStyle = TINTA; g.fillRect(44, fy + fh + 96, W - 88, 3);
+  g.font = "28px monospace";
+  FATOS.forEach((l, i) => {
+    const y = fy + fh + 140 + i * 46;
+    const fora = riscos.includes(i);
+    g.fillStyle = fora ? FRACO : TINTA;
+    g.fillText(l, 44, y);
+    if (fora) {
+      g.strokeStyle = VERM; g.lineWidth = 4;
+      g.beginPath(); g.moveTo(40, y + 2); g.lineTo(44 + g.measureText(l).width + 6, y + 2); g.stroke();
+    }
+  });
+};
+
+const desenhaEnquadramento = (c: HTMLCanvasElement, marca: string | null) => {
+  const g = c.getContext("2d")!;
+  const W = c.width, H = c.height;
+  g.fillStyle = PAPEL; g.fillRect(0, 0, W, H);
+  g.fillStyle = TINTA; g.font = "700 34px sans-serif"; g.textBaseline = "middle";
+  g.fillText("ENQUADRAMENTO", 44, 76);
+  g.fillRect(44, 104, W - 88, 3);
+  g.fillStyle = FRACO; g.font = "22px monospace";
+  g.fillText("assinale a capitulação:", 44, 142);
+  OPCOES.forEach(([l, t, a], i) => {
+    const y = 214 + i * 146;
+    const cx = 48, cs = 52;
+    g.strokeStyle = TINTA; g.lineWidth = 4; g.strokeRect(cx, y, cs, cs);
+    const esta = marca === l;
+    if (esta) {  // X a caneta, nao um "certo" de prova corrigida
+      g.strokeStyle = VERM; g.lineWidth = 9; g.lineCap = "round";
+      g.beginPath(); g.moveTo(cx + 11, y + 11); g.lineTo(cx + cs - 11, y + cs - 11);
+      g.moveTo(cx + cs - 11, y + 11); g.lineTo(cx + 11, y + cs - 11); g.stroke();
+      g.lineCap = "butt";
+    }
+    g.fillStyle = esta ? VERM : TINTA;
+    g.font = "700 30px sans-serif"; g.fillText(l, cx + cs + 22, y + 18);
+    g.font = "700 31px sans-serif"; g.fillText(t, cx + cs + 62, y + 18);
+    g.fillStyle = FRACO; g.font = "26px monospace"; g.fillText(a, cx + cs + 62, y + 58);
+    if (esta) { g.strokeStyle = VERM; g.lineWidth = 4;
+      g.beginPath(); g.moveTo(cx + cs + 58, y + 40); g.lineTo(W - 56, y + 40); g.stroke(); }
+  });
+  if (marca === "?") {   // a cena em que nem a doutrina fecha
+    g.fillStyle = VERM; g.font = "700 150px sans-serif"; g.textAlign = "center";
+    g.fillText("?", W / 2, H - 150); g.textAlign = "left";
+    g.font = "26px monospace"; g.fillText("em discussão", 44, H - 62);
+  }
+};
+
+const folha = (w: number, h: number, pinta: (c: HTMLCanvasElement) => void) => {
+  const c = document.createElement("canvas");
+  c.width = w; c.height = h; pinta(c);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  return t;
+};
+
+export const Dossie: React.FC<{ p: V3; giro?: number; marca?: string | null; riscos?: number[] }> = ({
+  p, giro = -0.07, marca = null, riscos = [],
+}) => {
+  const chave = `${marca}|${riscos.join(",")}`;
+  const { esq, dir } = React.useMemo(() => ({
+    esq: folha(760, 1072, (c) => desenhaFicha(c, riscos)),
+    dir: folha(760, 1072, (c) => desenhaEnquadramento(c, marca)),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }), [chave]);
+  const pasta = mat(COR_D.pasta, { rough: 0.88 });
+  return (
+    <group position={p} rotation={[0, giro, 0]}>
+      <Caixa s={[0.46, 0.006, 0.33]} p={[0, 0.003, 0]} m={pasta} canto={0.003} />
+      {[[-0.115, esq], [0.115, dir]].map(([x, tex], i) => (
+        <mesh key={i} position={[x as number, 0.0082, 0]} rotation={[-Math.PI / 2, 0, 0]}
+          geometry={geo("pag", () => new THREE.PlaneGeometry(0.215, 0.303))}>
+          <meshStandardMaterial map={tex as THREE.Texture} roughness={0.92} />
+        </mesh>
+      ))}
+    </group>
+  );
+};
+
+// ---------------------------------------------------------------- colete
+/**
+ * COLETE com POLICIA CIVIL nas costas. Resolve de graca o problema central deste
+ * video: a camera fica atras da pessoa o tempo todo — que era a solucao para o rosto
+ * — e as costas, ate aqui, nao diziam nada. Agora dizem quem e.
+ *
+ * O painel do texto e um PEDACO DE CILINDRO, nao um plano: um plano de 22 cm colado
+ * num tronco de 16 cm de raio descolaria 5 cm nas pontas. O arco acompanha a curva.
+ *
+ * Vai como filho do grupo do tronco (Estudante recebe `colete`), logo em coordenadas
+ * locais: o tronco tem centro em y = 0,355 e altura 0,47.
+ */
+export const ColetePolicia: React.FC = () => {
+  const pano = mat("#14161C", { rough: 0.93 });
+  const tex = React.useMemo(() => {
+    const c = document.createElement("canvas");
+    c.width = 680; c.height = 400;
+    const g = c.getContext("2d")!;
+    g.fillStyle = "#14161C"; g.fillRect(0, 0, 680, 400);
+    g.fillStyle = "#E6E9EF"; g.textAlign = "center"; g.textBaseline = "middle";
+    g.font = "700 132px sans-serif"; g.fillText("POLÍCIA", 340, 140);
+    g.font = "700 132px sans-serif"; g.fillText("CIVIL", 340, 284);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+    return t;
+  }, []);
+  const ARCO = 1.95;
+  return (
+    <group>
+      {/* casco do colete: um pouco mais largo que o tronco, e mais curto */}
+      <Cil r1={0.172} r2={0.158} h={0.40} p={[0, 0.400, 0]} m={pano} seg={24} />
+      {/* ombreiras */}
+      {[-1, 1].map((l) => (
+        <Caixa key={l} s={[0.080, 0.048, 0.14]} p={[l * 0.118, 0.580, 0.004]}
+          r={[0, 0, l * 0.22]} m={pano} canto={0.012} />
+      ))}
+      {/* painel do texto, nas costas (-z): pedaco de cilindro, colado na curva */}
+      <mesh position={[0, 0.455, 0]} geometry={geo("painel", () => new THREE.CylinderGeometry(
+        0.1690, 0.1650, 0.125, 32, 1, true, Math.PI - ARCO / 2, ARCO))}>
+        <meshStandardMaterial map={tex} roughness={0.88} side={THREE.DoubleSide} />
+      </mesh>
+      {/* faixa refletiva, abaixo do texto, como em colete de verdade. So coube ai
+          depois que o encosto da cadeira baixou de 48 para 27 cm. */}
+      <mesh position={[0, 0.348, 0]} geometry={geo("faixa", () => new THREE.CylinderGeometry(
+        0.1715, 0.1705, 0.022, 32, 1, true, Math.PI - 2.1 / 2, 2.1))}>
+        <meshStandardMaterial color="#9EA6B4" roughness={0.42} metalness={0.15} side={THREE.DoubleSide} />
+      </mesh>
+    </group>
+  );
+};

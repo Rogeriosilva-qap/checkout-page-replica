@@ -443,7 +443,12 @@ const Osso: React.FC<{ a: V3; b: V3; r1: number; r2: number; m: THREE.Material }
   );
 };
 
-export const Estudante: React.FC<{ p: V3; t: number; incl?: number }> = ({ p, t, incl = 0.38 }) => {
+/**
+ * `colete` entra DENTRO do grupo que inclina o tronco, em coordenadas locais do
+ * tronco (centro em y = 0,355): so assim ele acompanha a respiracao e a inclinacao
+ * em vez de flutuar atras das costas. Opcional — sem ele nada muda nos videos antigos.
+ */
+export const Estudante: React.FC<{ p: V3; t: number; incl?: number; colete?: React.ReactNode }> = ({ p, t, incl = 0.38, colete }) => {
   const PELE = mat(COR_Q.pele, { rough: 0.72 });
   const CAMISA = mat(COR_Q.camisa, { rough: 0.86 });
   const CALCA = mat("#1A1B21", { rough: 0.9 });
@@ -519,6 +524,7 @@ export const Estudante: React.FC<{ p: V3; t: number; incl?: number }> = ({ p, t,
       <group position={[0, A, 0]} rotation={[inclT, escreve * 0.4, 0]}>
         <Cil r1={0.148} r2={0.128} h={0.15} p={[0, 0.075, 0]} m={CALCA} seg={16} />
         <Cil r1={0.162} r2={0.134} h={0.47} p={[0, 0.355, 0]} m={CAMISA} seg={16} />
+        {colete}
         <Cil r1={0.049} h={0.075} p={[0, OMBRO + 0.055, 0.014]} m={PELE} seg={12} />
         {/* cabeca: 15 a 25 graus abaixo do tronco, nunca alem de 40 no total */}
         <group position={[0, OMBRO + 0.2, 0.025]} rotation={[0.3 + resp * 0.5, escreve * 1.2, 0]}>
