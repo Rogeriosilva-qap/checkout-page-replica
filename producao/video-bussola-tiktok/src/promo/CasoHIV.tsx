@@ -28,15 +28,22 @@ import {
 import { Luminaria, Contato, Estudante } from "../tres/quarto";
 
 type V3 = [number, number, number];
+type Narr = { cenas: Record<string, { duracao: number }> };
 
-// A cena 3 leva 3 s a mais: e a pausa da enquete, que precisa de tempo real para a
-// pessoa parar o video. As outras correm no tamanho da fala.
-const CENAS = [
-  { id: "cena-01", base: 1.2 }, { id: "cena-02", base: 0 }, { id: "cena-03", base: 3.0 },
-  { id: "cena-04", base: 0 }, { id: "cena-05", base: 0.8 }, { id: "cena-06", base: 0 },
-  { id: "cena-07", base: 0 }, { id: "cena-08", base: 1.5 },
-];
-const TL = linhaDoTempo(CENAS, N as never, 0.12, 0.22);
+const ENTRA = 0.12, SOBRA = 0.22;
+// ATENCAO: o `base` de linhaDoTempo e um MINIMO, nao uma soma. Passar base: 3 numa cena
+// que ja tem 8 s de fala nao acrescenta nada. Por isso o tempo a mais entra aqui, somado
+// a duracao real da fala. A cena 3 leva 3 s de sobra porque e a pausa da enquete: sem
+// tempo de relogio a pessoa nao consegue parar o video para responder.
+const EXTRA: Record<string, number> = {
+  "cena-01": 1.2, "cena-03": 3.0, "cena-05": 0.8, "cena-08": 1.5,
+};
+const CENAS = ["cena-01", "cena-02", "cena-03", "cena-04", "cena-05", "cena-06", "cena-07", "cena-08"]
+  .map((id) => ({
+    id,
+    base: ENTRA + (N as never as Narr).cenas[id].duracao + SOBRA + (EXTRA[id] ?? 0),
+  }));
+const TL = linhaDoTempo(CENAS, N as never, ENTRA, SOBRA);
 export const TOTAL_HIV = Math.round(fim(TL) * FPS);
 const S: Record<string, { ini: number; dur: number; fala: number }> = Object.fromEntries(
   TL.map((t) => [t.id, t]),
@@ -161,6 +168,53 @@ const Pelicula: React.FC = () => {
   );
 };
 
+/**
+ * As quatro alternativas, na cena da pergunta. Sem elas os 3 s de pausa viram tela
+ * morta: quem para o video precisa ter o que LER. Entram uma a uma, no ritmo em que a
+ * narracao as diz, e ficam ate o fim da cena.
+ */
+const Alternativas: React.FC = () => {
+  const fr = useCurrentFrame();
+  const ini = f(S["cena-03"].fala);
+  const itens = [
+    ["A", "Perigo de contágio venéreo", "art. 130"],
+    ["B", "Perigo de contágio de moléstia grave", "art. 131"],
+    ["C", "Lesão corporal gravíssima", "art. 129, § 2º, II"],
+    ["D", "Tentativa de homicídio", "art. 121 c/c 14, II"],
+  ];
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div style={{ position: "absolute", left: 72, right: 72, top: 560 }}>
+        {itens.map(([l, t, a], i) => {
+          const at = ini + Math.round((1.15 + i * 1.45) * FPS);
+          const e = interpolate(fr, [at, at + 7], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          return (
+            <div key={l} style={{
+              display: "flex", alignItems: "center", gap: 22, marginBottom: 20, width: "100%",
+              boxSizing: "border-box",
+              opacity: e, transform: `translateX(${(1 - e) * 34}px)`,
+              background: "rgba(9,11,16,.80)", border: "2px solid rgba(255,255,255,.14)",
+              borderRadius: 18, padding: "20px 24px",
+            }}>
+              <span style={{
+                fontFamily: "JetBrains Mono, monospace", fontWeight: 700, fontSize: 40,
+                color: "#E3192B", width: 44, flexShrink: 0,
+              }}>{l}</span>
+              {/* flex:1 + minWidth:0 e o que deixa o texto QUEBRAR em vez de empurrar o
+                  cartao para fora da margem: sem minWidth:0 um filho de flex nunca
+                  encolhe abaixo do proprio conteudo. */}
+              <span style={{ display: "flex", flexDirection: "column", flex: 1, minWidth: 0 }}>
+                <span style={{ fontFamily: "Inter, sans-serif", fontWeight: 900, fontSize: 40, color: "#fff", lineHeight: 1.12 }}>{t}</span>
+                <span style={{ fontFamily: "JetBrains Mono, monospace", fontWeight: 500, fontSize: 27, color: "#9AA3B2", marginTop: 6 }}>{a}</span>
+              </span>
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const CasoHIV: React.FC = () => {
   const fr = useCurrentFrame();
   const atual = TL.find((c) => fr >= f(c.ini) && fr < f(c.ini + c.dur)) ?? TL[TL.length - 1];
@@ -168,6 +222,7 @@ export const CasoHIV: React.FC = () => {
     <AbsoluteFill style={{ background: "#090B10" }}>
       <Cena3D id={atual.id} />
       <Pelicula />
+      {atual.id === "cena-03" && <Alternativas />}
       <Legenda N={N as never} tl={TL} y={1420} />
       <Handle />
       {TL.map((c) => <Voz key={c.id} N={N as never} id={c.id} at={c.fala} />)}
